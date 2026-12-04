@@ -1,7 +1,7 @@
 # This repository is a complete Hugo site. Run hugo server from this directory.
 # Set baseURL to your published site URL before deployment.
 baseURL = "https://www.dycoai.com/"
-title = "DyCoAI | Exploring Math with AI"
+title = "DyCoAI | Learning Math with AI"
 enableRobotsTXT = true
 [markup]
   [markup.goldmark]
@@ -18,7 +18,7 @@ enableRobotsTXT = true
     noClasses = false
 
 [params]
-  tagline = "Exploring Math with AI"
+  tagline = "Learning Math with AI"
   description = "Definitions, algorithms, procedures and explanations organized into flexible subjects."
   homeTitle = "Knowledge, one topic at a time."
   homeDescription = "A quiet place for definitions, questions, procedures and explanations. Each Topic is a published Note; the collection grows as more knowledge is added."
