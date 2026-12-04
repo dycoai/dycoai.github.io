@@ -1,0 +1,2 @@
+{{- $note := .note -}}
+<div class="preview-note-metadata"><span class="note-meta preview-note-subjects">{{ partial "notes/subject-links.html" (dict "note" $note "registry" .registry) }}</span>{{ partial "notes/card-metadata.html" $note }}</div>

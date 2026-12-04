@@ -1,0 +1,15 @@
+{{/* Generate navigation pages; authors only maintain notes/<subject>/topic.md. */}}
+{{ .AddPage (dict "kind" "section" "path" "subjects" "title" "Subjects" "type" "subjects") }}
+{{ if os.FileExists "content/notes" }}
+  {{ range os.ReadDir "content/notes" }}
+    {{ if and .IsDir (not (hasPrefix .Name ".")) }}
+      {{ $id := .Name | urlize }}
+      {{ $meta := index (hugo.Data.subjects | default dict) $id | default dict }}
+      {{ $title := $meta.title | default (.Name | humanize | title) }}
+      {{ $params := dict "subject_id" $id }}
+      {{ $.AddPage (dict "kind" "section" "path" (printf "notes/%s" .Name) "title" $title "description" ($meta.description | default "") "weight" ($meta.weight | default 100) "type" "notes" "layout" "subject" "params" $params "aliases" ($meta.aliases | default slice)) }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+
+{{ .AddPage (dict "kind" "page" "path" "reveal" "title" "Reveal on localhost" "type" "reveal" "params" (dict "sitemap" false)) }}

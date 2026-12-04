@@ -1,0 +1,27 @@
+{{- $subjects := dict -}}
+{{- $topics := dict -}}
+{{- $members := dict -}}
+{{- $urls := dict -}}
+{{- $ordered := slice -}}
+{{- range where site.Pages "Params.subject_id" "!=" nil -}}
+  {{- $id := .Params.subject_id -}}
+  {{- $subjects = merge $subjects (dict $id .) -}}
+  {{- $members = merge $members (dict $id slice) -}}
+  {{- $ordered = $ordered | append . -}}
+{{- end -}}
+{{- range where site.RegularPages "Section" "notes" -}}
+  {{- $page := . -}}
+  {{- $id := .Params.topic_id | default .File.ContentBaseName -}}
+  {{- if index $urls .RelPermalink -}}{{- errorf "Duplicate Topic URL %q; give each Topic a unique slug" .RelPermalink -}}{{- end -}}
+  {{- $urls = merge $urls (dict .RelPermalink true) -}}
+  {{- range $ordered -}}{{- if eq .RelPermalink $page.RelPermalink -}}{{- errorf "Topic URL %q conflicts with a Subject; choose a different slug" $page.RelPermalink -}}{{- end -}}{{- end -}}
+  {{- if index $topics $id -}}{{- errorf "Duplicate topic_id %q" $id -}}{{- end -}}
+  {{- $topics = merge $topics (dict $id .) -}}
+  {{- $ids := partial "subjects/ids.html" . -}}
+  {{- range $ids -}}
+    {{- if index $subjects . -}}
+      {{- $members = merge $members (dict . ((index $members .) | append $page)) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return (dict "subjects" $subjects "topics" $topics "members" $members "ordered" (sort $ordered "Weight")) -}}

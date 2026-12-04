@@ -1,0 +1,13 @@
+{{- $note := .note -}}
+{{- $registry := .registry -}}
+{{- $ids := partial "subjects/ids.html" $note -}}
+{{- $labels := partial "subjects/labels.html" (dict "page" $note "registry" $registry) -}}
+{{- $variation := partial "notes/variation.html" $note -}}
+{{- $preview := partial "notes/preview.html" $note -}}
+{{- $hasPreview := $note.HasShortcode "preview" -}}
+<article class="content-note note-card" data-content-note{{ if .hidden }} hidden{{ end }} data-topic="{{ $note.Params.topic_id | default $note.File.ContentBaseName }}">
+  {{ partial "notes/preview-metadata.html" (dict "note" $note "registry" $registry) }}
+  <h3 class="content-note-heading"><a class="content-title-button" href="{{ $note.RelPermalink }}">{{ $note.Title }}</a></h3>
+  <div class="content-prose prose">{{ $preview | safeHTML }}</div>
+  {{ if $hasPreview }}<div class="content-note-footer"><a class="content-read" href="{{ $note.RelPermalink }}">Read full topic {{ partial "ui/icon.html" "arrow-right" }}</a></div>{{ end }}
+</article>

@@ -1,0 +1,3 @@
+{{- /* Generic native shortcode: new data-defined IDs need no template file. */ -}}
+{{- $body := .Page.RenderString (dict "display" "block") .Inner -}}
+{{- partial "blocks/writing.html" (dict "kind" (.Get "kind") "title" (.Get "title") "body" $body) -}}

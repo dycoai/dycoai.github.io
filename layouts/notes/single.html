@@ -1,0 +1,28 @@
+{{ define "main" }}
+{{ $registry := partial "subjects/registry.html" site }}
+{{ $ids := partial "subjects/ids.html" . }}
+{{ $parent := false }}
+{{ if $ids }}{{ $parent = index $registry.subjects (index $ids 0) }}{{ end }}
+{{ $variation := partial "notes/variation.html" . }}
+<nav class="curriculum-crumbs note-primary-crumb" aria-label="Primary subject navigation">
+<a class="crumb-home" href="{{ site.Home.RelPermalink }}">Home</a>
+{{ with $parent }}<span class="crumb-step">{{ partial "ui/icon.html" "chevron-right" }}<a class="crumb-segment" href="{{ .RelPermalink }}"><span class="crumb-name">{{ .Title }}</span></a></span>{{ end }}
+</nav>
+<article class="reader note-body">
+  <div class="eyebrow">Topic · {{ $variation }}</div>
+  <h1>{{ .Title }}</h1>
+  <div class="single-note-header-details">
+    {{ if $ids }}<div class="single-note-assigned-subjects" role="group" aria-label="Assigned subjects"><span class="filter-row-label">Subjects</span><div class="single-note-subject-links">{{ range $ids }}{{ with index $registry.subjects . }}<a class="topic-subject-link" href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}{{ end }}</div></div>{{ end }}
+    <div class="single-note-date-reading">{{ if $ids }}<span aria-hidden="true">·</span>{{ end }}{{ with .PublishDate }}<time datetime="{{ .Format "2006-01-02" }}">{{ .Format "Jan 2, 2006" }}</time><span aria-hidden="true">·</span>{{ end }}<span>{{ .ReadingTime }} min read</span></div>
+  </div>
+  {{ with .Description }}<p class="reader-desc">{{ . }}</p>{{ end }}
+  <div class="prose content-prose reader-body">{{ partial "blocks/render-writing.html" .Content }}</div>
+</article>
+{{ if $parent }}{{ $siblings := sort (index $registry.members $parent.Params.subject_id) "Weight" }}{{ $pos := -1 }}
+  {{ range $i,$topic := $siblings }}{{ if eq $topic.RelPermalink $.RelPermalink }}{{ $pos = $i }}{{ end }}{{ end }}
+  <nav class="topic-navigation" aria-label="Topic navigation"><div class="previous-next">
+    {{ if gt $pos 0 }}{{ $prev := index $siblings (sub $pos 1) }}<a class="topic-previous" href="{{ $prev.RelPermalink }}"><span>← Previous Topic</span><strong>{{ $prev.Title }}</strong></a>{{ else if eq $pos 0 }}<span class="topic-boundary topic-boundary-first">First Topic in {{ $parent.Title }}</span>{{ end }}
+    {{ if and (ge $pos 0) (lt (add $pos 1) (len $siblings)) }}{{ $next := index $siblings (add $pos 1) }}<a class="topic-next" href="{{ $next.RelPermalink }}"><span>Next Topic →</span><strong>{{ $next.Title }}</strong></a>{{ else if and (ge $pos 0) (eq (add $pos 1) (len $siblings)) }}<span class="topic-boundary topic-boundary-last">Last Topic in {{ $parent.Title }}</span>{{ end }}
+  </div></nav>{{ end }}
+{{ with .Params.related_topics }}<section class="section"><div class="section-head"><div class="section-heading"><h2>Related Topics</h2></div></div><div class="reference-list">{{ range . }}{{ $other := index $registry.topics . }}{{ with $other }}<a href="{{ .RelPermalink }}" class="reference-row"><div><strong>{{ .Title }}</strong><small>{{ partial "notes/variation.html" . }}</small></div>{{ partial "ui/icon.html" "arrow-right" }}</a>{{ end }}{{ end }}</div></section>{{ end }}
+{{ end }}

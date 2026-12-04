@@ -1,0 +1,93 @@
+# Single source of writing-block headings, generated IDs, icons and appearance.
+# Canonical IDs are derived from heading: "Task Instruction" -> "task-instruction".
+# Add or edit blocks here, or override this file in your site's data/ directory.
+
+[[blocks]]
+heading = "Standard Text"
+style = "plain"
+icon = "none"
+align = "left"
+width = 100
+radius = 12
+padding = 24
+content = ""
+background = "#ffffff"
+border = "#c9d8e5"
+heading_color = "#326758"
+text_color = "#111111"
+dark_background = "#252e2b"
+dark_border = "#4a5d58"
+dark_heading_color = "#a3d0b5"
+dark_text_color = "#e6eae2"
+
+[[blocks]]
+heading = "Task Instruction"
+icon = "message-circle"
+style = "panel"
+width = 90
+align = "right"
+background = "#edf4ff"
+border = "#bfd7ff"
+heading_color = "#2155d6"
+text_color = "#111111"
+dark_background = "#202f46"
+dark_border = "#456a9f"
+dark_heading_color = "#a6c8ff"
+dark_text_color = "#e6eae2"
+radius = 12
+padding = 24
+content = ""
+
+[[blocks]]
+heading = "LLM Response"
+icon = "bot"
+style = "panel"
+width = 96
+align = "left"
+background = "#ffffff"
+border = "#c9d8e5"
+heading_color = "#008578"
+text_color = "#111111"
+dark_background = "#242f2c"
+dark_border = "#46635b"
+dark_heading_color = "#83d9c7"
+dark_text_color = "#e6eae2"
+radius = 12
+padding = 24
+content = ""
+
+[[blocks]]
+heading = "Learning Note"
+icon = "sliders-horizontal"
+style = "note"
+background = "#fff8e8"
+border = "#df7900"
+heading_color = "#a04406"
+text_color = "#111111"
+dark_background = "#352e20"
+dark_border = "#d59a45"
+dark_heading_color = "#f2c27c"
+dark_text_color = "#e6eae2"
+align = "left"
+width = 100
+radius = 12
+padding = 24
+content = ""
+
+[[blocks]]
+heading = "Learning Summary"
+icon = "book-open"
+style = "note"
+background = "#f5f0ff"
+border = "#7c3cff"
+heading_color = "#7026ef"
+text_color = "#111111"
+dark_background = "#30283f"
+dark_border = "#a084df"
+dark_heading_color = "#cdb5ff"
+dark_text_color = "#e6eae2"
+align = "left"
+width = 100
+radius = 12
+padding = 24
+content = ""

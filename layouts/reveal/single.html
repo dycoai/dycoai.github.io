@@ -1,0 +1,13 @@
+{{ define "main" }}
+{{/* Preserve Hugo's actual URL, including custom permalinks and front matter. */}}
+{{ $urls := dict }}
+{{ range where site.RegularPages "Section" "notes" }}
+  {{ $page := . }}{{ with .File }}{{ $urls = merge $urls (dict (replace .Path "\\" "/") $page.RelPermalink) }}{{ end }}
+{{ end }}
+{{/* FromString caches by target path during server rebuilds. Include the data
+     hash in its cache key, then publish at the stable resolver URL. */}}
+{{ $json := $urls | jsonify }}
+{{ $lookup := resources.FromString (printf "reveal/urls-%s.json" (crypto.SHA256 $json)) $json | resources.Copy "reveal/urls.json" }}
+<div class="page-heading"><h1>Reveal on localhost</h1><p role="status" data-reveal-status data-lookup-url="{{ $lookup.RelPermalink }}">Opening the topic…</p></div>
+{{ with resources.Get "js/reveal-localhost.js" }}{{ $script := . | minify | fingerprint }}<script defer src="{{ $script.RelPermalink }}"></script>{{ end }}
+{{ end }}

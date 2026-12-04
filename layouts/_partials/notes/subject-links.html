@@ -1,0 +1,4 @@
+{{- range partial "subjects/ids.html" .note -}}
+{{- $id := . -}}{{- with index $.registry.subjects $id -}}
+<button type="button" class="topic-subject-link" data-topic-subject="{{ $id }}">{{ .Title }}</button>
+{{- end -}}{{- end -}}

@@ -1,0 +1,1 @@
+{{ $kind := .kind | lower }}<aside class="scientific-box scientific-{{ $kind }}"><div class="scientific-heading">{{ $kind | humanize }}{{ with .title }} · {{ . }}{{ end }}</div><div class="scientific-content prose">{{ .body | markdownify }}</div></aside>

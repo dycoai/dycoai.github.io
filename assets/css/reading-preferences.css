@@ -1,0 +1,204 @@
+/* Website palettes and reading preferences are independent of appearance. */
+:root{--interface-scale:1.1;--reading-font:Georgia,"Times New Roman",serif;--note-background:#fff}
+:root[data-reading-font="sans"]{--reading-font:ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+:root[data-reading-font="cambria"]{--reading-font:"Cambria Math",Georgia,serif}
+:root[data-reading-theme="white"] #app{--bg:#fff;--paper:#fff;--rail:#f8f9f8;--border:#e4e7e5;--reading:#f8f9f8}
+:root[data-reading-theme="grey"] #app{--bg:#f1f2f4;--paper:#fff;--rail:#e9ebee;--border:#dfe2e7;--reading:#f5f6f7}
+:root[data-reading-theme="white"][data-appearance="dark"] #app{--bg:#1d2321;--paper:#252d29;--rail:#202823;--border:#414d45;--reading:#29322c}
+:root[data-reading-theme="grey"][data-appearance="dark"] #app{--bg:#1e2228;--paper:#272e37;--rail:#232932;--border:#46505c;--reading:#2a323d}
+:root[data-reading-background="warm"]{--note-background:#f8f7f3}
+:root[data-reading-background="sepia"]{--note-background:#f4ecd9}
+:root[data-appearance="dark"]{color-scheme:dark;--note-background:#252b29}
+:root[data-appearance="dark"][data-reading-background="warm"]{--note-background:#242d27}
+:root[data-appearance="dark"][data-reading-background="sepia"]{--note-background:#302c22}
+#app .brand,#app .brand:hover,#app .brand:focus{text-decoration:none}
+#app .top-divider{height:auto;width:auto;background:none;color:var(--muted);flex:none}
+#app .top-caption{display:inline;white-space:normal}
+#app .reader-body,#app .note-body>.content-prose,#app .content-note>.content-prose{background:var(--note-background);padding:clamp(16px,3vw,28px);border-radius:10px}
+#app .content-prose,#app .content-prose :is(h1,h2,h3,h4,h5,h6,.writing-block-title){font-family:var(--reading-font)}
+.reading-controls{position:relative;flex:none}
+.topbar>.icon-button,.reading-controls>.icon-button{width:39px;height:39px;flex:none}
+.reading-preferences{position:absolute;z-index:30;top:calc(100% + 12px);right:0;width:min(300px,calc(100vw - 96px));max-height:min(80vh,620px);overflow:auto;padding:18px;display:grid;gap:9px;border:1px solid var(--border);border-radius:12px;background:var(--paper);color:var(--ink);box-shadow:var(--shadow);font:calc(13px * var(--interface-scale,1))/1.6 ui-sans-serif,system-ui,sans-serif}
+.reading-preferences[hidden]{display:none}
+.reading-preferences-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:7px}
+.reading-preferences select{width:100%;min-width:0;padding:9px;border:1px solid var(--border);border-radius:7px;background:var(--bg);color:var(--ink);margin-bottom:6px}
+.reading-preferences p{font-size:calc(12px * var(--interface-scale,1));color:var(--muted);margin:6px 0}
+.reading-reset{padding:9px;border:1px solid var(--border);border-radius:8px;background:var(--bg);color:var(--ink)}
+@media(max-width:900px){#app .topbar{height:auto;min-height:82px;flex-wrap:wrap;gap:12px;padding-top:15px;padding-bottom:15px}#app .top-caption{flex:1}#app .top-spacer{display:none}#app .search-box{order:5;width:100%;max-width:none;flex-basis:100%}}
+@media(max-width:700px){#app .top-divider{display:inline}#app .top-caption{font-size:calc(11px * var(--interface-scale,1));min-width:95px}#app .brand{font-size:calc(18px * var(--interface-scale,1))}.topbar>.icon-button,.reading-controls>.icon-button{width:39px;height:39px}.reading-preferences select{font-size:calc(16px * var(--interface-scale,1))}}
+@media(pointer:coarse){.topbar>.icon-button,.reading-controls>.icon-button{width:44px;height:44px}}
+
+/* Moon/sun SVG icons and transparent appearance-toggle styling. */
+.topbar .theme-toggle,.topbar .reading-controls>.icon-button{display:inline-flex;align-items:center;justify-content:center;width:39px;height:39px;flex:none;padding:0 0.4rem;background:transparent;border:0;border-radius:0;box-shadow:none;color:var(--ink);font:inherit}
+.theme-toggle svg{width:17px;height:17px;flex:none}
+[data-theme="dark"] .theme-toggle .moon{display:none}
+[data-theme="light"] .theme-toggle .sun{display:none}
+@media(pointer:coarse){.topbar .theme-toggle,.topbar .reading-controls>.icon-button{width:44px;height:44px}}
+
+/* Approved note-width control: centered reading column, unchanged text scale. */
+:root{--reading-width:100%}
+#app .reader{width:var(--reading-width);max-width:100%;min-width:min(100%,360px);margin-inline:auto}
+:root[data-reading-narrow="true"] #app .reader{width:100%}
+.reading-width{margin:0 0 12px;padding:0 0 15px;border-bottom:1px solid var(--border)}
+.reading-width-reset-row{display:flex;justify-content:flex-end;margin-bottom:10px}
+.reading-width-reset{border:0;padding:3px 0;background:transparent;text-decoration:underline;text-underline-offset:3px;font-size:calc(12px * var(--interface-scale,1));color:var(--muted)}
+.reading-width-label{display:flex;align-items:center;justify-content:space-between;margin-bottom:8px}
+.reading-width-label output{font-variant-numeric:tabular-nums;font-weight:500}
+.reading-width-controls{display:flex;align-items:center;gap:14px}
+.reading-width-step{width:34px;height:34px;display:grid;place-items:center;background:var(--paper);color:var(--ink);border:1px solid var(--border);border-radius:7px;font-size:calc(21px * var(--interface-scale,1));line-height:1;flex:none}
+.reading-width-controls input{width:100%;min-width:0;accent-color:var(--accent);cursor:ew-resize}
+.reading-width-controls :disabled{opacity:.4;cursor:default}
+@media(pointer:coarse){.reading-width-step{width:44px;height:44px}}
+/* Auto margins must not let wide tables or diagrams size the outer flex item. */
+#app .main{width:100%;min-width:0}
+
+/* Page width is the outer limit; note width remains a percentage inside it. */
+:root{--page-width:100%}
+#app .main{width:var(--page-width);max-width:100%}
+#app .topic-navigation{max-width:none;width:100%}
+
+@media(max-width:700px){.reading-preferences{position:fixed;top:140px;right:12px;width:min(300px,calc(100vw - 24px));max-height:calc(100dvh - 156px)}}
+
+@media(max-width:700px){#app .main{width:100%}}
+
+/* Settings stays beside the bottom rail shortcut; reading width stays in the header. */
+#app .site-settings{position:fixed;top:auto;bottom:18px;left:86px;right:auto;max-height:calc(100dvh - 36px);z-index:40}
+#app .rail-btn[aria-expanded="true"]{background:var(--paper);color:var(--accent)}
+#reading-preferences .reading-width:last-child{border-bottom:0;margin-bottom:0;padding-bottom:0}
+@media(max-width:700px){#app .site-settings{left:12px;right:12px;bottom:12px;top:auto;width:auto;max-height:calc(100dvh - 24px);border-radius:16px}}
+
+/* Reading Frame: open-bottom page, three text lines, outward arrows. */
+#app [data-reading-open] .icon{width:34px;height:17px;stroke-width:7}
+#app .topbar [data-reading-open]{padding:0}
+
+[data-font-notice][hidden]{display:none}
+
+/* Width presets mirror the approved Reading width controls only. */
+.reading-width-presets{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin-top:14px}
+.reading-width-presets[aria-label="Page width presets"]{grid-template-columns:repeat(3,minmax(0,1fr))}
+.reading-width-preset{min-width:0;min-height:44px;padding:6px 4px;border:1px solid var(--border);border-radius:7px;background:var(--paper);color:var(--ink);font-size:calc(12px * var(--interface-scale,1));line-height:1.3;font-variant-numeric:tabular-nums}
+.reading-width-preset small{display:block;font-size:calc(11px * var(--interface-scale,1));color:var(--muted);margin-top:3px}
+.reading-width-preset[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+.reading-width-preset:disabled{opacity:.4;cursor:default}
+
+/* Three compact Reading width layouts. Settings retains its own spacing. */
+
+
+.reading-width-title{display:flex;align-items:center;gap:9px}
+#reading-preferences .reading-width-title .icon{width:34px;height:17px;stroke-width:7}
+#reading-preferences .reading-width{margin:0;padding:0;border:0;min-width:0}
+#reading-preferences .reading-width+.reading-width{border-top:1px solid var(--border);margin-top:10px;padding-top:9px}
+
+
+
+
+
+
+.reading-layout-tabs{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin-bottom:12px}
+.reading-layout-tabs[hidden],[data-width-section][hidden]{display:none!important}
+.reading-layout-tabs button{display:flex;align-items:center;justify-content:space-between;gap:4px;min-width:0;min-height:38px;padding:7px 9px;border:1px solid var(--border);border-radius:8px;background:transparent;color:var(--ink);font-size:calc(12px * var(--interface-scale,1))}
+.reading-layout-tabs span{font-variant-numeric:tabular-nums;color:var(--muted)}
+.reading-layout-tabs [aria-selected="true"]{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+:root[data-reading-layout="columns"] #reading-preferences{width:min(580px,calc(100vw - 96px))}
+:root[data-reading-layout="columns"] .reading-width-groups{display:grid;grid-template-columns:1fr 1fr;gap:17px}
+:root[data-reading-layout="columns"] #reading-preferences .reading-width+.reading-width{border-top:0;border-left:1px solid var(--border);padding-top:0;padding-left:17px;margin-top:0}
+
+
+
+:root[data-reading-layout="tabs"] #reading-preferences .reading-width{border:0;margin:0;padding:0}
+@media(max-width:570px){:root[data-reading-layout="columns"] #reading-preferences{width:min(300px,calc(100vw - 24px))}:root[data-reading-layout="columns"] .reading-width-groups{grid-template-columns:1fr;gap:10px}:root[data-reading-layout="columns"] #reading-preferences .reading-width+.reading-width{border-left:0;border-top:1px solid var(--border);padding-left:0;padding-top:9px}}
+@media(pointer:coarse){#reading-preferences .reading-width-step{width:44px;height:44px}#reading-preferences .reading-width-preset,.reading-layout-tabs button{min-height:44px}}
+
+/* Keep the header in normal flow in both modes; only Sticky remains visible. */
+:root{--header-height:82px}
+:root:not([data-reading-header="static"]) #app .topbar{position:sticky;top:0;z-index:20;flex-shrink:0}
+:root[data-reading-header="static"] #app .topbar{position:static;flex-shrink:0}
+:root:not([data-reading-header="static"]){scroll-padding-top:calc(var(--header-height) + 16px)}
+:root[data-reading-header="static"]{scroll-padding-top:16px}
+
+/* The browser exposes the document canvas during elastic scrolling. Keep it
+   synchronized with the app palette instead of revealing the base Warm color. */
+:root[data-reading-theme="white"]{--bg:#fff}
+:root[data-reading-theme="grey"]{--bg:#f1f2f4}
+:root[data-reading-theme="white"][data-appearance="dark"]{--bg:#1d2321}
+:root[data-reading-theme="grey"][data-appearance="dark"]{--bg:#1e2228}
+html,body{background-color:var(--bg)}
+
+/* Settings layouts share their controls, values and palette. */
+:root{--note-font-size:17px}
+#app .reader .content-prose,#app .content-note .content-prose{font-size:var(--note-font-size)}
+#app .content-prose h2{font-size:calc(var(--note-font-size) * 1.3365)}
+#app .content-prose h3{font-size:calc(var(--note-font-size) * 1.1012)}
+.settings-category[hidden],.settings-field-content[hidden],.settings-category-tabs[hidden]{display:none!important}
+#site-settings{gap:8px}
+.settings-field{margin-bottom:12px;min-width:0}
+.settings-field-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;padding:0;margin-bottom:7px;border:0;background:transparent;text-align:left;color:var(--ink);font-size:calc(12px * var(--interface-scale,1))}
+.settings-field-heading:disabled{opacity:1;cursor:default}
+.settings-field-heading>span:last-child,.settings-field-heading output{color:var(--accent);font-size:calc(12px * var(--interface-scale,1));font-variant-numeric:tabular-nums}
+.settings-choices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.settings-choice{min-width:0;min-height:35px;padding:6px 4px;line-height:1.3;border:1px solid var(--border);border-radius:8px;background:transparent;color:var(--ink);font-size:calc(12px * var(--interface-scale,1))}
+.settings-choice[aria-pressed="true"]{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+.settings-choice small{display:block;font-size:calc(11px * var(--interface-scale,1));color:var(--muted)}
+.settings-size-row{display:flex;align-items:center;gap:6px}
+.settings-size-row input{width:100%;min-width:0;accent-color:var(--accent)}
+.settings-size-presets{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:7px}
+.settings-category-tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:10px}
+.settings-category-tabs button{min-height:39px;border:1px solid var(--border);border-radius:8px;background:transparent;color:var(--ink);font-size:calc(12px * var(--interface-scale,1))}
+.settings-category-tabs [aria-selected="true"]{border-color:var(--accent);background:var(--accent-soft);color:var(--accent)}
+@media(pointer:coarse){.settings-choice,.settings-category-tabs button,.settings-field-heading:not(:disabled){min-height:44px}}
+
+
+.settings-two-choices{grid-template-columns:repeat(2,minmax(0,1fr))}
+.settings-field-heading>span:first-child{flex:1;min-width:0}
+.settings-field-heading [data-setting-summary]{max-width:53%;text-align:right;overflow-wrap:anywhere}
+
+/* Settings uses its own responsive width rather than the narrower width popup. */
+#app .site-settings{width:min(430px,calc(100vw - 98px))}
+.settings-title{display:flex;align-items:center;gap:9px}
+.settings-title .icon{width:19px;height:19px}
+@media(max-width:700px){#app .site-settings{width:auto;left:12px;right:12px}}
+
+
+/* Quiet close controls matching the reviewed prototype. */
+#app .reading-preferences [data-reading-close],#app .reading-preferences [data-settings-close]{width:29px;height:29px;padding:0;flex:none;border:0;background:transparent;box-shadow:none;border-radius:7px;color:var(--muted)}
+#app .reading-preferences [data-reading-close] .icon,#app .reading-preferences [data-settings-close] .icon{width:16px;height:16px;stroke-width:1.7}
+#app .reading-preferences [data-reading-close]:hover,#app .reading-preferences [data-settings-close]:hover{background:var(--accent-soft);color:var(--ink)}
+@media(pointer:coarse){#app .reading-preferences [data-reading-close],#app .reading-preferences [data-settings-close]{width:44px;height:44px}}
+
+/* Shared popup design rules. Settings is the reference; width, placement,
+   layout structure and icon proportions remain owned by each popup. */
+.reading-preferences{--popup-inset:18px;--popup-gap:8px;--field-gap:7px;--choice-gap:6px;--choice-radius:8px;--choice-height:35px;--tab-height:39px}
+#reading-preferences,#site-settings{padding:var(--popup-inset);gap:var(--popup-gap)}
+#reading-preferences .reading-preferences-head,#site-settings .reading-preferences-head{margin-bottom:7px}
+#reading-preferences .reading-width-label,.settings-field-heading{gap:8px;margin-bottom:var(--field-gap);font-size:calc(12px * var(--interface-scale,1))}
+#reading-preferences .reading-width-label output{color:var(--accent);font-size:calc(12px * var(--interface-scale,1));font-weight:400}
+#reading-preferences .reading-width-controls,.settings-size-row{gap:var(--choice-gap)}
+#reading-preferences .reading-width-step,.settings-size-row .reading-width-step{width:34px;height:34px;border-radius:7px;background:var(--paper)}
+#reading-preferences .reading-width-presets,.settings-size-presets{gap:var(--choice-gap);margin-top:var(--field-gap)}
+#reading-preferences .reading-width-preset,.settings-choice{min-height:var(--choice-height);padding:6px 4px;border-radius:var(--choice-radius);background:transparent;font-size:calc(12px * var(--interface-scale,1));font-weight:400;line-height:1.3}
+#reading-preferences .reading-width-preset small,.settings-choice small{margin-top:0;font-size:calc(11px * var(--interface-scale,1));color:var(--muted)}
+#reading-preferences .reading-width-preset[aria-pressed="true"],.settings-choice[aria-pressed="true"]{background:var(--accent-soft);color:var(--accent);border-color:var(--accent)}
+#reading-preferences .reading-width+.reading-width{border-top:0;margin-top:12px;padding-top:0}
+:root[data-reading-layout="columns"] #reading-preferences .reading-width+.reading-width{margin-top:0}
+.reading-layout-tabs,.settings-category-tabs{gap:var(--choice-gap);margin-bottom:10px}
+.reading-layout-tabs button,.settings-category-tabs button{min-height:var(--tab-height);padding:7px 9px;border-radius:var(--choice-radius);font-size:calc(12px * var(--interface-scale,1));font-weight:400;line-height:1.6}
+.reading-layout-tabs [aria-selected="true"] span{color:var(--accent)}
+.reading-preferences :is(.reading-width-preset,.settings-choice,.reading-width-step):hover:not(:disabled){border-color:var(--accent);background:var(--accent-soft)}
+.reading-preferences :is(.reading-width-preset,.settings-choice,.reading-width-step):disabled{opacity:.4;cursor:default}
+@media(max-width:700px){#reading-preferences{border-radius:16px}}
+@media(max-width:570px){:root[data-reading-layout="columns"] #reading-preferences .reading-width+.reading-width{margin-top:0;padding-top:12px}}
+@media(pointer:coarse){.reading-preferences{--choice-height:44px;--tab-height:44px}#reading-preferences .reading-width-step,.settings-size-row .reading-width-step{width:44px;height:44px}}
+
+#reading-preferences .reading-width-availability{margin:8px 0 0;font-size:calc(11px * var(--interface-scale,1));line-height:1.6;color:var(--muted)}
+
+/* Active-category reset and the separate all-settings footer action. */
+.settings-category-reset-row{display:flex;justify-content:flex-end;margin-top:14px}
+#site-settings .settings-category-reset{font:calc(11px * var(--interface-scale,1))/1.6 Inter,ui-sans-serif,system-ui,sans-serif;background:transparent;color:var(--muted);border:1px solid var(--border);border-radius:7px;padding:6px 11px}
+#site-settings .settings-category-reset:hover{color:var(--accent);border-color:var(--accent)}
+.settings-reset-footer{border-top:1px solid var(--border);margin-top:14px;padding-top:16px}
+.settings-reset-footer .reading-reset{width:100%}
+.information-theme-release{margin-bottom:0}
+.information-theme-release [data-theme-release]{font-variant-numeric:tabular-nums}
+
+/* Keep all interface-size presets together, including the smaller 90% option. */
+#site-settings .interface-size-presets{grid-template-columns:repeat(4,minmax(0,1fr))}

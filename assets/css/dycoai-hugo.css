@@ -1,0 +1,402 @@
+/* DyCoAI: Hugo wiring for the approved text-first prototype.
+   This stylesheet changes only the shell/collection layout. The science CSS
+   lives unchanged in renderers/, taken from the supplied DyCoAI archive. */
+:root {--bg:#f8f7f3;--fg:#242b27;--soft:#f9faf6;--line:#e6e6de;}
+:root[data-appearance="dark"] {--bg:#1c221e;--fg:#e6eae2;--soft:#242d27;--line:#39453c;}
+body {background:var(--bg);}
+#app a:not(.brand):not(.rail-logo):not(.rail-btn) {text-decoration:none;}
+#app a:hover {color:var(--accent);}
+.workspace {min-height:100vh;display:flex;flex-direction:column;}
+.main {flex:1;}
+#app .brand {color:var(--ink);}
+#app .brand span {color:var(--accent);}
+.rail-logo {font-size:calc(32px * var(--interface-scale,1));letter-spacing:-2px;padding-right:4px;font-weight:normal;text-decoration:none;}
+.site-footer {border-top:1px solid var(--border);padding:22px clamp(26px,5vw,80px);font-size:calc(11px * var(--interface-scale,1));color:var(--muted);}
+.subject .subject-title {color:inherit;}
+.subject .subject-title:hover {color:var(--accent);text-decoration:none;}
+.subject .subject-title:focus-visible {outline:2px solid var(--accent);outline-offset:4px;border-radius:2px;}
+.subject .subject-actions {display:flex;gap:14px;align-items:center;}
+.subject-actions button {background:none;border:0;color:var(--accent);font-weight:700;font-size:calc(11px * var(--interface-scale,1));cursor:pointer;padding:3px;}
+.subject-actions button:hover {text-decoration:underline;}
+.subject-actions a {display:flex;align-items:center;justify-content:center;color:var(--accent);}
+.subject-actions .icon {width:16px;height:16px;}
+.subject-link {text-decoration:none;}
+.subject-link .subject-foot {width:100%;}
+.mode-button .icon {width:16px;height:16px;}
+.mode-button[aria-pressed="true"] {background:var(--accent-soft);color:var(--accent);}
+.note-row {text-decoration:none;}
+.note-row[hidden],.content-note[hidden],.note-list[hidden],.note-content-feed[hidden],[data-scope-panel][hidden],.empty[hidden],.more-notes[hidden] {display:none!important;}
+.note-row .note-title {display:block;}
+.note-row .note-summary {display:block;}
+.note-row .note-meta .dot,.content-note .note-meta .dot {width:3px;height:3px;border-radius:50%;background:var(--muted);display:inline-block;flex:none;}
+.note-content-feed .content-prose {max-width:100%;}
+.note-content-feed .content-prose img {max-width:100%;height:auto;}
+.note-content-feed .content-prose pre,.reader-body pre {max-width:100%;overflow-x:auto;}
+.content-title-button {color:var(--ink);text-decoration:none;}
+.content-read {text-decoration:none;}
+.note-content-feed .content-note .note-summary {max-width:850px;}
+.more-notes {border:0;background:none;color:var(--accent);font-size:calc(12px * var(--interface-scale,1));font-weight:700;display:inline-flex;align-items:center;gap:6px;cursor:pointer;}
+.more-notes .icon {width:15px;height:15px;}
+.more-notes:hover {text-decoration:underline;text-underline-offset:3px;}
+.page-heading {margin-bottom:37px;padding-bottom:27px;border-bottom:1px solid var(--border);}
+.page-heading h1 {font-size:calc(clamp(39px,4.6vw,61px) * var(--interface-scale,1));margin:18px 0 14px;}
+.page-heading p {font-size:calc(14px * var(--interface-scale,1));line-height:1.8;color:var(--muted);max-width:780px;margin:0;}
+.breadcrumb {display:flex;flex-wrap:wrap;align-items:center;gap:10px;color:var(--muted);font-size:calc(11px * var(--interface-scale,1));line-height:1.6;margin:4px 0 38px;}
+.breadcrumb a {color:var(--accent);text-decoration:none;}
+.breadcrumb a:hover {text-decoration:underline;}
+.breadcrumb span[aria-hidden] {color:var(--muted);}
+.reader {max-width:880px;margin:0 auto;}
+.reader .reader-desc {font-size:calc(16px * var(--interface-scale,1));line-height:1.75;}
+.reader .content-prose {max-width:100%;font-size:17px;line-height:1.82;}
+.reader .content-prose pre {overflow-x:auto;}
+.reader-body,.note-card {min-width:0;}
+.eyebrow-context {color:var(--muted);text-transform:none;letter-spacing:0;font-weight:500;margin-left:9px;}
+.curriculum-intro {max-width:850px;margin:0 0 27px;}
+.child-groups,.reference-list {display:flex;flex-direction:column;background:var(--paper);border:1px solid var(--border);border-radius:11px;overflow:hidden;}
+.child-group,.reference-row {display:flex;align-items:center;gap:15px;padding:18px 23px;border-bottom:1px solid var(--border);text-decoration:none;color:var(--ink);}
+.child-group:last-child,.reference-row:last-child {border-bottom:0;}
+.child-group:hover,.reference-row:hover {background:var(--reading);}
+.child-group>.icon,.reference-row>.icon {width:18px;height:18px;color:var(--muted);}
+.child-icon {color:var(--accent);}
+.child-main {display:flex;flex-direction:column;gap:4px;flex:1;min-width:0;}
+.child-main strong,.reference-row strong {font:400 calc(20px * var(--interface-scale,1))/1.4 Georgia,serif;}
+.child-level {color:var(--accent);text-transform:uppercase;letter-spacing:1.1px;font-size:calc(10px * var(--interface-scale,1));font-weight:700;}
+.child-main small,.reference-row small {font-size:calc(12px * var(--interface-scale,1));color:var(--muted);line-height:1.5;display:block;}
+.child-count {font-size:calc(11px * var(--interface-scale,1));color:var(--muted);white-space:nowrap;}
+.scope-row {display:flex;align-items:center;justify-content:space-between;gap:18px;margin:42px 0 14px;}
+.scope-row h2 {font-size:calc(26px * var(--interface-scale,1));margin:0 0 6px;}
+.scope-row p {font-size:calc(12px * var(--interface-scale,1));line-height:1.55;color:var(--muted);margin:0;}
+.scope-count {font-size:calc(10px * var(--interface-scale,1));opacity:.7;}
+.curriculum-topic-section .notes-section {margin-top:13px;}
+.curriculum-topic-section .list-head {margin:20px 0 15px;}
+.empty-message {padding:22px;background:var(--paper);color:var(--muted);border:1px solid var(--border);border-radius:9px;font-size:calc(13px * var(--interface-scale,1));line-height:1.6;}
+.topic-navigation {max-width:880px;margin:42px auto 28px;padding:23px 0 0;border-top:1px solid var(--border);}
+.topic-parent {font-size:calc(13px * var(--interface-scale,1));display:inline-flex;align-items:center;gap:9px;color:var(--accent);text-decoration:none;}
+.topic-parent .icon {width:15px;height:15px;}
+.previous-next {margin-top:20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;}
+.previous-next a {display:flex;flex-direction:column;gap:8px;border:1px solid var(--border);background:var(--paper);border-radius:8px;padding:17px;text-decoration:none;color:var(--ink);}
+.previous-next a:hover {border-color:var(--accent);}
+.previous-next span {font-size:calc(10px * var(--interface-scale,1));color:var(--muted);}
+.previous-next strong {font:400 calc(17px * var(--interface-scale,1))/1.4 Georgia,serif;}
+.reference-row>div {flex:1;}
+.error-reference {padding:12px;color:#a23a3a;}
+/* Original scientific renderers use these variables and selectors, kept intact. */
+.prose {color:var(--fg);}
+.prose table {max-width:100%;}
+.prose .table-scroll {max-width:100%;overflow-x:auto;margin:18px 0;}
+.prose .table-scroll table {margin:0;}
+.prose mjx-container[display="true"] {max-width:100%;overflow-x:auto;overflow-y:hidden;background:transparent;border:0;border-radius:0;box-shadow:none;padding:0;}
+/* No shaded boxes around standalone equations. */
+.reader .reader-body>p:has(> mjx-container[display="true"]),.note-card .prose>p:has(> mjx-container[display="true"]) {background:transparent;border:0;}
+/* Keep pseudocode, table and diagram dimensions compatible with the prototype's text column. */
+.prose .dycoai-algorithm {max-width:100%;overflow-x:auto;}
+.prose pre[data-mermaid] {max-width:100%;overflow-x:auto;}
+.prose .references,.prose .dycoai-reference-list {max-width:100%;}
+#app.compact .note-row {padding:14px 18px;}
+#app.compact .content-note {padding-top:17px;padding-bottom:17px;}
+#app:not(.show-snippets) .note-summary {display:none;}
+#app:not(.show-kinds) .note-kind {display:none;}
+@media(max-width:700px) {
+  .scope-row {align-items:flex-start;flex-direction:column;}
+  .scope-switch {align-self:flex-start;}
+  .child-group,.reference-row {padding:14px;gap:9px;}
+  .child-count {display:none;}
+  .previous-next {grid-template-columns:1fr;}
+  .dycoai-dialog {padding:20px;}
+  .subject-actions {gap:9px;}
+}
+
+/* Subject titles link to their pages; footer actions remain independently available. */
+#subjects .subject-actions{display:flex;flex-direction:row;align-items:center;gap:14px}
+#subjects .subject-actions a,#subjects .subject-actions button{display:inline-flex;align-items:center;justify-content:flex-end;gap:7px;padding:3px 0;border:0;background:none;color:var(--accent);font-size:calc(11px * var(--interface-scale,1));font-weight:700;line-height:1.5;white-space:nowrap}
+#app #subjects .subject-actions a:hover,#app #subjects .subject-actions button:hover{text-decoration:underline;text-underline-offset:3px}
+#subjects .subject-actions .icon{width:12px;height:12px;stroke-width:1.5;flex:none}
+#subjects .subject-foot{gap:12px;flex-wrap:wrap}
+#subjects .subject-actions{margin-left:auto}
+@media(pointer:coarse){#subjects .subject-actions a,#subjects .subject-actions button{min-height:44px}}
+
+#app #subjects .subject-actions a:hover .subject-action-label,#app #subjects .subject-actions button:hover .subject-action-label{text-decoration:underline;text-underline-offset:3px}
+
+#app mark.search-match{background:#ffeb3b;color:#202020;border-radius:2px;padding:0}
+
+/* Keep icons and labels inside one shared hover/selected surface. */
+.rail .rail-btn{height:59px;padding:0 0 15px;box-sizing:border-box}
+.rail-label{position:absolute;top:calc(50% + 6px);left:50%;transform:translateX(-50%);font:calc(10px * var(--interface-scale,1))/calc(15px * var(--interface-scale,1)) system-ui,sans-serif;white-space:nowrap;color:inherit}
+
+@media(max-width:700px){.rail .rail-btn{height:54px}}
+
+/* Review variation: shortcut backgrounds span the sidebar's inner width. */
+.rail{--rail-shortcut-width:73px}
+.rail .rail-btn{width:var(--rail-shortcut-width);border-radius:0}
+@media(max-width:700px){.rail{--rail-shortcut-width:57px}}
+@media(max-width:390px){.rail{--rail-shortcut-width:49px}}
+
+/* Keep the homepage display toggle with its browsing filters. */
+#app .mode-switch{display:inline-flex;gap:2px;padding:2px;border:1px solid var(--border);border-radius:7px;background:var(--bg);flex-shrink:0}
+#app .mode-button{border:0;background:transparent;border-radius:5px;padding:4px 9px;display:inline-flex;align-items:center;gap:5px;color:var(--muted);font-size:calc(11px * var(--interface-scale,1));font-weight:600;white-space:nowrap;line-height:1.3}
+#app .mode-button:hover{color:var(--accent);background:var(--accent-soft)}
+#app .mode-button.active{background:var(--paper);color:var(--accent);box-shadow:0 1px 2px rgba(0,0,0,.06)}
+#app .mode-button .icon{width:14px;height:14px}
+
+/* Shared card surfaces and topic-row typography. */
+.topic-paper{--topic-soft:#f5f6f7;background:var(--paper);border:1px solid var(--border);border-radius:13px;box-shadow:var(--shadow);overflow:hidden;font-family:Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:calc(14px * var(--interface-scale,1));line-height:normal}
+#app.dark .topic-paper,#app.dark .topic-search{--topic-soft:var(--reading)}
+
+/* Two-row SUBJECTS / TOPICS faceted filter bar (Single & Multiple Selection). */
+.notes-section{margin-top:37px}
+.filter-rows{display:flex;flex-direction:column;gap:9px;margin:0 0 18px;min-width:0}
+.filter-row{display:grid;grid-template-columns:74px minmax(0,1fr);align-items:baseline;gap:10px}
+.filter-row-label{font-size:calc(10px * var(--interface-scale,1));font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink);padding-top:6px;white-space:nowrap}
+.filter-pills{display:flex;flex-wrap:wrap;align-items:center;gap:7px}
+.subject-pill{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--border);background:var(--paper);color:var(--muted);font-size:calc(12px * var(--interface-scale,1));border-radius:7px;padding:6px 11px;white-space:nowrap;transition:background .15s,border-color .15s,color .15s}
+.subject-pill:hover{border-color:var(--accent);color:var(--accent)}
+.subject-pill.active{background:var(--accent);border-color:var(--accent);color:var(--paper);font-weight:600}
+#app.dark .subject-pill.active{color:#1c221e}
+.subject-pill.active:hover{color:var(--paper);border-color:var(--accent);filter:brightness(.92)}
+#app.dark .subject-pill.active:hover{color:#1c221e;filter:brightness(1.06)}
+.variation-pill{display:inline-flex;align-items:center;gap:5px;border:1px solid var(--border);background:var(--paper);color:var(--muted);font-size:calc(11px * var(--interface-scale,1));border-radius:5px;padding:5px 9px;white-space:nowrap;transition:background .15s,border-color .15s,color .15s,opacity .15s}
+.variation-pill:hover{border-color:var(--accent);color:var(--accent)}
+.variation-pill.active{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:600}
+.variation-pill.active:hover{color:var(--accent);border-color:var(--accent);filter:brightness(.97)}
+.subject-pill .pill-count,.variation-pill .pill-count{font-size:calc(10px * var(--interface-scale,1));font-weight:500;font-variant-numeric:tabular-nums;opacity:.68;margin-left:1px}
+.subject-pill.active .pill-count,.variation-pill.active .pill-count{opacity:.84}
+.subject-pill .pill-x,.variation-pill .pill-x{display:none;font-size:calc(12px * var(--interface-scale,1));line-height:1;opacity:.82}
+.subject-pill.active:not([data-filter-subject="all"]) .pill-x,.variation-pill.active:not([data-filter-variation="all"]) .pill-x{display:inline}
+.subject-pill.is-zero:not(.active),.variation-pill.is-zero:not(.active){opacity:.48}
+.subject-pill.is-zero:not(.active),.variation-pill.is-zero:not(.active){cursor:not-allowed;pointer-events:none}
+
+.topic-paper .topic-scope{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:18px 29px 16px;border-bottom:1px solid var(--border);font-size:calc(11px * var(--interface-scale,1));color:var(--muted)}
+.scope-summary{display:flex;align-items:center;gap:6px;flex-wrap:wrap;min-width:0}
+.scope-group{display:inline-flex;align-items:center;gap:5px;flex-wrap:wrap}
+.scope-label{text-transform:uppercase;letter-spacing:.08em;font-weight:700;color:var(--ink)}
+.scope-all{text-transform:uppercase;letter-spacing:.08em;font-weight:700;color:var(--ink)}
+/* Match the filter-row labels without changing toggle or summary text. */
+.page-filter-pin .scope-all,.page-filter-pin .scope-label{font-size:calc(10px * var(--interface-scale,1));letter-spacing:.1em}
+@media(max-width:700px){.page-filter-pin .scope-all,.page-filter-pin .scope-label{font-size:calc(11px * var(--interface-scale,1))}}
+.scope-dot{color:var(--muted);margin:0 2px}
+.scope-count{color:var(--muted);font-weight:500;font-variant-numeric:tabular-nums;white-space:nowrap}
+.scope-chip{display:inline-flex;align-items:center;gap:5px;font-size:calc(10px * var(--interface-scale,1));font-weight:600;padding:3px 7px;border-radius:5px;border:1px solid transparent;cursor:pointer}
+.scope-chip::after{content:"×";font-size:calc(12px * var(--interface-scale,1));line-height:1;opacity:.82}
+.scope-chip:hover::after{opacity:1}
+.scope-chip.is-subject{background:var(--accent);border-color:var(--accent);color:var(--paper)}
+#app.dark .scope-chip.is-subject{color:#1c221e}
+.scope-chip.is-subject:hover{filter:brightness(.92)}
+#app.dark .scope-chip.is-subject:hover{filter:brightness(1.06)}
+.scope-chip.is-variation{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+.scope-chip.is-variation:hover{filter:brightness(.97)}
+.scope-right{margin-left:auto;display:flex;align-items:center;gap:10px;flex-wrap:wrap;white-space:nowrap}
+.scope-multi-toggle{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--border);background:var(--bg);color:var(--muted);font-size:calc(11px * var(--interface-scale,1));font-weight:500;padding:4px 10px 4px 7px;border-radius:99px;white-space:nowrap;transition:background .15s,border-color .15s,color .15s}
+.scope-multi-toggle:hover{border-color:var(--accent);color:var(--accent)}
+.scope-multi-toggle[aria-pressed="true"]{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:600}
+.mini-switch{width:24px;height:14px;border-radius:99px;background:var(--border);position:relative;transition:background .15s;flex:none}
+.mini-switch::after{content:"";position:absolute;top:2px;left:2px;width:10px;height:10px;border-radius:50%;background:var(--paper);transition:transform .15s}
+.scope-multi-toggle[aria-pressed="true"] .mini-switch{background:var(--accent)}
+.scope-multi-toggle[aria-pressed="true"] .mini-switch::after{transform:translateX(10px)}
+.match-toggle{display:inline-flex;align-items:center;gap:7px}
+.match-label{font-size:calc(10px * var(--interface-scale,1));font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);white-space:nowrap}
+.match-switch{display:inline-flex;gap:2px;padding:2px;border:1px solid var(--border);border-radius:7px;background:var(--bg)}
+.match-switch.is-disabled{opacity:.55;pointer-events:none}
+.match-button{border:0;background:transparent;border-radius:5px;padding:3px 8px;color:var(--muted);font-size:calc(10px * var(--interface-scale,1));font-weight:600;white-space:nowrap;line-height:1.3}
+.match-button:hover{color:var(--accent);background:var(--accent-soft)}
+.match-button.active{background:var(--paper);color:var(--accent);box-shadow:0 1px 2px rgba(0,0,0,.06)}
+/* Use the same active colors as the surrounding toggles on every surface. */
+#app .page-filter-pin .match-button.active{background:var(--accent-soft);color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+.match-button.is-off{opacity:.45;cursor:not-allowed;pointer-events:none}
+.topic-paper .note-list,.topic-paper .note-content-feed{background:transparent;border:0;border-radius:0}
+.topic-paper .note-row{display:grid;grid-template-columns:minmax(0,1fr) 94px;gap:0;padding:0;align-items:stretch}
+/* Number and metadata share one hover area; only existing links/buttons act. */
+.topic-paper .note-info{display:grid;grid-template-columns:33px minmax(0,1fr);gap:17px;padding:23px 16px 22px 29px;min-width:0;cursor:default;transition:background .15s}
+.topic-paper .note-info:hover{background:var(--reading)}
+.topic-paper .note-info .note-main{display:block;min-width:0;cursor:default}
+.topic-paper .note-index{font:calc(13px * var(--interface-scale,1)) Georgia,serif;padding-top:5px;min-width:0}
+.topic-paper .note-meta,.topic-search .search-subject-prefix{font-size:calc(10px * var(--interface-scale,1));letter-spacing:.07em;text-transform:uppercase;color:var(--accent);font-weight:750;gap:6px;margin:0}
+.topic-paper .content-note-top>.note-meta{margin-bottom:13px}
+.topic-paper .topic-subject-link,.topic-search .search-subject-label{padding:0;margin:0;border:0;background:none;display:inline;color:inherit;font:inherit;letter-spacing:.06em;text-transform:inherit;font-weight:700;line-height:inherit;cursor:pointer}
+.topic-paper .topic-subject-link+.topic-subject-link:before{content:"·";margin-right:6px;color:var(--muted)}
+.topic-paper .topic-subject-link:hover{text-decoration:underline;text-underline-offset:2px}
+.topic-paper a.note-title{display:block;color:inherit;text-decoration:none;font:normal calc(22px * var(--interface-scale,1))/1.24 Georgia,"Times New Roman",serif;letter-spacing:-.55px;margin:8px 0 7px}
+.topic-paper .note-row .note-summary{display:block;font-size:calc(12px * var(--interface-scale,1));line-height:1.55;max-width:620px}
+.topic-paper .note-main>.note-meta:last-child{display:flex;gap:9px;margin-top:13px;align-items:center;flex-wrap:wrap}
+.topic-paper button[data-topic-variation],.topic-search .search-recent-variation{display:inline-flex;align-items:center;gap:5px;font:normal calc(10px * var(--interface-scale,1)) Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;border:1px solid var(--border);border-radius:5px;padding:3px 7px;background:var(--topic-soft);color:var(--muted);cursor:pointer;text-transform:none;letter-spacing:0;transition:background .15s,border-color .15s,color .15s}
+.topic-paper button[data-topic-variation]:hover{color:var(--accent);border-color:var(--accent);text-decoration:none}
+.topic-paper button[data-topic-variation].active{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:600}
+.topic-paper button[data-topic-variation].active:hover{color:var(--accent);border-color:var(--accent);filter:brightness(.97)}
+.topic-paper button[data-topic-variation].active::after{content:"×";font-size:calc(12px * var(--interface-scale,1));line-height:1;opacity:.82}
+.topic-paper button[data-topic-variation].active:hover::after{opacity:1}
+.topic-paper .note-end{display:block;align-self:center;color:var(--muted);margin:0;transition:transform .15s}
+.topic-paper .note-row:hover .note-end{transform:none}
+.topic-paper a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+#app.compact .topic-paper .note-row{padding:0}
+#app.compact .topic-paper .note-info{padding-top:14px;padding-bottom:14px}
+#app.compact .topic-paper .note-title{font-size:calc(20px * var(--interface-scale,1))}
+@media(max-width:760px){.topic-paper .topic-scope{padding:18px 16px}.topic-paper .note-row,#app.compact .topic-paper .note-row{padding:0;gap:0;grid-template-columns:minmax(0,1fr) 70px}.topic-paper .note-info,#app.compact .topic-paper .note-info{grid-template-columns:24px minmax(0,1fr);gap:10px;padding:20px 10px 20px 16px}.topic-paper a.note-title{font-size:calc(20px * var(--interface-scale,1))}}
+@media(prefers-reduced-motion:reduce){.topic-paper .note-row,.topic-paper .note-end{transition:none}}
+
+.topic-paper .topic-reading-time{font-size:calc(10px * var(--interface-scale,1));font-weight:400;letter-spacing:0;text-transform:none;color:var(--muted)}
+
+.topic-paper .topic-card-metadata{display:flex;flex-wrap:wrap;align-items:center;gap:9px;margin-top:13px}
+.topic-paper .topic-card-metadata .topic-reading-time{white-space:nowrap}
+
+/* Mobile: stack labels above pills, enlarge touch targets, keep the two
+   subject controls together and List/Content in its existing right-side row. */
+@media(max-width:700px){
+  .filter-rows{gap:18px;margin-bottom:14px}
+  .filter-row{grid-template-columns:1fr;gap:10px}
+  .filter-row-label{padding-top:0;font-size:calc(11px * var(--interface-scale,1))}
+  .subject-pill,.variation-pill{padding:9px 12px;min-height:44px}
+  .subject-pill{font-size:calc(12px * var(--interface-scale,1))}
+  .variation-pill{font-size:calc(11px * var(--interface-scale,1))}
+  .topic-paper .topic-scope{padding:15px 16px;gap:8px}
+  .scope-right{margin-left:auto;width:auto;flex-wrap:nowrap;gap:7px;justify-content:flex-end}
+  .scope-multi-toggle{padding:8px 9px;min-height:36px;white-space:nowrap;flex:none}
+  .scope-multi-toggle>span:last-child{font-size:calc(10px * var(--interface-scale,1))}
+  .match-button{padding:6px 12px;min-height:36px}
+  .scope-chip{padding:6px 9px}
+}
+
+/* Numbered pagination matches the reviewed HTML mockup. */
+.numbered-pagination{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:.4rem .55rem;margin:24px auto 10px;padding:0 16px}
+#app .notes-section nav.numbered-pagination .page-step,
+#app .notes-section nav.numbered-pagination .page-num{display:inline-flex;align-items:center;justify-content:center;min-width:2.2rem;height:2.2rem;color:var(--muted);font-size:calc(13px * var(--interface-scale,1));padding:0 .55rem;border:1px solid transparent;background:transparent;border-radius:9px;font-variant-numeric:tabular-nums;text-decoration:none}
+#app .notes-section nav.numbered-pagination .page-step{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px;padding:0 .8rem}
+#app .notes-section nav.numbered-pagination a:hover,
+#app .notes-section nav.numbered-pagination button:hover{color:var(--accent)}
+#app .notes-section nav.numbered-pagination .page-num.active{background:var(--accent);color:#fffefa;border-color:var(--accent);font-weight:600}
+#app.dark .notes-section nav.numbered-pagination .page-num.active{color:#1c221e}
+.numbered-pagination .page-numbers{display:inline-flex;align-items:center;gap:.3rem;flex-wrap:wrap;justify-content:center}
+.numbered-pagination .page-gap{color:var(--muted);padding:0 .3rem}
+@media(max-width:700px){
+  .numbered-pagination{gap:.3rem .35rem}
+  #app .notes-section nav.numbered-pagination .page-step,
+  #app .notes-section nav.numbered-pagination .page-num{min-width:2rem;height:2.4rem}
+}
+
+.numbered-pagination[hidden]{display:none!important}
+
+.loose-match-count,.exact-match-count{font-variant-numeric:tabular-nums;margin-left:4px}
+
+/* Independent Preview action; the shared theme border separates it at rest. */
+.topic-paper .note-preview-toggle{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border:1px solid var(--border);border-radius:9px;background:var(--paper);color:var(--muted);cursor:pointer;padding:0;margin-top:4px;transition:color .15s,border-color .15s,background .15s}
+.topic-paper .note-preview-toggle:hover{color:var(--accent);border-color:var(--accent);background:var(--accent-soft)}
+.topic-paper .note-preview-toggle .icon{width:17px;height:17px}
+.topic-paper .note-preview-toggle .icon-close{display:none}
+.topic-paper .note-preview-toggle[aria-expanded="true"]{color:var(--accent);border-color:var(--accent);background:var(--accent-soft)}
+.topic-paper .note-preview-toggle[aria-expanded="true"] .icon-open{display:none}
+.topic-paper .note-preview-toggle[aria-expanded="true"] .icon-close{display:inline-flex}
+.topic-paper .note-preview-toggle .icon-open,.topic-paper .note-preview-toggle[aria-expanded="true"] .icon-close{display:inline-flex}
+.topic-paper .note-row:not(:has(.note-inline-preview:not([hidden])))>.note-preview-toggle{width:94px;height:auto;min-height:44px;align-self:stretch;margin:0;border:0;border-left:1px solid var(--border);border-radius:0;background:transparent;display:flex;flex-direction:column;justify-content:center;gap:7px;font:calc(11px * var(--interface-scale,1))/1.6 Inter,ui-sans-serif,system-ui,sans-serif;color:var(--accent);transform:none}
+.topic-paper .note-row:not(:has(.note-inline-preview:not([hidden])))>.note-preview-toggle:hover{background:var(--accent-soft)}
+.topic-paper .note-preview-label{display:block}
+.topic-paper .note-row:has(.note-inline-preview:not([hidden])) .note-preview-label{display:none}
+@media(max-width:760px){.topic-paper .note-row:not(:has(.note-inline-preview:not([hidden])))>.note-preview-toggle{width:70px}}
+.note-inline-preview[hidden]{display:none}
+/* Single-note inline preview must match the all-notes Content card formatting.
+   The panel reproduces the card inset (.content-note padding: 27px 48px 29px)
+   and, inside it, the same .content-note > .content-prose shell (reading
+   background, 28px padding, 10px radius, --note-font-size). The row's own
+   side/top padding is cancelled for the expanded state so the preview column
+   lines up with a Content-mode card at the same viewport width. */
+#app .note-row .note-inline-preview{margin:0;padding:27px clamp(21px,3.7vw,48px) 29px;border:0;background:none;border-radius:0;color:var(--ink);max-width:none}
+#app .note-row .note-inline-preview.content-prose{max-width:none;width:auto;font-size:var(--note-font-size)}
+#app .note-row .note-inline-preview.content-prose{background:var(--note-background);padding:clamp(16px,3vw,28px);border-radius:10px}
+#app .note-row .note-inline-preview .math-display{text-align:left}
+#app .note-row .note-inline-preview mjx-container{max-width:100%;overflow-x:auto}
+@media(max-width:700px){#app .note-row .note-inline-preview{padding:22px 18px 24px}#app .note-row .note-inline-preview.content-prose{padding:14px 12px;border-radius:8px}}
+/* Expanded rows turn the row into the card container itself: the index gutter
+   and end toggle leave the flow (toggle floats over the top-right), so the
+   preview column starts where a Content-mode card starts and spans the row.
+   The expanded state mirrors the Topic page (notes/single.html): title, then
+   the whole note content, no description. Hover tint is disabled so the title
+   never flashes grey while the pointer still rests on the row. */
+.topic-paper .note-row:has(.note-inline-preview:not([hidden])){grid-template-columns:minmax(0,1fr);gap:0;padding:0;position:relative;background:transparent;transition:none}
+.topic-paper .note-row:has(.note-inline-preview:not([hidden])):hover{background:transparent}
+.topic-paper .note-row:has(.note-inline-preview:not([hidden])) .note-info{display:block;padding:0;background:transparent;transition:none}
+.topic-paper .note-row:has(.note-inline-preview:not([hidden])) .note-index{display:none}
+.topic-paper .note-row:has(.note-inline-preview:not([hidden])) .note-main{display:flow-root}
+.topic-paper .note-row:has(.note-inline-preview:not([hidden])) .note-preview-toggle{position:absolute;top:22px;right:25px;margin-top:0;z-index:1}
+/* Description is not part of the Topic page format; hide it while expanded. */
+.topic-paper .note-row:has(.note-inline-preview:not([hidden])) .note-summary{display:none}
+.topic-paper .note-row:has(.note-inline-preview:not([hidden])) .note-meta:not(.topic-card-metadata),.topic-paper .note-row:has(.note-inline-preview:not([hidden])) .note-title{padding:0 clamp(21px,3.7vw,48px)}
+.topic-paper .note-row:has(.note-inline-preview:not([hidden])) .note-meta:not(.topic-card-metadata){padding-top:27px;margin-bottom:13px}
+/* Title metrics follow the Topic page heading. */
+.topic-paper .note-row:has(.note-inline-preview:not([hidden])) .note-title{font:400 clamp(calc(22px * var(--interface-scale,1)),calc(2.5vw * var(--interface-scale,1)),calc(29px * var(--interface-scale,1)))/1.27 Georgia,'Times New Roman',serif;letter-spacing:-.55px;margin:0 0 11px}
+/* Topic pages end with the content itself, so the card-style footer metadata is
+   dropped in the expanded state (it stays on the collapsed row and in the card). */
+.topic-paper .note-row:has(.note-inline-preview:not([hidden])) .note-main>.note-meta.topic-card-metadata{display:none}
+#app .note-row .note-inline-preview.content-prose{font-size:18px;line-height:1.9;max-width:none;margin-bottom:29px}
+.note-preview-loading{font-size:12px;color:var(--muted);font-family:Inter,ui-sans-serif,sans-serif}
+
+/* Shared metadata-first header for all note previews. */
+.topic-paper .note-row .preview-note-metadata{display:none}
+.topic-paper .content-note>.preview-note-metadata{display:flex;align-items:center;flex-wrap:wrap;column-gap:12px;row-gap:6px;margin:0 0 13px}
+#app .topic-paper .preview-note-metadata .note-meta{padding:0;margin:0}
+#app .topic-paper .preview-note-metadata .topic-card-metadata{display:flex;align-items:center;flex-wrap:wrap;gap:9px;margin:0}
+#app .topic-paper .note-row:has(.note-inline-preview:not([hidden])) .note-main>.note-meta:not(.topic-card-metadata){display:none}
+#app .topic-paper .note-row:has(.note-inline-preview:not([hidden])) .preview-note-metadata{display:flex;align-items:center;flex-wrap:wrap;column-gap:12px;row-gap:6px;padding:27px 75px 0 clamp(21px,3.7vw,48px);margin:0 0 13px}
+
+/* integrate filters into the note-list controls. */
+#app [data-feed]>.topic-paper{overflow:visible}
+#app .topic-paper>.page-filter-pin{position:sticky;top:var(--header-height,82px);z-index:15;background:var(--paper);padding:18px 29px 16px;border:1px solid var(--border);border-radius:13px 13px 0 0;margin:-1px -1px 0}
+#app .page-filter-pin>.topic-scope{padding:14px 0 0;border:0}
+#app .page-filter-pin>.filter-rows{margin:0;max-height:none;overflow:visible}
+#app .page-filter-pin::before{content:"";position:absolute;inset:0;z-index:-1;box-shadow:0 0 0 100vmax var(--bg);clip-path:inset(0 -100vmax);pointer-events:none}
+:root[data-reading-header="static"] #app .topic-paper>.page-filter-pin{top:0}
+#app .topic-paper>.page-filter-pin.filters-too-tall{position:relative;top:auto}
+#app .topic-paper>.note-list,#app .topic-paper>.note-content-feed{border-radius:0 0 12px 12px;overflow:hidden}
+@media(max-width:760px){#app .topic-paper>.page-filter-pin{padding:18px 16px}}
+
+@media(max-width:700px){#app .topic-paper>.page-filter-pin{padding:15px 16px}}
+
+/* Keep the original outline visible above the gutter mask while pinned. */
+#app .page-filter-pin::after{content:"";position:absolute;inset:-1px;border:1px solid var(--border);border-radius:inherit;pointer-events:none}
+
+/* the integrated controls already provide the section boundary. */
+#app .intro{border-bottom:0}
+
+/* match the space below the introduction to the main top padding. */
+#app .intro{padding-bottom:0}
+#app .intro+.notes-section{margin-top:clamp(35px,4.3vw,63px)}
+@media(max-width:700px){#app .intro+.notes-section{margin-top:30px}}
+
+/* navigation follows the note content with consistent directions. */
+#app .reader:has(+.topic-navigation){padding-bottom:0}
+#app .topic-navigation{margin-top:24px;padding-top:0;border-top:0}
+#app .topic-navigation .previous-next{margin-top:0;grid-template-columns:repeat(2,minmax(0,1fr))}
+#app .previous-next a{min-width:0;background:var(--bg);overflow-wrap:anywhere}
+#app .previous-next .topic-previous{grid-column:1}
+#app .previous-next .topic-next{grid-column:2;text-align:right}
+
+/* assigned subjects reuse homepage subject-name typography. */
+#app .note-primary-crumb{margin-bottom:14px}
+.single-note-header-details{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px;font:calc(12px * var(--interface-scale,1))/1.6 Inter,system-ui,sans-serif;color:var(--muted);margin:16px 0 24px}
+.single-note-assigned-subjects{display:flex;align-items:center;flex-wrap:wrap;gap:12px;min-width:0}
+.single-note-assigned-subjects>.filter-row-label{padding-top:0}
+.single-note-subject-links{display:flex;flex-wrap:wrap;gap:12px;min-width:0;font-family:Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:calc(10px * var(--interface-scale,1));letter-spacing:.07em;text-transform:uppercase;color:var(--accent);font-weight:750}
+.single-note-subject-links .topic-subject-link{padding:0;margin:0;border:0;background:none;display:inline;color:inherit;font:inherit;letter-spacing:.06em;text-transform:inherit;font-weight:700;line-height:inherit;cursor:pointer;text-decoration:none}
+.single-note-subject-links .topic-subject-link:hover{text-decoration:underline;text-underline-offset:2px}
+
+.single-note-date-reading{display:flex;align-items:center;gap:10px;white-space:nowrap}
+
+/* Boundary cards explain absent neighbors using the main reading color. */
+#app .previous-next .topic-boundary{display:flex;align-items:center;align-self:stretch;min-width:0;padding:17px;border:1px solid var(--border);border-radius:8px;background:var(--bg);color:var(--ink);font:calc(12px * var(--interface-scale,1))/1.6 Inter,system-ui,sans-serif;overflow-wrap:anywhere;cursor:default}
+#app .previous-next .topic-boundary-first{grid-column:1;text-align:left}
+#app .previous-next .topic-boundary-last{grid-column:2;text-align:right;justify-content:flex-end}
+
+/* Keep complete page-filter groups side by side only when their natural widths fit. */
+#app .page-filter-pin>.filter-rows{flex-direction:row;flex-wrap:wrap;align-items:flex-start;column-gap:28px;row-gap:9px}
+#app .page-filter-pin>.filter-rows>.filter-row{flex:0 0 auto;width:max-content;max-width:100%;min-width:0}
+@media(max-width:700px){#app .page-filter-pin>.filter-rows{row-gap:18px}}
+
+/* Keep Search, Reset and Preview together, aligned toward the note action column. */
+#app .page-filter-pin .scope-right{margin-right:-21px;flex:0 0 auto;flex-wrap:nowrap;gap:8px;align-items:stretch}
+#app .page-filter-pin .scope-right>*{flex-shrink:0}
+@media(max-width:760px){#app .page-filter-pin .scope-right{margin-right:-8px}}
+#app .customization-action{display:inline-flex;align-items:center;justify-content:center;gap:7px;width:auto;height:auto;padding:4px 10px;border:1px solid var(--border);border-radius:99px;background:var(--bg);color:var(--muted);font-size:calc(11px * var(--interface-scale,1));font-weight:500;white-space:nowrap;cursor:pointer;transition:background .15s,border-color .15s,color .15s}
+#app .customization-action .icon{width:17px;height:17px;flex:none}
+#app .customization-action:hover{background:var(--bg);border-color:var(--accent);color:var(--accent)}
+#app .customization-action:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* Subject introductions share the simple breadcrumb structure and one filter gap. */
+.subject-primary-crumb .subject-current .crumb-name{color:var(--ink)}
+#app .subject-page-heading{border-bottom:0;padding-bottom:0;margin-bottom:0}
+#app .subject-page-heading+.notes-section{margin-top:24px}

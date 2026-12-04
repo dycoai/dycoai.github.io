@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="{{ site.Language.Lang | default "en" }}">
+<head>{{ partial "site/head.html" . }}</head>
+<body>
+<div id="app" class="show-snippets show-kinds" data-remember-mode="{{ site.Params.feed.remembermode }}" data-default-page-size="{{ site.Params.feed.topicsperpage }}">
+
+{{ partial "ui/settings.html" . }}
+<div class="workspace">
+<header class="topbar">
+  <a class="brand" href="{{ site.Home.RelPermalink }}" aria-label="DyCoAI home"><span class="site-mark" aria-hidden="true">d.</span><span class="site-name">DyCoAI</span></a>
+  <span class="top-divider" aria-hidden="true">|</span><span class="top-caption">{{ site.Params.tagline | default "Learning and Exploring with AI" }}</span>
+  <div class="top-spacer"></div>
+  {{ with site.Menus.main }}
+  <div class="header-menu" data-header-menu>
+    <button type="button" class="header-menu-trigger" data-header-menu-toggle aria-expanded="false" aria-controls="header-menu-links" aria-label="Main menu" title="Menu"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span>Menu</span></button>
+    <nav class="header-menu-links" id="header-menu-links" aria-label="Main navigation">{{ range . }}<a href="{{ .URL }}"{{ if eq $.RelPermalink .URL }} aria-current="page"{{ end }}>{{ .Name }}</a>{{ end }}</nav>
+  </div>
+  {{ end }}
+  {{ if not (and (eq .Kind "section") .Params.subject_id) }}<button type="button" class="icon-button search-trigger" data-search-open aria-label="Search Topics" aria-haspopup="dialog" aria-controls="topic-search" title="Search Topics (Ctrl/⌘ K)">{{ partial "ui/icon.html" "search" }}</button>{{ end }}
+  <button id="theme-toggle" class="theme-toggle" data-appearance-toggle accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
+                    <svg class="moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M20.4 14.6A8.6 8.6 0 0 1 9.4 3.6a8.6 8.6 0 1 0 11 11z"></path>
+                        <path d="M17.5 5.5l.5 1.4 1.4.5-1.4.5-.5 1.4-.5-1.4-1.4-.5 1.4-.5z" fill="currentColor" stroke="none"></path>
+                    </svg>
+                    <svg class="sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true">
+                        <circle cx="12" cy="12" r="4"></circle>
+                        <path d="M12 1.8v2.6M12 19.6v2.6M1.8 12h2.6M19.6 12h2.6M4.8 4.8l1.8 1.8M17.4 17.4l1.8 1.8M19.2 4.8l-1.8 1.8M6.6 17.4l-1.8 1.8"></path>
+                    </svg>
+                </button>
+  <button type="button" class="icon-button settings-trigger" data-settings-open title="Settings" aria-label="Settings" aria-expanded="false" aria-controls="site-settings">{{ partial "ui/icon.html" "settings-sliders" }}</button>
+  {{ if not (or .IsHome (and (eq .Kind "section") .Params.subject_id) (and .IsPage (eq .Section "notes")) (eq .Section "subjects") (eq .RelPermalink ("about/" | relLangURL))) }}<button type="button" class="icon-button page-reset" data-page-reset title="Reset this page" aria-label="Reset this page">{{ partial "ui/icon.html" "reset" }}</button>{{ end }}
+</header>
+<main class="main" id="main-content">{{ block "main" . }}{{ end }}</main>
+<footer class="site-footer">DyCoAI · Science Publishing with Hugo</footer>
+</div>
+{{ partial "search/dialog.html" . }}
+</div>
+{{ partial "site/scripts.html" . }}
+</body></html>

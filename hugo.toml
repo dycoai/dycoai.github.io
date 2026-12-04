@@ -1,0 +1,66 @@
+# This repository is a complete Hugo site. Run hugo server from this directory.
+# Set baseURL to your published site URL before deployment.
+baseURL = "http://localhost:1313/"
+title = "DyCoAI"
+enableRobotsTXT = true
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+    [markup.goldmark.parser.attribute]
+      block = true
+    [markup.goldmark.extensions.passthrough]
+      enable = true
+      [markup.goldmark.extensions.passthrough.delimiters]
+        block = [['$$', '$$'], ['\[', '\]']]
+        inline = [['\(', '\)'], ['$', '$']]
+  [markup.highlight]
+    noClasses = false
+
+[params]
+  tagline = "Learning and Exploring with AI"
+  description = "Definitions, algorithms, procedures and explanations organized into flexible subjects."
+  homeTitle = "Knowledge, one topic at a time."
+  homeDescription = "A quiet place for definitions, questions, procedures and explanations. Each Topic is a published Note; the collection grows as more knowledge is added."
+  [params.home]
+    hideEmptySubjects = true
+    subjectLayout = "grid"
+    topicSort = "newest"
+  [params.feed]
+    topicsPerPage = 5
+    defaultMode = "list"
+    allowModeSwitch = true
+    rememberMode = true
+  [params.math]
+    enabled = true
+  [params.mermaid]
+    enabled = true
+
+# Keep each Topic URL independent of its Subject folder.
+[permalinks.page]
+  notes = "/notes/:slugorcontentbasename/"
+
+# Global full-content search index, generated once alongside the homepage.
+[outputs]
+  home = ["HTML", "RSS", "SearchIndex"]
+[outputFormats.SearchIndex]
+  mediaType = "application/json"
+  baseName = "search-index"
+  isPlainText = true
+  notAlternative = true
+
+# Header navigation, shared by the root site and exampleSite.
+
+[menus]
+  [[menus.main]]
+    name = "Home"
+    pageRef = "/"
+    weight = 10
+  [[menus.main]]
+    name = "Subjects"
+    pageRef = "/subjects"
+    weight = 20
+  [[menus.main]]
+    name = "About"
+    pageRef = "/about"
+    weight = 30

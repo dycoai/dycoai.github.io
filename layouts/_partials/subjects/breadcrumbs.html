@@ -1,0 +1,10 @@
+{{- $ids := partial "subjects/ids.html" .page -}}
+<nav class="curriculum-crumbs" aria-label="Subject navigation path" data-breadcrumb>
+<a class="crumb-home" href="{{ site.Home.RelPermalink }}">Home</a>
+{{ range $ids }}{{ with index $.registry.subjects . }}
+<span class="crumb-step">{{ partial "ui/icon.html" "chevron-right" }}
+{{ if eq . $.page }}<span class="crumb-segment crumb-current" aria-current="page">{{ else }}<a class="crumb-segment" href="{{ .RelPermalink }}" aria-label="Open Subject: {{ .Title }}">{{ end }}
+<span class="crumb-kind">Subject</span><span class="crumb-name">{{ .Title }}</span>
+{{ if eq . $.page }}</span>{{ else }}</a>{{ end }}</span>
+{{ end }}{{ end }}
+</nav>

@@ -1,0 +1,17 @@
+/* Paper-like algorithm floats rendered by the pseudocode.js library. */
+.dycoai-algorithm {max-width:100%; overflow-x:auto; margin:1.5rem 0; font-size:14px;}
+.dycoai-algorithm .ps-root {color:var(--fg); font-weight:400; overflow-x:auto;}
+.dycoai-algorithm .ps-root .ps-algorithm {
+  background:var(--soft);
+  border-top:1.5px solid var(--fg);
+  border-bottom:1px solid var(--fg);
+  border-radius:7px;
+  padding:.65rem .9rem;
+  margin:0;
+}
+.dycoai-algorithm .ps-root .ps-algorithm.with-caption>.ps-line:first-child {border-bottom:1px solid var(--muted);}
+.dycoai-algorithm .ps-root .ps-line {margin:0; padding-block:1px;}
+.dycoai-algorithm .ps-root .ps-funcname {font-weight:600;}
+.dycoai-algorithm .ps-root .katex {font-size:1em;}
+.dycoai-algorithm .dycoai-algorithm-input {margin:0; white-space:pre-wrap; font-size:12px;}
+.dycoai-algorithm .dycoai-algorithm-error {padding:9px 12px; color:var(--muted); background:var(--soft); font:12px/1.4 sans-serif;}

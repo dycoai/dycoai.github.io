@@ -1,0 +1,6 @@
+/* Figures, MathJax and Mermaid containers. Original DyCoAI source. */
+.media-figure{margin:24px 0;text-align:center}
+.media-figure img{border-radius:8px}
+.media-figure figcaption{font:12px/1.6 Inter,system-ui,sans-serif;color:var(--muted);margin-top:8px}
+.inline-figure{height:1.5em;vertical-align:middle}
+.prose mjx-container[display="true"]{max-width:100%;overflow-x:auto;overflow-y:hidden;padding:5px 0}

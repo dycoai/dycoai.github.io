@@ -1,0 +1,20 @@
+{{- $noteWidthAvailable := and .IsPage (eq .Section "notes") -}}
+<section class="settings-layout-controls" id="reading-preferences" data-note-width-available="{{ $noteWidthAvailable }}" aria-label="Layout">
+  <div class="reading-layout-tabs" data-width-tabs role="tablist" aria-label="Width setting" hidden>
+    <button type="button" id="width-tab-note" data-width-tab="note" role="tab" aria-controls="width-section-note" aria-selected="true">Note width <span data-note-tab-value>100%</span></button>
+    <button type="button" id="width-tab-page" data-width-tab="page" role="tab" aria-controls="width-section-page" aria-selected="false" tabindex="-1">Page width <span data-page-tab-value>100%</span></button>
+  </div>
+  <div class="reading-width-groups">
+  <section class="reading-width" id="width-section-note" data-width-section="note" aria-label="Note width">
+    <div class="reading-width-label"><label for="reading-width">Note width</label><output for="reading-width" data-width-value aria-live="polite">100%</output></div>
+    <div class="reading-width-controls"><button type="button" class="reading-width-step" data-width-minus {{ if not $noteWidthAvailable }}disabled{{ end }} aria-label="Decrease note width by one percent">−</button><input id="reading-width" data-width-slider {{ if not $noteWidthAvailable }}disabled{{ end }} type="range" min="60" max="100" step="1" value="100" aria-label="Note width as a percentage of available space"><button type="button" class="reading-width-step" data-width-plus {{ if not $noteWidthAvailable }}disabled{{ end }} aria-label="Increase note width by one percent">+</button></div>
+    <div class="reading-width-presets" role="group" aria-label="Note width presets"><button type="button" class="reading-width-preset" data-note-preset="80" {{ if not $noteWidthAvailable }}disabled{{ end }} aria-label="Note width: 80 percent" aria-pressed="false">80%</button><button type="button" class="reading-width-preset" data-note-preset="85" {{ if not $noteWidthAvailable }}disabled{{ end }} aria-label="Note width: 85 percent" aria-pressed="false">85%</button><button type="button" class="reading-width-preset" data-note-preset="90" {{ if not $noteWidthAvailable }}disabled{{ end }} aria-label="Note width: 90 percent" aria-pressed="false">90%</button><button type="button" class="reading-width-preset" data-note-preset="100" {{ if not $noteWidthAvailable }}disabled{{ end }} aria-label="Default note width: 100 percent" aria-pressed="false">100% <small>Default</small></button></div>
+    {{ if not $noteWidthAvailable }}<p class="reading-width-availability">Available on Topic pages.</p>{{ end }}
+  </section>
+  <section class="reading-width" id="width-section-page" data-width-section="page" aria-label="Page width">
+    <div class="reading-width-label"><label for="page-width">Page width</label><output for="page-width" data-page-width-value aria-live="polite">100%</output></div>
+    <div class="reading-width-controls"><button type="button" class="reading-width-step" data-page-width-minus aria-label="Decrease page width by one percent">−</button><input id="page-width" data-page-width-slider type="range" min="60" max="100" step="1" value="100" aria-label="Page width as a percentage of available space"><button type="button" class="reading-width-step" data-page-width-plus aria-label="Increase page width by one percent">+</button></div>
+    <div class="reading-width-presets" role="group" aria-label="Page width presets"><button type="button" class="reading-width-preset" data-page-preset="80" aria-label="Page width: 80 percent" aria-pressed="false">80%</button><button type="button" class="reading-width-preset" data-page-preset="90" aria-label="Page width: 90 percent" aria-pressed="false">90%</button><button type="button" class="reading-width-preset" data-page-preset="100" aria-label="Default page width: 100 percent" aria-pressed="false">100% <small>Default</small></button></div>
+  </section>
+  </div>
+</section>

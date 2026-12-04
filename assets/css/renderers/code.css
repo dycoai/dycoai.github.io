@@ -1,0 +1,22 @@
+/* Code blocks and copy buttons. Original DyCoAI source. */
+.prose :not(pre)>code{font-size:.84em;background:var(--soft);border:1px solid var(--line);padding:2px 5px;border-radius:5px}
+.prose pre{max-width:100%;overflow:auto;background:var(--code);border:1px solid var(--line);border-radius:9px;padding:17px;font:13px/1.65 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre}
+.prose pre code{font:inherit}
+.code-wrapper{position:relative}
+.copy-button{position:absolute;top:8px;right:8px;font:11px ui-sans-serif,system-ui;background:var(--canvas);border:1px solid var(--line);color:var(--muted);border-radius:5px;padding:3px 7px}
+/* Text-only Wrap and Copy toolbar; the source text remains unchanged. */
+.prose .code-block-tools{min-width:0;max-width:100%;margin:1.1em 0;border-radius:9px;overflow:hidden;background:var(--dycoai-highlight-surface);color:#d5d5d6}
+.code-block-toolbar{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 12px;background:#25262c;font:12px/1.4 ui-sans-serif,system-ui,sans-serif}
+:root[data-appearance="dark"] .code-block-toolbar{background:#35353c}
+.code-block-language{font-weight:500;letter-spacing:.4px}
+.code-block-actions{display:flex;align-items:center;gap:8px;margin-left:auto}
+.code-block-actions button{padding:6px 9px;border:1px solid #666672;border-radius:6px;background:transparent;color:#d5d5d6;font:inherit}
+.code-block-actions button[aria-pressed="true"]{background:#4a4b55;border-color:#d5d5d6}
+.prose .code-block-tools>.highlight,.prose .code-block-tools>pre{margin:0;border:0;border-radius:0}
+.prose .code-block-tools pre{white-space:pre;overflow-x:auto}
+.prose .code-block-tools.is-wrapped pre,.prose .code-block-tools.is-wrapped pre code{white-space:pre-wrap;overflow-wrap:anywhere;word-break:normal}
+.prose .code-block-tools.is-wrapped code .line{white-space:inherit}
+#app .prose .code-block-tools pre,#app .prose .code-block-tools pre code,#app .prose .code-block-tools pre code *{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}
+.code-block-status{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.code-copy-buffer{position:fixed;left:-10000px;top:0}
+@media(pointer:coarse){.code-block-actions button{min-height:44px}}

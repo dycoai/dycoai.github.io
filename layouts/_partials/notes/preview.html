@@ -1,0 +1,20 @@
+{{- /*
+  Always extract the preview from the CURRENT rendered page HTML. HTML
+  elements survive Hugo's Markdown pipeline more reliably than comments.
+  Keep support for earlier comment markers, should they be present.
+  Preserve the exact rendered HTML (math, tables, pseudocode, Mermaid,
+  references) without re-rendering source Markdown or using Page.Store.
+*/ -}}
+{{- $rendered := partial "blocks/render-writing.html" .Content -}}
+{{- $boundaries := findRESubmatch `(?s)<span\s+data-dycoai-preview-boundary="start"\s+hidden(?:="")?\s*></span>(.*?)<span\s+data-dycoai-preview-boundary="end"\s+hidden(?:="")?\s*></span>` $rendered 1 -}}
+{{- if gt (len $boundaries) 0 -}}
+  {{- return ((index (index $boundaries 0) 1) | safeHTML) -}}
+{{- end -}}
+{{- $old := findRESubmatch `(?s)<!--dycoai-preview:start-->(.*?)<!--dycoai-preview:end-->` $rendered 1 -}}
+{{- if gt (len $old) 0 -}}
+  {{- return ((index (index $old 0) 1) | safeHTML) -}}
+{{- end -}}
+{{- if .HasShortcode "preview" -}}
+  {{- warnf "DyCoAI: preview boundaries missing for %s; showing full content. Check the shortcode and rebuild output." .File.Path -}}
+{{- end -}}
+{{- return $rendered -}}

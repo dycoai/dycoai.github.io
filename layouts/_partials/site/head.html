@@ -1,0 +1,29 @@
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ .Title }} · {{ site.Title }}{{ end }}</title>
+<meta name="description" content="{{ .Description | default site.Params.description | default site.Title }}">
+<meta name="color-scheme" content="light dark">
+{{- $iconVersion := os.ReadFile "static/icons/favicon.svg" | md5 -}}
+<link rel="icon" href="{{ printf "icons/favicon.ico?v=%s" $iconVersion | relURL }}" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" href="{{ printf "icons/favicon-32x32.png?v=%s" $iconVersion | relURL }}" sizes="32x32">
+<link rel="icon" type="image/svg+xml" href="{{ printf "icons/favicon.svg?v=%s" $iconVersion | relURL }}" sizes="any">
+<link rel="apple-touch-icon" href="{{ printf "icons/apple-touch-icon.png?v=%s" $iconVersion | relURL }}" sizes="180x180">
+<link rel="canonical" href="{{ .Permalink }}">
+{{ with .OutputFormats.Get "RSS" }}<link rel="alternate" type="application/rss+xml" href="{{ .RelPermalink }}" title="{{ site.Title }} RSS">{{ end }}
+{{/* Preserve development-era reader preferences while adopting the DyCoAI namespace. */}}
+<script>(function(){try{[['localStorage',['topic-mode','appearance','compact','snippets','kinds','reading']],['sessionStorage',['hierarchy-levels','hierarchy-stage']]].forEach(function(entry){var store=window[entry[0]];entry[1].forEach(function(name){var oldKey='dyco-'+name,newKey='dycoai-'+name,value=store.getItem(oldKey);if(store.getItem(newKey)===null&&value!==null)store.setItem(newKey,value);});});}catch(_){}})();</script>
+<script>(function(){try{window.__dycoaiPrefs={mode:localStorage.getItem('dycoai-topic-mode'),appearance:localStorage.getItem('pref-theme')||localStorage.getItem('dycoai-appearance'),compact:localStorage.getItem('dycoai-compact'),snippets:localStorage.getItem('dycoai-snippets'),kinds:localStorage.getItem('dycoai-kinds')};}catch(_){window.__dycoaiPrefs={};}})();</script>
+<script>(function(){var r=document.documentElement,p={};try{p=JSON.parse(localStorage.getItem('dycoai-reading')||'{}')||{};}catch(_){}var opts={theme:['white','grey','warm'],background:['white','warm','sepia'],font:['georgia','sans','cambria'],layout:['slim','columns'],header:['sticky','static']},defaults={theme:'white',background:'white',font:'georgia',layout:'columns',header:'static'};Object.keys(opts).forEach(function(k){r.setAttribute('data-reading-'+k,opts[k].includes(p[k])?p[k]:defaults[k]);});r.setAttribute('data-reading-scope','content');var fs=Number(p.size);fs=Number.isFinite(fs)&&fs>=14&&fs<=24?Math.round(fs):17;r.style.setProperty('--note-font-size',fs+'px');r.dataset.readingSize=fs;var ui=Number(p.interfaceSize);ui=Number.isFinite(ui)&&ui>=90&&ui<=120?Math.round(ui):100;r.style.setProperty('--interface-scale',String(ui*11/1000));r.dataset.interfaceSize=ui;var w=Number(p.width);w=Number.isFinite(w)&&w>=60&&w<=100?Math.round(w):100;r.style.setProperty('--reading-width',w+'%');r.dataset.readingWidth=w;var pw=Number(p.pageWidth);pw=Number.isFinite(pw)&&pw>=60&&pw<=100?Math.round(pw):100;r.style.setProperty('--page-width',pw+'%');r.dataset.pageWidth=pw;var a=window.__dycoaiPrefs.appearance;r.dataset.appearance=['light','dark'].includes(a)?a:(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');r.dataset.theme=r.dataset.appearance;window.__dycoaiPrefs.appearance=r.dataset.appearance;})();</script>
+{{ range (slice "css/dycoai.css" "css/renderers/markdown.css" "css/renderers/tables.css" "css/renderers/code.css" "css/renderers/chroma.css" "css/renderers/media.css" "css/renderers/scientific-elements.css" "css/renderers/pseudocode.css" "css/renderers/references.css" "css/renderers/mermaid.css" "css/dycoai-hugo.css" "css/renderers/writing-blocks.css" "css/reading-preferences.css" "css/subject-explorer.css" "css/breadcrumbs.css" "css/information.css" "css/header.css" "css/search.css") }}
+  {{ with resources.Get . }}{{ $res := . | minify | fingerprint }}<link rel="stylesheet" href="{{ $res.RelPermalink }}" integrity="{{ $res.Data.Integrity }}">{{ end }}
+{{ end }}
+{{ $math := site.Params.math.enabled }}
+{{ if .IsPage }}{{ if ne .Params.math nil }}{{ $math = .Params.math }}{{ end }}{{ end }}
+{{ if $math }}
+<script>window.MathJax={output:{displayOverflow:'linebreak',linebreaks:{inline:true,width:'100%',lineleading:0.8}},tex:{inlineMath:[['\\(','\\)'],['$','$']],displayMath:[['\\[','\\]'],['$$','$$']],processEscapes:true},options:{enableMenu:false,skipHtmlTags:['script','noscript','style','textarea','pre','code']}};</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+{{ end }}
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pseudocode@2.4.0/build/pseudocode.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/pseudocode@2.4.0/build/pseudocode.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/citation-js@0.6.9/build/citation.js"></script>

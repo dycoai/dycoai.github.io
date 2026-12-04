@@ -1,0 +1,79 @@
+{{- $pages := .pages -}}
+{{- $registry := partial "subjects/registry.html" site -}}
+{{- $variations := hugo.Data.topic_variations.variations -}}
+{{- $orderedSubjects := partial "subjects/display-list.html" (dict "pages" $pages "registry" $registry) -}}
+{{- $variationCounts := dict -}}
+{{- range $pages -}}
+  {{- range uniq (partial "notes/variation-ids.html" .) -}}
+    {{- $variationCounts = merge $variationCounts (dict . (add (index $variationCounts . | default 0) 1)) -}}
+  {{- end -}}
+{{- end -}}
+{{- $orderedVariations := slice -}}
+{{- range $variations -}}
+  {{- $count := index $variationCounts .id | default 0 -}}
+  {{- $key := printf "%09d|%s|%s" (sub (len $pages) $count) (lower .label) .id -}}
+  {{- if gt $count 0 -}}
+  {{- $orderedVariations = $orderedVariations | append (dict "item" . "key" $key) -}}
+  {{- end -}}
+{{- end -}}
+{{- /* Numbered pagination with Previous and Next links where available.
+       Page size comes from params.feed.topicsPerPage. */ -}}
+{{- $paginator := .page.Paginate $pages site.Params.feed.topicsperpage -}}
+<section class="notes-section" id="{{ .id | default "topics" }}" data-feed data-feed-url="{{ $paginator.First.URL }}" data-initial-page="{{ $paginator.PageNumber }}" data-default-mode="{{ site.Params.feed.defaultmode | default "list" }}">
+  <div class="topic-paper">
+  <div class="page-filter-pin">
+<div class="filter-rows">
+    <div class="filter-row" role="group" aria-label="Filter by Subject">
+      <span class="filter-row-label">Subjects</span>
+      <div class="filter-pills">
+        <button type="button" class="subject-pill" data-filter-subject="all" aria-pressed="false">All<span class="pill-count" data-count></span></button>
+        {{ range $entry := $orderedSubjects }}{{ $subject := $entry.item }}{{ $count := $entry.count }}
+          <button type="button" class="subject-pill" data-filter-subject="{{ $subject.Params.subject_id }}" data-subject-baseline-count="{{ $count }}" aria-pressed="false">{{ $subject.Title }}<span class="pill-count" data-count>{{ $count }}</span><span class="pill-x" aria-hidden="true">×</span></button>
+        {{ end }}
+      </div>
+    </div>
+    <div class="filter-row" role="group" aria-label="Filter by Topic variation">
+      <span class="filter-row-label">Topics</span>
+      <div class="filter-pills">
+        <button type="button" class="variation-pill" data-filter-variation="all" aria-pressed="false">All<span class="pill-count" data-count></span></button>
+        {{ range $entry := sort $orderedVariations "key" }}{{ $variation := $entry.item }}<button type="button" class="variation-pill" data-filter-variation="{{ $variation.id }}" aria-pressed="false">{{ $variation.label }}<span class="pill-count" data-count></span><span class="pill-x" aria-hidden="true">×</span></button>{{ end }}
+      </div>
+    </div>
+  </div>
+  <div class="topic-scope" aria-live="polite"><div class="scope-summary" data-topic-scope></div>
+  <div class="scope-right">{{ partial "notes/mode-switch.html" .page }}</div></div>
+  </div>
+  <div class="note-list" data-list-panel>{{ range $i,$page := $pages }}{{ partial "notes/compact.html" (dict "note" $page "index" (add $i 1) "registry" $registry "hidden" (or (lt $i (mul (sub $paginator.PageNumber 1) site.Params.feed.topicsperpage)) (ge $i (mul $paginator.PageNumber site.Params.feed.topicsperpage)))) }}{{ end }}</div>
+  <div class="note-content-feed" data-content-panel hidden>{{ range $i,$page := $pages }}{{ partial "notes/content.html" (dict "note" $page "index" (add $i 1) "registry" $registry "hidden" (or (lt $i (mul (sub $paginator.PageNumber 1) site.Params.feed.topicsperpage)) (ge $i (mul $paginator.PageNumber site.Params.feed.topicsperpage)))) }}{{ end }}</div>
+  <div class="empty" data-empty hidden><strong>No matching Topics.</strong> Try another Subject or Topic filter.</div>
+  </div>
+  <nav class="numbered-pagination" data-topic-pagination aria-label="Topics pages"{{ if le $paginator.TotalPages 1 }} hidden{{ end }}>
+    {{- if gt $paginator.PageNumber 1 }}
+      <a class="page-step" href="{{ $paginator.Prev.URL }}"{{ if site.Params.feed.remembermode }} data-preserve-feed{{ end }}>‹ Previous</a>
+    {{- end }}
+    <span class="page-numbers">
+      {{- $head := seq 3 -}}
+      {{- $tail := slice (sub $paginator.TotalPages 2) (sub $paginator.TotalPages 1) $paginator.TotalPages -}}
+      {{- $around := slice (sub $paginator.PageNumber 1) $paginator.PageNumber (add $paginator.PageNumber 1) -}}
+      {{- $want := slice -}}
+      {{- range $head }}{{ if and (ge . 1) (le . $paginator.TotalPages) }}{{ $want = $want | append . }}{{ end }}{{ end -}}
+      {{- range $tail }}{{ if and (ge . 1) (le . $paginator.TotalPages) }}{{ $want = $want | append . }}{{ end }}{{ end -}}
+      {{- range $around }}{{ if and (ge . 1) (le . $paginator.TotalPages) }}{{ $want = $want | append . }}{{ end }}{{ end -}}
+      {{- $sorted := sort (uniq $want) -}}
+      {{- $prev := 0 -}}
+      {{- range $sorted }}
+        {{- if gt (sub . $prev) 1 }}<span class="page-gap">…</span>{{ end }}
+        {{- if eq . $paginator.PageNumber }}
+          <span class="page-num active" aria-current="page">{{ . }}</span>
+        {{- else }}
+          {{- if eq . 1 }}<a class="page-num" href="{{ $paginator.First.URL }}"{{ if site.Params.feed.remembermode }} data-preserve-feed{{ end }}>1</a>
+          {{- else }}<a class="page-num" href="{{ (index $paginator.Pagers (sub . 1)).URL }}"{{ if site.Params.feed.remembermode }} data-preserve-feed{{ end }}>{{ . }}</a>{{- end }}
+        {{- end }}
+        {{- $prev = . }}
+      {{- end }}
+    </span>
+    {{- if lt $paginator.PageNumber $paginator.TotalPages }}
+      <a class="page-step" href="{{ $paginator.Next.URL }}"{{ if site.Params.feed.remembermode }} data-preserve-feed{{ end }}>Next ›</a>
+    {{- end }}
+  </nav>
+</section>

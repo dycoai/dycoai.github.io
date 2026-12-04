@@ -1,0 +1,23 @@
+{{- /* Convert editor tags AFTER Markdown rendering, preserving math, render hooks,
+      preview boundaries and native shortcodes. Only paragraph-boundary tags count;
+      escaped tags in code examples are never interpreted. Blocks do not nest. */ -}}
+{{- $html := string . -}}
+{{- range $kind,$config := partial "blocks/registry.html" . -}}
+  {{- $pattern := printf `(?s)<p>\[%s(?:\s+[^\]
+]*)?\](?:</p>)?\s*.*?(?:<p>)?\[/%s\]</p>` $kind $kind -}}
+  {{- range $match := findRE $pattern $html -}}
+    {{- $opening := index (findRE (printf `^<p>\[%s(?:\s+[^\]
+]*)?\](?:</p>)?` $kind) $match 1) 0 -}}
+    {{- $closing := index (findRE (printf `(?:<p>)?\[/%s\]</p>$` $kind) $match 1) 0 -}}
+    {{- $body := strings.TrimPrefix $opening $match -}}
+    {{- $body = strings.TrimSuffix $closing $body -}}
+    {{- if not (strings.HasSuffix $opening "</p>") -}}{{- $body = printf "<p>%s" $body -}}{{- end -}}
+    {{- if not (strings.HasPrefix $closing "<p>") -}}{{- $body = printf "%s</p>" $body -}}{{- end -}}
+    {{- $title := "" -}}
+    {{- $attrs := $opening | htmlUnescape | replaceRE `[“”]` `"` -}}
+    {{- with findRESubmatch `title="([^"]*)"` $attrs 1 -}}{{- $title = index (index . 0) 1 -}}{{- end -}}
+    {{- $block := partial "blocks/writing.html" (dict "kind" $kind "title" $title "body" $body) -}}
+    {{- $html = replace $html $match $block -}}
+  {{- end -}}
+{{- end -}}
+{{- return ($html | safeHTML) -}}

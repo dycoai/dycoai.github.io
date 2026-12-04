@@ -1,0 +1,16 @@
+{{- $kind := .kind -}}
+{{- $registry := partial "blocks/registry.html" . -}}
+{{- $config := index $registry $kind -}}
+{{- if not $config -}}
+  {{- errorf "Unknown writing block %q; add its heading to data/writing_blocks.toml" $kind -}}
+{{- else if eq $config.style "plain" -}}
+  {{- .body | safeHTML -}}
+{{- else -}}
+  {{- $css := printf "--writing-width:%v%%;--writing-radius:%vpx;--writing-padding:%vpx;" $config.width $config.radius $config.padding -}}
+  {{- $variables := dict "background" "light-bg" "border" "light-border" "heading_color" "light-title" "text_color" "light-text" "dark_background" "dark-bg" "dark_border" "dark-border" "dark_heading_color" "dark-title" "dark_text_color" "dark-text" -}}
+  {{- range $field,$variable := $variables -}}{{- with index $config $field -}}{{- $css = printf "%s--writing-%s:%s;" $css $variable . -}}{{- end -}}{{- end -}}
+  <section class="writing-block writing-{{ $config.id }}" data-writing-block="{{ $config.id }}" data-writing-style="{{ $config.style }}" data-writing-align="{{ $config.align }}" style="{{ $css | safeCSS }}">
+    <div class="writing-block-title">{{ if ne $config.icon "none" }}{{ partial "blocks/writing-icon.html" $config.icon }}{{ end }}<span>{{ .title | default $config.heading }}</span></div>
+    <div class="writing-block-content">{{ .body | safeHTML }}</div>
+  </section>
+{{- end -}}

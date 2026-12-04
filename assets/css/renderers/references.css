@@ -1,0 +1,21 @@
+/* DyCoAI citations: Vancouver entries and numbered links.
+   Inline citation links use native superscript sizing and underlines.
+   Bibliography entry typography is unchanged. */
+.dycoai-references{border:0;margin:1.4em 0;overflow-wrap:anywhere;}
+.dycoai-references h2{font:700 1.35em/1.35 Georgia,serif;margin:0 0 .75em;}
+.dycoai-reference-list{list-style:none;margin:0;padding:0;}
+.dycoai-reference-list>li{display:block;margin:0 0 .5rem;padding-inline-start:2.2rem;text-indent:-2.2rem;line-height:1.6;font-size:.88em;overflow-wrap:anywhere;scroll-margin-top:1.5rem;}
+.dycoai-reference-number{display:inline;margin-inline-end:.4rem;font-weight:600;white-space:nowrap;color:var(--fg);}
+.dycoai-reference-text{display:inline;}
+.dycoai-reference-text .csl-bib-body,.dycoai-reference-text .csl-entry,.dycoai-reference-text .csl-right-inline{display:inline;margin:0;padding:0;}
+.dycoai-reference-text .csl-left-margin{display:none;}
+.dycoai-reference-backlinks{display:inline;margin-left:.4rem;white-space:nowrap;}
+.dycoai-reference-backlinks a{color:var(--muted);text-decoration:none;font-size:1.05em;margin-right:.2em;}
+.dycoai-reference-backlinks a:hover{color:var(--fg);text-decoration:underline;}
+/* Match native superscript sizing and underlined inline reference anchors.
+   Do not shrink table citations independently of surrounding Note text. */
+sup.dycoai-citation{font-size:smaller;vertical-align:super;line-height:normal;white-space:normal;scroll-margin-top:3rem;}
+sup.dycoai-citation a{color:inherit;text-decoration:underline;text-underline-offset:.3rem;padding-inline:1px;}
+sup.dycoai-citation a:hover{color:inherit;}
+.note-card .dycoai-references{margin:12px 0 0;}
+.note-card .dycoai-reference-list>li{margin-bottom:.35rem;}

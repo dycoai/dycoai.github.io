@@ -1,0 +1,40 @@
+{{- /* All IDs and appearance come from data/writing_blocks.toml. */ -}}
+{{- $registry := dict -}}
+{{- $icons := slice "none" "message-circle" "bot" "sliders-horizontal" "book-open" -}}
+{{- $colorFields := slice "background" "border" "heading_color" "text_color" "dark_background" "dark_border" "dark_heading_color" "dark_text_color" -}}
+{{- range hugo.Data.writing_blocks.blocks -}}
+  {{- if isset . "id" -}}{{- errorf "writing_blocks: IDs are generated from heading; remove the id field" -}}{{- end -}}
+  {{- $heading := .heading | default "" -}}
+  {{- $id := $heading | urlize -}}
+  {{- if not (findRE `^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$` $id) -}}{{- errorf "writing_blocks: heading %q must produce a lowercase hyphenated ID" $heading -}}{{- end -}}
+  {{- $style := .style | default "panel" -}}
+  {{- if not (in (slice "plain" "panel" "note") $style) -}}{{- errorf "writing_blocks: %q has unsupported style %q" $heading $style -}}{{- end -}}
+  {{- $icon := .icon | default "none" -}}
+  {{- if not (in $icons $icon) -}}{{- errorf "writing_blocks: %q has unsupported icon %q" $heading $icon -}}{{- end -}}
+  {{- $align := .align | default "left" -}}
+  {{- if not (in (slice "left" "right" "center") $align) -}}{{- errorf "writing_blocks: %q has unsupported alignment %q" $heading $align -}}{{- end -}}
+  {{- $width := 100 -}}{{- if isset . "width" -}}{{- $width = .width -}}{{- end -}}
+  {{- $radius := 12 -}}{{- if isset . "radius" -}}{{- $radius = .radius -}}{{- end -}}
+  {{- $padding := 24 -}}{{- if isset . "padding" -}}{{- $padding = .padding -}}{{- end -}}
+  {{- range $name,$value := dict "width" $width "radius" $radius "padding" $padding -}}
+    {{- if not (findRE `^\d+(?:\.\d+)?$` (printf "%v" $value)) -}}{{- errorf "writing_blocks: %q %s must be a nonnegative number" $heading $name -}}{{- end -}}
+    {{- if or (gt (float $value) 100) (and (eq $name "width") (lt (float $value) 1)) -}}{{- errorf "writing_blocks: %q %s is outside the supported range" $heading $name -}}{{- end -}}
+  {{- end -}}
+  {{- $entry := . -}}
+  {{- range $field := $colorFields -}}
+    {{- with index $entry $field -}}{{- if not (findRE `^#[0-9a-fA-F]{6}$` .) -}}{{- errorf "writing_blocks: %q %s must be a six-digit hex color" $heading $field -}}{{- end -}}{{- end -}}
+  {{- end -}}
+  {{- $config := merge . (dict "id" $id "heading" $heading "style" $style "icon" $icon "align" $align "width" $width "radius" $radius "padding" $padding) -}}
+  {{- $ids := slice $id -}}
+  {{- with .aliases -}}
+    {{- if not (reflect.IsSlice .) -}}{{- errorf "writing_blocks: aliases for %q must be a list" $heading -}}{{- else -}}{{- $ids = $ids | append . -}}{{- end -}}
+  {{- end -}}
+  {{- range $ids -}}
+    {{- $key := printf "%v" . -}}
+    {{- if not (findRE `^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$` $key) -}}{{- errorf "writing_blocks: invalid alias %q" $key -}}{{- end -}}
+    {{- if isset $registry $key -}}{{- errorf "writing_blocks: duplicate ID or alias %q" $key -}}{{- end -}}
+    {{- $registry = merge $registry (dict $key $config) -}}
+  {{- end -}}
+{{- end -}}
+{{- if not (len $registry) -}}{{- errorf "writing_blocks: define at least one block" -}}{{- end -}}
+{{- return $registry -}}

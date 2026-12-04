@@ -1,0 +1,1 @@
+{{ partial "blocks/scientific.html" (dict "kind" (.Get "type" | default "note") "title" (.Get "title") "body" .Inner) }}

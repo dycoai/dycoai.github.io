@@ -1,0 +1,7 @@
+name = "DyCoAI"
+version = "0.9.9"
+license = "Proprietary"
+description = "Text-first Hugo knowledge library with folder-based Subjects and multiple Subject membership and original DyCoAI scientific renderers."
+tags = ["scientific", "hugo", "notes", "subjects", "math", "mermaid"]
+features = ["List and Content Modes", "Subject folders and memberships", "MathJax", "Mermaid", "pseudocode.js", "BibTeX", "academic tables"]
+min_version = "0.156.0"

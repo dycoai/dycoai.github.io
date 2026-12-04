@@ -1,0 +1,17 @@
+{{- $subject := .page -}}
+{{- $registry := .registry -}}
+{{- $groups := slice -}}
+{{- $topics := slice -}}
+{{- range .topics -}}
+  {{- $topics = $topics | append (dict "id" (.Params.topic_id | default .File.ContentBaseName) "parent"  $subject.Params.subject_id "title" .Title "variation" (partial "notes/variation.html" .) "url" .RelPermalink "weight" .Weight) -}}
+{{- end -}}
+{{ partial "subjects/breadcrumbs.html" (dict "page" $subject "registry" $registry) }}
+<div class="subject-page-heading"><div class="eyebrow">Subject / {{ $subject.Title }}</div><h1>{{ $subject.Title }}</h1><p>{{ $subject.Description | default $subject.Summary | plainify }}</p><div class="subject-page-path"><strong>{{ $subject.Title }}</strong><span>·</span><span>{{ len .topics }} published Topics</span></div></div>
+<section class="subject-explorer" data-subject-explorer aria-label="Topics in {{ $subject.Title }}">
+<script type="application/json" data-subject-data>{{ (dict "id" $subject.Params.subject_id "name" $subject.Title "groups" (sort $groups "weight") "topics" (sort $topics "weight")) | jsonify | safeJS }}</script>
+<div class="subject-explorer-head"><h2>Explore this Subject</h2></div>
+<div class="subject-explorer-toolbar"><div class="hierarchy-legend" aria-label="Hierarchy level colors">{{ range hugo.Data.content_hierarchy.levels }}<span data-hierarchy-level="{{ . }}"><span class="hierarchy-legend-dot" aria-hidden="true"></span>{{ . | humanize }}</span>{{ end }}</div><div class="tree-actions"><button type="button" class="tree-tool" data-tree-expand>Expand all</button><button type="button" class="tree-tool" data-tree-collapse>Collapse all</button></div></div>
+<div class="tree-explorer" data-tree-root></div>
+<div hidden data-tree-previews>{{ range .topics }}<div hidden data-topic-preview="{{ .Params.topic_id | default .File.ContentBaseName }}"><div class="prose">{{ partial "notes/preview.html" . }}</div></div>{{ end }}</div>
+<template data-tree-icon="folder">{{ partial "ui/icon.html" "folder" }}</template><template data-tree-icon="chevron">{{ partial "ui/icon.html" "chevron-right" }}</template><template data-tree-icon="content">{{ partial "ui/icon.html" "content" }}</template>
+</section>

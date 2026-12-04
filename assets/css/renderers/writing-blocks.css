@@ -1,0 +1,26 @@
+/* Continuous lecture content with editor-compatible writing blocks. */
+.prose .writing-block{box-sizing:border-box;min-width:0;margin:28px 0;padding:20px 24px;border:1px solid var(--writing-border,#c9d8e5);border-radius:12px;background:var(--writing-bg,#fff);color:var(--writing-text,#111);overflow-wrap:anywhere;text-align:left}
+.prose .writing-block-title{display:flex;align-items:center;gap:9px;margin:0 0 12px;color:var(--writing-title);font:650 15px/1.5 ui-sans-serif,system-ui,sans-serif}
+.writing-block-title .writing-block-icon{width:18px;height:18px;flex:none}
+.prose .writing-block-content>:first-child{margin-top:0}
+.prose .writing-block-content>:last-child{margin-bottom:0}
+/* Appearance is supplied by the block registry, not ID-specific selectors. */
+.prose .writing-block{--writing-bg:var(--writing-light-bg,#fff);--writing-border:var(--writing-light-border,#c9d8e5);--writing-title:var(--writing-light-title,#326758);--writing-text:var(--writing-light-text,#111);width:var(--writing-width,100%);border-radius:var(--writing-radius,12px);padding:20px var(--writing-padding,24px)}
+.prose .writing-block[data-writing-align="right"]{margin-left:auto}
+.prose .writing-block[data-writing-align="left"]{margin-right:auto}
+.prose .writing-block[data-writing-align="center"]{margin-left:auto;margin-right:auto}
+.prose .writing-block[data-writing-style="note"]{border:0;border-left:3px solid var(--writing-border)}
+.writing-block-content mjx-container[display="true"]{max-width:100%;overflow-x:auto;overflow-y:hidden}
+@media(max-width:640px){.prose .writing-block{width:100%;padding:16px;margin:22px 0}.prose .writing-block-title{font-size:14px}}
+
+/* Dark palettes preserve each block's role without bright white panels. */
+#app.dark .writing-block{--writing-bg:var(--writing-dark-bg,#252e2b);--writing-text:var(--writing-dark-text,#e6eae2);--writing-border:var(--writing-dark-border,#4a5d58);--writing-title:var(--writing-dark-title,#a3d0b5)}
+#app.dark .writing-block a{color:var(--writing-title)}
+
+/* Embedded renderers follow the surrounding block in both appearances. */
+#app .content-prose pre[data-mermaid]{color:var(--fg)}
+#app .writing-block pre[data-mermaid]{color:inherit}
+#app .writing-block .dycoai-algorithm .ps-root{color:inherit}
+#app .writing-block .dycoai-algorithm .ps-algorithm{background:transparent;border-color:currentColor}
+#app .writing-block .dycoai-reference-number{color:inherit}
+#app .writing-block .dycoai-reference-backlinks a{color:var(--writing-title)}

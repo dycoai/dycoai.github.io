@@ -1,0 +1,31 @@
+{{- $notes := slice -}}
+{{- $registry := partial "subjects/registry.html" site -}}
+{{- range (where site.RegularPages "Section" "notes").ByDate.Reverse -}}
+  {{- /* Full rendered content, never the optional shortened note preview. */ -}}
+  {{- $html := partial "blocks/render-writing.html" .Content -}}
+  {{- $ids := slice -}}
+  {{- /* Keep the containing folder as the stable primary Subject. */ -}}
+  {{- with .File -}}
+    {{- $parts := split (replace .Dir "\\" "/") "/" -}}
+    {{- if and (ge (len $parts) 3) (eq (index $parts 0) "notes") -}}
+      {{- $ids = $ids | append (index $parts 1 | urlize) -}}
+    {{- end -}}
+  {{- end -}}
+  {{- range partial "subjects/ids.html" . -}}{{- $ids = $ids | append . -}}{{- end -}}
+  {{- $subjects := slice -}}
+  {{- range uniq $ids -}}
+    {{- with index $registry.subjects . -}}{{- $subjects = $subjects | append .Title -}}{{- end -}}
+  {{- end -}}
+  {{- $variations := slice -}}
+  {{- range partial "notes/variation-ids.html" . -}}
+    {{- $id := . -}}{{- $label := humanize $id -}}
+    {{- range hugo.Data.topic_variations.variations -}}
+      {{- if eq .id $id -}}{{- $label = .label -}}{{- end -}}
+    {{- end -}}
+    {{- $variations = $variations | append $label -}}
+  {{- end -}}
+  {{- $publishDate := "" -}}
+  {{- with .PublishDate -}}{{- $publishDate = .Format "Jan 2, 2006" -}}{{- end -}}
+  {{- $notes = $notes | append (dict "title" .Title "publishDate" $publishDate "readingTime" .ReadingTime "url" .RelPermalink "html" (string $html) "variation" (partial "notes/variation.html" .) "subjects" $subjects "variations" (uniq $variations)) -}}
+{{- end -}}
+{{- dict "version" 1 "notes" $notes | jsonify -}}

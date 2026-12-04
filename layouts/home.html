@@ -1,0 +1,9 @@
+{{ define "main" }}
+{{- $notes := where site.RegularPages "Section" "notes" -}}
+<div class="intro"><div class="intro-copy"><div class="eyebrow">A growing knowledge notebook</div>
+<h1>{{ site.Params.hometitle | default "Knowledge, one topic at a time." }}</h1>
+<p>{{ site.Params.homedescription | default "A quiet library for definitions, questions, procedures, and explanations." }}</p></div></div>
+{{- $ordered := $notes.ByDate.Reverse -}}
+{{- if eq site.Params.home.topicsort "weight" -}}{{- $ordered = $notes.ByWeight -}}{{- else if eq site.Params.home.topicsort "title" -}}{{- $ordered = $notes.ByTitle -}}{{- end -}}
+{{ partial "notes/feed.html" (dict "page" . "pages" $ordered "hideHeading" true "subjectFilters" true "id" "home") }}
+{{ end }}

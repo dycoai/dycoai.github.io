@@ -1,0 +1,19 @@
+{{- $note := . -}}
+{{- $registry := partial "subjects/registry.html" site -}}
+{{- $ids := partial "subjects/ids.html" $note -}}
+{{- $labels := partial "subjects/labels.html" (dict "page" $note "registry" $registry) -}}
+{{- $variation := partial "notes/variation.html" $note -}}
+{{- $description := partial "notes/summary.html" $note -}}
+{{- $preview := partial "notes/preview.html" $note -}}
+{{- $hasPreview := gt (len (findRE `\{\{<\s*preview\s*>\}\}` $note.RawContent 1)) 0 -}}
+<article class="note-entry" data-note data-subjects="{{ $ids | jsonify }}" data-variation="{{ $note.Params.variation }}" data-search="{{ lower $note.Title }}">
+  <div class="note-entry-heading">
+    <span class="topic-variation">{{ $variation }}</span><span class="meta-separator">·</span>
+    {{ range $ids }}{{ with index $registry.subjects . }}<a class="note-subject" href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}{{ end }}
+  </div>
+  <h3 class="note-entry-title"><a href="{{ $note.RelPermalink }}">{{ $note.Title }}</a></h3>
+  <div class="note-entry-summary">{{ $description | truncate 190 }}</div>
+  <div class="note-entry-content prose">{{ $preview | safeHTML }}</div>
+  {{ if $hasPreview }}<a class="note-entry-more" href="{{ $note.RelPermalink }}">Read full Topic {{ partial "ui/icon.html" "arrow-right" }}</a>{{ end }}
+  <div class="note-entry-arrow"><a href="{{ $note.RelPermalink }}" aria-label="Read {{ $note.Title }}">{{ partial "ui/icon.html" "arrow-right" }}</a></div>
+</article>

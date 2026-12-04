@@ -1,0 +1,57 @@
+/* Scientific table presentation that inherits the surrounding note's typography.
+   Only explicit variant classes alter the default table skin. */
+.prose table:not(.highlighttable, .highlight table, .gist .highlight) {
+  border-collapse:collapse;
+  width:100%;
+  display:table;
+  margin:0 0 var(--content-space,20px);
+  font-family:inherit;
+  font-size:inherit;
+  font-weight:inherit;
+  line-height:inherit;
+  color:inherit;
+}
+.prose table:not(.highlighttable, .highlight table, .gist .highlight) th,
+.prose table:not(.highlighttable, .highlight table, .gist .highlight) td {
+  min-width:80px;
+  padding:6px 13px;
+  line-height:1.5;
+  border:1px solid rgb(190,190,190);
+  text-align:start;
+  background:transparent;
+  font-family:inherit;
+  font-size:inherit;
+}
+.prose table:not(.highlighttable, .highlight table, .gist .highlight) th {
+  font-weight:700;
+  background:rgb(242,242,242);
+}
+/* No alternating row backgrounds by default. A striped variant is opt-in. */
+.prose table.table-striped tbody tr:nth-child(odd) td,
+.prose table.striped-table tbody tr:nth-child(odd) td {background:var(--soft);}
+.prose table.table-academic {
+  border-top:1.5px solid currentColor;
+  border-bottom:1.5px solid currentColor;
+}
+.prose table.table-academic tr>th,
+.prose table.table-academic tr>td {border:0;padding:5px 14px;}
+.prose table.table-academic tr>th {background:transparent;border-bottom:1px solid var(--muted);}
+.prose table.compact-table td,.prose table.compact-table th {padding:5px 8px;}
+.prose table.borderless-table td,.prose table.borderless-table th {border:0;}
+:root[data-appearance="dark"] .prose table:not(.highlighttable, .highlight table, .gist .highlight) th,
+:root[data-appearance="dark"] .prose table:not(.highlighttable, .highlight table, .gist .highlight) td {
+  border-color:rgb(170,170,170);
+}
+:root[data-appearance="dark"] .prose table:not(.highlighttable, .highlight table, .gist .highlight) th {background:rgb(45,45,45);}
+@media (prefers-color-scheme:dark) {
+  :root:not([data-appearance="light"]) .prose table:not(.highlighttable, .highlight table, .gist .highlight) th,
+  :root:not([data-appearance="light"]) .prose table:not(.highlighttable, .highlight table, .gist .highlight) td {border-color:rgb(170,170,170);}
+  :root:not([data-appearance="light"]) .prose table:not(.highlighttable, .highlight table, .gist .highlight) th {background:rgb(45,45,45);}
+}
+/* Restore the no-fill variant headers, including in dark mode. */
+:root .prose table.table-academic tr>th {background:transparent;}
+/* Responsive tables keep the same text scale as the Note; horizontal overflow
+   belongs to the reading container rather than changing table fonts. */
+@media(max-width:580px) {
+  .prose table:not(.highlighttable, .highlight table, .gist .highlight) {font-family:inherit;font-size:inherit;}
+}

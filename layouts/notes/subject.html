@@ -1,0 +1,10 @@
+{{ define "main" }}
+{{ $registry := partial "subjects/registry.html" site }}
+{{ $topics := sort ((index $registry.members .Params.subject_id) | default slice) "Date" "desc" }}
+<nav class="curriculum-crumbs subject-primary-crumb" aria-label="Breadcrumb">
+<a class="crumb-home" href="{{ site.Home.RelPermalink }}">Home</a>
+<span class="crumb-step">{{ partial "ui/icon.html" "chevron-right" }}<span class="crumb-segment subject-current" aria-current="page"><span class="crumb-name">{{ .Title }}</span></span></span>
+</nav>
+<div class="subject-page-heading"><div class="eyebrow">Subject</div><h1>{{ .Title }}</h1>{{ with .Description }}<p>{{ . }}</p>{{ end }}</div>
+{{ partial "notes/feed.html" (dict "page" . "pages" $topics "id" "subject-notes") }}
+{{ end }}

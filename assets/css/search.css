@@ -1,0 +1,159 @@
+/* Search uses the current interface scale and light/dark surface variables. */
+#app .topbar .search-trigger{border:0;background:transparent;flex:none;color:var(--ink);border-radius:7px;padding:0;display:inline-flex;align-items:center;justify-content:center}
+#app .topbar .search-trigger:hover{color:var(--accent);background:var(--accent-soft)}
+.topic-search-open{overflow:hidden}
+#app .topic-search{color:var(--ink);background:var(--paper);border:0;border-radius:22px;padding:0;width:min(900px,calc(100vw - 36px));max-height:85dvh;margin:7dvh auto;overflow:hidden;box-shadow:0 26px 100px #0004;font:calc(14px * var(--interface-scale,1))/1.6 Inter,ui-sans-serif,system-ui,sans-serif}
+#app .topic-search[open]{display:flex;flex-direction:column}
+.topic-search::backdrop{background:#18221e80;backdrop-filter:blur(4px)}
+.topic-search-input-row{display:flex;align-items:center;gap:15px;padding:14px 18px;margin:22px 24px 0;border:1px solid var(--border);border-radius:999px;flex:none;background:var(--paper)}
+.topic-search-input-row input{flex:1;min-width:0;font-size:calc(18px * var(--interface-scale,1));border:0;outline:none;color:var(--ink);background:transparent}
+.topic-search-input-row button{border:1px solid var(--border);border-radius:7px;padding:6px 9px;background:var(--bg);color:var(--muted);font-size:calc(12px * var(--interface-scale,1))}
+.topic-search-toolbar{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 24px;border-bottom:1px solid var(--border);flex:none}
+
+.topic-search-toolbar[hidden]{display:none!important}
+
+
+[data-search-count]{font-size:calc(11px * var(--interface-scale,1));color:var(--muted);text-align:right}
+.topic-search-scroll{overflow:auto;overscroll-behavior:contain;padding:0 24px 18px;min-height:140px}
+/* Search previews follow the resizable popup rather than the prose reading cap. */
+#app .topic-search .search-blocks.content-prose{width:100%;max-width:none;min-width:0;background:var(--note-background);padding:clamp(16px,3vw,28px);border:0;border-radius:10px;font-size:var(--note-font-size);line-height:1.82}
+.search-result{padding:16px 0;border-bottom:1px solid var(--border);min-width:0}#app .search-result-title{display:inline-block;font:calc(20px * var(--interface-scale,1))/1.5 Georgia,serif;color:var(--ink);text-decoration:none;border-radius:4px;overflow-wrap:anywhere}
+#app .search-result-title:hover{text-decoration:none;color:var(--accent)}.search-result-title.search-selected{outline:2px solid var(--accent);outline-offset:5px}
+
+#app .topic-search mark.search-match,.search-math-match{background:#ffe39a;color:#302609;border-radius:2px;padding:0 1px}
+.search-svg-match{paint-order:stroke;stroke:#ffe39a;stroke-width:5px;stroke-linejoin:round;fill:#302609}
+.topic-search-footer{padding:12px 24px;border-top:1px solid var(--border);font-size:calc(10px * var(--interface-scale,1));color:var(--muted);display:flex;justify-content:space-between;gap:12px;flex:none}
+.search-message{padding:25px 0;color:var(--muted)}.search-load-more,.search-more-matches,.search-retry{border:1px solid var(--border);border-radius:7px;padding:8px 14px;background:var(--paper);color:var(--accent);font-size:calc(12px * var(--interface-scale,1));margin-top:16px}
+.search-load-more{display:block;margin:18px auto 0}.search-load-more[hidden]{display:none}.search-render-warning{color:var(--muted);font-size:12px}
+.search-sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media(max-width:600px){#app .topic-search{margin:12px auto;width:calc(100vw - 20px);max-height:calc(100dvh - 24px)}.topic-search-input-row{padding:12px 14px;margin:16px 15px 0;gap:10px}.topic-search-input-row input{font-size:16px}.topic-search-toolbar{padding:10px 15px;flex-wrap:wrap}.topic-search-scroll{padding:0 15px 15px}.topic-search-footer{padding:12px 15px}.topic-search-footer span:last-child{display:none}#app .search-result-title{font-size:calc(18px * var(--interface-scale,1))}}
+
+.search-result.search-recent-note{padding:0;border:0}
+#app .search-recent-note .search-result-title{display:block;padding:12px 14px;border-radius:12px;text-decoration:none}
+#app .search-recent-note .search-result-title:hover,#app .search-recent-note .search-result-title.search-selected{background:var(--accent-soft);text-decoration:none;outline:0}
+#app .topic-search:focus{outline:none}
+.topic-search button:focus-visible,.topic-search a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+/* List is the default; rich Preview keeps its existing content styles. */
+.search-mode-controls{display:flex;align-items:center;gap:18px}
+.search-list-excerpt{margin:8px 0 0;color:var(--muted);font:calc(13px * var(--interface-scale,1))/1.8 Inter,ui-sans-serif,system-ui,sans-serif}
+[data-search-preview][aria-checked="true"] .mini-switch{background:var(--accent)}
+[data-search-preview][aria-checked="true"] .mini-switch::after{transform:translateX(10px)}
+@media(max-width:600px){.search-mode-controls{gap:12px;flex-wrap:wrap}}
+
+/* Task Instructions is a content scope option, placed before Preview. */
+[data-search-tasks][aria-checked="true"] .mini-switch{background:var(--accent)}
+[data-search-tasks][aria-checked="true"] .mini-switch::after{transform:translateX(10px)}
+[data-search-tasks]:disabled{opacity:.45;cursor:default}
+.search-mode-controls{flex-wrap:wrap;justify-content:flex-end;gap:12px}
+.topic-search-toolbar{flex-wrap:wrap;gap:12px}
+@media(max-width:600px){.search-mode-controls{width:100%;justify-content:space-between;gap:8px}.search-mode-controls .scope-multi-toggle{padding:7px 10px}}
+
+/* Recent-note metadata uses the feed's shared Subject and variation styles. */
+#app .topic-search{--topic-soft:#f5f6f7}
+.search-recent-titleline{padding:12px 14px 2px}
+.search-result.search-recent-note{padding-bottom:8px}
+#app .search-recent-note .search-result-title{display:inline;padding:0}
+.search-recent-variations{display:inline-flex;flex-wrap:wrap;gap:5px;vertical-align:middle;margin-left:9px}
+.topic-search .search-recent-variation{cursor:default}
+.search-additional-subjects{padding:3px 14px 0;color:var(--muted);font:calc(12px * var(--interface-scale,1))/1.6 Inter,system-ui,sans-serif}
+.search-additional-subjects .search-subject-label{cursor:default}
+.search-recent-note:hover{background:var(--topic-soft);border-radius:10px}
+#app .search-recent-note .search-result-title:hover{background:transparent}
+
+.topic-search .search-subject-prefix{font-family:Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+
+/* Matching results retain the same metadata without extra heading inset. */
+.search-result:not(.search-recent-note) .search-recent-titleline{padding:0}
+.search-result:not(.search-recent-note) .search-additional-subjects{padding:3px 0 0}
+
+/* Read-only count status belongs with the query, leaving the toolbar for controls. */
+#app .topic-search .search-count-message{background:var(--topic-soft);color:var(--muted);border:0;border-radius:8px;padding:6px 10px;font:calc(11px * var(--interface-scale,1))/1.5 Inter,ui-sans-serif,system-ui,sans-serif;text-align:left;white-space:nowrap;flex:none}
+.topic-search-input-row input{width:auto;flex:1}
+.topic-search-input-row{gap:12px}
+@media(max-width:600px){.topic-search-input-row{flex-wrap:wrap;border-radius:22px}.topic-search-input-row .search-count-message{order:4;flex-basis:100%;white-space:normal}.topic-search-input-row input{flex-basis:calc(100% - 105px)}}
+
+/* Align scope selection with the existing switch height throughout the toolbar. */
+.topic-search{--search-control-height:calc(10px + 17.6px * var(--interface-scale,1))}
+
+
+.topic-search .search-mode-controls .scope-multi-toggle{height:var(--search-control-height);min-height:0;padding:0 10px 0 7px}
+@media(max-width:700px){.topic-search{--search-control-height:36px}}
+@media(pointer:coarse){.topic-search{--search-control-height:44px}}
+
+/* Two-position scope switch: left is Titles + content; right is Titles only. */
+.topic-search .search-scope-toggle{height:var(--search-control-height);min-height:0;padding:0 10px;gap:8px}
+.topic-search .search-scope-toggle .search-scope-label{font-size:calc(11px * var(--interface-scale,1));color:var(--muted);font-weight:400}
+.topic-search .search-scope-toggle[aria-checked="false"] .scope-label-all,.topic-search .search-scope-toggle[aria-checked="true"] .scope-label-title{color:var(--accent);font-weight:600}
+.search-scope-toggle[aria-checked="true"] .mini-switch{background:var(--accent)}
+.search-scope-toggle[aria-checked="true"] .mini-switch::after{transform:translateX(10px)}
+@media(prefers-reduced-motion:reduce){.search-scope-toggle .mini-switch,.search-scope-toggle .mini-switch::after{transition:none}}
+
+/* Only the complete query result set supplies these two facet lists. */
+.topic-search .search-result-facets{margin:0;padding:18px 0;border-bottom:1px solid var(--border);gap:10px}
+.topic-search .search-result-facets[hidden]{display:none}
+.topic-search .search-result-facets .filter-row{align-items:center}
+.topic-search .search-result-facets .filter-row-label{align-self:center;padding-top:0}
+.topic-search .search-result-facets .subject-pill,.topic-search .search-result-facets .variation-pill{height:var(--search-control-height);min-height:var(--search-control-height);padding-top:0;padding-bottom:0;line-height:1.6;font-size:calc(11px * var(--interface-scale,1))}
+@media(max-width:700px){.topic-search .search-result-facets{gap:14px}.topic-search .search-result-facets .filter-row{gap:8px}}
+
+/* Corner-only popup sizing; query, filters and result styling are untouched. */
+#app .topic-search.search-resizable{max-width:calc(100vw - 32px);max-height:min(85dvh,calc(100dvh - max(16px,7dvh) - 16px));margin:max(16px,7dvh) auto}
+#app .topic-search.search-custom-size{position:fixed;inset:auto;margin:0;max-height:calc(100dvh - 32px)}
+#app .topic-search.search-custom-size .topic-search-scroll{flex:1;min-height:0}
+#app .topic-search.search-is-resizing{user-select:none}
+#app .topic-search .search-resize-corner{position:absolute;z-index:5;bottom:3px;right:3px;width:23px;height:23px;padding:0;border:0;border-radius:0 0 16px 0;background:transparent;color:var(--muted);cursor:nwse-resize;touch-action:none}
+.search-resize-corner::before,.search-resize-corner::after{content:"";position:absolute;bottom:7px;right:4px;width:13px;height:2px;background:currentColor;transform:rotate(-45deg)}
+.search-resize-corner::after{width:7px;bottom:5px;right:2px}
+#app .topic-search .search-resize-corner:hover{color:var(--accent)}
+#app .topic-search .search-resize-corner:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.search-resizable .topic-search-footer{flex-wrap:wrap;align-items:center;padding-right:36px}
+.search-size-controls{display:flex;align-items:center;gap:12px;margin-left:auto;white-space:nowrap}
+.search-size-controls output{color:var(--muted);font-variant-numeric:tabular-nums}
+#app .topic-search [data-search-size-reset]{font:inherit;border:1px solid var(--border);border-radius:7px;padding:4px 9px;background:var(--bg);color:var(--muted)}
+#app .topic-search [data-search-size-reset]:hover{color:var(--accent);border-color:var(--accent)}
+#app .topic-search.search-resize-mobile{inset:16px auto auto 16px!important;width:calc(100vw - 32px)!important;height:auto!important;max-height:calc(100dvh - 32px);margin:0!important}
+.search-resize-mobile .search-resize-corner,.search-resize-mobile .search-size-controls{display:none}
+@media(max-width:600px){.search-resizable .search-keyboard-hint{display:none}}
+
+.search-resize-mobile .topic-search-scroll{flex:1;min-height:0}
+
+/* Labels clarify the existing search and display control groups. */
+.topic-search-toolbar .search-mode-controls{width:auto;max-width:100%;justify-content:flex-start;gap:8px}
+.search-toggle-group-label{padding-top:0;color:var(--ink);white-space:nowrap}
+.topic-search .search-mode-controls .search-scope-toggle{padding:0 10px}
+
+/* Writing blocks use the popup's available width for their compact layout. */
+.topic-search-scroll{container-name:search-preview;container-type:inline-size}
+@container search-preview (max-width:640px){
+  #app .topic-search .search-blocks.content-prose{padding:16px}
+  .topic-search .prose .writing-block{width:100%;max-width:100%;padding:16px;margin:22px 0}
+  .topic-search .prose .writing-block-title{font-size:14px}
+}
+
+.topic-search .search-preview-metadata{display:flex;align-items:center;flex-wrap:wrap;gap:6px 12px;margin-bottom:10px}
+.topic-search .search-preview-metadata .search-recent-variations{margin:0}
+.topic-search .search-preview-date{font:calc(10px * var(--interface-scale,1))/1.6 Inter,system-ui,sans-serif;color:var(--muted);white-space:nowrap}
+
+/* filters stay below the controls; only results scroll underneath. */
+.topic-search .search-result-facets{padding:18px 24px;flex:0 0 auto;min-height:0;max-height:min(24dvh,220px);overflow:auto;overscroll-behavior:contain;background:var(--paper)}
+#app .topic-search .topic-search-scroll{flex:1 1 auto;min-height:96px}
+#app .topic-search.search-custom-size .topic-search-scroll,#app .topic-search.search-resize-mobile .topic-search-scroll{min-height:96px}
+@media(max-width:600px){.topic-search .search-result-facets{padding:14px 15px;max-height:24dvh}}
+
+/* keep complete filter groups side by side only when their natural widths fit. */
+.topic-search .search-result-facets{flex-direction:row;flex-wrap:wrap;align-items:flex-start;column-gap:28px;row-gap:10px}
+.topic-search .search-result-facets>.filter-row{flex:0 0 auto;width:max-content;max-width:100%;min-width:0}
+
+/* match the main interface text intensity for filter group headings. */
+.topic-search .search-result-facets .filter-row-label{color:var(--ink)}
+/* At small custom heights, share space between the two independent scrollers. */
+#app .topic-search.search-custom-size{container-name:search-console;container-type:size}
+#app .topic-search.search-custom-size .search-result-facets{flex-shrink:1;min-height:calc(var(--search-control-height) + 17px)}
+#app .topic-search.search-custom-size .topic-search-scroll{flex:1 1 96px;min-height:0}
+@container search-console (max-height:480px){
+  .topic-search .search-result-facets{padding-top:8px;padding-bottom:8px}
+}
+@media(max-width:600px) and (max-height:650px){
+  .topic-search .search-result-facets{max-height:20dvh}
+}

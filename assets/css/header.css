@@ -1,0 +1,41 @@
+/* Shared top navigation replaces the shortcut rail on every page. */
+#app .workspace{width:100%}
+#app .topbar .brand{display:inline-flex;align-items:center;gap:10px;flex-shrink:0}
+#app .brand .site-mark{font:italic calc(32px * var(--interface-scale,1))/1 Georgia,"Times New Roman",serif;letter-spacing:-2px;color:var(--accent);font-weight:400;padding-right:3px}
+#app .brand .site-name{font-weight:700;color:var(--ink)}
+#app .topbar .settings-trigger{display:inline-flex;align-items:center;justify-content:center;width:39px;height:39px;flex:none;padding:0;border:0;border-radius:7px;background:transparent;color:var(--ink)}
+#app .topbar .settings-trigger:hover,#app .topbar .settings-trigger[aria-expanded="true"]{background:var(--accent-soft);color:var(--accent)}
+/* Page reset: clears on-page selections only; Settings preferences are untouched. */
+#app .topbar .page-reset{display:inline-flex;align-items:center;justify-content:center;width:39px;height:39px;flex:none;padding:0;border:0;border-radius:7px;background:transparent;color:var(--ink)}
+#app .topbar .page-reset:hover,#app .topbar .page-reset:focus-visible{background:var(--accent-soft);color:var(--accent)}
+#app .topbar .page-reset:active .icon{transform:rotate(-45deg);transition:transform .18s}
+#app .topbar .page-reset .icon{transition:transform .18s}
+#app .topbar .page-reset:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(pointer:coarse){#app .topbar .page-reset{width:44px;height:44px}}
+#app .topbar .brand:focus-visible,#app .topbar .settings-trigger:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(max-width:900px){#app .topbar .top-caption{flex:initial;margin-right:auto}#app .topbar .search-box{order:5}}
+@media(max-width:700px){#app .topbar{gap:8px}#app .topbar .top-caption,#app .topbar .top-divider{display:none}#app .topbar .brand{gap:7px;margin-right:auto}}
+@media(pointer:coarse){#app .topbar .settings-trigger{width:44px;height:44px}}
+
+/* Fixed panels must fit the usable viewport, excluding scrollbar width. */
+@media(max-width:700px){#app #reading-preferences{width:min(300px,calc(100% - 24px));max-width:calc(100% - 24px)}}
+
+/* Inherited interface text scales; note prose has its own explicit size. */
+#app{font-size:calc(16px * var(--interface-scale,1))}
+.interface-size-presets{margin-top:var(--field-gap,7px)}
+@media(max-width:700px){#app .topbar .brand{gap:5px}#app .topbar{column-gap:6px}}
+
+/* navigation entries are read from the root Hugo menu configuration. */
+#app .header-menu{position:relative;flex:none}
+#app .header-menu-links{display:flex;align-items:center;gap:4px}
+#app .header-menu-links a{display:block;padding:8px 11px;border-radius:7px;color:var(--ink);text-decoration:none;font:500 calc(12px * var(--interface-scale,1))/1.5 Inter,system-ui,sans-serif;white-space:nowrap}
+#app .header-menu-links a:hover,#app .header-menu-links a[aria-current="page"]{background:var(--accent-soft);color:var(--accent)}
+#app .header-menu-links a:focus-visible,#app .header-menu-trigger:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+#app .header-menu-trigger{display:none;align-items:center;justify-content:center;gap:7px;height:39px;padding:0 8px;border:0;border-radius:7px;background:transparent;color:var(--ink);font:500 calc(12px * var(--interface-scale,1))/1 Inter,system-ui,sans-serif;cursor:pointer}
+#app .header-menu-trigger .icon{width:19px;height:19px}
+@media(max-width:1100px){
+ #app .header-menu-trigger{display:inline-flex}
+ #app .header-menu-links{display:none;position:absolute;right:0;top:calc(100% + 12px);width:180px;padding:7px;border:1px solid var(--border);border-radius:10px;background:var(--paper);box-shadow:var(--shadow)}
+ #app .header-menu.is-open .header-menu-links{display:flex;flex-direction:column;align-items:stretch}
+}
+@media(max-width:420px){#app .header-menu-trigger{width:32px;padding:0}#app .header-menu-trigger span{display:none}#app .topbar{column-gap:4px}}

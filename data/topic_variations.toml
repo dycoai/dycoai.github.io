@@ -1,0 +1,47 @@
+[[variations]]
+id = "definition"
+label = "Definition"
+
+[[variations]]
+id = "procedure"
+label = "Procedure"
+
+[[variations]]
+id = "algorithm"
+label = "Algorithm"
+
+[[variations]]
+id = "mechanism"
+label = "Mechanism"
+
+[[variations]]
+id = "question"
+label = "Question"
+
+[[variations]]
+id = "explanation"
+label = "Explanation"
+
+[[variations]]
+id = "example"
+label = "Example"
+
+[[variations]]
+id = "pattern"
+label = "Pattern"
+
+[[variations]]
+id = "theorem"
+label = "Theorem"
+
+[[variations]]
+id = "proof"
+label = "Proof"
+
+[[variations]]
+id = "operation"
+label = "Operation"
+
+[[variations]]
+id = "task"
+label = "Task"

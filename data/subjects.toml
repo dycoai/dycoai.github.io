@@ -1,0 +1,33 @@
+[prompt-engineering]
+title = "Prompt Engineering"
+description = "Writing, testing, and improving instructions for language models."
+weight = 3
+[linear-algebra]
+title = "Linear Algebra"
+description = "Vectors, matrices, systems, and linear transformations."
+weight = 2
+[algebra]
+title = "Algebra"
+description = "Expressions, equations, functions, and polynomials."
+weight = 1
+[statistics]
+title = "Statistics"
+description = "Data, probability, distributions, and statistical inference."
+weight = 100
+[agentic-ai]
+title = "Agentic AI"
+weight = 100
+description = ""
+
+[geometry]
+title = "Geometry"
+weight = 100
+[new-folder]
+title = "New Folder"
+weight = 100
+[paper-reading]
+title = "Paper Reading"
+weight = 100
+[precalculus]
+title = "Precalculus"
+weight = 100

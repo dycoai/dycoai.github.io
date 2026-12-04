@@ -1,0 +1,4 @@
+{{ define "main" }}
+<div class="page-heading"><div class="eyebrow">Search Topics</div><h1 data-search-heading>All Topics</h1><p>Use the search icon to search note titles and content.</p></div>
+{{ partial "notes/feed.html" (dict "page" . "pages" ((where site.RegularPages "Section" "notes").ByDate.Reverse) "title" "Topics" "subtitle" "Browse, search, or filter the published Topics." "subjectFilters" true "id" "notes-library") }}
+{{ end }}

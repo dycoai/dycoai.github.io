@@ -1,0 +1,27 @@
+# Default front matter for notes inserted by DyCoWrite.
+# Edit this file directly or choose it in Options > Front matter.
+# {{filename}} supplies the note title; {{timestamp}} uses the UTC offset below.
+timezone = "+08:00"
+
+template = '''
++++
+title = "{{filename}}"
+description = ""
+date = {{timestamp}}
+draft = true
+type = "notes"
+weight = 100
+summary = ""
+topic_id = ""
+variation = ""
+subjects = []
+math = true
+related_topics = []
+
+# Optional URL settings; uncomment when needed.
+# slug = ""
+# url = ""
+# aliases = []
++++
+
+'''

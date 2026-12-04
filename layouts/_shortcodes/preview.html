@@ -1,0 +1,10 @@
+{{- /*
+  DyCoAI authored preview boundaries. Render the Markdown and nested
+  scientific shortcodes as before, but use real HTML boundary elements
+  instead of comments, which can disappear during HTML sanitization.
+  Do not cache fragments in Page.Store: Hugo must re-render them on save.
+*/ -}}
+{{- $fragment := .Inner | markdownify -}}
+<span data-dycoai-preview-boundary="start" hidden></span>
+{{- $fragment -}}
+<span data-dycoai-preview-boundary="end" hidden></span>

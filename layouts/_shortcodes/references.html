@@ -1,0 +1,12 @@
+{{- $path := .Get "bib" -}}
+{{- if not $path -}}
+  {{- errorf "references in %s: bib must name an assets/ file" .Page.File.Path -}}
+{{- end -}}
+{{- $resource := resources.Get $path -}}
+{{- if not $resource -}}
+  {{- errorf "references in %s: cannot find assets/%s" .Page.File.Path $path -}}
+{{- end -}}
+<section class="dycoai-references" data-reference-list data-bib-source="{{ $resource.RelPermalink }}" hidden>
+  {{- with .Get "title" }}<h2>{{ . }}</h2>{{ end -}}
+  <div class="dycoai-reference-items" aria-live="polite"></div>
+</section>

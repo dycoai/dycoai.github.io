@@ -1,0 +1,3 @@
+{{- $ids := .Params.variations | default (slice) -}}
+{{- if not $ids -}}{{- with .Params.variation -}}{{- $ids = slice . -}}{{- end -}}{{- end -}}
+{{- return $ids -}}
