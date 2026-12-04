@@ -1,6 +1,6 @@
 # This repository is a complete Hugo site. Run hugo server from this directory.
 # Set baseURL to your published site URL before deployment.
-baseURL = "http://localhost:1313/"
+baseURL = "https://www.dycoai.com/"
 title = "DyCoAI"
 enableRobotsTXT = true
 [markup]
