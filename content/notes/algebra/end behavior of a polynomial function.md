@@ -148,4 +148,77 @@ This block plots \( f(x) = -2x^3 + 5x - 1 \) over \( x \in [-3, 3] \), producing
 [/llm-response]
 
 
+[task-instruction title="Task Instruction"]
+describe four end behavior patterns of polynomial functions symbolically with concise explanations in each of four paragraphs, make sure the symbolic expressions should not be displayed in the prose, but in the center of individual lines for longer math expressions, where one line for one symbolic expression.
+[/task-instruction]
+
+
+
+
+[llm-response title="LLM Response"]
+**Even degree, positive leading coefficient:** Both ends of the graph rise, so the graph opens upward on both sides like a U-shaped parabola.
+
+\[
+x \to \infty,\quad f(x) \to \infty
+\]
+
+\[
+x \to -\infty,\quad f(x) \to \infty
+\]
+
+**Even degree, negative leading coefficient:** Both ends of the graph fall, so the graph opens downward on both sides like an inverted W.
+
+\[
+x \to \infty,\quad f(x) \to -\infty
+\]
+
+\[
+x \to -\infty,\quad f(x) \to -\infty
+\]
+
+**Odd degree, positive leading coefficient:** The left end falls and the right end rises, giving an upward-sloping S-curve.
+
+\[
+x \to -\infty,\quad f(x) \to -\infty
+\]
+
+\[
+x \to \infty,\quad f(x) \to \infty
+\]
+
+**Odd degree, negative leading coefficient:** The left end rises and the right end falls, giving a downward-sloping S-curve.
+
+\[
+x \to -\infty,\quad f(x) \to \infty
+\]
+
+\[
+x \to \infty,\quad f(x) \to -\infty
+\]
+[/llm-response]
+
+
+
+[task-instruction title="Task Instruction"]
+a concrete example of procedure of identifying the end behavior of a polynomial function with concise explanations for each of the essential steps.
+[/task-instruction]
+
+
+
+[llm-response title="LLM Response"]
+**Example:** Identify the end behavior of \( f(x) = -3x^5 + 2x^4 - x + 8 \).
+
+**Step 1 — Write the polynomial in standard form:** Arrange terms from highest to lowest degree: \( f(x) = -3x^5 + 2x^4 - x + 8 \). It is already in standard form, so the highest-degree term is easy to locate.
+
+**Step 2 — Identify the degree:** The highest exponent with a nonzero coefficient is \( 5 \), so the degree is \( 5 \), which is odd.
+
+**Step 3 — Identify the leading coefficient:** The coefficient of the highest-degree term \( -3x^5 \) is \( -3 \), which is negative.
+
+**Step 4 — Apply the end behavior rule:** Odd degree means the two ends go in opposite directions, and a negative leading coefficient means the right end falls. Therefore the left end rises and the right end falls.
+
+**Step 5 — State the result symbolically:** As \( x \to -\infty \), \( f(x) \to \infty \), and as \( x \to \infty \), \( f(x) \to -\infty \).
+[/llm-response]
+
+
+
 
