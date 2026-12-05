@@ -51,3 +51,101 @@ four distinct examples illustrating four behavior patterns of polynomial functio
 
 
 
+[task-instruction title="Task Instruction"]
+Python code snippets graphing each of previous four polynomial functions in each of four coding blocks with annotations under each of the four coding blocks.
+[/task-instruction]
+
+
+
+[llm-response title="LLM Response"]
+**Block 1: Even degree, positive leading coefficient — \( f(x) = 2x^2 - 3x + 1 \)**
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+
+x = np.linspace(-5, 5, 400)
+y = 2*x**2 - 3*x + 1
+
+plt.plot(x, y, label=r'$f(x)=2x^2-3x+1$')
+plt.axhline(0, color='black', linewidth=0.8)
+plt.axvline(0, color='black', linewidth=0.8)
+plt.title('Even Degree, Positive Leading Coefficient')
+plt.xlabel('x')
+plt.ylabel('f(x)')
+plt.legend()
+plt.grid(True)
+plt.show()
+```
+
+This block plots \( f(x) = 2x^2 - 3x + 1 \) over \( x \in [-5, 5] \), producing an upward-opening parabola. Both ends rise because the degree is even and the leading coefficient \( 2 \) is positive, matching the even-positive end behavior pattern.
+
+**Block 2: Even degree, negative leading coefficient — \( f(x) = -x^4 + 2x^2 + 5 \)**
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+
+x = np.linspace(-3, 3, 400)
+y = -x**4 + 2*x**2 + 5
+
+plt.plot(x, y, label=r'$f(x)=-x^4+2x^2+5$')
+plt.axhline(0, color='black', linewidth=0.8)
+plt.axvline(0, color='black', linewidth=0.8)
+plt.title('Even Degree, Negative Leading Coefficient')
+plt.xlabel('x')
+plt.ylabel('f(x)')
+plt.legend()
+plt.grid(True)
+plt.show()
+```
+
+This block plots \( f(x) = -x^4 + 2x^2 + 5 \) over \( x \in [-3, 3] \), producing an inverted W-shaped curve. Both ends fall because the degree is even and the leading coefficient \( -1 \) is negative, matching the even-negative end behavior pattern.
+
+**Block 3: Odd degree, positive leading coefficient — \( f(x) = x^3 - 3x \)**
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+
+x = np.linspace(-3, 3, 400)
+y = x**3 - 3*x
+
+plt.plot(x, y, label=r'$f(x)=x^3-3x$')
+plt.axhline(0, color='black', linewidth=0.8)
+plt.axvline(0, color='black', linewidth=0.8)
+plt.title('Odd Degree, Positive Leading Coefficient')
+plt.xlabel('x')
+plt.ylabel('f(x)')
+plt.legend()
+plt.grid(True)
+plt.show()
+```
+
+This block plots \( f(x) = x^3 - 3x \) over \( x \in [-3, 3] \), producing an S-shaped curve with two turning points. The left end falls and the right end rises because the degree is odd and the leading coefficient \( 1 \) is positive, matching the odd-positive end behavior pattern.
+
+**Block 4: Odd degree, negative leading coefficient — \( f(x) = -2x^3 + 5x - 1 \)**
+
+```python
+import numpy as np
+import matplotlib.pyplot as plt
+
+x = np.linspace(-3, 3, 400)
+y = -2*x**3 + 5*x - 1
+
+plt.plot(x, y, label=r'$f(x)=-2x^3+5x-1$')
+plt.axhline(0, color='black', linewidth=0.8)
+plt.axvline(0, color='black', linewidth=0.8)
+plt.title('Odd Degree, Negative Leading Coefficient')
+plt.xlabel('x')
+plt.ylabel('f(x)')
+plt.legend()
+plt.grid(True)
+plt.show()
+```
+
+This block plots \( f(x) = -2x^3 + 5x - 1 \) over \( x \in [-3, 3] \), producing a downward-sloping S-shaped curve. The left end rises and the right end falls because the degree is odd and the leading coefficient \( -2 \) is negative, matching the odd-negative end behavior pattern.
+[/llm-response]
+
+
+
