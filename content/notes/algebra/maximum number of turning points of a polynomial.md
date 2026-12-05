@@ -68,6 +68,6 @@ f(x) = x^4 + x^2
 also has degree 4 and so may have up to 3 turning points, but its graph has just one — a single low point — showing that \( n - 1 \) is an upper limit, not a guarantee.
 [/llm-response]
 
-DeepSeek
+
 
 

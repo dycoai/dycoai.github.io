@@ -54,7 +54,6 @@ Again the degree is 2 and we get 2 linear factors — this example shows why all
 [/llm-response]
 
 
-DeepSeek
 
 
 
