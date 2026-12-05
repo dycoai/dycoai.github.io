@@ -1,4 +1,4 @@
-{{- $noteWidthAvailable := and .IsPage (eq .Section "notes") -}}
+{{- $noteWidthAvailable := or (and .IsPage (eq .Section "notes")) (eq .Section "integrated") -}}
 <section class="settings-layout-controls" id="reading-preferences" data-note-width-available="{{ $noteWidthAvailable }}" aria-label="Layout">
   <div class="reading-layout-tabs" data-width-tabs role="tablist" aria-label="Width setting" hidden>
     <button type="button" id="width-tab-note" data-width-tab="note" role="tab" aria-controls="width-section-note" aria-selected="true">Note width <span data-note-tab-value>100%</span></button>

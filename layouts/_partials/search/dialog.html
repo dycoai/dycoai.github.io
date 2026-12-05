@@ -1,6 +1,6 @@
 {{- $index := site.Home.OutputFormats.Get "SearchIndex" -}}
 {{- with $index -}}
-<dialog id="topic-search" class="topic-search" data-index-url="{{ .RelPermalink }}" aria-labelledby="topic-search-label">
+<dialog id="topic-search" class="topic-search" data-index-url="{{ .RelPermalink }}"{{ with site.GetPage "/integrated" }} data-reading-url="{{ .RelPermalink }}"{{ end }} aria-labelledby="topic-search-label">
   <div class="topic-search-input-row">
     {{ partial "ui/icon.html" "search" }}
     <label id="topic-search-label" class="search-sr-only" for="topic-search-input">Search note titles and content</label>
@@ -17,6 +17,7 @@
     <div class="search-mode-controls" role="group" aria-labelledby="search-toggle-display-label">
       <span class="search-toggle-group-label filter-row-label" id="search-toggle-display-label">DISPLAY</span>
       <button type="button" class="scope-multi-toggle" data-search-preview role="switch" aria-checked="false" aria-label="Search Preview mode"><span class="mini-switch" aria-hidden="true"></span><span>Preview</span></button>
+      {{ with site.GetPage "/integrated" }}<button type="button" class="scope-multi-toggle search-read-toggle" data-search-integrate role="switch" aria-checked="false" aria-label="Read in one page" title="Read all matching notes in full on one page" disabled><span class="mini-switch" aria-hidden="true"></span><span>Read in one page</span></button>{{ end }}
     </div>
   </div>
   <div class="search-result-facets filter-rows" data-search-facets role="group" aria-label="Filter matching notes" hidden></div>

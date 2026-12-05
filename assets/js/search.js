@@ -56,9 +56,38 @@
   const more = dialog.querySelector('[data-search-more]');
   const scroll = dialog.querySelector('.topic-search-scroll');
   const batch = 10, snippets = 2;
-  let includeTasks = false;
-  let previewMode = false, renderedQuery = '';
-  let scope = 'all', indexPromise, found = [], shown = 0, revision = 0, active = -1, timer, opener;
+  const readingURL = safeURL(dialog.dataset.readingUrl);
+  const homeURL = new URL(dialog.dataset.indexUrl, location.href);
+  homeURL.pathname = homeURL.pathname.replace(/search-index\.json$/, '');
+  homeURL.search = '';homeURL.hash = '';
+  let initialParams = readRoute();
+  let includeTasks = initialParams.get('tasks') === '1';
+  function routeSegment(value){return String(value).split(' ').map(word=>encodeURIComponent(word).replace(/-/g,'%2D')).join('-');}
+  function decodeSegment(value){return value.split('-').map(word=>decodeURIComponent(word)).join(' ');}
+  function readRoute(){
+    const params=new URLSearchParams(location.search);
+    if(document.querySelector('[data-integrated-page]') && location.hash.startsWith('#/')){
+      try{
+        const [path,extra='']=location.hash.slice(2).split('?');
+        const [query,variation]=path.split('/');
+        for(const [key,value] of new URLSearchParams(extra))params.set(key,value);
+        params.set('q',decodeSegment(query||''));
+        if(variation&&variation!=='all')params.set('variation',decodeSegment(variation));else params.delete('variation');
+      }catch(_){/* Leave ordinary query parameters usable if a hash is malformed. */}
+    }
+    return params;
+  }
+  function integratedURL(params){
+    const extra=new URLSearchParams(params);extra.delete('q');extra.delete('variation');
+    if(extra.get('scope')==='all')extra.delete('scope');
+    if(extra.get('tasks')==='0')extra.delete('tasks');
+    if(extra.get('preview')==='0')extra.delete('preview');
+    if(extra.get('from')===homeURL.pathname)extra.delete('from');
+    return new URL(readingURL).pathname+'#/'+routeSegment(params.get('q')||'')+'/'+routeSegment((params.get('variation')||'all').toLowerCase())+(extra.size?'?'+extra:'');
+  }
+  let restoreFilters = true;
+  let previewMode = initialParams.get('preview') === '1', renderedQuery = '';
+  let scope = initialParams.get('scope') === 'title' ? 'title' : 'all', indexPromise, found = [], shown = 0, revision = 0, active = -1, timer, opener;
   let renderQueue = Promise.resolve();
   const make = (tag, className, text) => {
     const node = document.createElement(tag);
@@ -69,13 +98,13 @@
   function safeURL(value) {
     try { const url = new URL(value, location.href); return url.origin === location.origin && /^https?:$/.test(url.protocol) ? url.href : null; } catch (_) { return null; }
   }
-  function cleanHTML(html) {
+  function cleanHTML(html, preserveIDs = false) {
     const template = document.createElement('template');
     template.innerHTML = html;
     template.content.querySelectorAll('script,style,iframe,object,embed,form,input,button,base,link,meta,[data-dycoai-preview-boundary]').forEach(node => node.remove());
     template.content.querySelectorAll('*').forEach(node => {
       for (const attr of [...node.attributes]) {
-        if (/^on/i.test(attr.name) || ['srcdoc','autofocus','id','name'].includes(attr.name)) node.removeAttribute(attr.name);
+        if (/^on/i.test(attr.name) || ['srcdoc','autofocus','name'].includes(attr.name) || (!preserveIDs && attr.name === 'id')) node.removeAttribute(attr.name);
         if (['href','src','xlink:href'].includes(attr.name) && !/^(?:https?:|\/|\.\.?\/|#)/i.test(attr.value)) node.removeAttribute(attr.name);
       }
     });
@@ -106,7 +135,7 @@
     visit(template.content);
     const titleBox = document.createElement('textarea');titleBox.innerHTML = record.title;
     const title = titleBox.value;
-    return {publishDate:record.publishDate,readingTime:record.readingTime ?? 0,fullHTML:template.innerHTML,subjects:record.subjects || [],variations:record.variations || (record.variation ? [record.variation] : []),title,titleText:normalize(title),url:safeURL(record.url),variation:record.variation || 'Topic',blocks,contentText:blocks.map(b=>b.search).join(' ')};
+    return {publishDate:record.publishDate,readingTime:record.readingTime ?? 0,fullHTML:template.innerHTML,integrationHTML:cleanHTML(record.html,true).innerHTML,subjects:record.subjects || [],variations:record.variations || (record.variation ? [record.variation] : []),title,titleText:normalize(title),url:safeURL(record.url),variation:record.variation || 'Topic',blocks,contentText:blocks.map(b=>b.search).join(' ')};
   }
   async function loadIndex() {
     if (!indexPromise) indexPromise = fetch(dialog.dataset.indexUrl, {credentials:'same-origin'})
@@ -114,6 +143,9 @@
       .then(data => {if (!Array.isArray(data.notes)) throw new Error('Invalid search index');return data.notes.map(record => ({included:prepare(record,true),excluded:prepare(record,false)}));})
       .catch(error => {indexPromise = undefined;throw error;});
     const records = await indexPromise;
+    const variation=initialParams.get('variation');
+    if(variation){const label=records.flatMap(record=>record.included.variations).find(label=>normalize(label)===normalize(variation));if(label)initialParams.set('variation',label);}
+
     return records.map(record => includeTasks ? record.included : record.excluded).filter(note => note.url);
   }
   function highlight(root, words) {
@@ -271,11 +303,11 @@
   let queryFound=[], selectedSubject='', selectedVariation='', facetSignature='';
   const facets=dialog.querySelector('[data-search-facets]');
   function facetMatch(note) {
-    return (!selectedSubject || note.subjects.includes(selectedSubject)) && (!selectedVariation || note.variations.includes(selectedVariation));
+    return (!selectedSubject || note.subjects.includes(selectedSubject)) && (!selectedVariation || note.variations.some(label=>normalize(label)===normalize(selectedVariation)));
   }
   function renderFacets() {
     facets.replaceChildren();facets.hidden=!queryFound.length;
-    const groups=[{key:'subject',label:'Subjects',field:'subjects',selected:selectedSubject,other:note=>!selectedVariation||note.variations.includes(selectedVariation),className:'subject-pill'},
+    const groups=[{key:'subject',label:'Subjects',field:'subjects',selected:selectedSubject,other:note=>!selectedVariation||note.variations.some(label=>normalize(label)===normalize(selectedVariation)),className:'subject-pill'},
       {key:'variation',label:'Topics',field:'variations',selected:selectedVariation,other:note=>!selectedSubject||note.subjects.includes(selectedSubject),className:'variation-pill'}];
     for(const group of groups) {
       const baselineCounts=new Map();
@@ -298,7 +330,7 @@
     }
   }
   function applyFacets() {
-    found=queryFound.filter(facetMatch);renderFacets();scroll.scrollTop=0;renderFound();
+    found=queryFound.filter(facetMatch);if(integrateToggle)integrateToggle.disabled=!found.length||readingNavigation;renderFacets();scroll.scrollTop=0;renderFound();
   }
   facets.addEventListener('click',event=>{
     const button=event.target.closest('[data-search-facet]');if(!button||button.disabled)return;
@@ -319,6 +351,7 @@
       queryFound=notes.filter(note=>matches(note,wordsFor(input.value),scope));renderedQuery=input.value;
       const signature=JSON.stringify([input.value,scope,includeTasks]);
       if(signature!==facetSignature){selectedSubject='';selectedVariation='';facetSignature=signature;}
+      if(restoreFilters){selectedSubject=initialParams.get('subject')||'';selectedVariation=initialParams.get('variation')||'';restoreFilters=false;}
       applyFacets();
     } catch(_) {if(version!==revision)return;count.textContent='Search unavailable';results.replaceChildren(make('p','search-message','The search index could not load.'));
       const retry=make('button','search-retry','Retry');retry.type='button';retry.onclick=search;results.append(retry);}
@@ -359,6 +392,87 @@
     const top = scroll.scrollTop;
     renderFound(shown);scroll.scrollTop = top;
   };
+  const integrateToggle=dialog.querySelector('[data-search-integrate]');
+  let readingNavigation=false;
+  function resetReadingToggle(){readingNavigation=false;if(integrateToggle){integrateToggle.setAttribute('aria-checked','false');integrateToggle.disabled=!found.length;}}
+  window.addEventListener('pageshow',resetReadingToggle);
+  if(integrateToggle && readingURL)integrateToggle.onclick=async()=>{
+    if(readingNavigation)return;
+    readingNavigation=true;
+    integrateToggle.setAttribute('aria-checked','true');
+    integrateToggle.disabled=true;
+    const selectedAt=performance.now();
+    clearTimeout(timer);
+    // Resolve any just-edited query before carrying its filtered result set forward.
+    await search();
+    if(renderedQuery!==input.value || !found.length || !dialog.open){resetReadingToggle();return;}
+    integrateToggle.disabled=true;
+    const params=searchParams();
+    params.set('from',location.pathname);
+    // Let the selected switch paint before leaving the console.
+    await new Promise(resolve=>setTimeout(resolve,Math.max(0,350-(performance.now()-selectedAt))));
+    if(!dialog.open){resetReadingToggle();return;}
+    location.assign(integratedURL(params));
+  };
+  function searchParams(){
+    const params=new URLSearchParams({q:input.value,scope,tasks:includeTasks?'1':'0',preview:previewMode?'1':'0'});
+    if(selectedSubject)params.set('subject',selectedSubject);
+    if(selectedVariation)params.set('variation',selectedVariation);
+    return params;
+  }
+  function completeBody(note, index){
+    const body=make('div','prose content-prose reader-body integrated-note-body');
+    body.innerHTML=note.integrationHTML;
+    if(!includeTasks)body.querySelectorAll('[data-writing-block="task-instruction"],.writing-task-instruction').forEach(node=>node.remove());
+    const ids=new Map();
+    body.querySelectorAll('[id]').forEach(node=>{const old=node.id,id='integrated-'+index+'-'+old;ids.set(old,id);node.id=id;});
+    body.querySelectorAll('[href],[src],[aria-labelledby],[aria-describedby]').forEach(node=>{
+      for(const attr of ['href','src']){
+        const value=node.getAttribute(attr);if(!value)continue;
+        if(attr==='href'&&value.startsWith('#')&&ids.has(value.slice(1))){const destination=new URLSearchParams(initialParams);destination.set('note',ids.get(value.slice(1)));node.setAttribute(attr,integratedURL(destination));}
+        else if(!value.startsWith('#')){try{node.setAttribute(attr,new URL(value,note.url).href);}catch(_){}}
+      }
+      for(const attr of ['aria-labelledby','aria-describedby'])if(node.hasAttribute(attr))node.setAttribute(attr,node.getAttribute(attr).split(/\s+/).map(id=>ids.get(id)||id).join(' '));
+    });
+    return body;
+  }
+  async function integratedPage(){
+    const page=document.querySelector('[data-integrated-page]');
+    const back=page.querySelector('[data-back-search]');
+    let from=homeURL.pathname;
+    try {const requested=new URL(initialParams.get('from')||from,location.href);if(requested.origin===location.origin && requested.pathname.startsWith(homeURL.pathname) && requested.pathname!==new URL(readingURL).pathname)from=requested.pathname;}catch(_){}
+    const backParams=new URLSearchParams(initialParams);backParams.delete('from');backParams.delete('integrate');backParams.delete('note');
+    back.href=from+'?'+backParams;
+    const heading=page.querySelector('h1'), summary=page.querySelector('[data-integrated-summary]'), notesBox=page.querySelector('[data-integrated-notes]'),toc=page.querySelector('[data-integrated-contents]');
+    input.value=initialParams.get('q')||'';
+    heading.textContent=input.value.trim()||'All notes';document.title=heading.textContent+' — Integrated notes | DyCoAI';
+    selectedSubject=initialParams.get('subject')||'';selectedVariation=initialParams.get('variation')||'';
+    try{
+      window.MathJax?.typesetClear?.([notesBox]);
+      const notes=(await loadIndex()).filter(note=>matches(note,wordsFor(input.value),scope)&&facetMatch(note));
+      selectedVariation=initialParams.get('variation')||'';
+      if(selectedVariation){backParams.set('variation',selectedVariation);back.href=from+'?'+backParams;}
+      const filters=[selectedSubject,selectedVariation].filter(Boolean);
+      const query=input.value.trim();
+      summary.textContent=`You’re reading all ${notes.length} ${notes.length===1?'note':'notes'}${query ? ' matching “'+query+'”' : ' from the search results'}${filters.length ? ', filtered by '+filters.join(' and ') : ''}.`;
+      notesBox.replaceChildren();toc.replaceChildren();
+      notes.forEach((note,index)=>{
+        const article=make('article','integrated-page-note');article.id='integrated-note-'+(index+1);
+        const title=make('h2','integrated-note-title search-recent-titleline');
+        const titleLink=make('a','integrated-title-link');titleLink.href=note.url;
+        if(note.subjects.length){const prefix=make('span','search-subject-prefix');prefix.append(make('span','search-subject-label',note.subjects[0]+': '));titleLink.append(prefix);}
+        titleLink.append(make('span','search-note-title-text',note.title));title.append(titleLink);
+        const variations=make('span','search-recent-variations');note.variations.forEach(label=>variations.append(make('span','search-recent-variation',label)));title.append(variations);article.append(title);
+        if(note.subjects.length>1){const additional=make('div','search-additional-subjects','Also in: ');const labels=make('span','search-subject-prefix');labels.append(make('span','search-subject-label',note.subjects.slice(1).join(' · ')));additional.append(labels);article.append(additional);}
+        const body=completeBody(note,index);article.append(body);notesBox.append(article);
+        const link=make('a','',String(index+1).padStart(2,'0')+' '+note.title);const destination=new URLSearchParams(initialParams);destination.set('note',article.id);link.href=integratedURL(destination);toc.append(link);
+        enqueue(body,[]);
+      });
+      selectedVariation=initialParams.get('variation')||'';
+      if(!notes.length)notesBox.append(make('p','','No notes match these filters. Return to search to change your selection.'));
+      const target=initialParams.get('note');if(target)document.getElementById(target)?.scrollIntoView({block:'start'});
+    }catch(error){summary.textContent='The notes could not load. Please try again.';notesBox.replaceChildren();const retry=make('button','search-retry','Retry');retry.type='button';retry.onclick=()=>void integratedPage();notesBox.append(retry);console.warn('Integrated reading:',error);}
+  }
   document.addEventListener('keydown',event=>{
     if((event.ctrlKey||event.metaKey)&&event.key.toLowerCase()==='k'){event.preventDefault();open();return;}
     if(!dialog.open)return;
@@ -370,5 +484,20 @@
   document.addEventListener('dycoai:search-reset',()=>{selectedSubject='';selectedVariation='';facetSignature='';includeTasks=false;taskToggle.disabled=false;taskToggle.setAttribute('aria-checked','false');previewMode=false;previewToggle.setAttribute('aria-checked','false');input.value='';scope='all';scopeToggle.setAttribute('aria-checked','false');if(dialog.open)void search();});
   document.addEventListener('dycoai:mermaid-rendered',event=>{if(dialog.contains(event.detail))highlight(event.detail,wordsFor(input.value));});
   // Preserve previously shared /notes/?q= links, now opening the global console.
-  const initial=new URLSearchParams(location.search).get('q');if(initial){input.value=initial;open();}
+  scopeToggle.setAttribute('aria-checked',String(scope==='title'));
+  previewToggle.setAttribute('aria-checked',String(previewMode));syncTaskToggle();
+  if(document.querySelector('[data-integrated-page]')){
+    void integratedPage();
+    window.addEventListener('hashchange',()=>{
+      const next=readRoute(),before=new URLSearchParams(initialParams),after=new URLSearchParams(next);
+      before.delete('note');after.delete('note');
+      if(before.has('variation'))before.set('variation',normalize(before.get('variation')));
+      if(after.has('variation'))after.set('variation',normalize(after.get('variation')));
+      initialParams=next;
+      if(before.toString()===after.toString()){
+        const id=next.get('note');if(id)document.getElementById(id)?.scrollIntoView({block:'start'});
+      }else {includeTasks=next.get('tasks')==='1';scope=next.get('scope')==='title'?'title':'all';void integratedPage();}
+    });
+  }
+  else {const initial=initialParams.get('q');if(initial){input.value=initial;open();}}
 })();
