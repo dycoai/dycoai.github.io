@@ -10,7 +10,7 @@
 .not-found .subject-discovery>ul>li:nth-child(4n+2) .compact-subject{background:var(--reading)}
 .not-found .subject-discovery>ul>li:nth-child(4n+3) .compact-subject{background:color-mix(in srgb,var(--accent-soft) 38%,var(--paper))}
 .not-found .subject-discovery>ul>li:nth-child(4n+4) .compact-subject{background:color-mix(in srgb,var(--reading) 65%,var(--accent-soft))}
-.not-found .compact-subject h2{margin:0;font:700 calc(19px * var(--interface-scale,1))/1.25 Georgia,"Times New Roman",serif;letter-spacing:-.4px;color:var(--accent);overflow-wrap:break-word}
+.not-found .compact-subject h2{margin:0;font:700 calc(17.272727px * var(--interface-scale,1))/1.25 Georgia,"Times New Roman",serif;letter-spacing:-.4px;color:var(--accent);overflow-wrap:break-word}
 .not-found .compact-subject h2 a{color:var(--accent)}
 .not-found .compact-subject h2 a:hover{text-decoration:underline;text-underline-offset:4px}
 .not-found .compact-subject:hover{border-color:var(--accent)}
@@ -19,7 +19,7 @@
 .not-found .subject-note{display:block;padding:11px 0;color:var(--ink)}
 .not-found .subject-note-list li:first-child .subject-note{padding-top:0}
 .not-found .subject-note-list li:last-child .subject-note{padding-bottom:0}
-.not-found .subject-note-title{font:400 calc(17px * var(--interface-scale,1))/1.45 Georgia,"Times New Roman",serif;letter-spacing:-.2px;overflow-wrap:anywhere}
+.not-found .subject-note-title{font:400 calc(15.454545px * var(--interface-scale,1))/1.45 Georgia,"Times New Roman",serif;letter-spacing:-.2px;overflow-wrap:anywhere}
 .not-found .subject-note-variation{display:inline;margin-left:8px;font:400 calc(10px * var(--interface-scale,1))/1.5 Inter,system-ui,sans-serif;color:var(--muted);white-space:nowrap}
 .not-found .subject-note:hover .subject-note-title{color:var(--accent);text-decoration:underline;text-underline-offset:4px}
 .not-found a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
