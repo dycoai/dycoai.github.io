@@ -1,8 +1,55 @@
 {{ define "main" }}
+{{ $registry := partial "subjects/registry.html" site }}
+{{ $subjects := partial "subjects/display-list.html" (dict "pages" (where site.RegularPages "Section" "notes") "registry" $registry) }}
+{{ $pool := slice }}
 <section class="not-found" aria-labelledby="not-found-title">
-<p class="eyebrow">404 / Page not found</p>
-<h1 id="not-found-title">This page couldn’t be found.</h1>
-<p class="not-found-description">The link may be out of date, or the address may be incorrect.</p>
-<div class="not-found-actions"><a class="btn green" href="{{ site.Home.RelPermalink }}">Go to homepage <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a><button class="not-found-search" type="button" data-search-open>Search topics <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/></svg></button></div>
+  <p class="eyebrow">404 / Page not found</p>
+  <h1 id="not-found-title">This page couldn’t be found.</h1>
+  <p class="not-found-description">But you have discovered a great place for learning with AI.</p>
+  {{ with $subjects }}
+  <section class="subject-discovery" aria-label="Explore available subjects and their notes">
+    <ul>
+      {{ range . }}
+        {{ $subject := .item }}
+        {{ $notes := slice }}
+        {{ range index $registry.members $subject.Params.subject_id }}
+          {{ $notes = $notes | append (dict "title" .Title "url" .RelPermalink "variation" (partial "notes/variation.html" .)) }}
+        {{ end }}
+        {{ $pool = $pool | append (dict "name" $subject.Title "url" $subject.RelPermalink "notes" $notes) }}
+        {{/* Render a varied fallback for readers without JavaScript. */}}
+        {{ $selected := slice }}
+        {{ $seenVariations := slice }}
+        {{ $seenURLs := slice }}
+        {{ range $notes }}
+          {{ if and (lt (len $selected) 3) (not (in $seenVariations .variation)) }}
+            {{ $selected = $selected | append . }}
+            {{ $seenVariations = $seenVariations | append .variation }}
+            {{ $seenURLs = $seenURLs | append .url }}
+          {{ end }}
+        {{ end }}
+        {{ range $notes }}
+          {{ if and (lt (len $selected) 3) (not (in $seenURLs .url)) }}
+            {{ $selected = $selected | append . }}
+            {{ $seenURLs = $seenURLs | append .url }}
+          {{ end }}
+        {{ end }}
+        <li>
+          <article class="compact-subject">
+            <h2><a href="{{ $subject.RelPermalink }}">{{ $subject.Title }}</a></h2>
+            <ul class="subject-note-list">
+              {{ range $selected }}
+              <li><a class="subject-note" href="{{ .url }}"><span class="subject-note-title">{{ .title }}</span><span class="subject-note-variation">{{ .variation }}</span></a></li>
+              {{ end }}
+            </ul>
+          </article>
+        </li>
+      {{ end }}
+    </ul>
+  </section>
+  {{ end }}
 </section>
+{{ with $pool }}
+<script type="application/json" id="subject-note-pool">{{ . | jsonify | safeJS }}</script>
+{{ with resources.Get "js/404-subject-notes.js" }}{{ $script := . | minify | fingerprint }}<script defer src="{{ $script.RelPermalink }}" integrity="{{ $script.Data.Integrity }}"></script>{{ end }}
+{{ end }}
 {{ end }}
