@@ -400,3 +400,44 @@ body {background:var(--bg);}
 .subject-primary-crumb .subject-current .crumb-name{color:var(--ink)}
 #app .subject-page-heading{border-bottom:0;padding-bottom:0;margin-bottom:0}
 #app .subject-page-heading+.notes-section{margin-top:24px}
+
+/* Subjects overview cards only; preserve shared cards and theme controls. */
+
+.subjects-illustrated .illustrated{--card-tint:var(--accent-soft);background:var(--card-tint);padding:24px 24px 19px;min-height:230px;overflow:hidden;isolation:isolate}
+.subjects-illustrated .linear-algebra{--card-tint:color-mix(in srgb,var(--accent-soft) 62%,var(--reading))}
+.subjects-illustrated .subject-copy{position:relative;z-index:1;width:57%;padding-bottom:24px}
+.subjects-illustrated .illustrated h3{margin:10px 0 10px}
+.subjects-illustrated .illustrated p{line-height:1.7;-webkit-line-clamp:3;max-width:260px}
+.subjects-illustrated .illustrated .subject-number{color:var(--accent)}
+.subjects-illustrated .subject-illustration{position:absolute;right:8px;top:20px;width:43%;height:175px;color:var(--accent);pointer-events:none}
+.subjects-illustrated .subject-illustration path{fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
+.subjects-illustrated .plot-grid path{stroke-width:1;opacity:.14}
+.subjects-illustrated .plot-axes path{stroke-width:1.15;opacity:.45}
+.subjects-illustrated .subject-illustration .plot-line{stroke-width:2.7}
+.subjects-illustrated .plot-dots{fill:currentColor}
+.subjects-illustrated .plot-labels{fill:var(--ink);font:13px Georgia,serif}
+.subjects-illustrated .subject-illustration .plot-plane{fill:currentColor;fill-opacity:.07;stroke:none}
+.subjects-illustrated .subject-illustration .plot-vector{stroke-width:2.2}
+.subjects-illustrated .subject-illustration .secondary{opacity:.58}
+.subjects-illustrated .subject-illustration .plot-guide{stroke-dasharray:4 5;opacity:.4}
+.subjects-illustrated .illustrated .subject-foot{position:relative;z-index:1;border-top:1px solid color-mix(in srgb,var(--accent) 16%,transparent);padding-top:13px;color:var(--accent);width:100%}
+.subjects-illustrated .illustrated:hover{box-shadow:var(--shadow);border-color:var(--accent)}
+.subjects-illustrated .illustrated:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+#app.compact .subjects-illustrated .illustrated{min-height:212px;padding:20px}
+@media(max-width:1050px) and (min-width:701px){
+.subjects-illustrated .subject-copy{width:60%}
+.subjects-illustrated .subject-illustration{width:39%;right:2px;top:30px}
+.subjects-illustrated .illustrated{padding:22px 20px}
+.subjects-illustrated .illustrated h3{font-size:calc(23px * var(--interface-scale,1))}}
+@media(max-width:700px){
+.subjects-illustrated .illustrated{min-height:218px;padding:22px}
+.subjects-illustrated .subject-illustration{width:42%;height:166px;right:6px}
+.subjects-illustrated .subject-copy{width:56%}}
+@media(max-width:370px){
+.subjects-illustrated .illustrated{padding:18px}
+.subjects-illustrated .illustrated h3{font-size:calc(23px * var(--interface-scale,1))}
+.subjects-illustrated .subject-illustration{width:39%;right:1px;top:30px}
+.subjects-illustrated .subject-copy{width:61%}}
+.subjects-illustrated .calculus{--card-tint:color-mix(in srgb,var(--accent-soft) 78%,var(--reading))}
+.subjects-illustrated .precalculus{--card-tint:color-mix(in srgb,var(--accent-soft) 55%,var(--paper))}
+.subjects-illustrated .statistics{--card-tint:color-mix(in srgb,var(--accent-soft) 68%,var(--reading))}

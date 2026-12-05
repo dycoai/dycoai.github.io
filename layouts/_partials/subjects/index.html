@@ -1,7 +1,7 @@
 {{ $registry := partial "subjects/registry.html" site }}
 {{ $subjects := partial "subjects/display-list.html" (dict "pages" (where site.RegularPages "Section" "notes") "registry" $registry) }}
 <div class="page-heading"><div class="eyebrow">Subject collection</div><h1>Subjects</h1><p>Explore the published Subjects and their Topics.</p></div>
-<div class="subjects">{{ range $entry := $subjects }}{{ with $entry.item }}
+<div class="subjects subjects-illustrated">{{ range $entry := $subjects }}{{ with $entry.item }}
 {{ $count := $entry.count }}
-<a class="subject subject-link" href="{{ .RelPermalink }}"><span class="subject-number">Subject</span><h3>{{ .Title }}</h3><p>{{ .Description | plainify }}</p><span class="subject-foot">{{ $count }} Topics {{ partial "ui/icon.html" "arrow-right" }}</span></a>
+<a class="subject subject-link illustrated {{ .Params.subject_id }}" href="{{ .RelPermalink }}"><div class="subject-copy"><span class="subject-number">Subject</span><h3>{{ .Title }}</h3><p>{{ .Description | plainify }}</p></div>{{ partial "subjects/illustration.html" .Params.subject_id }}<span class="subject-foot">{{ $count }} Topics {{ partial "ui/icon.html" "arrow-right" }}</span></a>
 {{ end }}{{ end }}</div>
