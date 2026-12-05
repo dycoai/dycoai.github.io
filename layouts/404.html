@@ -1,0 +1,8 @@
+{{ define "main" }}
+<section class="not-found" aria-labelledby="not-found-title">
+<p class="eyebrow">404 / Page not found</p>
+<h1 id="not-found-title">This page couldn’t be found.</h1>
+<p class="not-found-description">The link may be out of date, or the address may be incorrect.</p>
+<div class="not-found-actions"><a class="btn green" href="{{ site.Home.RelPermalink }}">Go to homepage <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></a><button class="not-found-search" type="button" data-search-open>Search topics <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/></svg></button></div>
+</section>
+{{ end }}

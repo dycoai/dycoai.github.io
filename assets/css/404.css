@@ -1,0 +1,11 @@
+/* 404 content only. The header, footer, settings and search use the site assets. */
+.not-found{padding:0 0 64px;max-width:800px}
+.not-found .eyebrow{margin-top:0}
+.not-found h1{max-width:760px;margin-bottom:24px}
+.not-found-description{max-width:540px;font-size:calc(15px * var(--interface-scale,1));line-height:1.86;color:var(--ink);opacity:.75;margin:0}
+.not-found-actions{display:flex;align-items:center;gap:24px;flex-wrap:wrap;margin-top:32px}
+.not-found-actions .icon{width:16px;height:16px}
+.not-found-search{display:inline-flex;align-items:center;gap:10px;padding:12px 0;border:0;background:transparent;color:var(--accent);font-size:calc(12px * var(--interface-scale,1));font-weight:650;cursor:pointer}
+.not-found-search:hover{text-decoration:underline;text-underline-offset:4px}
+.not-found-search:focus-visible{outline:2px solid var(--accent);outline-offset:4px;border-radius:4px}
+@media(max-width:700px){.not-found{padding-bottom:36px}.not-found h1{font-size:calc(38px * var(--interface-scale,1));letter-spacing:-1.1px}.not-found-actions{gap:20px;margin-top:26px}}

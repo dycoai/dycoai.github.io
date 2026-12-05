@@ -19,6 +19,10 @@
 {{ if eq .Layout "about" }}
   {{ with resources.Get "css/about.css" }}{{ $res := . | minify | fingerprint }}<link rel="stylesheet" href="{{ $res.RelPermalink }}" integrity="{{ $res.Data.Integrity }}">{{ end }}
 {{ end }}
+{{ if eq .Kind "404" }}
+<meta name="robots" content="noindex">
+{{ with resources.Get "css/404.css" }}{{ $res := . | minify | fingerprint }}<link rel="stylesheet" href="{{ $res.RelPermalink }}" integrity="{{ $res.Data.Integrity }}">{{ end }}
+{{ end }}
 {{ $math := site.Params.math.enabled }}
 {{ if .IsPage }}{{ if ne .Params.math nil }}{{ $math = .Params.math }}{{ end }}{{ end }}
 {{ if $math }}
