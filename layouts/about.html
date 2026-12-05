@@ -1,0 +1,52 @@
+{{ define "main" }}
+<article class="about-page">
+<section class="hero" aria-labelledby="title">
+<p class="eyebrow">A new way to learn</p>
+<h1 id="title">Mathematics meets AI.</h1>
+<p class="lead">Understand the mathematics.<br class="mobile-break"> Master the way you ask.</p>
+</section>
+<div class="grid-top">
+<section class="card purpose" aria-labelledby="purpose-title">
+<p class="label">Our purpose</p>
+<h2 id="purpose-title">Learn by asking<br>better questions.</h2>
+<p>Explore mathematical problems through carefully structured task instructions and example LLM responses.</p>
+
+</section>
+<section class="card approach" aria-labelledby="approach-title">
+<p class="label">Our approach</p>
+<h2 id="approach-title">Understand.<br>Explore.<br>Apply.</h2>
+<p>Independent learning,<br>supported by AI.</p>
+</section>
+</div>
+<section class="workflow" id="learning-example" aria-labelledby="workflow-title">
+<div class="section-heading"><h2 id="workflow-title">From a question to understanding.</h2></div>
+<div class="grid-bottom">
+<section class="card input" aria-labelledby="input-title">
+<p class="label">01 / Input</p>
+<h3 id="input-title">Task instructions</h3>
+<p>Clear prompts specifying what to solve and how to explain it.</p>
+<blockquote>“Define the end behavior of a polynomial function with concise explanations in the first paragraph. Give a simple example with concise explanations in the second paragraph.”</blockquote>
+</section>
+<section class="card output" aria-labelledby="output-title">
+<div class="output-heading"><div><p class="label">02 / Output</p><h3 id="output-title">LLM responses</h3></div></div>
+<div class="example-response"><p>The end behavior of a polynomial function describes what happens to its values as <math><mi>x</mi></math> approaches positive or negative infinity. It is determined by the leading term: the term with the highest power of <math><mi>x</mi></math>.</p><p>For example, <math><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>1</mn></math> has leading term <math><msup><mi>x</mi><mn>2</mn></msup></math>. As <math><mi>x</mi></math> approaches either positive or negative infinity, <math><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo></math> approaches positive infinity, so both ends of its graph rise.</p></div>
+<figure>
+<svg viewBox="0 0 560 230" role="img" aria-labelledby="graph-title graph-desc">
+<title id="graph-title">Graph of y equals x squared minus one</title><desc id="graph-desc">An upward-opening parabola with vertex at (0, −1) and roots at (−1, 0) and (1, 0).</desc>
+<defs><pattern id="grid" width="50" height="40" x="280" y="140" patternUnits="userSpaceOnUse"><path d="M 50 0 L 0 0 0 40" fill="none" class="gridline"/></pattern><clipPath id="plot"><rect x="30" y="12" width="500" height="196"/></clipPath></defs>
+<rect x="30" y="12" width="500" height="196" fill="url(#grid)"/>
+<g class="axes"><path d="M30 140H530 M280 12V208"/></g>
+<path d="M180 20 Q280 340 380 20" class="curve" clip-path="url(#plot)"/>
+<g class="roots"><circle cx="230" cy="140" r="4"/><circle cx="330" cy="140" r="4"/></g>
+<g class="graph-labels"><text x="230" y="162" text-anchor="middle">−1</text><text x="330" y="162" text-anchor="middle">1</text><text x="268" y="158">0</text><text x="292" y="185">−1</text><text x="518" y="130">x</text><text x="292" y="26">y</text></g>
+</svg>
+<figcaption>Both ends of the graph rise.</figcaption>
+</figure>
+<p>Worked solutions, explanations and mathematical reasoning.</p>
+</section>
+</div>
+
+</section>
+<footer class="closing"><p>Start with a question.<br><span>Build your understanding.</span></p><a class="button" href="{{ site.Home.RelPermalink }}">Explore subjects <span aria-hidden="true">↗</span></a></footer>
+</article>
+{{ end }}

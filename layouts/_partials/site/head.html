@@ -16,6 +16,9 @@
 {{ range (slice "css/dycoai.css" "css/renderers/markdown.css" "css/renderers/tables.css" "css/renderers/code.css" "css/renderers/chroma.css" "css/renderers/media.css" "css/renderers/scientific-elements.css" "css/renderers/pseudocode.css" "css/renderers/references.css" "css/renderers/mermaid.css" "css/dycoai-hugo.css" "css/renderers/writing-blocks.css" "css/reading-preferences.css" "css/subject-explorer.css" "css/breadcrumbs.css" "css/information.css" "css/header.css" "css/search.css") }}
   {{ with resources.Get . }}{{ $res := . | minify | fingerprint }}<link rel="stylesheet" href="{{ $res.RelPermalink }}" integrity="{{ $res.Data.Integrity }}">{{ end }}
 {{ end }}
+{{ if eq .Layout "about" }}
+  {{ with resources.Get "css/about.css" }}{{ $res := . | minify | fingerprint }}<link rel="stylesheet" href="{{ $res.RelPermalink }}" integrity="{{ $res.Data.Integrity }}">{{ end }}
+{{ end }}
 {{ $math := site.Params.math.enabled }}
 {{ if .IsPage }}{{ if ne .Params.math nil }}{{ $math = .Params.math }}{{ end }}{{ end }}
 {{ if $math }}
