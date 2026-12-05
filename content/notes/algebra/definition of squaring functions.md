@@ -1,5 +1,5 @@
 +++
-title = "Definition of a Squaring Function"
+title = "Definition of Squaring Functions"
 description = ""
 date = 2026-12-06T06:49:30+08:00
 draft = false

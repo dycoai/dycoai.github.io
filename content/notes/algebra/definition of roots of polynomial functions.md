@@ -1,5 +1,5 @@
 +++
-title = "Definition of Roots of a Polynomial Function"
+title = "Definition of Roots of Polynomial Functions"
 description = ""
 date = 2026-12-06T06:41:21+08:00
 draft = false
