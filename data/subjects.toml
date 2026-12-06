@@ -37,3 +37,6 @@ weight = 100
 title = "Calculus"
 description = "Limits, derivatives, integrals, and continuous change."
 weight = 100
+
+[machine-learning]
+description = "Models, architectures, frameworks, and learning algorithms."
