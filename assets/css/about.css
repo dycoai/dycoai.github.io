@@ -14,3 +14,9 @@
 [data-appearance="dark"] .about-page{--body:#bac5bd}
 .about-page .card .example-response p{margin:0 0 16px;font-size:15.4px;line-height:1.8}
 [data-appearance="dark"] .about-page .button{color:#1f2923}
+
+/* About card tints follow the active theme palette in both appearance modes. */
+.about-page .card.purpose{background:color-mix(in srgb,var(--accent) 12%,var(--paper));border-color:color-mix(in srgb,var(--accent) 20%,var(--border))}
+.about-page .card.approach{background:color-mix(in srgb,var(--accent) 5%,var(--paper));border-color:color-mix(in srgb,var(--accent) 12%,var(--border))}
+.about-page .card.input{background:color-mix(in srgb,var(--accent) 8%,var(--paper));border-color:color-mix(in srgb,var(--accent) 16%,var(--border))}
+.about-page .card.output{background:color-mix(in srgb,var(--accent) 3%,var(--paper));border-color:color-mix(in srgb,var(--accent) 10%,var(--border))}
