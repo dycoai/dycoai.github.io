@@ -2,3 +2,9 @@
   {{ with resources.Get . }}{{ $res := . | minify | fingerprint }}<script defer src="{{ $res.RelPermalink }}" integrity="{{ $res.Data.Integrity }}"></script>{{ end }}
 {{ end }}
 {{ if site.Params.mermaid.enabled }}{{ with resources.Get "js/renderers/mermaid.js" }}{{ $res := . | minify | fingerprint }}<script type="module" src="{{ $res.RelPermalink }}" integrity="{{ $res.Data.Integrity }}"></script>{{ end }}{{ end }}
+
+{{ if eq .Section "integrated" }}
+  {{ range (slice "js/notes-view-clock.js" "js/notes-rail.js") }}
+    {{ with resources.Get . }}{{ $res := . | minify | fingerprint }}<script defer src="{{ $res.RelPermalink }}" integrity="{{ $res.Data.Integrity }}"></script>{{ end }}
+  {{ end }}
+{{ end }}

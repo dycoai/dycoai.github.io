@@ -35,3 +35,7 @@
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/pseudocode@2.4.0/build/pseudocode.min.js"></script>
 <script defer src="https://cdn.jsdelivr.net/npm/citation-js@0.6.9/build/citation.js"></script>
+
+{{ if eq .Section "integrated" }}
+  {{ with resources.Get "css/notes-rail.css" }}{{ $res := . | minify | fingerprint }}<link rel="stylesheet" href="{{ $res.RelPermalink }}" integrity="{{ $res.Data.Integrity }}">{{ end }}
+{{ end }}
