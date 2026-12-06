@@ -26,3 +26,12 @@
 .notes-rail .notes-rail-endpoint .notes-rail-marker{width:10px;height:1px;background:var(--muted)}
 .notes-rail .notes-rail-endpoint[aria-current="location"] .notes-rail-marker{background:var(--rail-active);height:3px}
 .notes-rail .notes-rail-endpoint .notes-rail-title{font-size:10px;letter-spacing:.04em;text-transform:uppercase}
+
+/* Larger endpoint tap targets on touch devices; keep marker x coordinates unchanged. */
+@media (pointer:coarse), (max-width:600px){
+ .notes-rail-list li:has(>.notes-rail-endpoint){height:44px}
+ .notes-rail-list .notes-rail-endpoint{height:44px;width:100%;min-width:44px;margin-left:auto}
+ .notes-rail-panel{width:44px}
+ .notes-rail{width:44px}
+ .notes-rail .notes-rail-endpoint .notes-rail-title{height:44px;line-height:44px}
+}
