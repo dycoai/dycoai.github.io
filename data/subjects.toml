@@ -30,4 +30,10 @@ title = "Paper Reading"
 weight = 100
 [precalculus]
 title = "Precalculus"
+description = "Functions, trigonometry, and foundations for calculus."
+weight = 100
+
+[calculus]
+title = "Calculus"
+description = "Limits, derivatives, integrals, and continuous change."
 weight = 100
