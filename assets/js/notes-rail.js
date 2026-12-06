@@ -2,15 +2,19 @@
 (()=>{
  const box=document.querySelector('[data-integrated-notes]');
  if(!box)return;
- let nav,items=[],links=[],current=-1,frame=0,jumpTarget=null,jumpUntil=0,startLink,endLink;
+ let nav,items=[],links=[],current=-1,frame=0,jumpTarget=null,jumpUntil=0,startLink,endLink,touchPinned=false;
  const viewClock=createNotesViewClock(60000);
  const noteKey=item=>item.querySelector('.integrated-title-link')?.href||item.id;
  function expanded(value){
   if(!nav)return;
   nav.dataset.expanded=String(value);
+  if(!value)touchPinned=false;
+  const button=nav.querySelector('.notes-rail-touch-toggle');
+  if(button){button.setAttribute('aria-expanded',String(value));button.setAttribute('aria-label',value?'Hide note titles':'Show note titles');}
  }
  function update(){
   frame=0;if(!items.length)return;
+  nav.style.setProperty('--rail-panel-height',nav.querySelector('.notes-rail-panel').clientHeight+'px');
   const line=Math.min(160,innerHeight*.25);let index=-1;
   items.forEach((item,i)=>{if(item.getBoundingClientRect().top<=line)index=i;});
   const atEnd=document.documentElement.scrollHeight-innerHeight-scrollY<4;
@@ -37,7 +41,7 @@
   if(!items.length)return;
   nav=document.createElement('nav');nav.className='notes-rail';nav.setAttribute('aria-label','Jump to a note');nav.dataset.expanded='false';
   const step=24;nav.style.setProperty('--rail-step',step+'px');nav.style.setProperty('--rail-height',Math.min(innerHeight*.66,step*(items.length+2))+'px');
-  nav.innerHTML='<div id="notes-rail-panel" class="notes-rail-panel"><div class="notes-rail-heading"><span>Notes on this page</span><span data-rail-count></span></div><ol class="notes-rail-list"></ol></div>';
+  nav.innerHTML='<button class="notes-rail-touch-toggle" type="button" aria-label="Show note titles" aria-expanded="false" aria-controls="notes-rail-panel"><span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M6 4h7M6 8h7M6 12h7M3 4h.1M3 8h.1M3 12h.1" stroke-linecap="round"/></svg></span></button><div id="notes-rail-panel" class="notes-rail-panel"><div class="notes-rail-heading"><span>Notes on this page</span><span data-rail-count></span></div><ol class="notes-rail-list"></ol></div>';
   const list=nav.querySelector('ol'),toc=[...document.querySelectorAll('[data-integrated-contents] a')];
   items.forEach((article,i)=>{
    const title=article.querySelector('.search-note-title-text')?.textContent||article.querySelector('h2')?.textContent||'Note '+(i+1);
@@ -57,12 +61,14 @@
    a.addEventListener('click',e=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();history.replaceState(null,'',a.href);jumpTarget=target;jumpUntil=performance.now()+5000;target.scrollIntoView({block:where==='start'?'start':'end',behavior:'instant'});expanded(false);a.blur();schedule();});return a;
   }
   startLink=endpoint('Start of page',heading,'start');endLink=endpoint('End of page',footer,'end');
-  nav.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')expanded(true);});
-  nav.addEventListener('pointerleave',()=>expanded(false));
-  nav.addEventListener('focusin',()=>expanded(true));nav.addEventListener('focusout',()=>requestAnimationFrame(()=>{if(!nav.contains(document.activeElement))expanded(false);}));
+  nav.querySelector('.notes-rail-touch-toggle').addEventListener('click',()=>{const open=nav.dataset.expanded!=='true';expanded(open);touchPinned=open;});
+  nav.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'&&!matchMedia('(hover:none), (pointer:coarse), (max-width:600px)').matches)expanded(true);});
+  nav.addEventListener('pointerleave',()=>{if(!touchPinned)expanded(false);});
+  nav.addEventListener('focusin',e=>{if(!e.target.closest('.notes-rail-touch-toggle'))expanded(true);});nav.addEventListener('focusout',()=>requestAnimationFrame(()=>{if(!touchPinned&&!nav.contains(document.activeElement))expanded(false);}));
   nav.addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();document.activeElement?.blur();expanded(false);}});
   (document.querySelector('#app')||document.body).append(nav);update();
  }
+ document.addEventListener('pointerdown',e=>{if(nav&&!nav.contains(e.target))expanded(false);});
  setInterval(update,250);
  document.addEventListener('visibilitychange',update);addEventListener('focus',update);addEventListener('blur',()=>{viewClock.update(performance.now(),null,false);});
  new MutationObserver(build).observe(box,{childList:true});

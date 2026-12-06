@@ -23,7 +23,7 @@
 .notes-rail a[data-state="viewed"] .notes-rail-marker{background:var(--rail-read)}
 .notes-rail a[data-state="current"] .notes-rail-marker{background:var(--rail-active)}
 .notes-rail a[data-state="viewed"] .notes-rail-title{color:var(--rail-read)}
-.notes-rail .notes-rail-endpoint .notes-rail-marker{width:10px;height:1px;background:var(--muted)}
+.notes-rail .notes-rail-endpoint .notes-rail-marker{width:10px;height:3px;background:var(--muted)}
 .notes-rail .notes-rail-endpoint[aria-current="location"] .notes-rail-marker{background:var(--rail-active);height:3px}
 .notes-rail .notes-rail-endpoint .notes-rail-title{font-size:10px;letter-spacing:.04em;text-transform:uppercase}
 
@@ -35,3 +35,12 @@
  .notes-rail{width:44px}
  .notes-rail .notes-rail-endpoint .notes-rail-title{height:44px;line-height:44px}
 }
+
+/* Explicit title-list control for touch; desktop retains hover navigation. */
+.notes-rail-touch-toggle{display:none;position:absolute;right:0;bottom:calc(var(--rail-panel-height,144px)/2 + 4px);width:44px;height:44px;padding:0;border:0;background:transparent;cursor:pointer;align-items:center;justify-content:flex-end;color:var(--paper);z-index:2}
+.notes-rail-touch-toggle>span{display:flex;align-items:center;justify-content:center;width:20px;height:20px;margin-right:2px;border-radius:4px;background:var(--rail-active);box-shadow:0 1px 3px #0001}
+.notes-rail-touch-toggle svg{width:14px;height:14px}
+.notes-rail-touch-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:1px;border-radius:6px}
+.notes-rail-touch-toggle[aria-expanded="true"]>span{background:var(--rail-active)}
+@media (hover:none), (pointer:coarse), (max-width:600px){.notes-rail-touch-toggle{display:flex}}
+@media print{.notes-rail-touch-toggle{display:none}}
