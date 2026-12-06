@@ -16,7 +16,7 @@
     <nav class="header-menu-links" id="header-menu-links" aria-label="Main navigation">{{ range . }}<a href="{{ .URL }}"{{ if eq $.RelPermalink .URL }} aria-current="page"{{ end }}>{{ .Name }}</a>{{ end }}</nav>
   </div>
   {{ end }}
-  {{ if not (and (eq .Kind "section") .Params.subject_id) }}<button type="button" class="icon-button search-trigger" data-search-open aria-label="Search Topics" aria-haspopup="dialog" aria-controls="topic-search" title="Search Topics (Ctrl/⌘ K)">{{ partial "ui/icon.html" "search" }}</button>{{ end }}
+  <button type="button" class="icon-button search-trigger" data-search-open aria-label="Search Topics" aria-haspopup="dialog" aria-controls="topic-search" title="Search Topics (Ctrl/⌘ K)">{{ partial "ui/icon.html" "search" }}</button>
   <button id="theme-toggle" class="theme-toggle" data-appearance-toggle accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
                     <svg class="moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                         <path d="M20.4 14.6A8.6 8.6 0 0 1 9.4 3.6a8.6 8.6 0 1 0 11 11z"></path>
