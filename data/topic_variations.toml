@@ -45,3 +45,7 @@ label = "Operation"
 [[variations]]
 id = "task"
 label = "Task"
+
+[[variations]]
+id = "task-instructions"
+label = "Task Instructions"

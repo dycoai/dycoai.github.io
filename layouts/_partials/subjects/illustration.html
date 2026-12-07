@@ -1,10 +1,35 @@
 {{/* Decorative, subject-specific diagrams matching the About page graph style. */}}
 <svg class="subject-illustration" viewBox="0 0 250 200" aria-hidden="true" focusable="false">
-<g class="plot-grid"><path d="M25 30H225M25 65H225M25 100H225M25 135H225M25 170H225M45 20V180M85 20V180M125 20V180M165 20V180M205 20V180"/></g>{{ if ne . "machine-learning" }}<g class="plot-axes"><path d="M20 135H233M125 16V183"/></g>{{ end }}
+<g class="plot-grid"><path d="M25 30H225M25 65H225M25 100H225M25 135H225M25 170H225M45 20V180M85 20V180M125 20V180M165 20V180M205 20V180"/></g>{{ if and (ne . "machine-learning") (ne . "task-instructions") (ne . "linear-algebra") (ne . "probability") (ne . "agentic-ai") (ne . "geometry") (ne . "neural-network") (ne . "paper-reading") }}<g class="plot-axes"><path d="M20 135H233M125 16V183"/></g>{{ end }}
 {{ if eq . "algebra" }}
 <path class="plot-line" d="M49 30Q125 240 201 30"/><g class="plot-dots"><circle cx="87" cy="135" r="3.5"/><circle cx="163" cy="135" r="3.5"/></g><g class="plot-labels"><text x="217" y="126">x</text><text x="136" y="26">y</text><text x="83" y="154">−1</text><text x="160" y="154">1</text><text x="144" y="60">y = x² − 1</text></g>
 {{ else if eq . "linear-algebra" }}
-<path class="plot-plane" d="M65 135L145 87L211 49L131 97Z"/><path class="plot-vector secondary" d="M65 135L145 87M145 87L136 88M145 87L140 96"/><path class="plot-vector" d="M65 135L131 97M131 97L122 98M131 97L126 106M65 135L211 49M211 49L201 51M211 49L206 59"/><path class="plot-guide" d="M145 87L211 49L131 97"/><g class="plot-dots"><circle cx="65" cy="135" r="3.5"/></g><g class="plot-labels"><text x="142" y="108">u</text><text x="97" y="106">v</text><text x="186" y="35">u + v</text><text x="50" y="155">0</text></g>
+<rect x="89" y="31" width="35" height="140" rx="5" fill="currentColor" opacity=".12"/>
+<rect x="45" y="104" width="160" height="30" rx="5" fill="currentColor" opacity=".12"/>
+<rect x="89" y="104" width="35" height="30" rx="5" fill="currentColor" opacity=".10"/>
+<g fill="none" stroke="currentColor" stroke-width="1.2">
+<path d="M36 31H28V171H36M214 31H222V171H214" stroke-width="2"/>
+<rect x="89" y="31" width="35" height="140" rx="5" opacity=".42"/>
+<rect x="45" y="104" width="160" height="30" rx="5" opacity=".42"/>
+</g>
+<g class="plot-labels" style="font-size:15px;text-anchor:middle;font-style:italic">
+<text x="65" y="55">a<tspan baseline-shift="sub" style="font-size:9px;font-style:normal">1,1</tspan></text>
+<text x="105" y="55">a<tspan baseline-shift="sub" style="font-size:9px;font-style:normal">1,2</tspan></text>
+<text x="145" y="55">a<tspan baseline-shift="sub" style="font-size:9px;font-style:normal">1,3</tspan></text>
+<text x="185" y="55">a<tspan baseline-shift="sub" style="font-size:9px;font-style:normal">1,4</tspan></text>
+<text x="65" y="87">a<tspan baseline-shift="sub" style="font-size:9px;font-style:normal">2,1</tspan></text>
+<text x="105" y="87">a<tspan baseline-shift="sub" style="font-size:9px;font-style:normal">2,2</tspan></text>
+<text x="145" y="87">a<tspan baseline-shift="sub" style="font-size:9px;font-style:normal">2,3</tspan></text>
+<text x="185" y="87">a<tspan baseline-shift="sub" style="font-size:9px;font-style:normal">2,4</tspan></text>
+<text x="65" y="123">a<tspan baseline-shift="sub" style="font-size:9px;font-style:normal">3,1</tspan></text>
+<text x="105" y="123">a<tspan baseline-shift="sub" style="font-size:9px;font-style:normal">3,2</tspan></text>
+<text x="145" y="123">a<tspan baseline-shift="sub" style="font-size:9px;font-style:normal">3,3</tspan></text>
+<text x="185" y="123">a<tspan baseline-shift="sub" style="font-size:9px;font-style:normal">3,4</tspan></text>
+<text x="65" y="157">a<tspan baseline-shift="sub" style="font-size:9px;font-style:normal">4,1</tspan></text>
+<text x="105" y="157">a<tspan baseline-shift="sub" style="font-size:9px;font-style:normal">4,2</tspan></text>
+<text x="145" y="157">a<tspan baseline-shift="sub" style="font-size:9px;font-style:normal">4,3</tspan></text>
+<text x="185" y="157">a<tspan baseline-shift="sub" style="font-size:9px;font-style:normal">4,4</tspan></text>
+</g>
 {{ else if eq . "calculus" }}
 <path class="plot-line" d="M32 166C80 166 90 120 125 100S183 74 218 28"/><path class="plot-guide" d="M55 153L205 47"/><circle class="plot-dots" cx="125" cy="100" r="4"/><g class="plot-labels"><text x="153" y="135">f′(x)</text><text x="215" y="158">x</text><text x="136" y="27">y</text></g>
 {{ else if eq . "precalculus" }}
@@ -15,6 +40,49 @@
 <g style="fill:var(--card-tint,var(--accent-soft));stroke:currentColor;stroke-width:1.8"><circle cx="48" cy="65" r="6"/><circle cx="48" cy="135" r="6"/><circle cx="122" cy="40" r="6"/><circle cx="122" cy="100" r="6"/><circle cx="122" cy="160" r="6"/><circle cx="202" cy="75" r="6"/><circle cx="202" cy="125" r="6"/></g>
 <circle class="plot-dots" cx="122" cy="100" r="2.5"/>
 <g class="plot-labels" style="font-size:11px"><text x="48" y="188" text-anchor="middle">input</text><text x="122" y="188" text-anchor="middle">learn</text><text x="202" y="188" text-anchor="middle">output</text></g>
+{{ else if eq . "task-instructions" }}
+<g fill="var(--card-tint,var(--accent-soft))" stroke="currentColor" stroke-width="1.7"><rect x="46" y="29" width="118" height="141" rx="9"/><rect x="72" y="20" width="66" height="19" rx="5"/></g>
+<g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M62 67l5 5 9-11M62 101l5 5 9-11M62 135l5 5 9-11"/><path d="M88 67h55M88 101h43M88 135h31" opacity=".55"/><path d="M165 104h32m-7-7 7 7-7 7"/></g>
+<g fill="var(--card-tint,var(--accent-soft))" stroke="currentColor" stroke-width="1.7"><rect x="182" y="126" width="45" height="32" rx="8"/><path d="M205 126v-8"/><circle cx="205" cy="115" r="2.5"/></g>
+<g class="plot-dots"><circle cx="196" cy="140" r="2"/><circle cx="214" cy="140" r="2"/></g><path d="M198 149h13" stroke="currentColor" stroke-width="1.5"/><g class="plot-labels" style="font-size:11px"><text x="105" y="189" text-anchor="middle">task</text><text x="204" y="180" text-anchor="middle">agent</text></g>
+{{ else if eq . "agentic-ai" }}
+<g transform="translate(15 12) scale(.88)">
+<!-- An agent coordinates a repeating plan, act, and observe cycle. -->
+<g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M145 43Q201 52 207 104M201 96L207 105L213 96"/>
+<path d="M195 137Q167 183 112 164M121 162L111 164L116 173"/>
+<path d="M68 144Q31 102 72 58M63 61L73 57L72 68"/>
+<path d="M125 65V78M169 121L151 112M82 132L101 116" stroke-dasharray="3 4" opacity=".45"/>
+</g>
+<g fill="var(--card-tint,var(--accent-soft))" stroke="currentColor" stroke-width="1.6">
+<rect x="91" y="22" width="68" height="42" rx="9"/>
+<rect x="171" y="110" width="61" height="42" rx="9"/>
+<rect x="25" y="132" width="69" height="42" rx="9"/>
+<circle cx="125" cy="102" r="25"/>
+</g>
+<g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M105 35l3 3 5-6M119 35h24M105 48l3 3 5-6M119 48h18"/>
+<path d="M191 122l-7 8 7 8M209 122l7 8-7 8M203 120l-6 20"/>
+<path d="M43 153q16-19 32 0-16 19-32 0Z"/><circle cx="59" cy="153" r="4"/>
+<path d="M114 111h22M125 77v-6"/>
+</g>
+<g class="plot-dots"><circle cx="117" cy="98" r="2.5"/><circle cx="133" cy="98" r="2.5"/></g>
+<g class="plot-labels" style="font-size:11px;text-anchor:middle"><text x="125" y="16">plan</text><text x="202" y="169">act</text><text x="59" y="189">observe</text></g>
+</g>
+{{ else if eq . "geometry" }}
+<path class="plot-plane" d="M43 151L117 34L210 151Z"/><path class="plot-line" d="M43 151L117 34L210 151Z"/><path class="plot-guide" d="M117 34V151"/><path d="M117 137H131V151M67 151Q68 133 59 126" stroke-width="1.5"/><g class="plot-dots"><circle cx="43" cy="151" r="3"/><circle cx="117" cy="34" r="3"/><circle cx="210" cy="151" r="3"/></g><g class="plot-labels"><text x="28" y="169">A</text><text x="113" y="24">B</text><text x="214" y="169">C</text><text x="128" y="100">h</text></g>
+{{ else if eq . "neural-network" }}
+<g opacity=".35" stroke-width="1.2"><path d="M44 57L105 38M44 57L105 100M44 57L105 162M44 143L105 38M44 143L105 100M44 143L105 162M105 38L165 65M105 38L165 135M105 100L165 65M105 100L165 135M105 162L165 65M105 162L165 135M165 65L218 100M165 135L218 100"/></g><path class="plot-line" d="M44 57L105 100L165 65L218 100"/><g fill="var(--card-tint,var(--accent-soft))" stroke="currentColor" stroke-width="1.8"><circle cx="44" cy="57" r="7"/><circle cx="44" cy="143" r="7"/><circle cx="105" cy="38" r="7"/><circle cx="105" cy="100" r="7"/><circle cx="105" cy="162" r="7"/><circle cx="165" cy="65" r="7"/><circle cx="165" cy="135" r="7"/><circle cx="218" cy="100" r="7"/></g>
+{{ else if eq . "paper-reading" }}
+<g fill="var(--card-tint,var(--accent-soft))" stroke="currentColor" stroke-width="1.7"><rect x="51" y="27" width="121" height="146" rx="7"/></g><path d="M72 52h78M72 66h58M72 88h78M72 100h78M72 112h52M72 143h33M72 154h45" stroke-width="2" opacity=".5"/><rect x="67" y="82" width="87" height="23" rx="3" fill="currentColor" opacity=".12"/><circle cx="173" cy="133" r="28" fill="var(--card-tint,var(--accent-soft))" stroke="currentColor" stroke-width="2.3"/><path class="plot-line" d="M193 153L216 176"/><path d="M159 133l9 8 18-19" stroke-width="2"/>
+{{ else if eq . "trigonometry" }}
+<circle cx="111" cy="101" r="65" fill="none" stroke="currentColor" stroke-width="1.6" opacity=".5"/><path class="plot-line" d="M111 101L157 55V101Z"/><path class="plot-guide" d="M157 55H218M157 101H218"/><path d="M132 101Q133 91 126 86M146 101V90H157" stroke-width="1.4"/><g class="plot-dots"><circle cx="157" cy="55" r="4"/></g><g class="plot-labels"><text x="134" y="91">θ</text><text x="166" y="81">sin θ</text><text x="115" y="120">cos θ</text></g>
+{{ else if eq . "probability" }}
+<rect x="27" y="42" width="196" height="124" rx="8" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".35"/>
+<path d="M125 63.76A47 47 0 0 1 125 144.24A47 47 0 0 1 125 63.76Z" style="fill:currentColor;fill-opacity:.22;stroke:none"/>
+<g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="101" cy="104" r="47"/><circle cx="149" cy="104" r="47"/></g>
+<g class="plot-labels" style="font-size:15px"><text x="76" y="109">A</text><text x="165" y="109">B</text></g>
+<g class="plot-labels" style="font-size:12px;text-anchor:middle"><text x="125" y="188">A ∩ B</text></g>
 {{ else if eq . "statistics" }}
 <path class="plot-plane" d="M25 135C70 135 82 40 125 40S180 135 225 135Z"/><path class="plot-line" d="M25 135C70 135 82 40 125 40S180 135 225 135"/><path class="plot-guide" d="M125 40V135"/><g class="plot-labels"><text x="121" y="155">μ</text><text x="166" y="60">p(x)</text><text x="217" y="155">x</text></g>
 {{ end }}

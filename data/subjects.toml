@@ -16,18 +16,22 @@ description = "Data, probability, distributions, and statistical inference."
 weight = 100
 [agentic-ai]
 title = "Agentic AI"
+description = "Agents, tools, planning, and autonomous workflows."
 weight = 100
-description = ""
 
 [geometry]
 title = "Geometry"
+description = "Shapes, space, angles, and geometric relationships."
 weight = 100
+
 [new-folder]
 title = "New Folder"
 weight = 100
 [paper-reading]
 title = "Paper Reading"
+description = "Reading, understanding, and evaluating research papers."
 weight = 100
+
 [precalculus]
 title = "Precalculus"
 description = "Functions, trigonometry, and foundations for calculus."
@@ -40,3 +44,25 @@ weight = 100
 
 [machine-learning]
 description = "Models, architectures, frameworks, and learning algorithms."
+
+[task-instructions]
+title = "Task Instructions"
+description = "Reusable task instructions, often called prompts, for working with LLMs and agents."
+weight = 100
+
+[neural-network]
+title = "Neural Networks"
+description = "Neurons, layers, architectures, and network training."
+weight = 100
+
+
+[trigonometry]
+title = "Trigonometry"
+description = "Angles, triangles, and trigonometric functions."
+weight = 100
+
+
+[probability]
+title = "Probability"
+description = "Random events, uncertainty, and probability distributions."
+weight = 100

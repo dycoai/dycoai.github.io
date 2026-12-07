@@ -441,3 +441,6 @@ body {background:var(--bg);}
 .subjects-illustrated .calculus{--card-tint:color-mix(in srgb,var(--accent-soft) 78%,var(--reading))}
 .subjects-illustrated .precalculus{--card-tint:color-mix(in srgb,var(--accent-soft) 55%,var(--paper))}
 .subjects-illustrated .statistics{--card-tint:color-mix(in srgb,var(--accent-soft) 68%,var(--reading))}
+
+/* Keep the Task Instructions subject description readable in full. */
+.subjects-illustrated .task-instructions .subject-copy p{-webkit-line-clamp:unset;line-clamp:unset;display:block}
