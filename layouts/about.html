@@ -47,6 +47,10 @@
 </div>
 
 </section>
-<footer class="closing"><p>Start with a question.<br><span>Build your understanding.</span></p><a class="button" href="{{ site.Home.RelPermalink }}">Explore subjects <span aria-hidden="true">↗</span></a></footer>
+<section class="card author-introduction" aria-labelledby="author-introduction-title">
+<div class="author-heading"><p class="label">About the author</p><h2 id="author-introduction-title">Why I built DyCoAI.</h2></div>
+<div class="author-copy"><p>I hold a PhD in Systems and Design Engineering and created DyCoAI to share ways of learning mathematics and science with AI.</p><p>My aim is to make learning more accessible, flexible, and responsive—especially for people with limited access to educational resources.</p></div>
+</section>
+<footer class="closing"><p>Start with a question.<br><span>Build your understanding.</span></p><a class="button" href="{{ (site.GetPage "/subjects").RelPermalink }}">Explore subjects <span aria-hidden="true">↗</span></a></footer>
 </article>
 {{ end }}
