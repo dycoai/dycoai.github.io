@@ -49,3 +49,11 @@ label = "Task"
 [[variations]]
 id = "task-instructions"
 label = "Task Instructions"
+
+[[variations]]
+id = "characteristics"
+label = "Characteristics"
+
+[[variations]]
+id = "formula"
+label = "Formula"
