@@ -8,7 +8,7 @@ weight = 100
 summary = ""
 topic_id = ""
 variation = "definition"
-subjects = ["linear-algebra","statistics","algebra"]
+subjects = ["linear-algebra","algebra"]
 math = true
 related_topics = []
 
