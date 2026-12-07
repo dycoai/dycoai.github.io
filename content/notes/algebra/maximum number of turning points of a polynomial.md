@@ -19,12 +19,12 @@ related_topics = []
 +++
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 definition of maximum number of turning points of a polynomial with concise explanation in one paragraph, multiple concrete examples with concise explanations in multiple paragraphs. Make sure the variables should be placed in prose, while the longer mathematical expressions should be placed in the center of individual lines, for readers without much college math background.
 [/task-instruction]
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 The maximum number of turning points of a polynomial is one less than its degree, meaning a polynomial of degree \( n \) can have at most \( n - 1 \) turning points, where a turning point is a place where the graph changes direction from increasing to decreasing or vice versa; this limit exists because each turning point corresponds to a change in the sign of the slope, and the slope of a polynomial of degree \( n \) is a polynomial of degree \( n - 1 \), which can change sign at most \( n - 1 \) times.
 
 For example, consider the polynomial

@@ -22,13 +22,13 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 definition of rational functions with concise explanations in the first paragraph, a simple example with concise explanations in the second paragraph, and the conditions under which they hold with concise explanations in the third paragraph, with variables placed in the prose and longer mathematical expressions centered on individual lines, for readers without much background in college algebra.
 [/task-instruction]
 
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 A rational function is a function formed by dividing one polynomial by another, written as
 
 \[

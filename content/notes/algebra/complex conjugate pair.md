@@ -21,12 +21,12 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 definition of complex conjugate pair with concise explanation in the first paragraph, multiple examples with concise explanations in the following paragraphs. make sure the variables in math notation should be in the prose, while the longer mathematical expressions should be placed in the centers of individual lines for longer mathematical expressions. for readers without much college math background.
 [/task-instruction]
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 A **complex conjugate pair** is a pair of complex numbers that have the same real part but opposite imaginary parts. If one number is written as \(a + bi\) (where \(a\) and \(b\) are real numbers and \(i\) is the imaginary unit with \(i^2 = -1\)), then its complex conjugate is \(a - bi\). The two numbers are "mirror images" of each other across the real number line. Complex conjugate pairs matter because they often appear together as solutions to real-world equations, especially quadratic equations with real coefficients.
 
 **Example 1: A basic pair.**  

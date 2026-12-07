@@ -22,13 +22,13 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 definition of evaluating the derivative of polynomial function f(x) = (x-1)^2(x+2) to find its turning points with simple abstract procedural explanations in the first paragraph, with variables placed in the prose, while the longer mathematical expressions to be placed in the center of individual lines, then the detailed explanations for each of the essential calculation steps in which each of the essential terminologies should be self-explanatory, also make sure the polynomials should be displayed in the center of the individual lines,while the variables should be placed in the prose.
 [/task-instruction]
 
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 Evaluating the derivative of a polynomial function to find its turning points means computing the derivative and then solving for where that derivative equals zero, because at a turning point the graph stops rising and starts falling, or stops falling and starts rising, so its slope is momentarily zero. The abstract procedure is: first, write the polynomial in expanded general form so it is a sum of power terms; second, differentiate it term by term using the power rule; third, set the derivative equal to zero to form an equation; fourth, solve that equation for the variable to get the candidate turning-point locations; and fifth, check that the derivative actually changes sign at each candidate, since a zero slope alone does not guarantee a turning point. For a polynomial written as
 
 \[

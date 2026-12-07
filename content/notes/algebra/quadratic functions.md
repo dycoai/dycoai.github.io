@@ -21,12 +21,12 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 definition of quadratic functions with concise explanations in the first paragraph, a simple example with concise explaantions in the second paragraph, conditions for which to hold with concise explanations in the third paragraph. With variables placed in the prose, and longer mathematical expressions in the center of individual lines for longer mathematical expressions, for readers without much college algebra background.
 [/task-instruction]
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 A quadratic function is a polynomial function of degree two, meaning the highest power of the variable is two. In standard form it is written as \( f(x) = ax^2 + bx + c \), where \( a \), \( b \), and \( c \) are constants (fixed numbers) and \( a \neq 0 \). The graph of a quadratic function is a smooth U-shaped curve called a parabola, which opens upward when \( a > 0 \) and downward when \( a < 0 \). The term \( ax^2 \) is what makes the function quadratic; if \( a \) were zero, the \( x^2 \) term would vanish and the function would become linear instead.
 
 A simple example is \( f(x) = x^2 - 4x + 3 \). Here \( a = 1 \), \( b = -4 \), and \( c = 3 \). Because \( a = 1 > 0 \), the parabola opens upward, so the function has a lowest point (a minimum) rather than a highest point. We can find where the graph crosses the x-axis by setting the function equal to zero and factoring:

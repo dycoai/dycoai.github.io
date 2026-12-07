@@ -21,12 +21,12 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 definition of factoring polynomial functions with higher degrees with concise explanations, typical worked procedure for factoring polynomial functions of degree 4 with concise explanations, the 3 examples demonstrating the factoring of polynomial functions of degree 4. All in structured combination of paragraphs as prose and lines for demonstrations of mathematical expressions, with variables placed in the prose, while the longer mathematical expressions placed in the center of individual lines, and each of the examples should be dispalyed sequentially and separately.
 [/task-instruction]
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 Factoring polynomial functions of higher degrees means rewriting a polynomial such as \( a_nx^n + \dots + a_1x + a_0 \) with \( n > 2 \) as a product of lower-degree factors, which then reveals its zeros directly. Because there is no general formula for degrees 5 and higher, and the formulas for degrees 3 and 4 are unwieldy, factoring relies on recognizing structure: common factors, grouping, special patterns like difference of squares, substitution to reduce a quartic to a quadratic, or the rational root theorem combined with division.
 
 A typical worked procedure for a degree-4 polynomial begins by factoring out any common factor, then checking for special patterns or using substitution to simplify the expression. If a rational zero is found by testing candidates, dividing the quartic by the corresponding linear factor reduces it to a cubic, and the process repeats until only quadratics or linear factors remain. In outline, the procedure is: factor out the greatest common factor, test for rational zeros, divide out each found factor, then factor the remaining quadratic or quartic piece:

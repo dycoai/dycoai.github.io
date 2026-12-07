@@ -21,13 +21,13 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 definition of zeros of polynomial functions with concise explanations  in the first paragraph, a simple example with concise explanations in the second paragraph. Make sure the variables for explanations should be placed in the prose, while the longer mathematical expressions should be placed in the center of individual lines.
 [/task-instruction]
 
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 The zeros of a polynomial function are the values of the variable that make the function equal zero; in other words, if \( f(x) \) is a polynomial, then a zero is any number \( x = c \) such that \( f(c) = 0 \). These zeros are also called roots or solutions of the polynomial equation, and they correspond to the points where the graph of the polynomial crosses or touches the horizontal axis. Finding zeros often involves factoring the polynomial, using the quadratic formula, or applying other algebraic techniques, and the number of real zeros cannot exceed the degree of the polynomial.
 
 For example, consider the polynomial function \( f(x) = x^2 - 4 \). To find its zeros, we set the function equal to zero and solve for \( x \):

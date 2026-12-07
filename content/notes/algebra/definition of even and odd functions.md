@@ -21,12 +21,12 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 definition of even and odd functions with detailed explanations and conditions for even function and odd function to hold in each of two sequential paragraphs, then concrete examples demonstrating the essential characteristics of even and ood functions with detailed explanations in the following two paragraphs. Make sure the variables should be placed in the proses, while the longer mathematical expressions should be placed in the center of the individual lines for mathematical expressions, for readers without much college level math background.
 [/task-instruction]
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 An even function is a function whose graph is unchanged when the input is replaced by its opposite—in other words, the left side of the graph is a mirror image of the right side across the vertical axis. The condition for a function to be even is that substituting the negative of the variable gives exactly the same output as substituting the variable itself:
 
 \[

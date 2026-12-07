@@ -22,12 +22,12 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 definition of square root function with detailed explanations in the first paragraph, conditions for which to apply in the second paragraph, concrete examples with concise explanations in the following paragraphs of varying lengths, with variables in the prose, and longer mathematical expressions displayed in the middle of individual lines.
 [/task-instruction]
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 The square root function is the function \(f(x) = \sqrt{x}\), which assigns to each input \(x\) the unique nonnegative number whose square equals \(x\). In symbols, \(\sqrt{x} = y\) means that \(y \ge 0\) and \(y^2 = x\). The domain of the function is all nonnegative real numbers, \(x \ge 0\), because no real number squared gives a negative result; the range is also all nonnegative real numbers, \(y \ge 0\), since the principal square root is defined to be the nonnegative root. The graph is the upper half of the parabola \(y^2 = x\), starting at the origin \((0,0)\) and rising to the right, increasing but at a decreasing rate—it is concave down. Note that \(\sqrt{x}\) denotes the principal (nonnegative) root only: \(\sqrt{9} = 3\), not \(\pm 3\), even though both \(3^2 = 9\) and \((-3)^2 = 9\).
 
 To apply the square root function, the input must satisfy \(x \ge 0\); if \(x < 0\), the expression \(\sqrt{x}\) is undefined over the real numbers and yields a nonreal complex value. When the square root appears inside a larger expression, such as \(\sqrt{g(x)}\), the condition to apply it is \(g(x) \ge 0\), which determines the domain and often produces an inequality to solve. Additional conditions arise in context: if \(\sqrt{x}\) appears in a denominator, you also need \(\sqrt{x} \neq 0\), so \(x > 0\); if it appears in an equation, squaring both sides is a common step but can introduce extraneous solutions, so every candidate must be checked in the original equation. The function is also useful whenever a quantity is known to be nonnegative and you want the value whose square is that quantity, such as side length from area or speed from kinetic energy.

@@ -22,12 +22,12 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 definition of adversarial training with concise explanations in the first paragraph, a simple example with concise explanations in the second paragraph, conditions for which to hold with concise explanations in the third paragraph. with variables in math notation in prose, and longer mathematical expressions in the center of individual lines for longer mathematical expressions, for readers without much deep learning background.
 [/task-instruction]
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 **Definition.** Adversarial training is a way to make a machine-learning model more robust by training it on deliberately perturbed inputs, called adversarial examples, rather than only on clean data. Formally, instead of minimizing the usual loss $L(\theta; x, y)$ over model parameters $\theta$, data $x$, and label $y$, one minimizes an inner maximization over small input perturbations followed by an outer minimization over parameters:
 
 \[
@@ -42,12 +42,12 @@ Here $\delta$ is the perturbation added to the input, $\epsilon$ bounds its size
 [/llm-response]
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 make sure to add annotations for each of the variables in the mathematical expressions, and how this algorithm works in sequential order with concise explanations in plain language, keep other contents unchanged.
 [/task-instruction]
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 **Definition.** Adversarial training is a way to make a machine-learning model more robust by training it on deliberately perturbed inputs, called adversarial examples, rather than only on clean data. Formally, instead of minimizing the usual loss $L(\theta; x, y)$ over model parameters $\theta$, data $x$, and label $y$, one minimizes an inner maximization over small input perturbations followed by an outer minimization over parameters:
 
 \[

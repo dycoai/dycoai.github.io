@@ -21,13 +21,13 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 definitions of addition, subtraction, multiplication, and division with detailed explanations in each of the paragraphs, with variables displayed in math notation.
 [/task-instruction]
 
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 **Addition** is one of the four basic arithmetic operations. It combines two or more quantities into a single total, called the sum. For example, if we have \(a\) and \(b\), their sum is written as \(a + b\). Addition is commutative, meaning \(a + b = b + a\), and associative, meaning \((a + b) + c = a + (b + c)\). The identity element for addition is \(0\), since \(a + 0 = a\) for any \(a\). Addition is used to model situations where quantities are combined or increased.
 
 **Subtraction** is the inverse operation of addition. It represents removing one quantity from another or finding the difference between two quantities. For \(a\) and \(b\), the difference is written as \(a - b\). Subtraction is not commutative in general, since \(a - b \neq b - a\) unless \(a = b\). It can be thought of as adding the additive inverse: \(a - b = a + (-b)\). Unlike addition, subtraction has no identity element in the same sense, though subtracting \(0\) leaves a number unchanged: \(a - 0 = a\). Subtraction models situations involving decrease, removal, or comparison.
@@ -38,13 +38,13 @@ definitions of addition, subtraction, multiplication, and division with detailed
 [/llm-response]
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 5 concrete examples of addition with calculation step explanations in each of five paragraphs.
 [/task-instruction]
 
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 **Example 1: \(3 + 5 = 8\).** Start with the number 3. Then count forward 5 more: 4, 5, 6, 7, 8. We land on 8, so the sum is 8. Since addition is commutative, we could also start at 5 and count forward 3 (6, 7, 8) and get the same result.
 
 **Example 2: \(12 + 7 = 19\).** Start with 12. Break 7 into \(5 + 2\) to make counting easier: first add 5 to get \(12 + 5 = 17\), then add 2 to get \(17 + 2 = 19\). So the sum is 19. This shows how breaking a number into parts simplifies the addition.
@@ -58,12 +58,12 @@ definitions of addition, subtraction, multiplication, and division with detailed
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 5 concrete examples of subtraction with calculation step explanations in each of five paragraphs.
 [/task-instruction]
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 **Example 1: \(8 - 3 = 5\).** Start with 8. Count backward 3 steps: 7, 6, 5. We land on 5, so the difference is 5. We can check the answer using the inverse relationship: \(5 + 3 = 8\), which confirms the result is correct.
 
 **Example 2: \(19 - 7 = 12\).** Start with 19. Break 7 into \(5 + 2\) to make counting easier: first subtract 5 to get \(19 - 5 = 14\), then subtract 2 to get \(14 - 2 = 12\). So the difference is 12. This shows how splitting the subtrahend into parts simplifies the subtraction.
@@ -76,12 +76,12 @@ definitions of addition, subtraction, multiplication, and division with detailed
 [/llm-response]
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 5 concrete examples of multiplication with calculation step explanations in each of five paragraphs.
 [/task-instruction]
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 **Example 1: \(3 \times 4 = 12\).** Multiplication is repeated addition: \(3 \times 4\) means adding 3 four times, or \(3 + 3 + 3 + 3 = 12\). Equivalently, by commutativity, it means adding 4 three times: \(4 + 4 + 4 = 12\). Both give the same product, 12.
 
 **Example 2: \(6 \times 7 = 42\).** Break 7 into \(5 + 2\) using the distributive property: \(6 \times 7 = 6 \times (5 + 2) = (6 \times 5) + (6 \times 2) = 30 + 12 = 42\). So the product is 42. This shows how splitting one factor into parts makes the multiplication easier to compute.
@@ -94,13 +94,13 @@ definitions of addition, subtraction, multiplication, and division with detailed
 [/llm-response]
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 5 concrete examples of division with calculation step explanations in each of five paragraphs.
 [/task-instruction]
 
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 **Example 1: \(12 \div 3 = 4\).** Division asks how many times 3 is contained in 12. Count in groups of 3: \(3, 6, 9, 12\)—that takes 4 groups. So the quotient is 4. We can check using the inverse relationship: \(4 \times 3 = 12\), which confirms the result.
 
 **Example 2: \(42 \div 6 = 7\).** Think of division as the reverse of multiplication: we ask what number times 6 gives 42. Since \(7 \times 6 = 42\), the quotient is 7. Checking with the inverse: \(7 \times 6 = 42\) confirms the answer.

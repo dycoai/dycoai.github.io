@@ -20,12 +20,12 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 definition of linera factorization theorem with concise explanation in the first paragraph, three concrete examples with concise explanation in the following three paragraphs. Make sure the variables should be in prose, while the longer mathematical expressions should be placed in the center of individual lines. for readers without much college level math background.
 [/task-instruction]
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 The **Linear Factorization Theorem** says that any polynomial of degree \( n \) (where \( n \geq 1 \)) can be broken down completely into \( n \) linear factors, as long as we allow complex numbers. In plain terms, every polynomial can be written as a constant times a product of terms like \( (x - r) \), where each \( r \) is a root (a value that makes the polynomial equal zero). This works because of the Fundamental Theorem of Algebra, which guarantees that every nonconstant polynomial has at least one complex root; applying that fact repeatedly gives you all \( n \) linear factors.
 
 **Example 1 (distinct real roots):** Take the polynomial \( x^2 - 5x + 6 \). Its roots are 2 and 3, so it factors neatly into two linear pieces:

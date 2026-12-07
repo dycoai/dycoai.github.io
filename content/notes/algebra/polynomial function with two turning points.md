@@ -21,12 +21,12 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 python code snippets illustrating a polynomial function with two turning points, with annotations under this coding block.
 [/task-instruction]
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 ```python
 import numpy as np
 import matplotlib.pyplot as plt
@@ -51,13 +51,13 @@ This block plots \( f(x) = x^3 - 3x \), a degree-\( 3 \) polynomial, which can h
 [/llm-response]
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 python code snippeets illustrating the polynomial function f(x) = (x-1)^2(x+2)with its turning points highlighted, with annotations under this coding block.
 [/task-instruction]
 
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 ```python
 import numpy as np
 import matplotlib.pyplot as plt

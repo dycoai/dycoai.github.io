@@ -21,12 +21,12 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 definition of a squaring function with concise explanations and conditions for which to hold in the first paragraph, procedure for differentiating a squaring function among multiple functions with concise explanations in the second paragraph. Make sure the variables for explanations should be placed in the prose, while the longer mathematical expressions should be placed in the center of individual lines.
 [/task-instruction]
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 A squaring function is a function that takes each input and returns its square, written in the form \( f(x) = x^2 \), where the exponent is exactly \( 2 \) and the coefficient of the squared term is \( 1 \). The conditions for a function to be a squaring function are: the variable appears only in a single term raised to the power \( 2 \), there is no linear term and no added constant, the coefficient of that squared term equals \( 1 \), and the domain is all real numbers. More generally, a function of the form
 
 \[

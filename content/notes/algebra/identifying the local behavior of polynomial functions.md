@@ -21,12 +21,12 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 definition of identifying the local behavior of polynomial functions with simple abstract procedural explanations in the first paragraph, with variables placed in the prose, while the longer mathematical expressions be displayed in the center of the individual lines, then a concrete example of identifying the local behavior of a polynomial function, with concise explanations for each of the identification steps, also make sure the polynomials should be displayed in the center of the individual lines, while the variables should be placed in the prose.
 [/task-instruction]
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 Identifying the local behavior of a polynomial function means determining how the function behaves near a particular point—typically near its roots and turning points—rather than at the far ends of its graph. The abstract procedure is: first, find the roots of the polynomial by solving where the function equals zero; second, determine the multiplicity of each root by examining how many times its factor appears; third, use the multiplicity to decide whether the graph crosses the x-axis (odd multiplicity) or touches it and turns back (even multiplicity); fourth, locate turning points by finding where the function changes from increasing to decreasing or vice versa; and fifth, describe the sign and shape of the graph on intervals between these key points. For a polynomial
 
 \[
@@ -59,12 +59,12 @@ Thus the graph of the polynomial rises to touch the x-axis at \( x = 1 \), cross
 [/llm-response]
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 for the above concrete example, make each of the explanations to be more detailed and expressed in plain language, and each of the essential terminology to be self-explanatory, such as 'factor', 'crossing', 'touching', 'turns back', etc in the explainations.
 [/task-instruction]
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 A concrete example is identifying the local behavior of
 
 \[
@@ -91,12 +91,12 @@ Putting it all together: the graph of the polynomial comes up from below the axi
 [/llm-response]
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 python code snippets illustrating the crossing or touching behavior of polynomial functions in each of coding blocks with annotations under each of the coding blocks.
 [/task-instruction]
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 **Block 1: Odd multiplicity — crossing the x-axis**
 
 ```python

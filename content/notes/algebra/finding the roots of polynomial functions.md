@@ -21,12 +21,12 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 three concrete examples of finding the roots with detailed calculation explanations in each of three sections, each sections contains paragraphs and sentences of varying lengths, with variables placed in the prose, and the longer mathematical expressions and longer mathematical calculation steps be displayed in the middle of individual lines, in math notation.
 [/task-instruction]
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 # Three Concrete Examples of Finding Roots
 
 ## Section 1: Factoring a Quadratic by Inspection

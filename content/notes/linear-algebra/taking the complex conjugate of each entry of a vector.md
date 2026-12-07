@@ -21,12 +21,12 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 definition of taking the complex conjugate of each entry of the vector with concise explanations in the first paragraph, a worked example with concise explanations in the second paragraph, conditions for which to hold with concise explanations in the third paragraph. Make sure the variables should be displayed in math notation in the prose, while longer expressions should be placed in the center of individual lines for longer mathematical expressions, for readers without much college math background.
 [/task-instruction]
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 Taking the complex conjugate of each entry of a vector means flipping the sign of the imaginary part of every component while leaving the real part unchanged. For a vector \(\mathbf{v}\) with entries \(v_1, v_2, \dots, v_n\), the conjugate vector is written \(\overline{\mathbf{v}}\) and has entries \(\overline{v_1}, \overline{v_2}, \dots, \overline{v_n}\). In symbols, if \(v_k = a_k + i b_k\) where \(a_k\) and \(b_k\) are real numbers and \(i^2 = -1\), then \(\overline{v_k} = a_k - i b_k\). This operation is applied entry by entry, so the vector keeps its size and shape.
 
 For a worked example, take the vector \(\mathbf{v} = (3 + 2i,\; -1 - 4i,\; 5)\). The first entry has real part \(3\) and imaginary part \(2\), so its conjugate is \(3 - 2i\). The second entry has real part \(-1\) and imaginary part \(-4\), so its conjugate is \(-1 + 4i\). The third entry \(5\) is real (imaginary part \(0\)), so its conjugate is just \(5\). Therefore,

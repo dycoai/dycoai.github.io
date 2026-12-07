@@ -21,12 +21,12 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 a concrete example of procedure of identifying the degree of a polynomial function with concise explanations for each of the essential steps.
 [/task-instruction]
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 **Example:** Identify the degree of \( f(x) = 4x^2 - 7x^6 + 3x + 9 \).
 
 **Step 1 — Write the polynomial in standard form:** Arrange terms from highest to lowest degree: \( f(x) = -7x^6 + 4x^2 + 3x + 9 \). This makes the highest-degree term easy to locate.

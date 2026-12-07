@@ -21,13 +21,13 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 graphs of polynomial functions with concise explanations including its general form in the first paragraph, its key features with concise explanations in the second paragraph or later paragraphs, with variables placed in the prose and longer mathematical expressions centered on individual lines, for readers without much background in college algebra.
 [/task-instruction]
 
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 A polynomial function is a function built from adding together terms of the form constant times a power of the input, where every exponent is a non-negative whole number. Its general form is
 
 \[

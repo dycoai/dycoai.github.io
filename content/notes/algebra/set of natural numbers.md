@@ -19,12 +19,12 @@ related_topics = []
 +++
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 definition of set of natural numbers with concise explanation in the first paragraph, its mathematicao notation with concise explanation in the second paragraph, conditions for which to hold with concise explanations in the third paragraph. In which the variables should be placed in the prose, while the longer mathematical expressions should be placed in the center of individual lines for longer mathematical expressions, without paragraph titles. Make sure the variables and mathematical expressions should be displayed in math notation
 [/task-instruction]
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 The set of natural numbers is the collection of counting numbers used to represent quantities of discrete objects, beginning with \(1\) and increasing without bound. It contains no fractions, decimals, or negative values, and it is the foundational number system on which arithmetic and number theory are built; some conventions also include \(0\) in this set, a point discussed below.
 
 In mathematics, the set of natural numbers is denoted by \(\mathbb{N}\). When \(0\) is excluded, one writes

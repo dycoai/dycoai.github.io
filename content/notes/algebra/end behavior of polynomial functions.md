@@ -21,7 +21,7 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 definition of end behavior of a polynomial function with concise explanations in the first paragraph, a simple example with concise explanations in the second paragraph.
 [/task-instruction]
 
@@ -33,7 +33,7 @@ A simple example is \( f(x) = -2x^3 + 5x - 1 \). The degree is \( 3 \) (odd) and
 [/llm-response]
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 four distinct examples illustrating four behavior patterns of polynomial functions with concise explanations in each of four paragraphs.
 [/task-instruction]
 
@@ -51,13 +51,13 @@ four distinct examples illustrating four behavior patterns of polynomial functio
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 Python code snippets graphing each of previous four polynomial functions in each of four coding blocks with annotations under each of the four coding blocks.
 [/task-instruction]
 
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 **Block 1: Even degree, positive leading coefficient — \( f(x) = 2x^2 - 3x + 1 \)**
 
 ```python
@@ -148,14 +148,14 @@ This block plots \( f(x) = -2x^3 + 5x - 1 \) over \( x \in [-3, 3] \), producing
 [/llm-response]
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 describe four end behavior patterns of polynomial functions symbolically with concise explanations in each of four paragraphs, make sure the symbolic expressions should not be displayed in the prose, but in the center of individual lines for longer math expressions, where one line for one symbolic expression.
 [/task-instruction]
 
 
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 **Even degree, positive leading coefficient:** Both ends of the graph rise, so the graph opens upward on both sides like a U-shaped parabola.
 
 \[
@@ -199,13 +199,13 @@ x \to \infty,\quad f(x) \to -\infty
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 a concrete example of procedure of identifying the end behavior of a polynomial function with concise explanations for each of the essential steps.
 [/task-instruction]
 
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 **Example:** Identify the end behavior of \( f(x) = -3x^5 + 2x^4 - x + 8 \).
 
 **Step 1 — Write the polynomial in standard form:** Arrange terms from highest to lowest degree: \( f(x) = -3x^5 + 2x^4 - x + 8 \). It is already in standard form, so the highest-degree term is easy to locate.

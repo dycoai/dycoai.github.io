@@ -19,12 +19,12 @@ related_topics = []
 +++
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 definitions of minimum and maximum of quadratic functions with concise explanations in the first two paragraphs, two simple examples with concise explanations in the third and fourth paragraphs, with variables placed in the prose, and longer mathematical expressions in the center of individual lines for longer mathematical expressions, Python code snippets graphing the minimum and maximum of quadratic functions that each of these two with detailed comments for each line of the snippets, in the fifth and sixth paragraphs. For readers without much college algebra background.
 [/task-instruction]
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 A quadratic function has the form \(f(x)=ax^2+bx+c\), where \(a\neq 0\). Its graph is a parabola: a U-shaped curve that opens upward when \(a>0\) and downward when \(a<0\). The minimum or maximum of the function is the lowest or highest point on that parabola, called the vertex. If the parabola opens upward, the vertex is the minimum; if it opens downward, the vertex is the maximum.
 
 For a quadratic written as \(f(x)=a(x-h)^2+k\), the vertex is at \((h,k)\). The value \(k\) is the minimum when \(a>0\) and the maximum when \(a<0\). Equivalently, for \(f(x)=ax^2+bx+c\), the vertex occurs at

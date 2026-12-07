@@ -23,14 +23,14 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 definition of conjugate of vectors in the context of linear algebra with concise explanations in the first paragraph, simple example with concise explanations in the second paragraph, conditions for which to hold with concise explanations in the third paragraph. with variables in math notation in the prose, while longer expressions should be placed in the center of individual lines for longer mathematical expressions, for readers without much college linear algebra background.
 [/task-instruction]
 
 
 
 
-[llm-response]
+[llm-response title="LLM Response - DeepSeek"]
 In linear algebra, the **conjugate of a vector** means taking the complex conjugate of each entry of the vector. If  
 \[
 \mathbf{v} = (v_1, v_2, \dots, v_n)
