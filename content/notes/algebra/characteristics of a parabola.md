@@ -22,12 +22,12 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 characteristics of a parabola with concise explaantions in each of the short paragraphs, a simple example with concise explanations for each of characteristics in the last paragraph, with variables placed in the prose and longer mathematical expressions centered on individual lines, for readers without much background in college algebra.
 [/task-instruction]
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 A parabola is the U-shaped or upside-down U-shaped curve that is the graph of a quadratic function, written as
 
 \[

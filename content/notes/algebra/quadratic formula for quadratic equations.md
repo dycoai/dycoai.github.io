@@ -2,7 +2,7 @@
 title = "Quadratic Formula for Quadratic Equations"
 description = ""
 date = 2026-12-07T13:30:15+08:00
-draft = true
+draft = false
 type = "notes"
 weight = 100
 summary = ""
@@ -21,13 +21,13 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 definition of quadratic formula for quadratic equations with concise explanations in the first paragraph, a simple example with concise explanations in the second paragraph, and the conditions under which they hold with concise explanations in the third paragraph, with variables placed in the prose and longer mathematical expressions centered on individual lines, for readers without much background in college algebra.
 [/task-instruction]
 
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 The quadratic formula is a general rule for solving any quadratic equation of the form \( ax^{2} + bx + c = 0 \), where \( a \), \( b \), and \( c \) are fixed numbers and \( a \neq 0 \). It gives the solutions directly from the coefficients:
 
 \[
