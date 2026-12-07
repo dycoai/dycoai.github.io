@@ -2,7 +2,7 @@
 title = "Generative Adversarial Networks (GANs)"
 description = ""
 date = 2026-12-06T08:54:03+08:00
-draft = false
+draft = true
 type = "notes"
 weight = 100
 summary = ""

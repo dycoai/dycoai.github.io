@@ -2,7 +2,7 @@
 title = "Adversarial Training"
 description = ""
 date = 2026-12-06T16:07:23+08:00
-draft = false
+draft = true
 type = "notes"
 weight = 100
 summary = ""

@@ -57,3 +57,7 @@ label = "Characteristics"
 [[variations]]
 id = "formula"
 label = "Formula"
+
+[[variations]]
+id = "framework"
+label = "Framework"
