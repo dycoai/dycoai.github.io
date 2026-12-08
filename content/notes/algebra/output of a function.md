@@ -22,12 +22,12 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 output of a function with concise explanations in the first paragraph, a simple example with concise explanations in the second paragraph, and the conditions under which they hold with concise explanations in the third paragraph, with variables placed in the prose and longer mathematical expressions centered on individual lines, for readers without much background in college algebra.
 [/task-instruction]
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 The output of a function is the result a function produces after you feed it an input value. If a function is written as \( y = f(x) \), then \( x \) is the input and \( y \) is the output, so the output is simply the value of \( f(x) \) for that chosen input. In a table or graph, inputs and outputs come in pairs, usually written as \( (x, y) \), and the output is the second number. For a quadratic function, the output is the height of the parabola at a given horizontal position.
 
 A simple example is the quadratic function \( f(x) = x^2 - 4 \). If the input is \( x = 3 \), then the output is found by substitution:

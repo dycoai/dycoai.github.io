@@ -21,13 +21,13 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 stretch factor of a quadratic function with concise explanations in the first paragraph, a simple example with concise explanations in the second paragraph, and the conditions under which they hold with concise explanations in the third paragraph, with variables placed in the prose and longer mathematical expressions centered on individual lines, for readers without much background in college algebra.
 [/task-instruction]
 
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 The stretch factor of a quadratic function is the constant \( a \) that multiplies the squared term, appearing in both standard form \( y = ax^2 + bx + c \) and vertex form \( y = a(x - h)^2 + k \). It controls how wide or narrow the parabola is compared with the basic parabola \( y = x^2 \). When the absolute value of \( a \) is greater than 1, the graph is stretched vertically and looks narrower; when it is between 0 and 1, the graph is compressed vertically and looks wider. The sign of \( a \) also decides direction: positive values open upward and negative values open downward.
 
 A simple example is \( y = 3(x - 1)^2 + 2 \), where the stretch factor is \( a = 3 \). Because 3 is greater than 1, the parabola is narrower than \( y = x^2 \), and because 3 is positive, it opens upward. Comparing a point one unit to the right of the vertex shows the effect clearly: for \( y = x^2 \) the point is \( (1, 1) \), while here

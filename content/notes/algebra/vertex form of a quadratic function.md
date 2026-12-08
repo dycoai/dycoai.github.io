@@ -21,13 +21,13 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 vertex form of a quadratic function with concise explanations in the first paragraph, a simple example with concise explanations in the second paragraph, and the conditions under which they hold with concise explanations in the third paragraph, with variables placed in the prose and longer mathematical expressions centered on individual lines, for readers without much background in college algebra.
 [/task-instruction]
 
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 The vertex form of a quadratic function is written as \( y = a(x - h)^2 + k \), where \( a \), \( h \), and \( k \) are constants and \( a \neq 0 \). This form is useful because it directly shows the vertex of the parabola, which is the point \( (h, k) \). The value of \( a \) controls how wide or narrow the parabola is and whether it opens upward or downward. The vertex is the lowest point of the graph when the parabola opens upward and the highest point when it opens downward.
 
 A simple example is the function \( y = 2(x - 3)^2 + 1 \), where \( a = 2 \), \( h = 3 \), and \( k = 1 \). Because \( a = 2 \) is positive, the parabola opens upward. The vertex is immediately readable as \( (3, 1) \), which is the lowest point on the graph. The axis of symmetry, the vertical line that splits the parabola into two mirror images, is

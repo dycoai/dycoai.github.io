@@ -20,12 +20,12 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 standard form of a quadratic function with concise explanations in the first paragraph, a simple example with concise explanations in the second paragraph, and the conditions under which they hold with concise explanations in the third paragraph, with variables placed in the prose and longer mathematical expressions centered on individual lines, for readers without much background in college algebra.
 [/task-instruction]
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 The standard form of a quadratic function is written as \( y = ax^2 + bx + c \), where \( a \), \( b \), and \( c \) are constants and \( a \neq 0 \). The term \( ax^2 \) is called the quadratic term, \( bx \) is the linear term, and \( c \) is the constant term. This form is useful because it directly shows the y-intercept, which is the point where the graph crosses the y-axis. The graph of any quadratic function is a U-shaped curve called a parabola, and the sign of \( a \) determines whether it opens upward or downward.
 
 A simple example is the function \( y = 2x^2 - 4x + 1 \), where \( a = 2 \), \( b = -4 \), and \( c = 1 \). Because \( a = 2 \) is positive, the parabola opens upward. The y-intercept is \( c = 1 \), so the graph crosses the y-axis at the point \( (0, 1) \). The vertex, which is the lowest point of this upward-opening parabola, can be found using the formula

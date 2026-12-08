@@ -1,5 +1,5 @@
 +++
-title = "Expanding a Quadratic Function Into General Form"
+title = "Expanding a Quadratic Function into General Form"
 description = ""
 date = 2026-12-08T07:00:24+08:00
 draft = false
@@ -22,12 +22,12 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 how to expand a quadratic function into general form with concise explanations in the first paragraph, two simple worked examples with step-by-step concise explanations in the following two paragraphs, with variables placed in the prose and longer mathematical expressions centered on individual lines, for readers without much background in college algebra.
 [/task-instruction]
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 Expanding a quadratic function into general form means rewriting it as \( y = ax^2 + bx + c \), where \( a \), \( b \), and \( c \) are constants and \( a \neq 0 \). The most common starting point is vertex form \( y = a(x - h)^2 + k \) or factored form \( y = a(x - r)(x - s) \). The process uses two basic moves: multiply out the squared binomial or the two binomials, then distribute the constant \( a \) and combine like terms. "Like terms" are terms with the same power of \( x \), such as the \( x \) terms, which can be added together.
 
 First worked example: expand \( y = 2(x - 3)^2 + 1 \). Start by squaring the binomial:
@@ -66,12 +66,12 @@ So the general form is \( y = 3x^2 + 6x - 24 \), with \( a = 3 \), \( b = 6 \), 
 [/llm-response]
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 two more worked examples with more detailed step-by-step explanations in sequential order
 [/task-instruction]
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 Here are two more worked examples of expanding a quadratic function into general form \( y = ax^2 + bx + c \), with every step explained in order.
 
 **Worked example 1: expand \( y = -2(x + 1)^2 + 5 \).**

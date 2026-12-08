@@ -20,13 +20,13 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 forms of a quadratic function with concise explanations in the first paragraph, a simple example with concise explanations in the second paragraph, and the conditions under which they hold with concise explanations in the third paragraph, with variables placed in the prose and longer mathematical expressions centered on individual lines, for readers without much background in college algebra.
 [/task-instruction]
 
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 A quadratic function can be written in three common forms, and each one highlights different information. The standard form is \( y = ax^2 + bx + c \), which shows the y-intercept \( c \) directly. The vertex form is \( y = a(x - h)^2 + k \), which shows the vertex \( (h, k) \) directly. The factored form is \( y = a(x - r)(x - s) \), which shows the x-intercepts \( r \) and \( s \) directly. In all three forms, the constant \( a \) is the same stretch factor and must be nonzero, and its sign tells whether the parabola opens upward or downward.
 
 A simple example is the quadratic function \( y = x^2 - 6x + 8 \), which is already in standard form with \( a = 1 \), \( b = -6 \), and \( c = 8 \). Rewriting it in vertex form by completing the square gives
