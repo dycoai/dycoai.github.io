@@ -20,12 +20,12 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 orientation of the parabola with concise explanations in the first paragraph, a simple example with concise explanations in the second paragraph, and the conditions under which they hold with concise explanations in the third paragraph, with variables placed in the prose and longer mathematical expressions centered on individual lines, for readers without much background in college algebra.
 [/task-instruction]
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 The orientation of a parabola refers to the direction it opens, either upward like a cup or downward like an umbrella, and it is controlled entirely by the sign of the stretch factor \( a \) in the quadratic function. When \( a > 0 \), the parabola opens upward, so the vertex is the lowest point and the arms rise on both sides. When \( a < 0 \), the parabola opens downward, so the vertex is the highest point and the arms fall on both sides. The orientation is independent of the values of \( b \), \( c \), \( h \), and \( k \), which only move the parabola around without changing which way it opens.
 
 A simple example is comparing \( y = 2x^2 - 4x + 1 \) with \( y = -2x^2 + 4x - 1 \). In the first function \( a = 2 \) is positive, so the parabola opens upward and its vertex is a minimum. In the second function \( a = -2 \) is negative, so the parabola opens downward and its vertex is a maximum. Both functions have the same vertex location, found from

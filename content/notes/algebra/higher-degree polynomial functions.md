@@ -20,13 +20,13 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 definition of higher-degree polynomial functions with concise explanations in the first paragraph, a simple example with concise explanations in the second paragraph, and the conditions under which they hold with concise explanations in the third paragraph, with variables placed in the prose and longer mathematical expressions centered on individual lines, for readers without much background in college algebra.
 [/task-instruction]
 
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 A higher-degree polynomial function is a polynomial function whose degree, the largest exponent on the variable, is 3 or greater. It is written in the general form \( y = a_n x^n + \cdots + a_1 x + a_0 \), where \( n \geq 3 \), the coefficients are real numbers, and the leading coefficient \( a_n \neq 0 \). Degree-1 and degree-2 polynomial functions are the familiar lines and parabolas, so "higher-degree" simply means cubics, quartics, quintics, and beyond. As the degree increases, the graph can have more turning points and more x-intercepts, and its end behavior is governed by the leading term.
 
 A simple example is the cubic function \( y = x^3 - 4x \), which has degree 3. Factoring gives

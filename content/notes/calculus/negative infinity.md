@@ -21,13 +21,13 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 definition of negative infinity with concise explanations in the first paragraph, a simple example with concise explanations in the second paragraph, and the conditions under which they hold with concise explanations in the third paragraph, with variables placed in the prose and longer mathematical expressions centered on individual lines, for readers without much background in college algebra.
 [/task-instruction]
 
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 Negative infinity is not an ordinary number but a symbol, written \( -\infty \), that describes values decreasing without bound. When we say a quantity approaches negative infinity, we mean it becomes smaller than any fixed number you could name, with no floor or stopping point. In interval notation it marks the left end of the number line, as in the interval
 
 \[

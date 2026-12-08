@@ -22,13 +22,13 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 identifying the degree and leading coefficient of a polynomial function with concise explanations in the first paragraph, a simple example with concise explanations in the second paragraph, and the conditions under which they hold with concise explanations in the third paragraph, with variables placed in the prose and longer mathematical expressions centered on individual lines, for readers without much background in college algebra.
 [/task-instruction]
 
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 The degree of a polynomial function is the largest exponent on the variable after the polynomial is fully simplified, and the leading coefficient is the number multiplying that highest-power term. For a polynomial written as \( y = a_n x^n + \cdots + a_1 x + a_0 \), the degree is \( n \) and the leading coefficient is \( a_n \), with the requirement \( a_n \neq 0 \). To identify them, first combine any like terms so the polynomial is in simplified form, then look for the term with the largest exponent; that exponent is the degree, and its number in front is the leading coefficient.
 
 A simple example is the function \( y = 4x^3 - 7x^5 + 2x - 9 \). At first glance the term \( 4x^3 \) appears early, but the largest exponent is actually 5, from the term \( -7x^5 \). Reordering from highest to lowest power gives

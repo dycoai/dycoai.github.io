@@ -23,12 +23,12 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 definition of symmetric about the y-axis with concise explanations in the first paragraph, a simple example with concise explanations in the second paragraph, and the conditions under which they hold with concise explanations in the third paragraph, with variables placed in the prose and longer mathematical expressions centered on individual lines, for readers without much background in college algebra.
 [/task-instruction]
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 A graph is symmetric about the y-axis when reflecting it over the vertical axis leaves it unchanged, meaning every point \( (x, y) \) on the graph has a matching point \( (-x, y) \) also on the graph. Algebraically, this means replacing \( x \) with \( -x \) in the equation produces an equivalent equation, so the equation is unchanged when \( x \) changes sign. Visually, the left half of the graph is a mirror image of the right half across the y-axis. This is the same symmetry that even functions have, and unlike x-axis symmetry, it is fully compatible with being a function, since paired points share the same output.
 
 A simple example is the equation \( y = x^2 \), the basic parabola. Checking the rule, replacing \( x \) with \( -x \) gives \( y = (-x)^2 = x^2 \), which is the same equation, so the graph is symmetric about the y-axis. Concretely, the point \( (3, 9) \) is on the graph, and its mirror partner \( (-3, 9) \) is also on the graph, since

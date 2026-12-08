@@ -25,13 +25,13 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 definition of binomial factoring with concise explanations in the first paragraph, a simple example with concise explanations in the second paragraph, and the conditions under which they hold with concise explanations in the third paragraph, with variables placed in the prose and longer mathematical expressions centered on individual lines, for readers without much background in college algebra.
 [/task-instruction]
 
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 Binomial factoring is the process of rewriting a two-term polynomial as a product of simpler expressions. The most common patterns are factoring out a common factor, factoring a difference of squares \( a^2 - b^2 = (a - b)(a + b) \), and factoring a difference or sum of cubes, such as
 
 \[

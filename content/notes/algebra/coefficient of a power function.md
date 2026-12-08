@@ -21,13 +21,13 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 definition of coefficient of a power function with concise explanations in the first paragraph, a simple example with concise explanations in the second paragraph, and the conditions under which they hold with concise explanations in the third paragraph, with variables placed in the prose and longer mathematical expressions centered on individual lines, for readers without much background in college algebra.
 [/task-instruction]
 
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 The coefficient of a power function is the constant number that multiplies the variable term, written as \( a \) in the form \( y = ax^n \). It scales the output of the function, making every y-value larger or smaller by that factor, and its sign decides whether the graph is flipped relative to the basic curve \( y = x^n \). The coefficient is distinct from the exponent \( n \), which controls the shape and symmetry of the graph, while the coefficient controls the vertical stretching, compressing, and orientation. In a longer polynomial, the coefficient of a particular power is just the number in front of that term, as in \( y = 3x^2 - 5x + 1 \) where the coefficient of \( x^2 \) is 3.
 
 A simple example is comparing \( y = x^2 \) with \( y = 4x^2 \) and \( y = -4x^2 \). All three are power functions with exponent \( n = 2 \), but their coefficients differ. At \( x = 2 \), the basic function gives \( y = 4 \), while

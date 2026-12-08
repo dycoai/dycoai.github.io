@@ -22,14 +22,14 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 definition of increasing and decreasing without bound with concise explanations in the first paragraph, a simple example with concise explanations in the second paragraph, and the conditions under which they hold with concise explanations in the third paragraph, with variables placed in the prose and longer mathematical expressions centered on individual lines, for readers without much background in college algebra.
 [/task-instruction]
 
 
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 Increasing without bound means a quantity grows larger than any fixed number you could name, with no ceiling or stopping point, and it is described by saying the quantity approaches positive infinity. Decreasing without bound means a quantity falls below any fixed number you could name, with no floor, and it is described by saying the quantity approaches negative infinity. These phrases describe the long-run behavior of a function's outputs or inputs, not a value that is ever actually reached. In symbols, "the outputs increase without bound" is written as
 
 \[

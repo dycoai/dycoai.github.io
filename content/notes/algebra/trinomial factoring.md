@@ -21,12 +21,12 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 definition of trinomial factoring with concise explanations in the first paragraph, a simple example with concise explanations in the second paragraph, and the conditions under which they hold with concise explanations in the third paragraph, with variables placed in the prose and longer mathematical expressions centered on individual lines, for readers without much background in college algebra.
 [/task-instruction]
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 Trinomial factoring is the process of rewriting a three-term polynomial, usually of the form \( ax^2 + bx + c \), as a product of two binomials. The goal is to find two expressions that multiply back to the original trinomial, which is useful for solving quadratic equations and finding x-intercepts. The most common case is \( a = 1 \), where you look for two numbers that multiply to \( c \) and add to \( b \), allowing the trinomial to be written as \( (x + p)(x + q) \). When \( a \neq 1 \), additional steps such as the grouping method or trial and error are needed, but the principle is the same: split the middle term and factor by grouping.
 
 A simple example is factoring \( x^2 + 7x + 12 \), where \( a = 1 \), \( b = 7 \), and \( c = 12 \). You need two numbers that multiply to 12 and add to 7, and those numbers are 3 and 4. Writing the factors gives

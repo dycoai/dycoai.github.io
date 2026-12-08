@@ -24,13 +24,13 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 definition of whole number powers with fractional powers with concise explanations in the first paragraph, a simple example with concise explanations in the second paragraph, and the conditions under which they hold with concise explanations in the third paragraph, with variables placed in the prose and longer mathematical expressions centered on individual lines, for readers without much background in college algebra.
 [/task-instruction]
 
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 Whole number powers and fractional powers are two ways of writing exponents, and the key difference is what the exponent looks like. A whole number power has the form \( y = x^n \), where \( n \) is a nonnegative whole number such as 0, 1, 2, 3, and so on, and these produce the ordinary polynomial power functions. A fractional power has the form \( y = x^{m/n} \), where the exponent is a fraction rather than a whole number, and it is evaluated as a root combined with a power, since
 
 \[

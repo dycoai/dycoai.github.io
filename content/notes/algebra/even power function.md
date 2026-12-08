@@ -20,12 +20,12 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 definition of even power function with concise explanations in the first paragraph, a simple example with concise explanations in the second paragraph, and the conditions under which they hold with concise explanations in the third paragraph, with variables placed in the prose and longer mathematical expressions centered on individual lines, for readers without much background in college algebra.
 [/task-instruction]
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 An even power function is a function of the form \( y = x^n \) where \( n \) is an even whole number, such as 2, 4, 6, 8, and so on. Its defining feature is that it satisfies the symmetry rule \( f(-x) = f(x) \), which means plugging in a negative input gives exactly the same output as the positive input. Graphically, this produces symmetry about the y-axis: the left half of the graph is a mirror image of the right half. Even power functions pass through the origin when the power is positive, and both ends of the graph point in the same direction, either both rising or both falling.
 
 A simple example is the function \( y = x^4 \), where \( n = 4 \) is even. Checking the symmetry rule at \( x = 2 \) gives \( f(2) = 16 \), and at \( x = -2 \) gives

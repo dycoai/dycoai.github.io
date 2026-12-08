@@ -23,12 +23,12 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 range of a quadratic function with concise explanations in the first paragraph, a simple example with concise explanations in the second paragraph, and the conditions under which they hold with concise explanations in the third paragraph, with variables placed in the prose and longer mathematical expressions centered on individual lines, for readers without much background in college algebra.
 [/task-instruction]
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 The range of a quadratic function is the set of all output values \( y \) that the function can produce, and it depends on the vertex and on whether the parabola opens upward or downward. If the parabola opens upward, the vertex is the lowest point, so the range is all real numbers greater than or equal to the y-coordinate of the vertex, written as
 
 \[

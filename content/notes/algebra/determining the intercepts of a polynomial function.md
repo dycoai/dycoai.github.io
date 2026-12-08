@@ -24,12 +24,12 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 determining the intercepts of a polynomial function by factoring with concise explanations in the first paragraph, a simple example with concise explanations in the second paragraph, and the conditions under which they hold with concise explanations in the third paragraph, with variables placed in the prose and longer mathematical expressions centered on individual lines, for readers without much background in college algebra.
 [/task-instruction]
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 The intercepts of a polynomial function are the points where its graph crosses the axes, and factoring is a reliable way to find them. The y-intercept is found by setting \( x = 0 \) and evaluating the function, which gives the point \( (0, c) \) where \( c \) is the constant term. The x-intercepts are found by setting \( y = 0 \) and solving the resulting equation, and factoring rewrites the polynomial as a product of simpler expressions. Once factored, the zero-product property applies: if a product equals zero, then at least one factor must equal zero, so each factor can be set to zero and solved separately to reveal an x-intercept.
 
 A simple example is the polynomial \( y = x^3 - 6x^2 + 8x \). For the y-intercept, set \( x = 0 \), giving \( y = 0 \), so the graph crosses at \( (0, 0) \). For the x-intercepts, set \( y = 0 \) and factor:

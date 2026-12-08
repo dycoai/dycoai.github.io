@@ -21,12 +21,12 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 y-coordinate of the vertex with concise explanations in the first paragraph, a simple example with concise explanations in the second paragraph, and the conditions under which they hold with concise explanations in the third paragraph, with variables placed in the prose and longer mathematical expressions centered on individual lines, for readers without much background in college algebra.
 [/task-instruction]
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 The y-coordinate of the vertex of a quadratic function is the vertical position of the parabola's highest or lowest point, and it equals the minimum or maximum output of the function. In vertex form \( y = a(x - h)^2 + k \), the y-coordinate of the vertex is simply \( k \), read directly from the expression. In standard form \( y = ax^2 + bx + c \), it is found by first computing the x-coordinate with
 
 \[

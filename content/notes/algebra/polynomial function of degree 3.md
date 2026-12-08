@@ -21,13 +21,13 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 polynomial function of degree 3 with concise explanations in the first paragraph, a simple example with concise explanations in the second paragraph, and the conditions under which they hold with concise explanations in the third paragraph, with variables placed in the prose and longer mathematical expressions centered on individual lines, for readers without much background in college algebra.
 [/task-instruction]
 
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 A polynomial function of degree 3 is a function whose highest power of \( x \) is 3, and it is commonly called a cubic function. Its general form is \( y = ax^3 + bx^2 + cx + d \), where \( a \), \( b \), \( c \), and \( d \) are constants and \( a \neq 0 \). The degree is the largest exponent on the variable, so the term \( ax^3 \) is what makes the degree 3. Unlike a parabola, the graph of a cubic is an S-shaped curve that can rise, fall, and rise again (or fall, rise, and fall), and it is not symmetric in the same simple way.
 
 A simple example is the function \( y = x^3 - 3x^2 + 2x \), where \( a = 1 \), \( b = -3 \), \( c = 2 \), and \( d = 0 \). The highest power is \( x^3 \), so the degree is 3. Factoring gives

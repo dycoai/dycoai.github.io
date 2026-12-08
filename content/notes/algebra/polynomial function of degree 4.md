@@ -20,13 +20,13 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 polynomial function of degree 4 with concise explanations in the first paragraph, a simple example with concise explanations in the second paragraph, and the conditions under which they hold with concise explanations in the third paragraph, with variables placed in the prose and longer mathematical expressions centered on individual lines, for readers without much background in college algebra.
 [/task-instruction]
 
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 A polynomial function of degree 4 is a function whose highest power of \( x \) is 4, often called a quartic function. Its general form is \( y = ax^4 + bx^3 + cx^2 + dx + e \), where \( a \), \( b \), \( c \), \( d \), and \( e \) are constants and \( a \neq 0 \). The degree is the largest exponent on the variable, so the term \( ax^4 \) is what makes the degree 4. The graph of a quartic is a smooth curve that can have up to three turning points, giving it shapes like a W or an M, and both ends of the graph eventually point in the same direction.
 
 A simple example is the function \( y = x^4 - 5x^2 + 4 \), where \( a = 1 \), \( b = 0 \), \( c = -5 \), \( d = 0 \), and \( e = 4 \). The highest power is \( x^4 \), so the degree is 4. Factoring as a quadratic in disguise gives

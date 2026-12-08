@@ -23,13 +23,13 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 is it correct to say that the graphs of polynomial functions are both continuous and smooth with concise explanations in the first paragraph, a simple example with concise explanations in the second paragraph. with variables placed in the prose and longer mathematical expressions centered on individual lines, for readers without much background in college algebra.
 [/task-instruction]
 
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 Yes, it is correct to say that the graphs of polynomial functions are both continuous and smooth. Continuous means the graph has no holes, jumps, or breaks, so it can be drawn without lifting the pen. Smooth means the graph has no sharp corners or cusps, so it has a well-defined tangent line (a gentle, non-vertical slope) at every point. Both properties come from the fact that polynomials are built only from powers of \( x \) multiplied by constants and added together, and these operations never create breaks or sharp points anywhere on the real number line.
 
 A simple example is the cubic polynomial \( y = x^3 - 3x \). Its graph is a single unbroken curve, so it is continuous everywhere. It has two turning points, one near \( x = -1 \) and one near \( x = 1 \), and at each of these the curve bends gradually rather than forming a sharp corner, so it is smooth there as well. Checking a point confirms there is no break: at \( x = 2 \) the output is
@@ -42,13 +42,13 @@ and as \( x \) moves slightly away from 2, the output changes only slightly, whi
 [/llm-response]
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 other functions that are both continuous and smooth in the conext of college math in a single table without follow-up message.
 [/task-instruction]
 
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 | Function family | Example | Why continuous | Why smooth |
 |---|---|---|---|
 | Polynomial functions | \( y = x^4 - 3x^2 + 1 \) | No holes, jumps, or breaks anywhere | No sharp corners; tangent line exists everywhere |
@@ -66,12 +66,12 @@ other functions that are both continuous and smooth in the conext of college mat
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 is cube root function smooth in the context of calculus?
 [/task-instruction]
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 
 No — in the context of calculus, the cube root function \( y = \sqrt[3]{x} = x^{1/3} \) is continuous everywhere but **not smooth at \( x = 0 \)**. Its derivative is
 
@@ -86,12 +86,12 @@ which is undefined at \( x = 0 \) because it involves division by zero there. Ge
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 refine the table
 [/task-instruction]
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 | Function family | Example | Continuous? | Smooth (differentiable)? | Notes |
 |---|---|---|---|---|
 | Polynomial functions | \( y = x^4 - 3x^2 + 1 \) | Yes, for all real \( x \) | Yes, for all real \( x \) | No holes, jumps, corners, or vertical tangents anywhere |

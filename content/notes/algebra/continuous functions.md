@@ -23,13 +23,13 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 definition of continuous functions with concise explanations in the first paragraph, a simple example with concise explanations in the second paragraph, and the conditions under which they hold with concise explanations in the third paragraph, with variables placed in the prose and longer mathematical expressions centered on individual lines, for readers without much background in college algebra.
 [/task-instruction]
 
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 A continuous function is a function whose graph can be drawn without lifting the pen, meaning it has no holes, jumps, or breaks anywhere in its domain. Informally, small changes in the input produce small changes in the output, so the graph flows smoothly from left to right. Formally, a function \( f \) is continuous at a point \( x = c \) if three things hold: the function is defined at \( c \), the limit of \( f(x) \) as \( x \) approaches \( c \) exists, and that limit equals the function's value, written as
 
 \[

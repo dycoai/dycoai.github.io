@@ -22,14 +22,14 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 definition of odd power function with concise explanations in the first paragraph, a simple example with concise explanations in the second paragraph, and the conditions under which they hold with concise explanations in the third paragraph, with variables placed in the prose and longer mathematical expressions centered on individual lines, for readers without much background in college algebra.
 [/task-instruction]
 
 
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 An odd power function is a function of the form \( y = x^n \) where \( n \) is an odd whole number, such as 1, 3, 5, 7, and so on. Its defining feature is that it satisfies the symmetry rule \( f(-x) = -f(x) \), which means plugging in a negative input gives the negative of the output for the positive input. Graphically, this produces symmetry about the origin: the left half of the graph is the right half rotated 180 degrees. Odd power functions pass through the origin, and their two ends point in opposite directions, one rising and one falling.
 
 A simple example is the function \( y = x^3 \), where \( n = 3 \) is odd. Checking the symmetry rule at \( x = 2 \) gives \( f(2) = 8 \), and at \( x = -2 \) gives

@@ -21,14 +21,14 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 definition of power function with an even integer exponent with concise explanations in the first paragraph, a simple example with concise explanations in the second paragraph, and the conditions under which they hold with concise explanations in the third paragraph, with variables placed in the prose and longer mathematical expressions centered on individual lines, for readers without much background in college algebra.
 [/task-instruction]
 
 
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 A power function with an even integer exponent has the form \( y = x^n \) where \( n \) is an even whole number such as 2, 4, 6, and so on. Its defining feature is the symmetry rule \( f(-x) = f(x) \), meaning negative and positive inputs produce the same output, so the graph is a mirror image across the y-axis. The graph passes through the origin when the exponent is positive, and both ends point in the same direction, either both rising or both falling. These functions are also called even power functions, and they always produce nonnegative outputs when the exponent is positive.
 
 A simple example is \( y = x^2 \), the basic parabola, where \( n = 2 \) is even. At \( x = 3 \) the output is 9, and at \( x = -3 \) the output is

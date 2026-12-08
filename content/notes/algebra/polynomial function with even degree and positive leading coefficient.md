@@ -24,14 +24,14 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 definition of a polynomial function with even degree and positive leading coefficient with concise explanations in the first paragraph, a simple example with concise explanations in the second paragraph, and the conditions under which they hold with concise explanations in the third paragraph, with variables placed in the prose and longer mathematical expressions centered on individual lines, for readers without much background in college algebra.
 [/task-instruction]
 
 
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 A polynomial function with even degree and a positive leading coefficient is a polynomial whose highest power of the variable is an even whole number and whose coefficient on that highest-power term is greater than zero. For a polynomial written as \( y = a_n x^n + \cdots + a_1 x + a_0 \), the conditions are that \( n \) is even (such as 2, 4, 6, …) and \( a_n > 0 \). The key consequence is the end behavior: because the degree is even, both ends of the graph point in the same direction, and because the leading coefficient is positive, both ends rise upward. So as the input becomes very large positive or very large negative, the outputs increase without bound, written as
 
 \[

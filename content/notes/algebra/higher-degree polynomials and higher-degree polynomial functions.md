@@ -21,12 +21,12 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 definitions of higher-degree polynomials and higher-degree polynomial functions in the first and second paragraphs, comparisons in the third paragraphs.
 [/task-instruction]
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 A higher-degree polynomial is a polynomial whose degree is greater than 2, meaning its highest power of the variable is 3 or more. It is written as \( y = a_n x^n + \cdots + a_1 x + a_0 \), where \( n \geq 3 \) and the leading coefficient \( a_n \neq 0 \). The degree \( n \) is the largest exponent present after simplification, and the coefficients may be any real numbers. These polynomials include cubics (degree 3), quartics (degree 4), quintics (degree 5), and so on, and they are named by their degree. Unlike quadratics, their graphs are not simple parabolas and can have several turning points and a variety of end behaviors.
 
 A higher-degree polynomial function is the function defined by such a polynomial, mapping each real input \( x \) to the output \( y = a_n x^n + \cdots + a_1 x + a_0 \) with \( n \geq 3 \). Its domain is always all real numbers, since polynomial expressions accept every real input. The graph is a smooth, unbroken curve with no sharp corners or gaps, and it can have up to \( n - 1 \) turning points and up to \( n \) real x-intercepts. The range depends on whether the degree is even or odd: odd-degree functions have range all real numbers, while even-degree functions have a range bounded on one side. The leading coefficient and the parity of the degree together determine the end behavior of the graph.

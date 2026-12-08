@@ -21,13 +21,13 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 definition of constant function with concise explanations in the first paragraph, a simple example with concise explanations in the second paragraph, and the conditions under which they hold with concise explanations in the third paragraph, with variables placed in the prose and longer mathematical expressions centered on individual lines, for readers without much background in college algebra.
 [/task-instruction]
 
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 A constant function is a function whose output never changes, no matter what input is used. It is written in the form \( y = c \), where \( c \) is a fixed real number, and the variable \( x \) does not appear at all. Because every input produces the same output, the graph is a horizontal line at height \( c \), extending forever to the left and right. A constant function is technically a polynomial of degree 0, since the highest power of the variable is zero, and it has no steepness because its slope is always zero.
 
 A simple example is the function \( y = 3 \). Whatever input you choose, the output is 3: \( f(0) = 3 \), \( f(7) = 3 \), and even

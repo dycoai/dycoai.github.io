@@ -24,14 +24,14 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 definition of leading term of a polynomial function with concise explanations in the first paragraph, a simple example with concise explanations in the second paragraph, and the conditions under which they hold with concise explanations in the third paragraph, with variables placed in the prose and longer mathematical expressions centered on individual lines, for readers without much background in college algebra.
 [/task-instruction]
 
 
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 The leading term of a polynomial function is the term containing the highest power of the variable once the polynomial is written in descending order. For a polynomial \( y = a_n x^n + \cdots + a_1 x + a_0 \), the leading term is \( a_n x^n \), where \( n \) is the degree and \( a_n \) is the leading coefficient. It matters because the leading term alone determines the end behavior of the graph: as the input becomes very large positive or very large negative, the other terms become negligible compared with the leading term, so the graph eventually resembles the simple power function \( y = a_n x^n \).
 
 A simple example is the polynomial \( y = 3x^4 - 7x^3 + 2x - 5 \). Written in descending order, the highest power is 4, so the leading term is

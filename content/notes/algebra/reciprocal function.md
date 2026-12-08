@@ -23,12 +23,12 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 definition of reciprocal function with fractional powers with concise explanations in the first paragraph, a simple example with concise explanations in the second paragraph, and the conditions under which they hold with concise explanations in the third paragraph, with variables placed in the prose and longer mathematical expressions centered on individual lines, for readers without much background in college algebra.
 [/task-instruction]
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 A reciprocal function with fractional powers combines two ideas: the reciprocal, which puts the variable expression in a denominator, and a fractional exponent, which involves a root. It has the form \( y = x^{-m/n} \), where \( m \) and \( n \) are whole numbers with \( n \neq 0 \), and the negative exponent means reciprocal, since
 
 \[

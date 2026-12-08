@@ -20,12 +20,12 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 definition of number of intercepts and turning points of a polynomial with concise explanations in the first paragraph, a simple example with concise explanations in the second paragraph, and the conditions under which they hold with concise explanations in the third paragraph, with variables placed in the prose and longer mathematical expressions centered on individual lines, for readers without much background in college algebra.
 [/task-instruction]
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 The number of intercepts and turning points of a polynomial describes how many times its graph crosses the axes and how many times it changes direction. A polynomial of degree \( n \) can have at most \( n \) x-intercepts and at most \( n - 1 \) turning points, while it always has exactly one y-intercept. A turning point is a place where the graph changes from rising to falling or from falling to rising, forming a local peak or valley. These maximums are limits rather than guarantees: a polynomial may have fewer intercepts or turning points than the degree allows, but never more.
 
 A simple example is the quartic polynomial \( y = x^4 - 5x^2 + 4 \), which has degree 4. It can have at most 4 x-intercepts and at most 3 turning points. Factoring gives

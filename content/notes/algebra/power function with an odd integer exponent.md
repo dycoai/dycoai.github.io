@@ -20,14 +20,14 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 definition of power function with an odd integer exponent with concise explanations in the first paragraph, a simple example with concise explanations in the second paragraph, and the conditions under which they hold with concise explanations in the third paragraph, with variables placed in the prose and longer mathematical expressions centered on individual lines, for readers without much background in college algebra.
 [/task-instruction]
 
 
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 A power function with an odd integer exponent has the form \( y = x^n \) where \( n \) is an odd whole number such as 1, 3, 5, and so on. Its defining feature is the symmetry rule \( f(-x) = -f(x) \), meaning a negative input produces the negative of the output for the corresponding positive input, so the graph is symmetric about the origin. The graph passes through the origin when the exponent is positive, and the two ends point in opposite directions, one falling and one rising. These functions are also called odd power functions, and unlike even power functions, their outputs can be positive, negative, or zero.
 
 A simple example is \( y = x^3 \), the basic cubic, where \( n = 3 \) is odd. At \( x = 2 \) the output is 8, and at \( x = -2 \) the output is

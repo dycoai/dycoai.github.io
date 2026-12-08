@@ -24,7 +24,7 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 definition of power functions with fractional powers with concise explanations in the first paragraph, a simple example with concise explanations in the second paragraph, and the conditions under which they hold with concise explanations in the third paragraph, with variables placed in the prose and longer mathematical expressions centered on individual lines, for readers without much background in college algebra.
 [/task-instruction]
 
@@ -32,7 +32,7 @@ definition of power functions with fractional powers with concise explanations i
 
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 A power function with a fractional power has the form \( y = x^{m/n} \), where \( m \) and \( n \) are whole numbers with \( n \neq 0 \) and the fraction is not an integer. The fractional exponent is another way of writing a root combined with a power, since
 
 \[

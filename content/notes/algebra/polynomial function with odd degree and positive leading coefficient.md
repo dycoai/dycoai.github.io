@@ -23,11 +23,11 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 definition of a polynomial function with odd degree and positive leading coefficient with concise explanations in the first paragraph, a simple example with concise explanations in the second paragraph, and the conditions under which they hold with concise explanations in the third paragraph, with variables placed in the prose and longer mathematical expressions centered on individual lines, for readers without much background in college algebra.
 [/task-instruction]
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 A polynomial function with odd degree and a positive leading coefficient is a polynomial whose highest power of the variable is an odd whole number and whose coefficient on that highest-power term is greater than zero. For a polynomial written as \( y = a_n x^n + \cdots + a_1 x + a_0 \), the conditions are that \( n \) is odd (such as 1, 3, 5, …) and \( a_n > 0 \). The key consequence is the end behavior: because the degree is odd, the two ends of the graph point in opposite directions, and because the leading coefficient is positive, the left end falls downward while the right end rises upward. So as the input becomes very negative the outputs decrease without bound, and as the input becomes very positive the outputs increase without bound, written as
 
 \[

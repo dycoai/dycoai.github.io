@@ -22,12 +22,12 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction"]
+[task-instruction title="Task Instruction - DeepSeek"]
 polynomial function of degree 2 with concise explanations in the first paragraph, a simple example with concise explanations in the second paragraph, and the conditions under which they hold with concise explanations in the third paragraph, with variables placed in the prose and longer mathematical expressions centered on individual lines, for readers without much background in college algebra.
 [/task-instruction]
 
 
-[llm-response title="LLM Response"]
+[llm-response title="LLM Response - DeepSeek"]
 A polynomial function of degree 2 is a function whose highest power of \( x \) is 2, which makes it exactly the same thing as a quadratic function. Its general form is \( y = ax^2 + bx + c \), where \( a \), \( b \), and \( c \) are constants and \( a \neq 0 \). The degree is the largest exponent on the variable, so the term \( ax^2 \) is what gives the function degree 2. The graph of every degree-2 polynomial is a parabola, and the function is also called quadratic because "quad" refers to the square.
 
 A simple example is the function \( y = 3x^2 - 5x + 2 \), where \( a = 3 \), \( b = -5 \), and \( c = 2 \). The highest power is \( x^2 \), so the degree is 2. Because \( a = 3 \) is positive, the parabola opens upward. Its vertex can be located with
