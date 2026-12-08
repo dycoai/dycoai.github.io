@@ -4,7 +4,7 @@
   <div class="topic-search-input-row">
     {{ partial "ui/icon.html" "search" }}
     <label id="topic-search-label" class="search-sr-only" for="topic-search-input">Search note titles and content</label>
-    <input id="topic-search-input" type="search" placeholder="Search titles and content…" autocomplete="off" spellcheck="false">
+    <input id="topic-search-input" type="search" placeholder="Search titles and content…" title="Use quotation marks for an exact phrase, e.g. &quot;long division&quot;" autocomplete="off" spellcheck="false">
     <span class="search-count-message" data-search-count role="status" aria-live="polite"></span>
     <button type="button" data-search-close aria-label="Close search">Esc</button>
   </div>
@@ -22,7 +22,7 @@
   </div>
   <div class="search-result-facets filter-rows" data-search-facets role="group" aria-label="Filter matching notes" hidden></div>
   <div class="topic-search-scroll"><div data-search-results></div><button type="button" class="search-load-more" data-search-more hidden>Load more</button></div>
-  <footer class="topic-search-footer"><span>Search all published Topics</span><span class="search-keyboard-hint">↑ ↓ navigate · Enter open · Esc close</span><div class="search-size-controls"><output data-search-size aria-label="Search console dimensions" aria-live="off"></output><button type="button" data-search-size-reset aria-label="Reset search console size">Reset size</button></div></footer>
+  <footer class="topic-search-footer"><span>Use &quot;quotes&quot; for an exact phrase</span><span class="search-keyboard-hint">↑ ↓ navigate · Enter open · Esc close</span><div class="search-size-controls"><output data-search-size aria-label="Search console dimensions" aria-live="off"></output><button type="button" data-search-size-reset aria-label="Reset search console size">Reset size</button></div></footer>
   <button type="button" class="search-resize-corner" data-search-resize aria-label="Resize search console width and height" title="Drag to resize; arrow keys adjust size"></button>
 </dialog>
 {{- end -}}

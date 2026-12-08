@@ -3,7 +3,15 @@
 (() => {
   'use strict';
   const normalize = value => String(value).normalize('NFC').toLocaleLowerCase();
-  const wordsFor = query => [...new Set(normalize(query).trim().split(/\s+/).filter(Boolean))];
+  const wordsFor = query => {
+    const terms = [];
+    const pattern = /"([^"]*)"|“([^”]*)”|([^\s"“”]+)/g;
+    for (const match of normalize(query).matchAll(pattern)) {
+      const term = (match[1] ?? match[2] ?? match[3]).trim();
+      if (term) terms.push(term);
+    }
+    return [...new Set(terms)];
+  };
   const matches = (note, words, scope) => {
     const text = scope === 'title' ? note.titleText : note.titleText + ' ' + note.contentText;
     return words.every(word => text.includes(word));
