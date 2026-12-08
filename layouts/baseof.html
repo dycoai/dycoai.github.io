@@ -31,7 +31,7 @@
   {{ if not (or (eq .Kind "404") .IsHome (and (eq .Kind "section") .Params.subject_id) (and .IsPage (eq .Section "notes")) (eq .Section "subjects") (eq .Section "integrated") (eq .RelPermalink ("about/" | relLangURL))) }}<button type="button" class="icon-button page-reset" data-page-reset title="Reset this page" aria-label="Reset this page">{{ partial "ui/icon.html" "reset" }}</button>{{ end }}
 </header>
 <main class="main" id="main-content">{{ block "main" . }}{{ end }}</main>
-<footer class="site-footer">DyCoAI · Science Publishing with Hugo</footer>
+<footer class="site-footer">© 2026 DyCoAI. All rights reserved.</footer>
 </div>
 {{ partial "search/dialog.html" . }}
 </div>
