@@ -244,5 +244,5 @@ definitions of x-intercept and y-interecpt with concise explanations including t
 
 
 [alert]
-AI-generated responses may contain errors and should be checked against reliable sources.
+AI-generated responses may contain errors. Please review carefully.
 [/alert]

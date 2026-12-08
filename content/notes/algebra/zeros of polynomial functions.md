@@ -47,5 +47,5 @@ Setting each factor equal to zero yields \( x = 2 \) and \( x = -2 \), so the po
 
 
 [alert]
-AI-generated responses may contain errors and should be checked against reliable sources.
+AI-generated responses may contain errors. Please review carefully.
 [/alert]

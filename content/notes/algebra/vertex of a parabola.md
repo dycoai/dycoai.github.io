@@ -104,5 +104,5 @@ and the turning point is a minimum when \( a > 0 \) and a maximum when \( a < 0 
 
 
 [alert]
-AI-generated responses may contain errors and should be checked against reliable sources.
+AI-generated responses may contain errors. Please review carefully.
 [/alert]

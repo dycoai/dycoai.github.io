@@ -58,5 +58,5 @@ Again the degree is 2 and we get 2 linear factors — this example shows why all
 
 
 [alert]
-AI-generated responses may contain errors and should be checked against reliable sources.
+AI-generated responses may contain errors. Please review carefully.
 [/alert]

@@ -41,5 +41,5 @@ The standard form holds for any quadratic function, meaning any function whose h
 
 
 [alert]
-AI-generated responses may contain errors and should be checked against reliable sources.
+AI-generated responses may contain errors. Please review carefully.
 [/alert]

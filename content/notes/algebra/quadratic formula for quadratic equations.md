@@ -56,5 +56,5 @@ The formula holds for every quadratic equation with real coefficients as long as
 
 
 [alert]
-AI-generated responses may contain errors and should be checked against reliable sources.
+AI-generated responses may contain errors. Please review carefully.
 [/alert]

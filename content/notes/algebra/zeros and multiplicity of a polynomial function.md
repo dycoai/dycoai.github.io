@@ -65,5 +65,5 @@ Because the multiplicity at \( x = -2 \) is even, the graph touches the axis and
 
 
 [alert]
-AI-generated responses may contain errors and should be checked against reliable sources.
+AI-generated responses may contain errors. Please review carefully.
 [/alert]

@@ -47,5 +47,5 @@ that is, all \(x \ge -5\) except \(x = 2\). As a check, \(g(4) = \sqrt{9}/(4-2) 
 
 
 [alert]
-AI-generated responses may contain errors and should be checked against reliable sources.
+AI-generated responses may contain errors. Please review carefully.
 [/alert]

@@ -51,5 +51,5 @@ has degree \( 3 \) (odd) with leading coefficient \( 1 \), so its ends point in 
 
 
 [alert]
-AI-generated responses may contain errors and should be checked against reliable sources.
+AI-generated responses may contain errors. Please review carefully.
 [/alert]

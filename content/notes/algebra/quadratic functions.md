@@ -42,5 +42,5 @@ For a quadratic function to hold (that is, to genuinely be quadratic), three con
 
 
 [alert]
-AI-generated responses may contain errors and should be checked against reliable sources.
+AI-generated responses may contain errors. Please review carefully.
 [/alert]
