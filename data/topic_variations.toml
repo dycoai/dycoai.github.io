@@ -65,3 +65,11 @@ label = "Framework"
 [[variations]]
 id = "forms"
 label = "Forms"
+
+[[variations]]
+id = "method"
+label = "Method"
+
+[[variations]]
+id = "comparison"
+label = "Comparison"
