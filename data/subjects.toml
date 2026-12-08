@@ -94,3 +94,8 @@ active = true
 title = "Mathematical Methodology"
 weight = 100
 active = true
+
+[identity-function]
+title = "Identity Function"
+weight = 100
+active = false
