@@ -20,6 +20,9 @@ dark_background = "#252e2b"
 dark_border = "#4a5d58"
 dark_heading_color = "#a3d0b5"
 dark_text_color = "#e6eae2"
+auto_insert = false
+insert_position = "end"
+insert_order = 100
 
 [[blocks]]
 name = "Task Instruction"
@@ -39,6 +42,9 @@ dark_text_color = "#e6eae2"
 radius = 12
 padding = 24
 content = ""
+auto_insert = false
+insert_position = "end"
+insert_order = 100
 
 [[blocks]]
 name = "LLM Response"
@@ -58,6 +64,9 @@ dark_text_color = "#e6eae2"
 radius = 12
 padding = 24
 content = ""
+auto_insert = false
+insert_position = "end"
+insert_order = 100
 
 [[blocks]]
 name = "Learning Note"
@@ -77,6 +86,9 @@ width = 100
 radius = 12
 padding = 24
 content = ""
+auto_insert = false
+insert_position = "end"
+insert_order = 100
 
 [[blocks]]
 name = "Learning Summary"
@@ -96,6 +108,9 @@ width = 100
 radius = 12
 padding = 24
 content = ""
+auto_insert = false
+insert_position = "end"
+insert_order = 100
 
 [[blocks]]
 name = "Alert"
@@ -115,3 +130,6 @@ dark_border = "#414d45"
 dark_heading_color = "#d4b27c"
 dark_text_color = "#e6eae2"
 content = "AI-generated responses may contain errors. Please review carefully."
+auto_insert = true
+insert_position = "end"
+insert_order = 100
