@@ -112,4 +112,7 @@ definitions of addition, subtraction, multiplication, and division with detailed
 **Example 5: \(9 \div 1 = 9\).** Dividing by 1 asks how many times 1 is contained in 9—since each group is a single unit, there are 9 groups. So \(9 \div 1 = 9\). This shows that 1 acts as the multiplicative identity in reverse: dividing by 1 leaves any number unchanged, since \(9 \times 1 = 9\).
 [/llm-response]
 
+[alert]
+AI-generated responses may contain errors and should be checked against reliable sources.
+[/alert]
 

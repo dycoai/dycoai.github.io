@@ -42,3 +42,6 @@ The vertex form holds for any quadratic function, provided that the coefficient 
 [/llm-response]
 
 
+[alert]
+AI-generated responses may contain errors and should be checked against reliable sources.
+[/alert]

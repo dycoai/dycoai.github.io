@@ -1,8 +1,9 @@
 # Single source of writing-block headings, generated IDs, icons and appearance.
-# Canonical IDs are derived from heading: "Task Instruction" -> "task-instruction".
+# Canonical IDs are derived from name: "Task Instruction" -> "task-instruction".
 # Add or edit blocks here, or override this file in your site's data/ directory.
 
 [[blocks]]
+name = "Standard Text"
 heading = "Standard Text"
 style = "plain"
 icon = "none"
@@ -21,6 +22,7 @@ dark_heading_color = "#a3d0b5"
 dark_text_color = "#e6eae2"
 
 [[blocks]]
+name = "Task Instruction"
 heading = "Task Instruction"
 icon = "message-circle"
 style = "panel"
@@ -39,6 +41,7 @@ padding = 24
 content = ""
 
 [[blocks]]
+name = "LLM Response"
 heading = "LLM Response"
 icon = "bot"
 style = "panel"
@@ -57,6 +60,7 @@ padding = 24
 content = ""
 
 [[blocks]]
+name = "Learning Note"
 heading = "Learning Note"
 icon = "sliders-horizontal"
 style = "note"
@@ -75,6 +79,7 @@ padding = 24
 content = ""
 
 [[blocks]]
+name = "Learning Summary"
 heading = "Learning Summary"
 icon = "book-open"
 style = "note"
@@ -91,3 +96,22 @@ width = 100
 radius = 12
 padding = 24
 content = ""
+
+[[blocks]]
+name = "Alert"
+heading = ""
+style = "alert"
+icon = "none"
+align = "left"
+width = 96
+radius = 9
+padding = 16
+background = "#ffffff"
+border = "#e4e7e5"
+heading_color = "#926c35"
+text_color = "#242b27"
+dark_background = "#252b29"
+dark_border = "#414d45"
+dark_heading_color = "#d4b27c"
+dark_text_color = "#e6eae2"
+content = "AI-generated responses may contain errors and should be checked against reliable sources."

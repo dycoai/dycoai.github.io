@@ -59,3 +59,6 @@ essential terminology of polynomial functions with concise explanations in each 
 [/llm-response]
 
 
+[alert]
+AI-generated responses may contain errors and should be checked against reliable sources.
+[/alert]

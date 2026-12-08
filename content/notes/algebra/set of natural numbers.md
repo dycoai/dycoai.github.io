@@ -49,3 +49,7 @@ a + b \in \mathbb{N} \quad \text{and} \quad a \cdot b \in \mathbb{N}.
 
 It is well ordered, so every nonempty subset \(S \subseteq \mathbb{N}\) has a least element. It also satisfies the principle of mathematical induction: if \(P(1)\) is true and \(P(k)\) implies \(P(k+1)\) for every \(k \in \mathbb{N}\), then \(P(n)\) is true for all \(n \in \mathbb{N}\). Finally, \(\mathbb{N}\) contains no additive identity unless \(0\) is included, so subtraction and division are not generally closed operations on \(\mathbb{N}\).
 [/llm-response]
+
+[alert]
+AI-generated responses may contain errors and should be checked against reliable sources.
+[/alert]

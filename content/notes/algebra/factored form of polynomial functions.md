@@ -46,3 +46,6 @@ Thus the factored form shows at a glance that the polynomial has three distinct 
 
 
 
+[alert]
+AI-generated responses may contain errors and should be checked against reliable sources.
+[/alert]

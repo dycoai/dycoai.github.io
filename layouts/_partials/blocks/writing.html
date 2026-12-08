@@ -2,7 +2,7 @@
 {{- $registry := partial "blocks/registry.html" . -}}
 {{- $config := index $registry $kind -}}
 {{- if not $config -}}
-  {{- errorf "Unknown writing block %q; add its heading to data/writing_blocks.toml" $kind -}}
+  {{- errorf "Unknown writing block %q; add its name to data/writing_blocks.toml" $kind -}}
 {{- else if eq $config.style "plain" -}}
   {{- .body | safeHTML -}}
 {{- else -}}
@@ -10,7 +10,11 @@
   {{- $variables := dict "background" "light-bg" "border" "light-border" "heading_color" "light-title" "text_color" "light-text" "dark_background" "dark-bg" "dark_border" "dark-border" "dark_heading_color" "dark-title" "dark_text_color" "dark-text" -}}
   {{- range $field,$variable := $variables -}}{{- with index $config $field -}}{{- $css = printf "%s--writing-%s:%s;" $css $variable . -}}{{- end -}}{{- end -}}
   <section class="writing-block writing-{{ $config.id }}" data-writing-block="{{ $config.id }}" data-writing-style="{{ $config.style }}" data-writing-align="{{ $config.align }}" style="{{ $css | safeCSS }}">
-    <div class="writing-block-title">{{ if ne $config.icon "none" }}{{ partial "blocks/writing-icon.html" $config.icon }}{{ end }}<span>{{ .title | default $config.heading }}</span></div>
+    {{- $title := .title | default $config.heading -}}
+    {{- if .titleSet -}}{{- $title = .title -}}{{- end -}}
+    {{ if eq $config.style "alert" }}<svg class="alert-symbol" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M10.3 4.5a2 2 0 0 1 3.4 0l8 13.7a2 2 0 0 1-1.7 3H4a2 2 0 0 1-1.7-3Z" stroke-linejoin="round"/><path d="M12 9v5" stroke-linecap="round"/><circle cx="12" cy="17.5" r=".8" fill="currentColor" stroke="none"/></svg><div class="alert-copy">{{ end }}
+    {{ if strings.TrimSpace $title }}<div class="writing-block-title">{{ if ne $config.icon "none" }}{{ partial "blocks/writing-icon.html" $config.icon }}{{ end }}<span>{{ $title }}</span></div>{{ end }}
     <div class="writing-block-content">{{ .body | safeHTML }}</div>
+    {{ if eq $config.style "alert" }}</div>{{ end }}
   </section>
 {{- end -}}

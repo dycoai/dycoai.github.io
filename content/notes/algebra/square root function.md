@@ -46,3 +46,6 @@ that is, all \(x \ge -5\) except \(x = 2\). As a check, \(g(4) = \sqrt{9}/(4-2) 
 [/llm-response]
 
 
+[alert]
+AI-generated responses may contain errors and should be checked against reliable sources.
+[/alert]

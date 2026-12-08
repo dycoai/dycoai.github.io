@@ -53,3 +53,6 @@ and the parabola opens upward when \( a > 0 \) and downward when \( a < 0 \). Th
 [/llm-response]
 
 
+[alert]
+AI-generated responses may contain errors and should be checked against reliable sources.
+[/alert]

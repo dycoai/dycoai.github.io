@@ -129,3 +129,6 @@ A basis for the null space is the single vector
 The null space is the set of all scalar multiples of this vector, which is a line through the origin in two-dimensional space.
 [/llm-response]
 
+[alert]
+AI-generated responses may contain errors and should be checked against reliable sources.
+[/alert]

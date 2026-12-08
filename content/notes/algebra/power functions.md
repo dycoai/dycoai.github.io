@@ -41,3 +41,6 @@ These functions hold under fairly general conditions: the constant \( a \) can b
 [/llm-response]
 
 
+[alert]
+AI-generated responses may contain errors and should be checked against reliable sources.
+[/alert]

@@ -39,3 +39,6 @@ a concrete example of procedure of identifying the degree of a polynomial functi
 [/llm-response]
 
 
+[alert]
+AI-generated responses may contain errors and should be checked against reliable sources.
+[/alert]

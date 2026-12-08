@@ -40,3 +40,6 @@ The standard form holds for any quadratic function, meaning any function whose h
 [/llm-response]
 
 
+[alert]
+AI-generated responses may contain errors and should be checked against reliable sources.
+[/alert]

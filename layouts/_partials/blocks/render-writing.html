@@ -14,9 +14,10 @@
     {{- if not (strings.HasSuffix $opening "</p>") -}}{{- $body = printf "<p>%s" $body -}}{{- end -}}
     {{- if not (strings.HasPrefix $closing "<p>") -}}{{- $body = printf "%s</p>" $body -}}{{- end -}}
     {{- $title := "" -}}
+    {{- $titleSet := false -}}
     {{- $attrs := $opening | htmlUnescape | replaceRE `[“”]` `"` -}}
-    {{- with findRESubmatch `title="([^"]*)"` $attrs 1 -}}{{- $title = index (index . 0) 1 -}}{{- end -}}
-    {{- $block := partial "blocks/writing.html" (dict "kind" $kind "title" $title "body" $body) -}}
+    {{- with findRESubmatch `title="([^"]*)"` $attrs 1 -}}{{- $title = index (index . 0) 1 -}}{{- $titleSet = true -}}{{- end -}}
+    {{- $block := partial "blocks/writing.html" (dict "kind" $kind "title" $title "titleSet" $titleSet "body" $body) -}}
     {{- $html = replace $html $match $block -}}
   {{- end -}}
 {{- end -}}

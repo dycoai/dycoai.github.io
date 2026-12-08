@@ -92,3 +92,6 @@ So the polynomial has a local maximum at \( (-1, 4) \) and a local minimum at \(
 
 
 
+[alert]
+AI-generated responses may contain errors and should be checked against reliable sources.
+[/alert]

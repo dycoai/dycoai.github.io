@@ -61,3 +61,6 @@ so the condition \( f(-x) = -f(x) \) holds for every real input, and the domain 
 [/task-instruction]
 
 
+[alert]
+AI-generated responses may contain errors and should be checked against reliable sources.
+[/alert]

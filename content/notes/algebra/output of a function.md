@@ -42,3 +42,6 @@ The idea of an output holds for any function, quadratic or otherwise, provided e
 [/llm-response]
 
 
+[alert]
+AI-generated responses may contain errors and should be checked against reliable sources.
+[/alert]

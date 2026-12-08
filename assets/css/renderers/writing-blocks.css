@@ -24,3 +24,14 @@
 #app .writing-block .dycoai-algorithm .ps-algorithm{background:transparent;border-color:currentColor}
 #app .writing-block .dycoai-reference-number{color:inherit}
 #app .writing-block .dycoai-reference-backlinks a{color:var(--writing-title)}
+
+/* Compact Alert style, matching the approved writing-block mockup. */
+.prose .writing-block[data-writing-style="alert"]{display:flex;align-items:flex-start;gap:12px;margin-top:12px;padding:14px var(--writing-padding,16px);border-left:3px solid var(--writing-title);background:transparent;text-align:left}
+[data-writing-style="alert"] .alert-symbol{width:19px;height:19px;flex:none;margin-top:2px;color:var(--writing-title)}
+[data-writing-style="alert"] .alert-copy{min-width:0;flex:1}
+.prose [data-writing-style="alert"] .writing-block-title{margin:0 0 5px;font:600 13.5px/1.6 Inter,ui-sans-serif,system-ui,sans-serif;color:var(--writing-text)}
+.prose [data-writing-style="alert"] .writing-block-title .writing-block-icon{display:none}
+.prose [data-writing-style="alert"] .writing-block-content,.prose [data-writing-style="alert"] .writing-block-content p{font:400 13px/1.75 Inter,ui-sans-serif,system-ui,sans-serif;color:var(--writing-text);background:transparent;margin:0;padding:0}
+.prose [data-writing-style="alert"] .writing-block-content p+p{margin-top:8px}
+.prose .writing-block:has(+[data-writing-style="alert"]){margin-bottom:0}
+@media(max-width:640px){.prose .writing-block[data-writing-style="alert"]{padding:12px 14px;gap:10px}}

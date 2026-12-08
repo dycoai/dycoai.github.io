@@ -65,3 +65,6 @@ and it applies whether the parabola opens upward (\( a > 0 \)) or downward (\( a
 [/llm-response]
 
 
+[alert]
+AI-generated responses may contain errors and should be checked against reliable sources.
+[/alert]

@@ -57,3 +57,6 @@ which are irrational, confirming that the only rational roots were \(1\) and \(-
 [/llm-response]
 
 
+[alert]
+AI-generated responses may contain errors and should be checked against reliable sources.
+[/alert]

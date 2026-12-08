@@ -83,3 +83,6 @@ This is the vertex form because it is written as \( a(x - h)^2 + k \) with verte
 [/llm-response]
 
 
+[alert]
+AI-generated responses may contain errors and should be checked against reliable sources.
+[/alert]

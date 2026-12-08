@@ -33,3 +33,6 @@ A concrete identification example is \( g(x) = 5x^3 - \frac{2}{x} + 7 \). Examin
 [/llm-response]
 
 
+[alert]
+AI-generated responses may contain errors and should be checked against reliable sources.
+[/alert]

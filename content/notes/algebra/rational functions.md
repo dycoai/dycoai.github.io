@@ -50,3 +50,6 @@ These functions hold under general conditions: the numerator \( p(x) \) and deno
 
 
 
+[alert]
+AI-generated responses may contain errors and should be checked against reliable sources.
+[/alert]

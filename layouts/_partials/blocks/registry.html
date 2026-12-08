@@ -3,12 +3,13 @@
 {{- $icons := slice "none" "message-circle" "bot" "sliders-horizontal" "book-open" -}}
 {{- $colorFields := slice "background" "border" "heading_color" "text_color" "dark_background" "dark_border" "dark_heading_color" "dark_text_color" -}}
 {{- range hugo.Data.writing_blocks.blocks -}}
-  {{- if isset . "id" -}}{{- errorf "writing_blocks: IDs are generated from heading; remove the id field" -}}{{- end -}}
+  {{- if isset . "id" -}}{{- errorf "writing_blocks: IDs are generated from name; remove the id field" -}}{{- end -}}
   {{- $heading := .heading | default "" -}}
-  {{- $id := $heading | urlize -}}
-  {{- if not (findRE `^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$` $id) -}}{{- errorf "writing_blocks: heading %q must produce a lowercase hyphenated ID" $heading -}}{{- end -}}
+  {{- $name := .name | default "" -}}
+  {{- $id := $name | urlize -}}
+  {{- if not (findRE `^[a-z][a-z0-9]*(?:-[a-z0-9]+)*$` $id) -}}{{- errorf "writing_blocks: name %q must produce a lowercase hyphenated ID" $name -}}{{- end -}}
   {{- $style := .style | default "panel" -}}
-  {{- if not (in (slice "plain" "panel" "note") $style) -}}{{- errorf "writing_blocks: %q has unsupported style %q" $heading $style -}}{{- end -}}
+  {{- if not (in (slice "plain" "panel" "note" "alert") $style) -}}{{- errorf "writing_blocks: %q has unsupported style %q" $heading $style -}}{{- end -}}
   {{- $icon := .icon | default "none" -}}
   {{- if not (in $icons $icon) -}}{{- errorf "writing_blocks: %q has unsupported icon %q" $heading $icon -}}{{- end -}}
   {{- $align := .align | default "left" -}}
@@ -24,7 +25,7 @@
   {{- range $field := $colorFields -}}
     {{- with index $entry $field -}}{{- if not (findRE `^#[0-9a-fA-F]{6}$` .) -}}{{- errorf "writing_blocks: %q %s must be a six-digit hex color" $heading $field -}}{{- end -}}{{- end -}}
   {{- end -}}
-  {{- $config := merge . (dict "id" $id "heading" $heading "style" $style "icon" $icon "align" $align "width" $width "radius" $radius "padding" $padding) -}}
+  {{- $config := merge . (dict "id" $id "heading" $heading "name" $name "style" $style "icon" $icon "align" $align "width" $width "radius" $radius "padding" $padding) -}}
   {{- $ids := slice $id -}}
   {{- with .aliases -}}
     {{- if not (reflect.IsSlice .) -}}{{- errorf "writing_blocks: aliases for %q must be a list" $heading -}}{{- else -}}{{- $ids = $ids | append . -}}{{- end -}}

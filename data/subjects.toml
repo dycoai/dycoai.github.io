@@ -2,67 +2,95 @@
 title = "Prompt Engineering"
 description = "Writing, testing, and improving instructions for language models."
 weight = 3
+active = false
+
 [linear-algebra]
 title = "Linear Algebra"
 description = "Vectors, matrices, systems, and linear transformations."
 weight = 2
+active = true
+
 [algebra]
 title = "Algebra"
 description = "Expressions, equations, functions, and polynomials."
 weight = 1
+active = true
+
 [statistics]
 title = "Statistics"
 description = "Data, probability, distributions, and statistical inference."
 weight = 100
+active = true
+
 [agentic-ai]
 title = "Agentic AI"
 description = "Agents, tools, planning, and autonomous workflows."
 weight = 100
+active = true
 
 [geometry]
 title = "Geometry"
 description = "Shapes, space, angles, and geometric relationships."
 weight = 100
+active = true
 
-[new-folder]
-title = "New Folder"
-weight = 100
 [paper-reading]
 title = "Paper Reading"
 description = "Reading, understanding, and evaluating research papers."
 weight = 100
+active = true
 
 [precalculus]
 title = "Precalculus"
 description = "Functions, trigonometry, and foundations for calculus."
 weight = 100
+active = true
 
 [calculus]
 title = "Calculus"
 description = "Limits, derivatives, integrals, and continuous change."
 weight = 100
+active = true
 
 [machine-learning]
 description = "Models, architectures, frameworks, and learning algorithms."
+active = true
 
 [task-instructions]
 title = "Task Instructions"
 description = "Reusable task instructions, often called prompts, for working with LLMs and agents."
 weight = 100
+active = true
 
 [neural-network]
 title = "Neural Networks"
 description = "Neurons, layers, architectures, and network training."
 weight = 100
-
+active = true
 
 [trigonometry]
 title = "Trigonometry"
 description = "Angles, triangles, and trigonometric functions."
 weight = 100
-
+active = true
 
 [probability]
 title = "Probability"
 description = "Random events, uncertainty, and probability distributions."
 weight = 100
+active = true
+
+[agentic-tasks]
+title = "Agentic Tasks"
+weight = 100
+active = true
+
+[agentic-language]
+title = "Agentic Language"
+weight = 100
+active = true
+
+[mathematical-methodology]
+title = "Mathematical Methodology"
+weight = 100
+active = true

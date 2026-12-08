@@ -45,3 +45,6 @@ is a true squaring function.
 [/llm-response]
 
 
+[alert]
+AI-generated responses may contain errors and should be checked against reliable sources.
+[/alert]

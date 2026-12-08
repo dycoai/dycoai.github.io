@@ -68,3 +68,6 @@ The imaginary terms cancel, leaving the real number 5. This "difference of squar
 
 
 
+[alert]
+AI-generated responses may contain errors and should be checked against reliable sources.
+[/alert]

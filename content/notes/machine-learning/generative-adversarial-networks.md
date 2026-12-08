@@ -33,3 +33,6 @@ For a GAN to work well, several conditions should hold. First, **the discriminat
 [/llm-response]
 
 
+[alert]
+AI-generated responses may contain errors and should be checked against reliable sources.
+[/alert]

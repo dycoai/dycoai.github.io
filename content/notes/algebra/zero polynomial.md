@@ -47,3 +47,6 @@ These statements hold under the usual rules of polynomial arithmetic: the zero p
 [/llm-response]
 
 
+[alert]
+AI-generated responses may contain errors and should be checked against reliable sources.
+[/alert]

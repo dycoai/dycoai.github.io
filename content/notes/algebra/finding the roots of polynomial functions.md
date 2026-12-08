@@ -99,3 +99,6 @@ Solving the two linear equations \(x + 3 = 2\) and \(x + 3 = -2\) yields \(x = -
 [/llm-response]
 
 
+[alert]
+AI-generated responses may contain errors and should be checked against reliable sources.
+[/alert]

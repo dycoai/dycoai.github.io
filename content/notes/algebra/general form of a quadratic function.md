@@ -47,3 +47,6 @@ These functions hold under broad conditions: the coefficients \( a \), \( b \), 
 [/llm-response]
 
 
+[alert]
+AI-generated responses may contain errors and should be checked against reliable sources.
+[/alert]

@@ -64,3 +64,6 @@ Here \( a = 1 \), \( b = -4 \), and \( c = 3 \). Opening direction: since \( a =
 [/llm-response]
 
 
+[alert]
+AI-generated responses may contain errors and should be checked against reliable sources.
+[/alert]

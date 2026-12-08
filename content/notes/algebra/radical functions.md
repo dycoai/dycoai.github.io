@@ -48,3 +48,6 @@ These functions hold under conditions set by the index \( n \) and the expressio
 
 
 
+[alert]
+AI-generated responses may contain errors and should be checked against reliable sources.
+[/alert]

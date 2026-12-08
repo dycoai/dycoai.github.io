@@ -71,3 +71,6 @@ also has degree 4 and so may have up to 3 turning points, but its graph has just
 
 
 
+[alert]
+AI-generated responses may contain errors and should be checked against reliable sources.
+[/alert]

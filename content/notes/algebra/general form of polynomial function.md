@@ -34,3 +34,6 @@ A simple example is \( f(x) = 3x^4 - 2x^3 + 5x - 6 \). The degree is \( 4 \) bec
 [/llm-response]
 
 
+[alert]
+AI-generated responses may contain errors and should be checked against reliable sources.
+[/alert]

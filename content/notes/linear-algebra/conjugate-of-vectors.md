@@ -66,3 +66,6 @@ These conditions hold because each component obeys the same rules for complex nu
 [/llm-response]
 
 
+[alert]
+AI-generated responses may contain errors and should be checked against reliable sources.
+[/alert]

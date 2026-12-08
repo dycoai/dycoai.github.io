@@ -222,3 +222,6 @@ a concrete example of procedure of identifying the end behavior of a polynomial 
 
 
 
+[alert]
+AI-generated responses may contain errors and should be checked against reliable sources.
+[/alert]

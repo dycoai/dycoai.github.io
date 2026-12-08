@@ -30,3 +30,6 @@ A learned vector is a dense, fixed-length array of real numbers whose values are
 [/llm-response]
 
 
+[alert]
+AI-generated responses may contain errors and should be checked against reliable sources.
+[/alert]
