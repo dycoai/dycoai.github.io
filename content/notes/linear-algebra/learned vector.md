@@ -20,7 +20,7 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 definition of learned vector with detailed explanations in one paragraph.
 [/task-instruction]
 

@@ -23,7 +23,7 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 definition of long division notation with concise explanations in the first paragraph, multiple typical examples with oncise explanations in the following, and the conditions for which to apply in the last paragraph. With variables placed in the prose and longer mathematical expressions centered on individual lines, for readers without much background in college algebra.
 [/task-instruction]
 

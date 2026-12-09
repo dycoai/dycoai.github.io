@@ -1,6 +1,6 @@
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 definition of divisor as a factor of the dividend with concise explanations in the first paragraph, a simple example with concise explanations in the second paragraph, and the conditions under which they hold with concise explanations in the third paragraph, with explanatory variables placed in the prose and longer mathematical expressions or calculation steps centered on individual lines, for readers without much background in college algebra.
 [/task-instruction]
 

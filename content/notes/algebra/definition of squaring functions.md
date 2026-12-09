@@ -21,7 +21,7 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 definition of a squaring function with concise explanations and conditions for which to hold in the first paragraph, procedure for differentiating a squaring function among multiple functions with concise explanations in the second paragraph. Make sure the variables for explanations should be placed in the prose, while the longer mathematical expressions should be placed in the center of individual lines.
 [/task-instruction]
 

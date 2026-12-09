@@ -21,7 +21,7 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 essential terminology of polynomial functions with concise explanations in each of the paragraphs of varying lengths based on the information density of each of the explained polynomial function terminologies.
 [/task-instruction]
 

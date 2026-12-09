@@ -22,7 +22,7 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 definition of evaluating the derivative of polynomial function f(x) = (x-1)^2(x+2) to find its turning points with simple abstract procedural explanations in the first paragraph, with variables placed in the prose, while the longer mathematical expressions to be placed in the center of individual lines, then the detailed explanations for each of the essential calculation steps in which each of the essential terminologies should be self-explanatory, also make sure the polynomials should be displayed in the center of the individual lines,while the variables should be placed in the prose.
 [/task-instruction]
 

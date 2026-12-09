@@ -22,7 +22,7 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 definition of finding the zeros of higher degree polynomials with concise explanations in the first paragraph, challenges of finding the zeros of higher degree polynomials with concise explanations in the second paragraph, for readers without much college level math background.
 [/task-instruction]
 
@@ -34,7 +34,7 @@ The main challenge is that there is no general formula like the quadratic formul
 [/llm-response]
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 challenges of finding the zeros of higher degree polynomials with concise explanations in structured combination of paragraphs as prose and lines for demonstrations of mathematical expressions, with variables placed in the prose, while the longer mathematical expressions placed in the center of individual lines.
 [/task-instruction]
 

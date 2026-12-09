@@ -21,7 +21,7 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 definition of the factord form of a polynomial function f(x) = (x+5)(x-1)^3(x-3) with concise explanations for each of its essential characteristics, then interpretations for its factors, zeros, multiplicities with concise explanations in structured combination of paragraphs as prose and lines for demonstrations of mathematical expressions, with variables placed in the prose, while the longer mathematical expressions placed in the center of individual lines.
 [/task-instruction]
 

@@ -23,7 +23,7 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 is it correct to say that the graphs of polynomial functions are both continuous and smooth with concise explanations in the first paragraph, a simple example with concise explanations in the second paragraph. with variables placed in the prose and longer mathematical expressions centered on individual lines, for readers without much background in college algebra.
 [/task-instruction]
 
@@ -42,7 +42,7 @@ and as \( x \) moves slightly away from 2, the output changes only slightly, whi
 [/llm-response]
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 other functions that are both continuous and smooth in the conext of college math in a single table without follow-up message.
 [/task-instruction]
 
@@ -66,7 +66,7 @@ other functions that are both continuous and smooth in the conext of college mat
 
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 is cube root function smooth in the context of calculus?
 [/task-instruction]
 
@@ -86,7 +86,7 @@ which is undefined at \( x = 0 \) because it involves division by zero there. Ge
 
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 refine the table
 [/task-instruction]
 

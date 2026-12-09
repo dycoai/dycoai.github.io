@@ -20,7 +20,7 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 definition of general form of a polynomial function with detailed explanations for each of its essential characteristics in the first paragraph, each component of a polynomial function with detailed explanations in the second paragraph, a simple example illustrating its essential components in the third paragraph.
 [/task-instruction]
 

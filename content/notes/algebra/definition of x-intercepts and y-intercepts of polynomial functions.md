@@ -22,7 +22,7 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 definition of x-interrcepts and y-intercepts of polynomial functions with simple abstract explanations in the first paragraph, with variables placed in the prose, while the longer mathematical expressions to be placed in the center of individual lines, then a concrete example of finding the x- and y-intercepts of a polynomial function, with concise explanations for each of the calculation steps, also make sure the mathematical expressions should be placed in the center of the individual lines, while the variables should be placed in the prose.
 [/task-instruction]
 
@@ -79,7 +79,7 @@ So the graph of the polynomial crosses the horizontal axis at \( (2, 0) \) and \
 [/llm-response]
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 Python code snippets to find the x-intercepts and y-intercept of a polynomial function f(x) = x^2 - 5x +6 in a coding block, with annotations for working mechanism of the code snippets under the coding block.
 [/task-instruction]
 
@@ -110,7 +110,7 @@ This block uses SymPy, a symbolic mathematics library, to find both intercepts e
 [/llm-response]
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 Python code snippets to find the x-intercepts and y-intercept of a polynomial function f(x) = x^2 - 5x +6 first, then plot this polynomial function with x-intercepts and y-intercept highlighted in the graph, in a single coding block, with annotations for working mechanism of the code snippets under the coding block.
 [/task-instruction]
 
@@ -162,7 +162,7 @@ This block first finds the intercepts symbolically and then plots the polynomial
 [/llm-response]
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 Python code snippets to find the x-intercepts and y-intercept of a polynomial function f(x) = x^2 - 5x +6 first, then plot this polynomial function with x-intercepts and y-intercept highlighted in the graph, in a single coding block, with annotations for working mechanism of the code snippets together with which packages, functions were used in the code snippeets, under the coding block.
 [/task-instruction]
 
@@ -229,7 +229,7 @@ This block first finds the intercepts symbolically and then plots the polynomial
 - Another important point worth emphasizing is that learning Python should be an essential learning objective and that Python itself should serve as a valuable tool for learning mathematics. By using Python, we can perform calculations and generate graphs to develop a visual understanding of mathematical concepts and problems while also improving the efficiency and reliability of calculations when implemented correctly.
 [/learning-note]
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 definitions of x-intercept and y-interecpt with concise explanations including the number of x- and y-intercepts for a polynomial function in each of two paragraphs.
 [/task-instruction]
 

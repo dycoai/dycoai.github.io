@@ -19,7 +19,7 @@ related_topics = []
 +++
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 definition of maximum number of turning points of a polynomial with concise explanation in one paragraph, multiple concrete examples with concise explanations in multiple paragraphs. Make sure the variables should be placed in prose, while the longer mathematical expressions should be placed in the center of individual lines, for readers without much college math background.
 [/task-instruction]
 

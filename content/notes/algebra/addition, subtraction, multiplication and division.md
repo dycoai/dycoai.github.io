@@ -21,7 +21,7 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 definitions of addition, subtraction, multiplication, and division with detailed explanations in each of the paragraphs, with variables displayed in math notation.
 [/task-instruction]
 
@@ -38,7 +38,7 @@ definitions of addition, subtraction, multiplication, and division with detailed
 [/llm-response]
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 5 concrete examples of addition with calculation step explanations in each of five paragraphs.
 [/task-instruction]
 
@@ -58,7 +58,7 @@ definitions of addition, subtraction, multiplication, and division with detailed
 
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 5 concrete examples of subtraction with calculation step explanations in each of five paragraphs.
 [/task-instruction]
 
@@ -76,7 +76,7 @@ definitions of addition, subtraction, multiplication, and division with detailed
 [/llm-response]
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 5 concrete examples of multiplication with calculation step explanations in each of five paragraphs.
 [/task-instruction]
 
@@ -94,7 +94,7 @@ definitions of addition, subtraction, multiplication, and division with detailed
 [/llm-response]
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 5 concrete examples of division with calculation step explanations in each of five paragraphs.
 [/task-instruction]
 

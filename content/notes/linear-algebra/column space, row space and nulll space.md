@@ -20,7 +20,7 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 column space, row space and null space of a matrix with definition in each of three paragraphs. and followed with one example for each. make sure the varibales should be in prose while the longer expressions should be displayed in the centers of individual lines for longer mathematical expressions, for readers without much college linear algebra background, no analogy and contrastive sentence structure should be used.
 [/task-instruction]
 

@@ -19,7 +19,7 @@ related_topics = []
 +++
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 definition of set of natural numbers with concise explanation in the first paragraph, its mathematicao notation with concise explanation in the second paragraph, conditions for which to hold with concise explanations in the third paragraph. In which the variables should be placed in the prose, while the longer mathematical expressions should be placed in the center of individual lines for longer mathematical expressions, without paragraph titles. Make sure the variables and mathematical expressions should be displayed in math notation
 [/task-instruction]
 

@@ -18,7 +18,7 @@ related_topics = []
 # aliases = []
 +++
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 definition of taking the complex conjugate of each entry of the vector with concise explanations in the first paragraph, a worked example with concise explanations in the second paragraph, conditions for which to hold with concise explanations in the third paragraph. Make sure the variables should be displayed in math notation in the prose, while longer expressions should be placed in the center of individual lines for longer mathematical expressions, for readers without much college math background.
 [/task-instruction]
 

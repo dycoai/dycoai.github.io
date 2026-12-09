@@ -21,7 +21,7 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 definition of synthetic division with concise explanations in the first paragraph, a simple example with concise explanations in the second paragraph, and the conditions under which they hold with concise explanations in the third paragraph, with explanatory variables placed in the prose and longer mathematical expressions or calculation steps centered on individual lines, for readers without much background in college algebra.
 [/task-instruction]
 
@@ -57,7 +57,7 @@ Synthetic division applies only when the divisor is linear with leading coeffici
 
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 definition of synthetic division as a method for dividing polynomials with concise explanations in the first paragraph, a worked example with concise explanations for each calculation step in sequential order in the subsequent paragraphs, and the conditions for synthetic division to apply in the final paragraph. Make sure that individual mathematical variables are placed within the prose, while longer mathematical expressions or calculation steps are centered on separate lines. Write for readers without much background in college mathematics.
 [/task-instruction]
 

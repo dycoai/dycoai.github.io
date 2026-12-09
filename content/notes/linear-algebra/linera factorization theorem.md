@@ -20,7 +20,7 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 definition of linera factorization theorem with concise explanation in the first paragraph, three concrete examples with concise explanation in the following three paragraphs. Make sure the variables should be in prose, while the longer mathematical expressions should be placed in the center of individual lines. for readers without much college level math background.
 [/task-instruction]
 

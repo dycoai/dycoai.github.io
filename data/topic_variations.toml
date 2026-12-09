@@ -77,3 +77,7 @@ label = "Comparison"
 [[variations]]
 id = "notation"
 label = "Notation"
+
+[[variations]]
+id = "graph"
+label = "Graph"

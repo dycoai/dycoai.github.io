@@ -21,7 +21,7 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 definition of rational roots with detailed explanations in the first paragraph, conditions for which to apply in the second paragraph, concrete examples with concise explanations in the following paragraphs of varying lengths, with variables in the prose, and longer mathematical expressions displayed in the middle of individual lines.
 [/task-instruction]
 

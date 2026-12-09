@@ -22,7 +22,7 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 definition of a polynomial function with detailed explanations for its essential characteristics in the first paragraph, conditions for which to apply in the second paragraph, a simple example demonstrating its essential characteristics in the third paragraph,.
 [/task-instruction]
 
@@ -39,7 +39,7 @@ A simple example is \( f(x) = 2x^3 - 4x^2 + x - 7 \). Here the degree is \( 3 \)
 
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 defnition of polynomail functions and its different form with concise explanations in the first paragraph, then concrete example of different forms of a polynomial function with concise explanations for each of the forms in each of paragraphs, make sure variables should be placed in the prose, while the mathematical expressions should be displayed in the center of the individual lines for longer mathematical expressions.
 [/task-instruction]
 

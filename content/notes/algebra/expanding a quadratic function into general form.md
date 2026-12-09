@@ -22,7 +22,7 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 how to expand a quadratic function into general form with concise explanations in the first paragraph, two simple worked examples with step-by-step concise explanations in the following two paragraphs, with variables placed in the prose and longer mathematical expressions centered on individual lines, for readers without much background in college algebra.
 [/task-instruction]
 
@@ -66,7 +66,7 @@ So the general form is \( y = 3x^2 + 6x - 24 \), with \( a = 3 \), \( b = 6 \), 
 [/llm-response]
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 two more worked examples with more detailed step-by-step explanations in sequential order
 [/task-instruction]
 

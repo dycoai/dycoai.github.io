@@ -19,7 +19,7 @@ related_topics = []
 +++
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 definitions of minimum and maximum of quadratic functions with concise explanations in the first two paragraphs, two simple examples with concise explanations in the third and fourth paragraphs, with variables placed in the prose, and longer mathematical expressions in the center of individual lines for longer mathematical expressions, Python code snippets graphing the minimum and maximum of quadratic functions that each of these two with detailed comments for each line of the snippets, in the fifth and sixth paragraphs. For readers without much college algebra background.
 [/task-instruction]
 

@@ -21,7 +21,7 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 definition of complex conjugate pair with concise explanation in the first paragraph, multiple examples with concise explanations in the following paragraphs. make sure the variables in math notation should be in the prose, while the longer mathematical expressions should be placed in the centers of individual lines for longer mathematical expressions. for readers without much college math background.
 [/task-instruction]
 

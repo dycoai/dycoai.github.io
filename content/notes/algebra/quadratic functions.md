@@ -21,7 +21,7 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 definition of quadratic functions with concise explanations in the first paragraph, a simple example with concise explaantions in the second paragraph, conditions for which to hold with concise explanations in the third paragraph. With variables placed in the prose, and longer mathematical expressions in the center of individual lines for longer mathematical expressions, for readers without much college algebra background.
 [/task-instruction]
 

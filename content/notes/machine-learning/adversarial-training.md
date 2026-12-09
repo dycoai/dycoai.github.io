@@ -22,7 +22,7 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 definition of adversarial training with concise explanations in the first paragraph, a simple example with concise explanations in the second paragraph, conditions for which to hold with concise explanations in the third paragraph. with variables in math notation in prose, and longer mathematical expressions in the center of individual lines for longer mathematical expressions, for readers without much deep learning background.
 [/task-instruction]
 
@@ -42,7 +42,7 @@ Here $\delta$ is the perturbation added to the input, $\epsilon$ bounds its size
 [/llm-response]
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 make sure to add annotations for each of the variables in the mathematical expressions, and how this algorithm works in sequential order with concise explanations in plain language, keep other contents unchanged.
 [/task-instruction]
 

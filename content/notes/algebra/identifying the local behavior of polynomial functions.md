@@ -21,7 +21,7 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 definition of identifying the local behavior of polynomial functions with simple abstract procedural explanations in the first paragraph, with variables placed in the prose, while the longer mathematical expressions be displayed in the center of the individual lines, then a concrete example of identifying the local behavior of a polynomial function, with concise explanations for each of the identification steps, also make sure the polynomials should be displayed in the center of the individual lines, while the variables should be placed in the prose.
 [/task-instruction]
 
@@ -59,7 +59,7 @@ Thus the graph of the polynomial rises to touch the x-axis at \( x = 1 \), cross
 [/llm-response]
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 for the above concrete example, make each of the explanations to be more detailed and expressed in plain language, and each of the essential terminology to be self-explanatory, such as 'factor', 'crossing', 'touching', 'turns back', etc in the explainations.
 [/task-instruction]
 
@@ -91,7 +91,7 @@ Putting it all together: the graph of the polynomial comes up from below the axi
 [/llm-response]
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 python code snippets illustrating the crossing or touching behavior of polynomial functions in each of coding blocks with annotations under each of the coding blocks.
 [/task-instruction]
 

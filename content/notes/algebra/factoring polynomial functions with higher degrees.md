@@ -21,7 +21,7 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 definition of factoring polynomial functions with higher degrees with concise explanations, typical worked procedure for factoring polynomial functions of degree 4 with concise explanations, the 3 examples demonstrating the factoring of polynomial functions of degree 4. All in structured combination of paragraphs as prose and lines for demonstrations of mathematical expressions, with variables placed in the prose, while the longer mathematical expressions placed in the center of individual lines, and each of the examples should be dispalyed sequentially and separately.
 [/task-instruction]
 

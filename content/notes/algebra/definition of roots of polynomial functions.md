@@ -21,7 +21,7 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 definition of the roots of a polynomial function with detailed explanations in the first paragraph, category of roots of a polynomial function with detailed comparative explanations in the second paragraph.
 [/task-instruction]
 

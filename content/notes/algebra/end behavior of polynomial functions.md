@@ -21,7 +21,7 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 definition of end behavior of a polynomial function with concise explanations in the first paragraph, a simple example with concise explanations in the second paragraph.
 [/task-instruction]
 
@@ -33,7 +33,7 @@ A simple example is \( f(x) = -2x^3 + 5x - 1 \). The degree is \( 3 \) (odd) and
 [/llm-response]
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 four distinct examples illustrating four behavior patterns of polynomial functions with concise explanations in each of four paragraphs.
 [/task-instruction]
 
@@ -51,7 +51,7 @@ four distinct examples illustrating four behavior patterns of polynomial functio
 
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 Python code snippets graphing each of previous four polynomial functions in each of four coding blocks with annotations under each of the four coding blocks.
 [/task-instruction]
 
@@ -148,7 +148,7 @@ This block plots \( f(x) = -2x^3 + 5x - 1 \) over \( x \in [-3, 3] \), producing
 [/llm-response]
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 describe four end behavior patterns of polynomial functions symbolically with concise explanations in each of four paragraphs, make sure the symbolic expressions should not be displayed in the prose, but in the center of individual lines for longer math expressions, where one line for one symbolic expression.
 [/task-instruction]
 
@@ -199,7 +199,7 @@ x \to \infty,\quad f(x) \to -\infty
 
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 a concrete example of procedure of identifying the end behavior of a polynomial function with concise explanations for each of the essential steps.
 [/task-instruction]
 

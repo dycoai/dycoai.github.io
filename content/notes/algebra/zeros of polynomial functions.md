@@ -21,7 +21,7 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 definition of zeros of polynomial functions with concise explanations  in the first paragraph, a simple example with concise explanations in the second paragraph. Make sure the variables for explanations should be placed in the prose, while the longer mathematical expressions should be placed in the center of individual lines.
 [/task-instruction]
 

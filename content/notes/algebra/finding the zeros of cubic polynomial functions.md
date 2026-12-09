@@ -21,7 +21,7 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 definition of finding the zeros of cubic polynomial functions with concise abstract explanations for the calculation procedure, then examples of finding the zeros of cubic polynomial functions, first a straightforward example and then a more challenging example, with concise explanations in structured combination of paragraphs as prose and lines for demonstrations of mathematical expressions, with variables placed in the prose, while the longer mathematical expressions placed in the center of individual lines.
 [/task-instruction]
 

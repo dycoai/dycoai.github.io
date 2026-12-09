@@ -21,7 +21,7 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 definitions of higher-degree polynomials and higher-degree polynomial functions in the first and second paragraphs, comparisons in the third paragraphs.
 [/task-instruction]
 

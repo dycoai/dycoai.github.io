@@ -23,7 +23,7 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 definitions of zeros and multiplicity of a polynomial function with concise explanations, then the functions of these two terminologies in a polynomial function with concise explanations, then the relationships between these two terminologies in a polynomial function, and then a concrete example of finding the zeros and multiplicities with concise explanations. All in structured combination of paragraphs as prose and lines for demonstrations of mathematical expressions, with variables placed in the prose, while the longer mathematical expressions placed in the center of individual lines.
 [/task-instruction]
 

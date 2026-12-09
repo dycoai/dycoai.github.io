@@ -21,7 +21,7 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 definition of generative adversarial networks as a machine learning framework with concise explanations in the first paragraph, conditions for which to hold with concise explanations in the second paragraph. for users without much machine learning background.
 [/task-instruction]
 

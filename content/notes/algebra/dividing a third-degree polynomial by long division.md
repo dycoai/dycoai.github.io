@@ -24,7 +24,7 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 definition of dividing a third-degree polynomial by long division with concise explanations in the first paragraph, a worked example with concise calculation step explanations in the following, and conditions for which to apply with concise explanations in the final paragraph, with variables in the propose, while the calculation steps in the center of individual lines, for readers without much background in college algebra.
 [/task-instruction]
 

@@ -21,7 +21,7 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 how to identify a polynomial function with detailed explanations in the first paragraph, a concrete identification example with detailed explanations in the second paragraph.
 [/task-instruction]
 

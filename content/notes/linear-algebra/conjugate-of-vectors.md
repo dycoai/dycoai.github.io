@@ -23,7 +23,7 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 definition of conjugate of vectors in the context of linear algebra with concise explanations in the first paragraph, simple example with concise explanations in the second paragraph, conditions for which to hold with concise explanations in the third paragraph. with variables in math notation in the prose, while longer expressions should be placed in the center of individual lines for longer mathematical expressions, for readers without much college linear algebra background.
 [/task-instruction]
 

@@ -21,7 +21,7 @@ related_topics = []
 
 
 
-[task-instruction title="Task Instruction - DeepSeek"]
+[task-instruction title="Task Instruction"]
 a concrete example of procedure of identifying the degree of a polynomial function with concise explanations for each of the essential steps.
 [/task-instruction]
 
