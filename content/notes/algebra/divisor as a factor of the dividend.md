@@ -1,3 +1,23 @@
++++
+title = "Divisor as a Factor of the Dividend"
+description = ""
+date = 2026-12-10T07:11:26+08:00
+draft = false
+type = "notes"
+weight = 100
+summary = ""
+topic_id = ""
+variation = "definition"
+subjects = ["algebra"]
+math = true
+related_topics = []
+
+# Optional URL settings; uncomment when needed.
+# slug = ""
+# url = ""
+# aliases = []
++++
+
 
 
 [task-instruction title="Task Instruction"]
