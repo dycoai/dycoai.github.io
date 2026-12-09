@@ -53,7 +53,6 @@ Synthetic division applies only when the divisor is linear with leading coeffici
 
 [learning-note title="Learning Note"]
 - You can vary the wording of task instructions to generate outputs in different formats or styles.
-
 [/learning-note]
 
 
