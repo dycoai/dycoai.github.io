@@ -1,0 +1,12 @@
+{{- /* Preserve Hugo shortcode expansion and render hooks while applying the
+     same pre-Markdown writing-block boundaries as the extension. */ -}}
+{{- $raw := string .RawContent -}}
+{{- $normalized := partial "blocks/markdown-boundaries.html" $raw -}}
+{{- $html := "" -}}
+{{- if ne $raw $normalized -}}
+  {{- $source := partial "blocks/markdown-boundaries.html" (string .RenderShortcodes) -}}
+  {{- $html = .RenderString (dict "display" "block") $source -}}
+{{- else -}}
+  {{- $html = .Content -}}
+{{- end -}}
+{{- return (partial "blocks/render-writing.html" $html) -}}

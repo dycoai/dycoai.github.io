@@ -16,7 +16,7 @@
     <div class="single-note-date-reading">{{ if $ids }}<span aria-hidden="true">·</span>{{ end }}{{ with .PublishDate }}<time datetime="{{ .Format "2006-01-02" }}">{{ .Format "Jan 2, 2006" }}</time><span aria-hidden="true">·</span>{{ end }}<span>{{ .ReadingTime }} min read</span></div>
   </div>
   {{ with .Description }}<p class="reader-desc">{{ . }}</p>{{ end }}
-  <div class="prose content-prose reader-body">{{ partial "blocks/render-writing.html" .Content }}</div>
+  <div class="prose content-prose reader-body">{{ partial "blocks/render-page.html" . }}</div>
 </article>
 {{ if $parent }}{{ $siblings := sort (index $registry.members $parent.Params.subject_id) "Weight" }}{{ $pos := -1 }}
   {{ range $i,$topic := $siblings }}{{ if eq $topic.RelPermalink $.RelPermalink }}{{ $pos = $i }}{{ end }}{{ end }}

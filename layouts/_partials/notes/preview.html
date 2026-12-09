@@ -5,7 +5,7 @@
   Preserve the exact rendered HTML (math, tables, pseudocode, Mermaid,
   references) without re-rendering source Markdown or using Page.Store.
 */ -}}
-{{- $rendered := partial "blocks/render-writing.html" .Content -}}
+{{- $rendered := partial "blocks/render-page.html" . -}}
 {{- $boundaries := findRESubmatch `(?s)<span\s+data-dycoai-preview-boundary="start"\s+hidden(?:="")?\s*></span>(.*?)<span\s+data-dycoai-preview-boundary="end"\s+hidden(?:="")?\s*></span>` $rendered 1 -}}
 {{- if gt (len $boundaries) 0 -}}
   {{- return ((index (index $boundaries 0) 1) | safeHTML) -}}

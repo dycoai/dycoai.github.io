@@ -1,2 +1,2 @@
-{{- $body := .Page.RenderString (dict "display" "block") .Inner -}}
+{{- $body := .Page.RenderString (dict "display" "block") (partial "blocks/markdown-boundaries.html" .Inner) -}}
 {{- partial "blocks/writing.html" (dict "kind" .Name "title" (.Get "title") "titleSet" (and .IsNamedParams (isset .Params "title")) "body" $body) -}}

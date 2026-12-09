@@ -1,1 +1,1 @@
-{{ define "main" }}<div class="page-heading"><h1>{{ .Title }}</h1></div><div class="prose">{{ partial "blocks/render-writing.html" .Content }}</div>{{ range .Pages }}<p><a href="{{ .RelPermalink }}">{{ .Title }}</a></p>{{ end }}{{ end }}
+{{ define "main" }}<div class="page-heading"><h1>{{ .Title }}</h1></div><div class="prose">{{ partial "blocks/render-page.html" . }}</div>{{ range .Pages }}<p><a href="{{ .RelPermalink }}">{{ .Title }}</a></p>{{ end }}{{ end }}

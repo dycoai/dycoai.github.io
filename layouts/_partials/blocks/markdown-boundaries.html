@@ -1,0 +1,26 @@
+{{- /* Match DyCoWrite: isolate standalone writing delimiters before Markdown.
+     Fenced and indented code remains literal; source notes are never rewritten. */ -}}
+{{- $registry := partial "blocks/registry.html" . -}}
+{{- $lines := slice -}}
+{{- $fenceChar := "" -}}
+{{- $fenceSize := 0 -}}
+{{- range split (replace (string .) "\r\n" "\n") "\n" -}}
+  {{- $line := . -}}
+  {{- $marker := findRESubmatch "^ {0,3}(`{3,}|~{3,})(.*)$" $line 1 -}}
+  {{- if $marker -}}
+    {{- $run := index (index $marker 0) 1 -}}
+    {{- $tail := index (index $marker 0) 2 -}}
+    {{- $char := substr $run 0 1 -}}
+    {{- if not $fenceChar -}}
+      {{- $fenceChar = $char -}}{{- $fenceSize = len $run -}}
+    {{- else if and (eq $char $fenceChar) (ge (len $run) $fenceSize) (not (strings.TrimSpace $tail)) -}}
+      {{- $fenceChar = "" -}}{{- $fenceSize = 0 -}}
+    {{- end -}}
+  {{- else if not $fenceChar -}}
+    {{- with findRESubmatch `^ {0,3}\[/?([a-z][a-z0-9-]*)(?:[ \t]+[^\]\n]*)?\][ \t]*$` $line 1 -}}
+      {{- if index $registry (index (index . 0) 1) -}}{{- $line = printf "\n%s\n" $line -}}{{- end -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $lines = $lines | append $line -}}
+{{- end -}}
+{{- return (delimit $lines "\n") -}}

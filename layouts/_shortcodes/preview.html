@@ -4,7 +4,7 @@
   instead of comments, which can disappear during HTML sanitization.
   Do not cache fragments in Page.Store: Hugo must re-render them on save.
 */ -}}
-{{- $fragment := .Inner | markdownify -}}
+{{- $fragment := partial "blocks/markdown-boundaries.html" .Inner | markdownify -}}
 <span data-dycoai-preview-boundary="start" hidden></span>
 {{- $fragment -}}
 <span data-dycoai-preview-boundary="end" hidden></span>
