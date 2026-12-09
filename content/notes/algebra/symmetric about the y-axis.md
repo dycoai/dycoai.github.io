@@ -21,8 +21,6 @@ related_topics = []
 
 
 
-
-
 [task-instruction title="Task Instruction - DeepSeek"]
 definition of symmetric about the y-axis with concise explanations in the first paragraph, a simple example with concise explanations in the second paragraph, and the conditions under which they hold with concise explanations in the third paragraph, with variables placed in the prose and longer mathematical expressions centered on individual lines, for readers without much background in college algebra.
 [/task-instruction]
@@ -47,6 +45,5 @@ The symmetry rule holds for any equation in \( x \) and \( y \) in which replaci
 [alert]
 AI-generated responses may contain errors. Please review carefully.
 [/alert]
-
 
 
