@@ -1,7 +1,14 @@
 {{/* Decorative, subject-specific diagrams matching the About page graph style. */}}
 <svg class="subject-illustration" viewBox="0 0 250 200" aria-hidden="true" focusable="false">
-<g class="plot-grid"><path d="M25 30H225M25 65H225M25 100H225M25 135H225M25 170H225M45 20V180M85 20V180M125 20V180M165 20V180M205 20V180"/></g>{{ if and (ne . "machine-learning") (ne . "task-instructions") (ne . "linear-algebra") (ne . "probability") (ne . "agentic-ai") (ne . "geometry") (ne . "neural-network") (ne . "paper-reading") }}<g class="plot-axes"><path d="M20 135H233M125 16V183"/></g>{{ end }}
-{{ if eq . "algebra" }}
+<g class="plot-grid"><path d="M25 30H225M25 65H225M25 100H225M25 135H225M25 170H225M45 20V180M85 20V180M125 20V180M165 20V180M205 20V180"/></g>{{ if and (ne . "machine-learning") (ne . "task-instructions") (ne . "linear-algebra") (ne . "probability") (ne . "agentic-ai") (ne . "geometry") (ne . "neural-network") (ne . "paper-reading") (ne . "mathematical-notation") }}<g class="plot-axes"><path d="M20 135H233M125 16V183"/></g>{{ end }}
+{{ if eq . "mathematical-notation" }}
+<g class="plot-line"><path d="M93 65H190M87 65Q99 86 87 108"/></g>
+<g class="plot-labels" style="font-size:24px;text-anchor:middle;font-style:normal">
+<text x="121" y="54">2</text><text x="161" y="54">8</text>
+<text x="65" y="99">3</text><text x="121" y="99">8</text><text x="161" y="99">4</text>
+<text x="125" y="158" style="font-size:20px">84 ÷ 3 = 28</text>
+</g>
+{{ else if eq . "algebra" }}
 <path class="plot-line" d="M49 30Q125 240 201 30"/><g class="plot-dots"><circle cx="87" cy="135" r="3.5"/><circle cx="163" cy="135" r="3.5"/></g><g class="plot-labels"><text x="217" y="126">x</text><text x="136" y="26">y</text><text x="83" y="154">−1</text><text x="160" y="154">1</text><text x="144" y="60">y = x² − 1</text></g>
 {{ else if eq . "linear-algebra" }}
 <rect x="89" y="31" width="35" height="140" rx="5" fill="currentColor" opacity=".12"/>

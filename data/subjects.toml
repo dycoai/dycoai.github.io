@@ -99,3 +99,19 @@ active = true
 title = "Identity Function"
 weight = 100
 active = false
+
+[new-folder]
+title = "New Folder"
+weight = 100
+active = false
+
+[mathematical]
+title = "Mathematical"
+weight = 100
+active = false
+
+[mathematical-notation]
+title = "Mathematical Notation"
+description = "Symbols and written forms, including short and long division notation."
+weight = 100
+active = true

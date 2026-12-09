@@ -73,3 +73,7 @@ label = "Method"
 [[variations]]
 id = "comparison"
 label = "Comparison"
+
+[[variations]]
+id = "notation"
+label = "Notation"
