@@ -111,6 +111,10 @@ Synthetic division applies only when the divisor is linear with leading coeffici
 [/llm-response]
 
 
+[learning-note title="Learning Note"]
+- Synthetic division can also be used to divide polynomials of degree 4 or greater by linear divisors of the form \(x-c\).
+- We can use the same task instruction as above to explore how synthetic division can be applied to higher-degree polynomials. Although DeepSeek generates only one example in this instance, you can request additional examples or examples of varying difficulty in the task instructions, depending on your specific learning needs.
+[/learning-note]
 
 [task-instruction title="Task Instruction"]
 definition of using synthetic division as a method to divide higher-degree polynomials with concise explanations in the first paragraph, a worked example with concise explanations for each calculation step in sequential order in the subsequent paragraphs, and the conditions for this to apply in the final paragraph. Make sure that individual mathematical variables are placed within the prose, while longer mathematical expressions or calculation steps are centered on separate lines. Write for readers without much background in college mathematics.
