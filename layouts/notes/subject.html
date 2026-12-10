@@ -1,5 +1,5 @@
 {{ define "main" }}
-{{ $registry := partial "subjects/registry.html" site }}
+{{ $registry := partialCached "subjects/registry.html" site }}
 {{ $topics := sort ((index $registry.members .Params.subject_id) | default slice) "Date" "desc" }}
 <nav class="curriculum-crumbs subject-primary-crumb" aria-label="Breadcrumb">
 <a class="crumb-home" href="{{ site.Home.RelPermalink }}">Home</a>

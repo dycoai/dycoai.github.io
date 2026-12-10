@@ -1,5 +1,5 @@
 {{ define "main" }}
-{{ $registry := partial "subjects/registry.html" site }}
+{{ $registry := partialCached "subjects/registry.html" site }}
 {{ $subjects := partial "subjects/display-list.html" (dict "pages" (where site.RegularPages "Section" "notes") "registry" $registry) }}
 {{ $pool := slice }}
 <section class="not-found" aria-labelledby="not-found-title">

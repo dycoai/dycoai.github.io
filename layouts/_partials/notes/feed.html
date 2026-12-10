@@ -1,5 +1,5 @@
 {{- $pages := .pages -}}
-{{- $registry := partial "subjects/registry.html" site -}}
+{{- $registry := partialCached "subjects/registry.html" site -}}
 {{- $variations := hugo.Data.topic_variations.variations -}}
 {{- $orderedSubjects := partial "subjects/display-list.html" (dict "pages" $pages "registry" $registry) -}}
 {{- $variationCounts := dict -}}

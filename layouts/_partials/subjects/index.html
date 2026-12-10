@@ -1,4 +1,4 @@
-{{ $registry := partial "subjects/registry.html" site }}
+{{ $registry := partialCached "subjects/registry.html" site }}
 {{ $subjects := partial "subjects/display-list.html" (dict "pages" (where site.RegularPages "Section" "notes") "registry" $registry) }}
 <div class="page-heading"><div class="eyebrow">Subject collection</div><h1>Subjects</h1><p>Explore the published Subjects and their Topics.</p></div>
 <div class="subjects subjects-illustrated">{{ range $entry := $subjects }}{{ with $entry.item }}

@@ -1,5 +1,5 @@
 {{- $notes := slice -}}
-{{- $registry := partial "subjects/registry.html" site -}}
+{{- $registry := partialCached "subjects/registry.html" site -}}
 {{- range (where site.RegularPages "Section" "notes").ByDate.Reverse -}}
   {{- /* Full rendered content, never the optional shortened note preview. */ -}}
   {{- $html := partial "blocks/render-writing.html" .Content -}}
@@ -11,7 +11,7 @@
       {{- $ids = $ids | append (index $parts 1 | urlize) -}}
     {{- end -}}
   {{- end -}}
-  {{- range partial "subjects/ids.html" . -}}{{- $ids = $ids | append . -}}{{- end -}}
+  {{- range partialCached "subjects/ids.html" . . -}}{{- $ids = $ids | append . -}}{{- end -}}
   {{- $subjects := slice -}}
   {{- range uniq $ids -}}
     {{- with index $registry.subjects . -}}{{- $subjects = $subjects | append .Title -}}{{- end -}}

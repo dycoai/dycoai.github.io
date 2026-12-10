@@ -1,4 +1,4 @@
-{{- $ids := partial "subjects/ids.html" .page -}}
+{{- $ids := partialCached "subjects/ids.html" .page .page -}}
 <nav class="curriculum-crumbs" aria-label="Subject navigation path" data-breadcrumb>
 <a class="crumb-home" href="{{ site.Home.RelPermalink }}">Home</a>
 {{ range $ids }}{{ with index $.registry.subjects . }}

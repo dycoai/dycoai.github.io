@@ -1,5 +1,7 @@
 {{- /* Preserve Hugo shortcode expansion and render hooks while applying the
-     same pre-Markdown writing-block boundaries as the extension. */ -}}
+     same pre-Markdown writing-block boundaries as the extension.
+     Cache per page: feeds call this repeatedly for the same note. */ -}}
+{{- with .Store.Get "renderedPageHTML" -}}{{- return . -}}{{- end -}}
 {{- $raw := string .RawContent -}}
 {{- $normalized := partial "blocks/markdown-boundaries.html" $raw -}}
 {{- $html := "" -}}
@@ -9,4 +11,6 @@
 {{- else -}}
   {{- $html = .Content -}}
 {{- end -}}
-{{- return (partial "blocks/render-writing.html" $html) -}}
+{{- $result := partial "blocks/render-writing.html" $html -}}
+{{- .Store.Set "renderedPageHTML" $result -}}
+{{- return $result -}}

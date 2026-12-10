@@ -1,6 +1,6 @@
 {{ define "main" }}
-{{ $registry := partial "subjects/registry.html" site }}
-{{ $ids := partial "subjects/ids.html" . }}
+{{ $registry := partialCached "subjects/registry.html" site }}
+{{ $ids := partialCached "subjects/ids.html" . . }}
 {{ $parent := false }}
 {{ if $ids }}{{ $parent = index $registry.subjects (index $ids 0) }}{{ end }}
 {{ $variation := partial "notes/variation.html" . }}

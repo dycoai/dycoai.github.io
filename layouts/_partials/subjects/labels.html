@@ -1,5 +1,5 @@
 {{- $labels := slice -}}
-{{- range partial "subjects/ids.html" .page -}}
+{{- range partialCached "subjects/ids.html" .page .page -}}
   {{- with index $.registry.subjects . -}}{{- $labels = $labels | append .Title -}}{{- end -}}
 {{- end -}}
 {{- return (delimit $labels " · ") -}}

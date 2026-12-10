@@ -1,6 +1,6 @@
 {{- $note := . -}}
-{{- $registry := partial "subjects/registry.html" site -}}
-{{- $ids := partial "subjects/ids.html" $note -}}
+{{- $registry := partialCached "subjects/registry.html" site -}}
+{{- $ids := partialCached "subjects/ids.html" $note $note -}}
 {{- $labels := partial "subjects/labels.html" (dict "page" $note "registry" $registry) -}}
 {{- $variation := partial "notes/variation.html" $note -}}
 {{- $description := partial "notes/summary.html" $note -}}
