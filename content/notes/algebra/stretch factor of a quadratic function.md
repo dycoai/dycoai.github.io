@@ -43,5 +43,5 @@ The stretch factor holds for any quadratic function as long as \( a \neq 0 \); i
 
 
 [alert]
-AI-generated responses may contain errors. Please review carefully.
+Explore and learn with AI. Think critically, question, and verify.
 [/alert]

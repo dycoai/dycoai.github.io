@@ -92,5 +92,5 @@ This block plots \( f(x) = (x - 1)^2(x + 2) \), a degree-\( 3 \) polynomial, whi
 
 
 [alert]
-AI-generated responses may contain errors. Please review carefully.
+Explore and learn with AI. Think critically, question, and verify.
 [/alert]

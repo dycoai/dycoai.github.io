@@ -49,7 +49,7 @@ The symbol \( \infty \) is used only in descriptions of behavior and in interval
 [/llm-response]
 
 [alert]
-AI-generated responses may contain errors. Please review carefully.
+Explore and learn with AI. Think critically, question, and verify.
 [/alert]
 
 

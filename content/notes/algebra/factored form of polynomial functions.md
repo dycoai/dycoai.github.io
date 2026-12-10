@@ -47,5 +47,5 @@ Thus the factored form shows at a glance that the polynomial has three distinct 
 
 
 [alert]
-AI-generated responses may contain errors. Please review carefully.
+Explore and learn with AI. Think critically, question, and verify.
 [/alert]

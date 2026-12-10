@@ -41,5 +41,5 @@ The orientation rule holds for every quadratic function with \( a \neq 0 \); if 
 
 
 [alert]
-AI-generated responses may contain errors. Please review carefully.
+Explore and learn with AI. Think critically, question, and verify.
 [/alert]

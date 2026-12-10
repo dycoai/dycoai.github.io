@@ -43,7 +43,7 @@ The rule that a degree-3 polynomial is a cubic function holds for any constants 
 
 
 [alert]
-AI-generated responses may contain errors. Please review carefully.
+Explore and learn with AI. Think critically, question, and verify.
 [/alert]
 
 

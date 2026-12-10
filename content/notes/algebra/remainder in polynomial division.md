@@ -50,5 +50,5 @@ The role of the remainder holds for any polynomial division as long as the divis
 
 
 [alert]
-AI-generated responses may contain errors. Please review carefully.
+Explore and learn with AI. Think critically, question, and verify.
 [/alert]

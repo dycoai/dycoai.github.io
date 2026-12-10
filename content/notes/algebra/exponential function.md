@@ -42,5 +42,5 @@ The definition holds for any function \( y = a \cdot b^x \) with \( a \neq 0 \) 
 [/llm-response]
 
 [alert]
-AI-generated responses may contain errors. Please review carefully.
+Explore and learn with AI. Think critically, question, and verify.
 [/alert]

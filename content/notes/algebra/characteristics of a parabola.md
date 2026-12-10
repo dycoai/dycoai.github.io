@@ -65,5 +65,5 @@ Here \( a = 1 \), \( b = -4 \), and \( c = 3 \). Opening direction: since \( a =
 
 
 [alert]
-AI-generated responses may contain errors. Please review carefully.
+Explore and learn with AI. Think critically, question, and verify.
 [/alert]

@@ -51,5 +51,5 @@ It is well ordered, so every nonempty subset \(S \subseteq \mathbb{N}\) has a le
 [/llm-response]
 
 [alert]
-AI-generated responses may contain errors. Please review carefully.
+Explore and learn with AI. Think critically, question, and verify.
 [/alert]

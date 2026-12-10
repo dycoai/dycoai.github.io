@@ -51,5 +51,5 @@ The phrases hold when a function's values keep growing past every fixed number (
 
 
 [alert]
-AI-generated responses may contain errors. Please review carefully.
+Explore and learn with AI. Think critically, question, and verify.
 [/alert]

@@ -46,5 +46,5 @@ Common shapes of polynomial graphs depend on the degree. A degree-1 polynomial i
 
 
 [alert]
-AI-generated responses may contain errors. Please review carefully.
+Explore and learn with AI. Think critically, question, and verify.
 [/alert]

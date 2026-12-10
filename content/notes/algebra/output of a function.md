@@ -43,5 +43,5 @@ The idea of an output holds for any function, quadratic or otherwise, provided e
 
 
 [alert]
-AI-generated responses may contain errors. Please review carefully.
+Explore and learn with AI. Think critically, question, and verify.
 [/alert]

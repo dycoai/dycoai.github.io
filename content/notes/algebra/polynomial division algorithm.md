@@ -80,5 +80,5 @@ For the Polynomial Division Algorithm to apply, both the dividend \\(f(x)\\) and
 
 
 [alert]
-AI-generated responses may contain errors. Please review carefully.
+Explore and learn with AI. Think critically, question, and verify.
 [/alert]

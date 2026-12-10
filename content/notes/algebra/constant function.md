@@ -43,5 +43,5 @@ The definition holds for any function \( y = c \) where \( c \) is a real number
 
 
 [alert]
-AI-generated responses may contain errors. Please review carefully.
+Explore and learn with AI. Think critically, question, and verify.
 [/alert]

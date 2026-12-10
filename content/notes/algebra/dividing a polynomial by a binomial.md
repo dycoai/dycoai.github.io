@@ -55,5 +55,5 @@ The method applies whenever you divide a polynomial by a nonzero binomial, with 
 
 
 [alert]
-AI-generated responses may contain errors. Please review carefully.
+Explore and learn with AI. Think critically, question, and verify.
 [/alert]

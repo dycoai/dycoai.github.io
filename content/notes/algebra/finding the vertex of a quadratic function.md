@@ -62,5 +62,5 @@ so the parabola is a mirror image on either side of that line. When the function
 
 
 [alert]
-AI-generated responses may contain errors. Please review carefully.
+Explore and learn with AI. Think critically, question, and verify.
 [/alert]

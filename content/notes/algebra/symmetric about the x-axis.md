@@ -45,5 +45,5 @@ The symmetry rule holds for any equation in \( x \) and \( y \) in which replaci
 
 
 [alert]
-AI-generated responses may contain errors. Please review carefully.
+Explore and learn with AI. Think critically, question, and verify.
 [/alert]

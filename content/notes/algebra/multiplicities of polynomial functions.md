@@ -43,5 +43,5 @@ The definition holds for any zero of any polynomial function once the polynomial
 
 
 [alert]
-AI-generated responses may contain errors. Please review carefully.
+Explore and learn with AI. Think critically, question, and verify.
 [/alert]

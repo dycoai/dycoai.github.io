@@ -100,5 +100,5 @@ Solving the two linear equations \(x + 3 = 2\) and \(x + 3 = -2\) yields \(x = -
 
 
 [alert]
-AI-generated responses may contain errors. Please review carefully.
+Explore and learn with AI. Think critically, question, and verify.
 [/alert]

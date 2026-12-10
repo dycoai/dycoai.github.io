@@ -69,5 +69,5 @@ The imaginary terms cancel, leaving the real number 5. This "difference of squar
 
 
 [alert]
-AI-generated responses may contain errors. Please review carefully.
+Explore and learn with AI. Think critically, question, and verify.
 [/alert]

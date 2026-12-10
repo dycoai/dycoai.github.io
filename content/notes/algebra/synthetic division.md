@@ -182,5 +182,5 @@ The method applies only when the divisor is linear with leading coefficient exac
 
 
 [alert]
-AI-generated responses may contain errors. Please review carefully.
+Explore and learn with AI. Think critically, question, and verify.
 [/alert]

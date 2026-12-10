@@ -45,5 +45,5 @@ The idea holds for any power function \( y = ax^n \) as long as the coefficient 
 
 
 [alert]
-AI-generated responses may contain errors. Please review carefully.
+Explore and learn with AI. Think critically, question, and verify.
 [/alert]

@@ -49,5 +49,5 @@ and the vertex-like point at the origin is the minimum. When a coefficient is at
 
 
 [alert]
-AI-generated responses may contain errors. Please review carefully.
+Explore and learn with AI. Think critically, question, and verify.
 [/alert]

@@ -77,5 +77,5 @@ The idea of a linear factor applies to any polynomial that can be factored over 
 
 
 [alert]
-AI-generated responses may contain errors. Please review carefully.
+Explore and learn with AI. Think critically, question, and verify.
 [/alert]

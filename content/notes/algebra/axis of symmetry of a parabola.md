@@ -55,5 +55,5 @@ The axis of symmetry holds for every parabola described by a quadratic function,
 
 
 [alert]
-AI-generated responses may contain errors. Please review carefully.
+Explore and learn with AI. Think critically, question, and verify.
 [/alert]

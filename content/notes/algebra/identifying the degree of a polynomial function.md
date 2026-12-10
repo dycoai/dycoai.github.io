@@ -40,5 +40,5 @@ a concrete example of procedure of identifying the degree of a polynomial functi
 
 
 [alert]
-AI-generated responses may contain errors. Please review carefully.
+Explore and learn with AI. Think critically, question, and verify.
 [/alert]

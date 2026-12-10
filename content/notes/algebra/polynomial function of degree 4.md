@@ -42,5 +42,5 @@ The rule that a degree-4 polynomial is a quartic function holds for any constant
 
 
 [alert]
-AI-generated responses may contain errors. Please review carefully.
+Explore and learn with AI. Think critically, question, and verify.
 [/alert]

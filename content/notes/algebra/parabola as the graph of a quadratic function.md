@@ -54,5 +54,5 @@ and the parabola opens upward when \( a > 0 \) and downward when \( a < 0 \). Th
 
 
 [alert]
-AI-generated responses may contain errors. Please review carefully.
+Explore and learn with AI. Think critically, question, and verify.
 [/alert]

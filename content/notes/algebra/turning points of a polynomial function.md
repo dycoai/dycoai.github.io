@@ -50,5 +50,5 @@ The rule holds for any polynomial function of degree \( n \geq 1 \): it can have
 
 
 [alert]
-AI-generated responses may contain errors. Please review carefully.
+Explore and learn with AI. Think critically, question, and verify.
 [/alert]

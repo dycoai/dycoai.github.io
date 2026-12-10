@@ -43,5 +43,5 @@ The vertex form holds for any quadratic function, provided that the coefficient 
 
 
 [alert]
-AI-generated responses may contain errors. Please review carefully.
+Explore and learn with AI. Think critically, question, and verify.
 [/alert]

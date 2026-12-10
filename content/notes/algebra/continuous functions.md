@@ -51,5 +51,5 @@ The definition holds for any function at any point where the function is defined
 
 
 [alert]
-AI-generated responses may contain errors. Please review carefully.
+Explore and learn with AI. Think critically, question, and verify.
 [/alert]

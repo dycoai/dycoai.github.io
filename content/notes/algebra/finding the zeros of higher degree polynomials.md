@@ -66,5 +66,5 @@ where the real zeros are not simple integers or fractions, so technology or iter
 
 
 [alert]
-AI-generated responses may contain errors. Please review carefully.
+Explore and learn with AI. Think critically, question, and verify.
 [/alert]

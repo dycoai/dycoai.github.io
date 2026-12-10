@@ -58,5 +58,5 @@ The range rule holds for any quadratic function as long as \( a \neq 0 \); if \(
 
 
 [alert]
-AI-generated responses may contain errors. Please review carefully.
+Explore and learn with AI. Think critically, question, and verify.
 [/alert]

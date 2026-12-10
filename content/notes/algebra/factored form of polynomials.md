@@ -52,5 +52,5 @@ The factored form holds for any polynomial that can be factored into real linear
 
 
 [alert]
-AI-generated responses may contain errors. Please review carefully.
+Explore and learn with AI. Think critically, question, and verify.
 [/alert]

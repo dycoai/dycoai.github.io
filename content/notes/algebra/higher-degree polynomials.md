@@ -45,7 +45,7 @@ The definition holds for any polynomial whose degree is a whole number of 3 or m
 
 
 [alert]
-AI-generated responses may contain errors. Please review carefully.
+Explore and learn with AI. Think critically, question, and verify.
 [/alert]
 
 

@@ -48,5 +48,5 @@ The definition holds for any function \( y = x^n \) as long as \( n \) is an odd
 
 
 [alert]
-AI-generated responses may contain errors. Please review carefully.
+Explore and learn with AI. Think critically, question, and verify.
 [/alert]

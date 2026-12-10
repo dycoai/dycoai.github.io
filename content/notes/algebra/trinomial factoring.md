@@ -43,5 +43,5 @@ The method holds for any trinomial that can be factored into binomials with real
 
 
 [alert]
-AI-generated responses may contain errors. Please review carefully.
+Explore and learn with AI. Think critically, question, and verify.
 [/alert]

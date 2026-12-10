@@ -53,5 +53,5 @@ The role of the divisor holds for any polynomial division as long as the divisor
 
 
 [alert]
-AI-generated responses may contain errors. Please review carefully.
+Explore and learn with AI. Think critically, question, and verify.
 [/alert]

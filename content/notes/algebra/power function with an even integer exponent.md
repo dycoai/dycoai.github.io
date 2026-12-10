@@ -49,5 +49,5 @@ with the origin as the minimum. When a coefficient is attached, as in \( y = ax^
 [/llm-response]
 
 [alert]
-AI-generated responses may contain errors. Please review carefully.
+Explore and learn with AI. Think critically, question, and verify.
 [/alert]

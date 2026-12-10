@@ -48,5 +48,5 @@ The definitions hold for any function, with a local extremum requiring only that
 
 
 [alert]
-AI-generated responses may contain errors. Please review carefully.
+Explore and learn with AI. Think critically, question, and verify.
 [/alert]
