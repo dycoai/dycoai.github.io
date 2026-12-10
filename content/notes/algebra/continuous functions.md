@@ -51,5 +51,5 @@ The definition holds for any function at any point where the function is defined
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

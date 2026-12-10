@@ -2,6 +2,12 @@
 title = "{{ replace .Name "-" " " | title }}"
 date = {{ .Date }}
 draft = true
+# Empty author fields inherit the site defaults.
+# A nonempty author uses its own author_url (empty means no link).
+author = ""
+author_url = ""
+# For multiple authors, replace [] with [{ name = "Name", url = "" }, ...].
+authors = []
 type = "notes"
 topic_id = "{{ .Name }}"
 variation = "definition"

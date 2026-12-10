@@ -42,5 +42,5 @@ The concept holds for any polynomial function: a real zero is any real number \(
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

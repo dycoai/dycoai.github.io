@@ -44,5 +44,5 @@ The definition holds for the function \( y = x \) exactly as written, with an im
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

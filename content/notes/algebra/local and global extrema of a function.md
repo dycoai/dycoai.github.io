@@ -48,5 +48,5 @@ The definitions hold for any function, with a local extremum requiring only that
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

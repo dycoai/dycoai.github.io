@@ -72,5 +72,5 @@ also has degree 4 and so may have up to 3 turning points, but its graph has just
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

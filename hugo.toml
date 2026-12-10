@@ -18,6 +18,8 @@ enableRobotsTXT = true
     noClasses = false
 
 [params]
+author = "Mengyao Zhu"
+author_url = ""
   tagline = "Learning Math with AI"
   description = "Definitions, algorithms, procedures and explanations organized into flexible subjects."
   homeTitle = "Knowledge, one topic at a time."

@@ -41,5 +41,5 @@ The standard form holds for any quadratic function, meaning any function whose h
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

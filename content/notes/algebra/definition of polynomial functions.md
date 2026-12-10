@@ -84,5 +84,5 @@ This is the vertex form because it is written as \( a(x - h)^2 + k \) with verte
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

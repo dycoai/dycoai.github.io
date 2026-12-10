@@ -43,5 +43,5 @@ Local behavior holds for any polynomial function at any point in its domain, and
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

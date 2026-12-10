@@ -40,5 +40,5 @@ a concrete example of procedure of identifying the degree of a polynomial functi
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

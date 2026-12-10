@@ -53,5 +53,5 @@ The distinction holds for any exponent: whole number powers \( x^n \) require \(
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

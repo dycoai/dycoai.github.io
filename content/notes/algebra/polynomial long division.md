@@ -52,5 +52,5 @@ The method holds whenever the divisor is a nonzero polynomial, and the division 
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

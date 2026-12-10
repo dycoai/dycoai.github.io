@@ -48,5 +48,5 @@ These statements hold under the usual rules of polynomial arithmetic: the zero p
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

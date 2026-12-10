@@ -85,5 +85,5 @@ The Factor Theorem applies whenever the polynomial \(f(x)\) is a genuine polynom
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

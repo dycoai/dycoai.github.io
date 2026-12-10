@@ -76,5 +76,5 @@ The idea of a binomial divisor applies to any polynomial division where the divi
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

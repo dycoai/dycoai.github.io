@@ -49,5 +49,5 @@ These functions hold under conditions set by the index \( n \) and the expressio
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

@@ -194,5 +194,5 @@ This block plots \( f(x) = (x - 1)^4 \), whose root \( x = 1 \) has multiplicity
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

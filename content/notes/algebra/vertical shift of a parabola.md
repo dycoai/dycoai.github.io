@@ -45,5 +45,5 @@ The vertical shift rule holds for any quadratic function written in vertex form,
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

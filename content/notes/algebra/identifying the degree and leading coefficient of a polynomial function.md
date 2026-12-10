@@ -44,5 +44,5 @@ The definitions hold for any polynomial once it is fully simplified, as long as 
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

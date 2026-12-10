@@ -41,5 +41,5 @@ The conditions hold for any polynomial whose degree is an odd whole number and w
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

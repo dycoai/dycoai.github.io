@@ -47,5 +47,5 @@ where \( M \) is the maximum output. Every polynomial with even degree and negat
 [/llm-response]
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

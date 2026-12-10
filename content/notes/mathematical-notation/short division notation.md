@@ -79,5 +79,5 @@ The notation applies to any polynomial division where the divisor is a nonzero p
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

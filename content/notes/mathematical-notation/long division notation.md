@@ -77,5 +77,5 @@ Long division notation applies to any polynomial division where the divisor is a
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

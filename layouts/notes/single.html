@@ -13,7 +13,7 @@
   <h1>{{ .Title }}</h1>
   <div class="single-note-header-details">
     {{ if $ids }}<div class="single-note-assigned-subjects" role="group" aria-label="Assigned subjects"><span class="filter-row-label">Subjects</span><div class="single-note-subject-links">{{ range $ids }}{{ with index $registry.subjects . }}<a class="topic-subject-link" href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}{{ end }}</div></div>{{ end }}
-    <div class="single-note-date-reading">{{ if $ids }}<span aria-hidden="true">·</span>{{ end }}{{ with .PublishDate }}<time datetime="{{ .Format "2006-01-02" }}">{{ .Format "Jan 2, 2006" }}</time><span aria-hidden="true">·</span>{{ end }}<span>{{ .ReadingTime }} min read</span></div>
+    <div class="single-note-date-reading">{{ if $ids }}<span aria-hidden="true">·</span>{{ end }}{{ with partial "notes/authors.html" . }}{{ . }}<span aria-hidden="true">·</span>{{ end }}{{ with .PublishDate }}<time datetime="{{ .Format "2006-01-02" }}">{{ .Format "Jan 2, 2006" }}</time><span aria-hidden="true">·</span>{{ end }}<span>{{ .ReadingTime }} min read</span></div>
   </div>
   {{ with .Description }}<p class="reader-desc">{{ . }}</p>{{ end }}
   <div class="prose content-prose reader-body">{{ partial "blocks/render-page.html" . }}</div>

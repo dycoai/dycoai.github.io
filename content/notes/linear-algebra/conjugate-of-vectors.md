@@ -67,5 +67,5 @@ These conditions hold because each component obeys the same rules for complex nu
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

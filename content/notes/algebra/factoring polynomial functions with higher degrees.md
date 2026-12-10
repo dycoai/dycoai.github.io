@@ -92,5 +92,5 @@ So the zeros are \( x = 1 \), \( x = -2 \), \( x = -4 \), and \( x = 3 \).
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

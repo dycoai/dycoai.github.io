@@ -43,5 +43,5 @@ Complex zeros occur whenever solving \( f(x) = 0 \) requires the square root of 
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

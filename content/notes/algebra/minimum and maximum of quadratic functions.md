@@ -119,5 +119,5 @@ plt.show()                              # Display the graph
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

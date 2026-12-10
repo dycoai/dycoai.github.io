@@ -50,5 +50,5 @@ The definition holds for any expression \( y = x^{-m/n} \) with whole-number \( 
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

@@ -50,5 +50,5 @@ but it always has exactly one vertex and one axis of symmetry.
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

@@ -52,5 +52,5 @@ This gives \( x = 3 \) and \( x = -2 \), so the full set of zeros is \( x = 1 \)
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

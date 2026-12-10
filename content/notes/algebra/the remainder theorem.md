@@ -77,5 +77,5 @@ The Remainder Theorem applies whenever the divisor is linear, that is, of the fo
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

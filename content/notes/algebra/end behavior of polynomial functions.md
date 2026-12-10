@@ -223,5 +223,5 @@ a concrete example of procedure of identifying the end behavior of a polynomial 
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

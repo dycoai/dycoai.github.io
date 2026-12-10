@@ -34,5 +34,5 @@ A concrete identification example is \( g(x) = 5x^3 - \frac{2}{x} + 7 \). Examin
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

@@ -48,5 +48,5 @@ The rule that the domain is all real numbers holds for every quadratic function,
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

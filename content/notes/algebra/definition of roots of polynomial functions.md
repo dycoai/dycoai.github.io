@@ -35,5 +35,5 @@ Roots of a polynomial function fall into several categories that differ in natur
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

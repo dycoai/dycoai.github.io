@@ -58,5 +58,5 @@ which are irrational, confirming that the only rational roots were \(1\) and \(-
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

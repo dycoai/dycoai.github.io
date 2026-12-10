@@ -130,5 +130,5 @@ The null space is the set of all scalar multiples of this vector, which is a lin
 [/llm-response]
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

@@ -51,5 +51,5 @@ where \( m \) is the minimum output. Every polynomial with even degree and posit
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

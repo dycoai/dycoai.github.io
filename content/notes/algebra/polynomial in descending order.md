@@ -61,5 +61,5 @@ For a polynomial in one variable to be written in descending order, all terms mu
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

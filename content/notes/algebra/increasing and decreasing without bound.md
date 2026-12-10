@@ -51,5 +51,5 @@ The phrases hold when a function's values keep growing past every fixed number (
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

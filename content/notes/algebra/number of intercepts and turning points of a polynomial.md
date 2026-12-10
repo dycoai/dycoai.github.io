@@ -42,5 +42,5 @@ The rules hold for any polynomial of degree \( n \geq 1 \) with real coefficient
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

@@ -31,5 +31,5 @@ A learned vector is a dense, fixed-length array of real numbers whose values are
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

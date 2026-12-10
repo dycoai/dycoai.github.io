@@ -38,5 +38,5 @@ This operation always works for any vector whose entries are complex numbers, in
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

@@ -66,5 +66,5 @@ and it applies whether the parabola opens upward (\( a > 0 \)) or downward (\( a
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

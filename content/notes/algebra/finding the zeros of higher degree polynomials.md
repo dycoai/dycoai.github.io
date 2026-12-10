@@ -66,5 +66,5 @@ where the real zeros are not simple integers or fractions, so technology or iter
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

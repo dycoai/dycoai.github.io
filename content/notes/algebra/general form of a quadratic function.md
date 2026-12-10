@@ -48,5 +48,5 @@ These functions hold under broad conditions: the coefficients \( a \), \( b \), 
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

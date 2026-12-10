@@ -58,5 +58,5 @@ Again the degree is 2 and we get 2 linear factors — this example shows why all
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

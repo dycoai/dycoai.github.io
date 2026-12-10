@@ -59,5 +59,5 @@ The patterns hold only when the binomial matches the required structure: a diffe
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

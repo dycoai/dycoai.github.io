@@ -49,5 +49,5 @@ so the same rule holds once the function is rewritten in vertex form.
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

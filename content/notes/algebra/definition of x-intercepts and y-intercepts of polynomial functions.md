@@ -244,5 +244,5 @@ definitions of x-intercept and y-interecpt with concise explanations including t
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

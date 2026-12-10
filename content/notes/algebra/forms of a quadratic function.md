@@ -48,5 +48,5 @@ These forms hold for any quadratic function as long as \( a \neq 0 \); if \( a =
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

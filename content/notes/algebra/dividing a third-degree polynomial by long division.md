@@ -70,5 +70,5 @@ The method applies whenever you divide a third-degree polynomial by a nonzero po
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

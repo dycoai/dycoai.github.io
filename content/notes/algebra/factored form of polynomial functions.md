@@ -47,5 +47,5 @@ Thus the factored form shows at a glance that the polynomial has three distinct 
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

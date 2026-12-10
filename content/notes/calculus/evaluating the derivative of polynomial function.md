@@ -93,5 +93,5 @@ So the polynomial has a local maximum at \( (-1, 4) \) and a local minimum at \(
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

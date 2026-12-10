@@ -84,5 +84,5 @@ The definition holds for any equation whose highest power of the variable is 3 w
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

@@ -43,5 +43,5 @@ The method holds for any trinomial that can be factored into binomials with real
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]

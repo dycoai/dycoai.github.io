@@ -62,5 +62,5 @@ so the condition \( f(-x) = -f(x) \) holds for every real input, and the domain 
 
 
 [alert]
-Explore and learn with AI. Think critically, question, and verify.
+Learning with AI: read carefully, think critically, and verify thoroughly.
 [/alert]
