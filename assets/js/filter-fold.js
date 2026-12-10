@@ -5,12 +5,15 @@
   if(!toggle)return;
   const paper=pin.parentElement,placeholder=document.createElement('div');
   placeholder.className='filter-pin-placeholder';placeholder.hidden=true;placeholder.setAttribute('aria-hidden','true');pin.before(placeholder);
+  const narrowScreen=matchMedia('(max-width:760px)');
   let pinned=false,manual=null,frame=0;
   const topOffset=()=>document.documentElement.dataset.readingHeader==='static'?0:(document.querySelector('.topbar')?.getBoundingClientRect().height||0);
   function syncButtons(value){
-   const expand=toggle.querySelector('[data-filter-fold="expand"]'),close=toggle.querySelector('[data-filter-fold="collapse"]');
-   expand.textContent=value?'Expand':'Expanded';close.textContent=value?'Collapsed':'Collapse';
-   expand.setAttribute('aria-pressed',String(!value));close.setAttribute('aria-pressed',String(value));
+   const button=toggle.querySelector('[data-filter-fold]');
+   const label=value?'Expand filters':'Collapse filters';
+   button.dataset.filterFold=value?'expand':'collapse';
+   button.setAttribute('aria-expanded',String(!value));
+   button.setAttribute('aria-label',label);button.title=label;
   }
   function collapse(value){
    if(pin.classList.contains('is-filter-collapsed')===value)return;
@@ -26,7 +29,7 @@
     collapse(manual===null?true:!manual);
    }else if(!shouldPin&&pinned){
     pinned=false;pin.classList.remove('is-filter-pinned');placeholder.hidden=true;pin.style.removeProperty('left');pin.style.removeProperty('width');pin.style.removeProperty('top');
-    collapse(manual===null?false:!manual);
+    collapse(manual===null?narrowScreen.matches:!manual);
    }
    if(pinned){
     if(pin.classList.contains('is-filter-collapsed')){
@@ -39,7 +42,11 @@
   }
   const schedule=()=>{if(!frame)frame=requestAnimationFrame(update)};
   toggle.addEventListener('click',event=>{const button=event.target.closest('[data-filter-fold]');if(!button)return;manual=button.dataset.filterFold==='expand';collapse(!manual);schedule()});
+  pin.classList.add('filter-initializing');
+  collapse(narrowScreen.matches);
   syncButtons(pin.classList.contains('is-filter-collapsed'));
+  requestAnimationFrame(()=>pin.classList.remove('filter-initializing'));
+  narrowScreen.addEventListener('change',()=>{if(manual===null)collapse(pinned||narrowScreen.matches);schedule()});
   window.addEventListener('scroll',schedule,{passive:true});window.addEventListener('resize',schedule);
   new ResizeObserver(schedule).observe(paper);
   new MutationObserver(schedule).observe(document.documentElement,{attributes:true,attributeFilter:['data-reading-header','data-rail']});

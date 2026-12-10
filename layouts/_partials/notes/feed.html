@@ -42,9 +42,8 @@
   </div>
   <div class="topic-scope" aria-live="polite"><div class="scope-summary" data-topic-scope></div>
   <div class="scope-right">
-    <div class="filter-fold-control" role="group" aria-label="Filter panel display">
-      <button type="button" data-filter-fold="expand" aria-pressed="true" aria-controls="{{ .id | default "topics" }}-filter-choices">Expanded</button>
-      <button type="button" data-filter-fold="collapse" aria-pressed="false" aria-controls="{{ .id | default "topics" }}-filter-choices">Collapse</button>
+    <div class="filter-fold-control">
+      <button type="button" data-filter-fold="collapse" aria-expanded="true" aria-label="Collapse filters" title="Collapse filters" aria-controls="{{ .id | default "topics" }}-filter-choices"><svg class="filter-fold-triangle" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 3 11 9H1Z" fill="currentColor"/></svg></button>
     </div>
     {{ partial "notes/mode-switch.html" .page }}
   </div>

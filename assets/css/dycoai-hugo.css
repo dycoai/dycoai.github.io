@@ -462,14 +462,15 @@ body {background:var(--bg);}
 #app .page-filter-pin.is-filter-pinned:not(.is-filter-collapsed)>.filter-rows{max-height:calc(100dvh - var(--filter-pin-top,0px) - var(--filter-compact-height,155px) - 24px);overflow:auto}
 @media(prefers-reduced-motion:reduce){#app .page-filter-pin>.filter-rows{transition:none}}
 [data-feed]>.topic-paper{overflow-anchor:none}
-/* Binary control shares the existing action row, immediately before Search. */
+/* Compact control shares the existing action row, immediately before Search. */
 #app .page-filter-pin>.topic-scope{display:flex;justify-content:space-between;gap:12px}
 #app .page-filter-pin .scope-right{display:flex;align-items:center;flex-wrap:nowrap;margin-right:0;gap:8px;max-width:100%;overflow-x:auto;padding:0}
-.filter-fold-control{display:inline-flex;flex:none;align-items:stretch;gap:2px;padding:2px;border:1px solid var(--border);border-radius:99px;background:var(--bg);white-space:nowrap}
-#app .filter-fold-control button{border:0;border-radius:99px;padding:2px 9px;background:transparent;color:var(--muted);font:500 calc(11px * var(--interface-scale,1))/1.4 Inter,system-ui,sans-serif;cursor:pointer;white-space:nowrap}
-#app .filter-fold-control button[aria-pressed="true"]{background:#315e4e;color:#fff;font-weight:600}
-#app .filter-fold-control button:not([aria-pressed="true"]):hover{background:var(--accent-soft);color:var(--accent)}
+.filter-fold-control{display:inline-flex;flex:none;align-items:stretch;padding:0;border:0;white-space:nowrap}
+#app .filter-fold-control button{display:inline-flex;align-items:center;justify-content:center;width:calc(28px * var(--interface-scale,1));padding:4px;border:1px solid var(--border);border-radius:99px;background:var(--bg);color:#315e4e;cursor:pointer}
+#app .filter-fold-control button:hover{background:var(--accent-soft);border-color:var(--accent)}
 #app .filter-fold-control button:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.filter-fold-triangle{width:17px;height:17px;flex:none}
+[data-filter-fold][aria-expanded="false"] .filter-fold-triangle{transform:rotate(180deg)}
 /* Wrap the action group only when its natural width no longer fits. */
 #app .page-filter-pin .scope-summary{flex:0 1 auto;width:max-content;max-width:100%}
 #app .page-filter-pin .scope-right{flex:0 0 auto;align-items:stretch}
@@ -478,3 +479,19 @@ body {background:var(--bg);}
 
 /* Compact state reserves space for reading; control sizes stay unchanged. */
 #app .topic-paper>.page-filter-pin.is-filter-collapsed{padding-top:7px;padding-bottom:7px}
+
+/* Filter controls: compact Search and Reset while retaining accessible names. */
+#app .page-filter-pin .customization-action.filter-icon-only{width:calc(28px * var(--interface-scale,1));padding:4px;flex:0 0 auto}
+
+/* Apply the mobile initial state without an opening/closing animation. */
+#app .page-filter-pin.filter-initializing>.filter-rows{transition:none}
+
+/* Keep Expand visible at the start of the action row on narrow screens. */
+@media(max-width:760px){#app .page-filter-pin .scope-right{justify-content:flex-start}}
+
+/* Filter controls: distinguish global previews from each note’s eye control. */
+#app .page-filter-pin [data-view-toggle][aria-pressed="true"]{background:#315e4e;color:#fff;border-color:#315e4e}
+
+/* Filter controls: keep actions at the right edge, including wrapped rows. */
+#app .page-filter-pin .scope-right{margin-left:auto;margin-right:-17px}
+@media(max-width:760px){#app .page-filter-pin .scope-right{margin-right:-6px}}

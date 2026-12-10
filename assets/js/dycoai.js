@@ -13,7 +13,7 @@
   let snippets = prefs.snippets !== 'false';
   let kinds = prefs.kinds !== 'false';
   const save = (k,v) => {try {localStorage.setItem(k,String(v));} catch (_) {}};
-  const pageSizeMin = 4, pageSizeMax = 24;
+  const pageSizeMin = 4, pageSizeMax = 20;
   const isValidPageSize = v => Number.isInteger(v) && v >= pageSizeMin && v <= pageSizeMax && v % 2 === 0;
   const defaultPageSize = Number(app.dataset.defaultPageSize);
   let pageSizeOverride = null;
@@ -95,6 +95,9 @@
       feed.querySelectorAll('[data-view-toggle]').forEach(b=> {
         const active=mode==='content';
         b.setAttribute('aria-pressed',String(active));
+        const label=active?'Hide all previews':'Show all previews';
+        b.setAttribute('aria-label',label);
+        b.title=label;
       });
     }
     if(remember)save('dycoai-topic-mode',mode);
