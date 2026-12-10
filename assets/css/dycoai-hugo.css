@@ -450,3 +450,31 @@ body {background:var(--bg);}
 .single-note-date-reading>time{white-space:nowrap}
 .note-authors a{color:inherit;text-decoration:none}
 .note-authors a:hover,.note-authors a:focus-visible{text-decoration:underline;text-underline-offset:2px}
+
+/* Collapsible homepage and Subject-page filter panel. */
+#app .topic-paper>.page-filter-pin{position:relative;top:auto}
+.filter-pin-placeholder{margin:-1px -1px 0;pointer-events:none;overflow-anchor:none}
+.filter-pin-placeholder[hidden]{display:none}
+#app .topic-paper>.page-filter-pin.is-filter-pinned{position:fixed;z-index:25;margin:0;box-sizing:border-box;box-shadow:0 3px 12px #193c2e0a}
+#app .page-filter-pin>.filter-rows{max-height:var(--filter-expanded-height,none);overflow:hidden;opacity:1;transition:max-height .18s ease,opacity .15s ease}
+#app .page-filter-pin.is-filter-collapsed>.filter-rows{max-height:0;opacity:0;visibility:hidden;pointer-events:none}
+#app .page-filter-pin.is-filter-collapsed>.topic-scope{padding-top:0}
+#app .page-filter-pin.is-filter-pinned:not(.is-filter-collapsed)>.filter-rows{max-height:calc(100dvh - var(--filter-pin-top,0px) - var(--filter-compact-height,155px) - 24px);overflow:auto}
+@media(prefers-reduced-motion:reduce){#app .page-filter-pin>.filter-rows{transition:none}}
+[data-feed]>.topic-paper{overflow-anchor:none}
+/* Binary control shares the existing action row, immediately before Search. */
+#app .page-filter-pin>.topic-scope{display:flex;justify-content:space-between;gap:12px}
+#app .page-filter-pin .scope-right{display:flex;align-items:center;flex-wrap:nowrap;margin-right:0;gap:8px;max-width:100%;overflow-x:auto;padding:0}
+.filter-fold-control{display:inline-flex;flex:none;align-items:stretch;gap:2px;padding:2px;border:1px solid var(--border);border-radius:99px;background:var(--bg);white-space:nowrap}
+#app .filter-fold-control button{border:0;border-radius:99px;padding:2px 9px;background:transparent;color:var(--muted);font:500 calc(11px * var(--interface-scale,1))/1.4 Inter,system-ui,sans-serif;cursor:pointer;white-space:nowrap}
+#app .filter-fold-control button[aria-pressed="true"]{background:#315e4e;color:#fff;font-weight:600}
+#app .filter-fold-control button:not([aria-pressed="true"]):hover{background:var(--accent-soft);color:var(--accent)}
+#app .filter-fold-control button:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+/* Wrap the action group only when its natural width no longer fits. */
+#app .page-filter-pin .scope-summary{flex:0 1 auto;width:max-content;max-width:100%}
+#app .page-filter-pin .scope-right{flex:0 0 auto;align-items:stretch}
+#app .page-filter-pin .scope-right>*{height:calc(28px * var(--interface-scale,1));box-sizing:border-box}
+@media(max-width:760px){#app .page-filter-pin .scope-right{gap:6px}}
+
+/* Compact state reserves space for reading; control sizes stay unchanged. */
+#app .topic-paper>.page-filter-pin.is-filter-collapsed{padding-top:7px;padding-bottom:7px}

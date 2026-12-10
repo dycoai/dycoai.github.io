@@ -22,7 +22,7 @@
 <section class="notes-section" id="{{ .id | default "topics" }}" data-feed data-feed-url="{{ $paginator.First.URL }}" data-initial-page="{{ $paginator.PageNumber }}" data-default-mode="{{ site.Params.feed.defaultmode | default "list" }}">
   <div class="topic-paper">
   <div class="page-filter-pin">
-<div class="filter-rows">
+<div class="filter-rows" id="{{ .id | default "topics" }}-filter-choices">
     <div class="filter-row" role="group" aria-label="Filter by Subject">
       <span class="filter-row-label">Subjects</span>
       <div class="filter-pills">
@@ -41,7 +41,14 @@
     </div>
   </div>
   <div class="topic-scope" aria-live="polite"><div class="scope-summary" data-topic-scope></div>
-  <div class="scope-right">{{ partial "notes/mode-switch.html" .page }}</div></div>
+  <div class="scope-right">
+    <div class="filter-fold-control" role="group" aria-label="Filter panel display">
+      <button type="button" data-filter-fold="expand" aria-pressed="true" aria-controls="{{ .id | default "topics" }}-filter-choices">Expanded</button>
+      <button type="button" data-filter-fold="collapse" aria-pressed="false" aria-controls="{{ .id | default "topics" }}-filter-choices">Collapse</button>
+    </div>
+    {{ partial "notes/mode-switch.html" .page }}
+  </div>
+  </div>
   </div>
   <div class="note-list" data-list-panel>{{ range $i,$page := $pages }}{{ partial "notes/compact.html" (dict "note" $page "index" (add $i 1) "registry" $registry "hidden" (or (lt $i (mul (sub $paginator.PageNumber 1) site.Params.feed.topicsperpage)) (ge $i (mul $paginator.PageNumber site.Params.feed.topicsperpage)))) }}{{ end }}</div>
   <div class="note-content-feed" data-content-panel hidden>{{ range $i,$page := $pages }}{{ partial "notes/content.html" (dict "note" $page "index" (add $i 1) "registry" $registry "hidden" (or (lt $i (mul (sub $paginator.PageNumber 1) site.Params.feed.topicsperpage)) (ge $i (mul $paginator.PageNumber site.Params.feed.topicsperpage)))) }}{{ end }}</div>
