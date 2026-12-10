@@ -1,0 +1,12 @@
+/* Readable text hierarchy across appearance palettes. */
+#app{--ink:#1c2420;--muted:#505b54;--excerpt:#354139}
+#app.dark{--ink:#f0f2ed;--muted:#c0c9c1;--excerpt:#d9e0d8}
+#app :is(.intro p,.page-heading p,.reader-desc,.reader .reader-desc,.note-summary,.note-entry-summary,.subject p,.scope-row p){color:var(--excerpt)}
+#app :is(input,textarea)::placeholder{color:var(--muted);opacity:1}
+#app :is(.scope-count,.notes-rail-number,.subject-pill .pill-count,.variation-pill .pill-count){opacity:1}
+
+/* Excerpts and metadata retain the user's interface scale. */
+#app :is(.note-summary,.note-entry-summary){font-size:calc(14px * var(--interface-scale,1))}
+#app :is(.note-meta,.topic-reading-time,.single-note-subject-links,.topic-search .search-subject-prefix,.note-footer span){font-size:calc(12px * var(--interface-scale,1))}
+#app .topic-paper button[data-topic-variation],#app .topic-search .search-recent-variation{font-size:calc(12px * var(--interface-scale,1))}
+#app .topic-paper .topic-card-metadata .topic-reading-time{white-space:normal}

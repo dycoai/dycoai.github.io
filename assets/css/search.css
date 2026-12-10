@@ -2,7 +2,7 @@
 #app .topbar .search-trigger{border:0;background:transparent;flex:none;color:var(--ink);border-radius:7px;padding:0;display:inline-flex;align-items:center;justify-content:center}
 #app .topbar .search-trigger:hover{color:var(--accent);background:var(--accent-soft)}
 .topic-search-open{overflow:hidden}
-#app .topic-search{color:var(--ink);background:var(--paper);border:0;border-radius:22px;padding:0;width:min(900px,calc(100vw - 36px));max-height:85dvh;margin:7dvh auto;overflow:hidden;box-shadow:0 26px 100px #0004;font:calc(14px * var(--interface-scale,1))/1.6 Inter,ui-sans-serif,system-ui,sans-serif}
+#app .topic-search{color:var(--ink);background:var(--paper);border:0;border-radius:22px;padding:0;width:min(900px,calc(100vw - 36px));max-height:85dvh;margin:7dvh auto;overflow:hidden;box-shadow:0 26px 100px #0004;font:calc(14px * var(--interface-scale,1))/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
 #app .topic-search[open]{display:flex;flex-direction:column}
 .topic-search::backdrop{background:#18221e80;backdrop-filter:blur(4px)}
 .topic-search-input-row{display:flex;align-items:center;gap:15px;padding:14px 18px;margin:22px 24px 0;border:1px solid var(--border);border-radius:999px;flex:none;background:var(--paper)}
@@ -36,7 +36,7 @@
 
 /* List is the default; rich Preview keeps its existing content styles. */
 .search-mode-controls{display:flex;align-items:center;gap:18px}
-.search-list-excerpt{margin:8px 0 0;color:var(--muted);font:calc(13px * var(--interface-scale,1))/1.8 Inter,ui-sans-serif,system-ui,sans-serif}
+.search-list-excerpt{margin:8px 0 0;color:var(--muted);font:calc(13px * var(--interface-scale,1))/1.8 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
 [data-search-preview][aria-checked="true"] .mini-switch{background:var(--accent)}
 [data-search-preview][aria-checked="true"] .mini-switch::after{transform:translateX(10px)}
 @media(max-width:600px){.search-mode-controls{gap:12px;flex-wrap:wrap}}
@@ -56,19 +56,19 @@
 #app .search-recent-note .search-result-title{display:inline;padding:0}
 .search-recent-variations{display:inline-flex;flex-wrap:wrap;gap:5px;vertical-align:middle;margin-left:9px}
 .topic-search .search-recent-variation{cursor:default}
-.search-additional-subjects{padding:3px 14px 0;color:var(--muted);font:calc(12px * var(--interface-scale,1))/1.6 Inter,system-ui,sans-serif}
+.search-additional-subjects{padding:3px 14px 0;color:var(--muted);font:calc(12px * var(--interface-scale,1))/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
 .search-additional-subjects .search-subject-label{cursor:default}
 .search-recent-note:hover{background:var(--topic-soft);border-radius:10px}
 #app .search-recent-note .search-result-title:hover{background:transparent}
 
-.topic-search .search-subject-prefix{font-family:Inter,ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.topic-search .search-subject-prefix{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
 
 /* Matching results retain the same metadata without extra heading inset. */
 .search-result:not(.search-recent-note) .search-recent-titleline{padding:0}
 .search-result:not(.search-recent-note) .search-additional-subjects{padding:3px 0 0}
 
 /* Read-only count status belongs with the query, leaving the toolbar for controls. */
-#app .topic-search .search-count-message{background:var(--topic-soft);color:var(--muted);border:0;border-radius:8px;padding:6px 10px;font:calc(11px * var(--interface-scale,1))/1.5 Inter,ui-sans-serif,system-ui,sans-serif;text-align:left;white-space:nowrap;flex:none}
+#app .topic-search .search-count-message{background:var(--topic-soft);color:var(--muted);border:0;border-radius:8px;padding:6px 10px;font:calc(11px * var(--interface-scale,1))/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;text-align:left;white-space:nowrap;flex:none}
 .topic-search-input-row input{width:auto;flex:1}
 .topic-search-input-row{gap:12px}
 @media(max-width:600px){.topic-search-input-row{flex-wrap:wrap;border-radius:22px}.topic-search-input-row .search-count-message{order:4;flex-basis:100%;white-space:normal}.topic-search-input-row input{flex-basis:calc(100% - 105px)}}
@@ -133,7 +133,7 @@
 
 .topic-search .search-preview-metadata{display:flex;align-items:center;flex-wrap:wrap;gap:6px 12px;margin-bottom:10px}
 .topic-search .search-preview-metadata .search-recent-variations{margin:0}
-.topic-search .search-preview-date{font:calc(10px * var(--interface-scale,1))/1.6 Inter,system-ui,sans-serif;color:var(--muted);white-space:nowrap}
+.topic-search .search-preview-date{font:calc(10px * var(--interface-scale,1))/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--muted);white-space:nowrap}
 
 /* filters stay below the controls; only results scroll underneath. */
 .topic-search .search-result-facets{padding:18px 24px;flex:0 0 auto;min-height:0;max-height:min(24dvh,220px);overflow:auto;overscroll-behavior:contain;background:var(--paper)}
@@ -167,7 +167,7 @@
 .integrated-back{color:var(--accent);font-size:12px;text-decoration:none}
 .integrated-back:hover{text-decoration:underline}
 .integrated-page-heading h1{overflow-wrap:anywhere}
-.reader .integrated-page-heading p{color:var(--muted);font-family:Inter,ui-sans-serif,system-ui,sans-serif;font-size:var(--note-font-size,17px);line-height:1.7}
+.reader .integrated-page-heading p{color:var(--muted);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:var(--note-font-size,17px);line-height:1.7}
 .integrated-contents{border-block:1px solid var(--border);padding:15px 0;margin:22px 0 0;font-family:var(--reading-font,Georgia,serif)}
 .reader .integrated-contents h2{font-family:var(--reading-font,Georgia,serif);font-size:calc(var(--note-font-size,17px) * 1.18);font-weight:400;letter-spacing:normal;text-transform:none;color:var(--ink);margin:0 0 12px}
 .integrated-contents nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px 24px;padding:0}
@@ -177,8 +177,8 @@
 .reader .integrated-note-title.search-recent-titleline{padding:0;margin:0;font:calc(20px * var(--interface-scale,1))/1.5 Georgia,serif;letter-spacing:normal;overflow-wrap:anywhere}
 .integrated-title-link{color:var(--ink);text-decoration:none}
 .integrated-title-link:hover{color:var(--accent)}
-.integrated-page-note .search-subject-prefix{font:calc(10px * var(--interface-scale,1)) Inter,ui-sans-serif,system-ui,sans-serif;letter-spacing:.07em;text-transform:uppercase;color:var(--accent);font-weight:750}
+.integrated-page-note .search-subject-prefix{font:calc(10px * var(--interface-scale,1)) system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;letter-spacing:.07em;text-transform:uppercase;color:var(--accent);font-weight:750}
 .integrated-page-note .search-subject-label{padding:0;margin:0;border:0;background:transparent;display:inline;color:inherit;font:inherit;letter-spacing:.06em;text-transform:inherit;font-weight:700;line-height:inherit}
-.integrated-page-note .search-recent-variation{display:inline-flex;align-items:center;gap:5px;font:calc(10px * var(--interface-scale,1)) Inter,ui-sans-serif,system-ui,sans-serif;border:1px solid var(--border);border-radius:5px;padding:3px 7px;background:var(--topic-soft);color:var(--muted);text-transform:none;letter-spacing:0;vertical-align:middle}
+.integrated-page-note .search-recent-variation{display:inline-flex;align-items:center;gap:5px;font:calc(10px * var(--interface-scale,1)) system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;border:1px solid var(--border);border-radius:5px;padding:3px 7px;background:var(--topic-soft);color:var(--muted);text-transform:none;letter-spacing:0;vertical-align:middle}
 .integrated-page-note .search-additional-subjects{padding:3px 0 0}
 @media(max-width:600px){.integrated-page-top{margin-bottom:24px}.integrated-page-note{padding:28px 0}.integrated-contents nav{grid-template-columns:minmax(0,1fr);gap:1px}.integrated-contents a{padding:4px 0}.reader .integrated-note-title.search-recent-titleline{font-size:calc(18px * var(--interface-scale,1))}}
