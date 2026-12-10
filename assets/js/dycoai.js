@@ -13,19 +13,21 @@
   let snippets = prefs.snippets !== 'false';
   let kinds = prefs.kinds !== 'false';
   const save = (k,v) => {try {localStorage.setItem(k,String(v));} catch (_) {}};
+  const pageSizeMin = 4, pageSizeMax = 24;
+  const isValidPageSize = v => Number.isInteger(v) && v >= pageSizeMin && v <= pageSizeMax && v % 2 === 0;
   const defaultPageSize = Number(app.dataset.defaultPageSize);
   let pageSizeOverride = null;
-  try { const value=Number(localStorage.getItem('dycoai-topics-per-page')); if(Number.isInteger(value)&&value>0&&value<=200)pageSizeOverride=value; } catch (_) {}
+  try { const value=Number(localStorage.getItem('dycoai-topics-per-page')); if(isValidPageSize(value))pageSizeOverride=value;else localStorage.removeItem('dycoai-topics-per-page'); } catch (_) {}
   const pageSize = () => pageSizeOverride || defaultPageSize;
   function syncPageSizeSettings() {
     previewPageSize(pageSize());
   }
   function previewPageSize(value) {
     const size=Number(value);
-    document.querySelectorAll('[data-topics-per-page]').forEach(slider=>{slider.max=Math.max(50,defaultPageSize,pageSize());slider.value=size;slider.setAttribute('aria-valuetext',`${size} topics per page`);});
+    document.querySelectorAll('[data-topics-per-page]').forEach(slider=>{slider.max=pageSizeMax;slider.value=size;slider.setAttribute('aria-valuetext',`${size} topics per page`);});
     document.querySelectorAll('[data-page-size-value]').forEach(e=>e.textContent=`${size} topics`);
-    document.querySelectorAll('[data-page-size-minus]').forEach(b=>b.disabled=size<=1);
-    document.querySelectorAll('[data-page-size-plus]').forEach(b=>b.disabled=size>=Math.max(50,defaultPageSize,pageSize()));
+    document.querySelectorAll('[data-page-size-minus]').forEach(b=>b.disabled=size<=pageSizeMin);
+    document.querySelectorAll('[data-page-size-plus]').forEach(b=>b.disabled=size>=pageSizeMax);
     document.querySelectorAll('[data-page-size-preset]').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.pageSizePreset)===size)));
   }
   function updatePageURL(feed) {
@@ -58,7 +60,7 @@
   }
   function setPageSize(value) {
     const numeric=Number(value);
-    if(value!=='default'&&(!Number.isInteger(numeric)||numeric<1||numeric>200))return;
+    if(value!=='default'&&!isValidPageSize(numeric))return;
     pageSizeOverride=value==='default'||numeric===defaultPageSize?null:numeric;
     try {if(pageSizeOverride)localStorage.setItem('dycoai-topics-per-page',String(pageSizeOverride));else localStorage.removeItem('dycoai-topics-per-page');}catch(_){}
     syncPageSizeSettings();
@@ -386,7 +388,7 @@
   document.addEventListener('click',e=> {
     const btn=e.target.closest('button');if(!btn)return;
     if(btn.matches('[data-page-size-preset]')){setPageSize(btn.dataset.pageSizePreset);return;}
-    if(btn.matches('[data-page-size-minus],[data-page-size-plus]')){const next=pageSize()+(btn.matches('[data-page-size-plus]')?1:-1);setPageSize(next);return;}
+    if(btn.matches('[data-page-size-minus],[data-page-size-plus]')){const next=pageSize()+(btn.matches('[data-page-size-plus]')?2:-2);setPageSize(next);return;}
     if(btn.matches('[data-topic-page]')){const feed=btn.closest('[data-feed]');feed._page=Number(btn.dataset.topicPage);filterFeed(feed);updatePageURL(feed);const active=feed.querySelector('[aria-current="page"]');if(active)active.focus({preventScroll:true});feed.querySelector('.topic-paper').scrollIntoView({behavior:'auto',block:'start'});return;}
     if(btn.matches('[data-multi-select]')){
       const feed=btn.closest('[data-feed]');const st=feedState(feed);

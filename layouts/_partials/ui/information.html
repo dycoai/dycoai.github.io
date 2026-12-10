@@ -3,12 +3,11 @@
 <div class="config-page-size-heading"><label for="topics-per-page">Topics per page</label><output for="topics-per-page" data-page-size-value>{{ site.Params.feed.topicsperpage }} topics</output></div>
 <div class="settings-size-row">
 <button type="button" class="reading-width-step" data-page-size-minus aria-label="Decrease topics per page">−</button>
-<input id="topics-per-page" data-topics-per-page type="range" min="1" max="50" step="1" value="{{ site.Params.feed.topicsperpage }}" aria-label="Topics per page">
+<input id="topics-per-page" data-topics-per-page type="range" min="4" max="24" step="2" value="{{ site.Params.feed.topicsperpage }}" aria-label="Topics per page">
 <button type="button" class="reading-width-step" data-page-size-plus aria-label="Increase topics per page">+</button>
 </div>
 <div class="settings-size-presets topic-size-presets" role="group" aria-label="Topics per page presets">
-{{ if not (in (slice 8 10 12) site.Params.feed.topicsperpage) }}<button type="button" class="settings-choice" data-page-size-preset="{{ site.Params.feed.topicsperpage }}" aria-pressed="false">{{ site.Params.feed.topicsperpage }}<small>Default</small></button>{{ end }}
-{{ range (slice 8 10 12) }}<button type="button" class="settings-choice" data-page-size-preset="{{ . }}" aria-pressed="false">{{ . }}{{ if eq . site.Params.feed.topicsperpage }}<small>Default</small>{{ end }}</button>{{ end }}
+{{ range (slice 8 10 12 14) }}<button type="button" class="settings-choice" data-page-size-preset="{{ . }}" aria-pressed="false">{{ . }}{{ if eq . site.Params.feed.topicsperpage }}<small>Default</small>{{ end }}</button>{{ end }}
 </div>
 </div>
 <div class="settings-field-heading information-theme-release"><span>Theme release</span><span data-theme-release>{{ partial "ui/theme-release.html" . }}</span></div>
