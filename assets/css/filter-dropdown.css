@@ -137,3 +137,16 @@
 /* Translucent tint is confined to the sticky filtering surface. */
 #app .topic-paper>.page-filter-pin{--filter-surface:rgba(245,247,245,.88);background:var(--filter-surface);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
 #app.dark .topic-paper>.page-filter-pin{--filter-surface:rgba(40,53,46,.88)}
+
+/* Both selection modes stay visible so the alternative is discoverable. */
+#app .filter-selection-mode,#app .filter-dropdown-panel .match-switch{display:inline-flex;align-items:center;gap:2px;padding:2px;border:1px solid var(--border);border-radius:7px;background:var(--bg);max-width:100%}
+#app .filter-selection-mode>button,#app .filter-dropdown-panel .match-button{border:0;border-radius:5px;background:transparent;color:var(--muted);padding:3px 8px;font-size:calc(10px * var(--interface-scale,1));line-height:1.3;font-weight:600;white-space:nowrap;cursor:pointer}
+#app .filter-selection-mode>button[aria-pressed="true"],#app .filter-dropdown-panel .match-button[aria-pressed="true"]{background:var(--accent);color:#fff;font-weight:600}
+#app .filter-selection-mode>button:focus-visible,#app .filter-dropdown-panel .match-button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+
+/* Match the page reset control while retaining the filter-only action. */
+#app .filter-dropdown-panel .filter-clear.filter-icon-only{width:calc(28px * var(--interface-scale,1));height:calc(28px * var(--interface-scale,1));min-height:0;padding:4px;flex:0 0 auto}
+
+#app .filter-selection-label{color:var(--muted);font-size:calc(12px * var(--interface-scale,1));font-weight:500}
+
+#app .filter-dropdown-panel .match-button{box-shadow:none}

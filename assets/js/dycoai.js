@@ -219,12 +219,12 @@
       ? `<span class="scope-group"><span class="scope-label">${st.subjects.length === 1 ? 'Subject:' : 'Subjects:'}</span>${chips(st.subjects, 'is-subject', 'subject', subjectName)}</span>`
       : '';
 
-    let selectionControls = `<button type="button" class="scope-multi-toggle" data-multi-select aria-pressed="${st.multi}" title="Switch between Single Selection and Multiple Selection"><span class="mini-switch" aria-hidden="true"></span><span>${st.multi?'Multi-select':'Single-select'}</span></button>`;
+    let selectionControls = `<span class="filter-selection-label">Select</span><span class="filter-selection-mode" role="group" aria-label="Selection mode"><button type="button" data-selection-mode="single" aria-pressed="${!st.multi}">One</button><button type="button" data-selection-mode="multi" aria-pressed="${st.multi}">Multiple</button></span>`;
     if(st.multi){
       const exactTitle=exactUsable
         ? `Show ${exactCount} ${exactCount===1?'topic':'topics'} assigned to exactly the selected subjects`
         : 'No exact matches for the current selection';
-      selectionControls += `<span class="match-toggle"><span class="match-switch" role="group" aria-label="Subject match mode">`
+      selectionControls += `<span class="match-toggle"><span class="filter-selection-label">Match</span><span class="match-switch" role="group" aria-label="Subject match mode">`
         + `<button type="button" class="match-button${st.match==='loose'?' active':''}" data-match-mode="loose" aria-pressed="${st.match==='loose'}" title="Show ${looseCount} topics that include any of the selected subjects" aria-label="Loose match: ${looseCount} ${looseCount===1?'topic':'topics'}">Loose <span class="loose-match-count" data-loose-count>${looseCount}</span></button>`
         + `<button type="button" class="match-button${st.match==='exact'?' active':''}${exactUsable?'':' is-off'}" data-match-mode="exact" aria-pressed="${st.match==='exact'}"${exactUsable?'':' disabled'} title="${exactTitle}" aria-label="Exact match: ${exactCount} ${exactCount===1?'topic':'topics'}">Exact <span class="exact-match-count" data-exact-count>${exactCount}</span></button>`
         + `</span></span>`;
@@ -260,8 +260,6 @@
     const selectionHost=feed.querySelector("[data-filter-selection-controls]");
     if(selectionHost)selectionHost.innerHTML=selectionControls;
 
-    const multiToggle = feed.querySelector('[data-multi-select]');
-    if (multiToggle) multiToggle.setAttribute('aria-pressed', String(st.multi));
 
     // Sync the highlighted variation chips on visible cards (List and Content panels).
     feed.querySelectorAll('[data-topic-variation]').forEach(b => {
@@ -438,11 +436,11 @@
     if(btn.matches('[data-page-size-preset]')){setPageSize(btn.dataset.pageSizePreset);return;}
     if(btn.matches('[data-page-size-minus],[data-page-size-plus]')){const next=pageSize()+(btn.matches('[data-page-size-plus]')?2:-2);setPageSize(next);return;}
     if(btn.matches('[data-topic-page]')){const feed=btn.closest('[data-feed]');feed._page=Number(btn.dataset.topicPage);filterFeed(feed);updatePageURL(feed);const active=feed.querySelector('[aria-current="page"]');if(active)active.focus({preventScroll:true});feed.querySelector('.topic-paper').scrollIntoView({behavior:'auto',block:'start'});return;}
-    if(btn.matches('[data-multi-select]')){
+    if(btn.matches('[data-selection-mode]')){
       const feed=btn.closest('[data-feed]');const st=feedState(feed);
-      st.multi=!st.multi;
+      st.multi=btn.dataset.selectionMode==='multi';
       if(!st.multi)collapseToSingle(feed);
-      filterFeed(feed);feed.querySelector('[data-multi-select]')?.focus({preventScroll:true});return;
+      filterFeed(feed);feed.querySelector(`[data-selection-mode="${st.multi?'multi':'single'}"]`)?.focus({preventScroll:true});return;
     }
     if(btn.matches('[data-match-mode]')){
       const feed=btn.closest('[data-feed]');const st=feedState(feed);

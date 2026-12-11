@@ -23,7 +23,7 @@
   <div class="topic-paper">
   <div class="page-filter-pin">
 <div class="filter-dropdown-panel" id="{{ .id | default "topics" }}-filter-popup" hidden>
-<div class="filter-dropdown-header"><div data-filter-selection-controls></div><button type="button" class="filter-clear" data-clear-filters aria-label="Clear filters" title="Clear filters">Clear</button></div>
+<div class="filter-dropdown-header"><div data-filter-selection-controls></div><button type="button" class="filter-clear customization-action filter-icon-only" data-clear-filters aria-label="Clear filters" title="Clear filters">{{ partial "ui/icon.html" "reset" }}</button></div>
 <div class="filter-rows" id="{{ .id | default "topics" }}-filter-choices">
     <div class="filter-row" role="group" aria-label="Filter by Subject">
       <span class="filter-row-label">Subjects</span>
