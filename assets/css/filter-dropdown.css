@@ -136,3 +136,7 @@
 #app .note-row:has(.note-inline-preview:not([hidden])) .note-preview-bottom-close{position:static;inset:auto;margin:0;flex:0 0 auto}
 #app .note-row .note-inline-preview.content-prose{margin-bottom:0;padding-bottom:0}
 #app .note-inline-preview>:last-child,#app .note-inline-preview>.writing-block:last-of-type{margin-bottom:0}
+
+/* Translucent tint is confined to the sticky filtering surface. */
+#app .topic-paper>.page-filter-pin{--filter-surface:rgba(245,247,245,.88);background:var(--filter-surface);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+#app.dark .topic-paper>.page-filter-pin{--filter-surface:rgba(40,53,46,.88)}
