@@ -1,0 +1,115 @@
+/* Compact filter dropdown and selected-filter disclosure. */
+#app .topic-paper{overflow:visible}
+#app .topic-paper>.page-filter-pin{position:relative;top:auto;padding:12px 20px}
+#app .page-filter-pin>.topic-scope{padding:0;display:flex;align-items:center;flex-wrap:wrap;gap:12px}
+#app .page-filter-pin .scope-summary{flex:1;min-width:0;gap:8px}
+#app .page-filter-pin .scope-right{margin:0;overflow:visible;flex-wrap:wrap}
+#app .filter-dropdown-trigger{display:inline-flex;align-items:center;justify-content:center;gap:7px;height:calc(28px * var(--interface-scale,1));min-height:0;width:auto;box-sizing:border-box;padding:4px 10px;border:1px solid var(--border);border-radius:99px;background:var(--bg);color:var(--muted);font-size:calc(11px * var(--interface-scale,1));font-weight:500;white-space:nowrap;cursor:pointer;transition:background .15s,border-color .15s,color .15s}
+#app .filter-dropdown-trigger[aria-expanded="true"]{border-color:var(--accent);background:var(--accent-soft)}
+#app .filter-dropdown-panel{position:absolute;top:calc(100% + 6px);left:0;width:min(780px,100%);z-index:40;padding:20px;background:var(--paper);border:1px solid var(--border);border-radius:10px;box-shadow:0 12px 35px #17251c26;max-height:70dvh;overflow:auto;box-sizing:border-box}
+#app .filter-dropdown-panel[hidden]{display:none}
+#app .filter-dropdown-header{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:20px;padding-bottom:14px;border-bottom:1px solid var(--border)}
+#app [data-filter-selection-controls]{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+#app .filter-clear{border:0;background:transparent;color:var(--accent);font-size:calc(12px * var(--interface-scale,1));padding:8px 0;cursor:pointer}
+#app .filter-dropdown-panel>.filter-rows{display:flex;flex-direction:column;gap:20px;margin:0}
+#app .filter-dropdown-panel .filter-row{display:grid;grid-template-columns:74px minmax(0,1fr);gap:12px;width:100%;max-width:100%}
+#app .filter-dropdown-panel .filter-row-label{font-size:calc(12px * var(--interface-scale,1));letter-spacing:0;text-transform:none}
+#app .filter-dropdown-panel .scope-multi-toggle{font-size:calc(13px * var(--interface-scale,1));min-height:36px}
+#app .filter-dropdown-panel .filter-pills>button{min-height:34px;font-size:calc(12px * var(--interface-scale,1))}
+@media(max-width:600px){#app .filter-dropdown-panel{padding:16px}#app .filter-dropdown-panel .filter-row{grid-template-columns:minmax(0,1fr);gap:8px}#app .page-filter-pin .scope-summary{flex-basis:calc(100% - 140px)}#app .page-filter-pin .scope-right{width:100%;justify-content:flex-end}#app .filter-dropdown-panel .filter-pills>button{min-height:40px}}
+#app .filter-dropdown-chevron{display:inline-flex;align-items:center;transform:rotate(90deg)}
+#app .filter-dropdown-chevron .icon{width:17px;height:17px}
+#app .filter-dropdown-trigger[aria-expanded="true"] .filter-dropdown-chevron{transform:rotate(-90deg)}
+
+#app .filter-dropdown-trigger:hover{border-color:var(--accent);color:var(--accent)}
+
+/* Wrap only when the dropdown, count, and compact actions cannot fit. */
+#app .page-filter-pin>.topic-scope{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+#app .filter-scope-left{display:flex;align-items:center;gap:8px;flex:0 1 auto;min-width:0}
+#app .filter-scope-left .scope-summary{flex:0 1 auto;width:auto;min-width:0}
+#app .page-filter-pin .scope-right{flex:0 0 auto;width:auto;margin-left:auto;flex-wrap:nowrap;gap:6px;justify-content:flex-end}
+@media(max-width:600px){
+ #app .topic-paper>.page-filter-pin{padding:12px}
+ #app .filter-scope-left .scope-summary{flex-basis:auto}
+ #app .filter-scope-left .scope-summary>:not(.scope-count){display:none}
+ #app .filter-scope-left .scope-summary::before{content:"·";color:var(--muted)}
+}
+
+/* Integrate matching / total results into the dropdown label. */
+#app .filter-scope-left .scope-summary{display:none}
+#app .filter-result-count{font-variant-numeric:tabular-nums;white-space:nowrap}
+
+/* Compact facet choices: full labels and counts, content-sized widths. */
+#app .filter-dropdown-panel .filter-pills{gap:6px}
+#app .filter-dropdown-panel .filter-pills>button{display:inline-flex;align-items:center;justify-content:center;gap:5px;flex:0 0 auto;width:auto;height:calc(28px * var(--interface-scale,1));min-height:0;box-sizing:border-box;padding:4px 10px;border-radius:99px;font-size:calc(11px * var(--interface-scale,1));line-height:1.3;white-space:nowrap}
+#app .filter-dropdown-panel .filter-pills>button .pill-count{font-size:inherit}
+#app .filter-dropdown-panel>.filter-rows{gap:14px}
+#app .filter-dropdown-panel .filter-row{align-items:start}
+#app .filter-dropdown-panel .filter-row-label{padding-top:6px}
+@media(pointer:coarse){
+ #app .filter-dropdown-panel .filter-pills>button{height:auto;min-height:44px;font-size:calc(12px * var(--interface-scale,1));padding:8px 12px}
+}
+
+/* Clear is a compact action, styled consistently with the other controls. */
+#app .filter-dropdown-panel .filter-clear{display:inline-flex;align-items:center;justify-content:center;height:calc(28px * var(--interface-scale,1));box-sizing:border-box;padding:4px 10px;border:1px solid var(--border);border-radius:99px;background:var(--bg);color:var(--muted);font-size:calc(11px * var(--interface-scale,1));font-weight:500;white-space:nowrap;cursor:pointer}
+#app .filter-dropdown-panel .filter-clear:hover{border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}
+@media(pointer:coarse){#app .filter-dropdown-panel .filter-clear{height:auto;min-height:44px;padding:8px 12px}}
+
+/* Selected filters remain visible outside the dropdown at every width. */
+#app .page-filter-pin .topic-scope>.scope-summary{display:flex;flex:1 0 100%;width:100%;max-width:100%;gap:8px;flex-wrap:wrap}
+#app .page-filter-pin .topic-scope>.scope-summary:empty{display:none}
+#app .page-filter-pin .topic-scope>.scope-summary::before{content:none}
+#app .page-filter-pin .topic-scope>.scope-summary .scope-group{flex-wrap:wrap;min-width:0;max-width:100%}
+#app .page-filter-pin .topic-scope>.scope-summary .scope-chip{white-space:normal;overflow-wrap:anywhere}
+
+/* Preserve sticky filtering while keeping the compact dropdown design. */
+#app .topic-paper>.page-filter-pin{position:sticky;top:var(--header-height,82px);z-index:15}
+:root[data-reading-header="static"] #app .topic-paper>.page-filter-pin{top:0}
+#app .filter-dropdown-panel{max-height:min(70dvh,calc(100dvh - var(--header-height,82px) - 160px))}
+:root[data-reading-header="static"] #app .filter-dropdown-panel{max-height:min(70dvh,calc(100dvh - 160px))}
+
+/* Selected-filter disclosure, collapsed by default. */
+#app .page-filter-pin .topic-scope>.scope-summary[hidden],#app .selected-filters-toggle[hidden]{display:none}
+#app .topic-paper>.page-filter-pin.has-selected-filters{padding-bottom:30px}
+#app .selected-filters-toggle{position:absolute;right:8px;bottom:3px;display:flex;align-items:center;justify-content:center;width:28px;height:24px;padding:3px;border:0;border-radius:5px;background:transparent;color:var(--muted);cursor:pointer}
+#app .selected-filters-toggle:hover{background:var(--accent-soft);color:var(--accent)}
+#app .selected-filters-toggle .icon{width:15px;height:15px;transform:rotate(90deg)}
+#app .selected-filters-toggle[aria-expanded="true"] .icon{transform:rotate(-90deg)}
+@media(pointer:coarse){#app .topic-paper>.page-filter-pin.has-selected-filters{padding-bottom:48px}#app .selected-filters-toggle{width:44px;height:44px;right:4px;bottom:0}}
+
+/* Restore the original filled green triangle for selected-filter disclosure. */
+#app .selected-filters-toggle{color:#315e4e}
+#app .selected-filters-toggle:hover{color:#315e4e}
+#app .selected-filters-triangle{width:17px;height:17px;flex:none;transform:rotate(180deg)}
+#app .selected-filters-toggle[aria-expanded="true"] .selected-filters-triangle{transform:none}
+#app.dark .selected-filters-toggle,#app.dark .selected-filters-toggle:hover{color:var(--accent)}
+
+/* Reserve a button column so the toggle never wraps beyond the final chip row. */
+#app .topic-paper>.page-filter-pin.has-selected-filters{padding-bottom:12px}
+#app .selected-filters-area{display:grid;grid-template-columns:minmax(0,1fr) 32px;align-items:end;gap:8px;flex:1 0 100%;min-width:0;width:100%}
+#app .selected-filters-area:not(:has(.selected-filters-toggle:not([hidden]))){display:none}
+#app .page-filter-pin .selected-filters-area>.scope-summary{display:flex;flex-wrap:wrap;gap:8px;width:100%;max-width:100%;min-width:0;flex-basis:auto}
+#app .page-filter-pin .selected-filters-area>.scope-summary[hidden]{display:none}
+#app .selected-filters-area .scope-summary::before{content:none}
+#app .selected-filters-area .scope-group{display:contents}
+#app .selected-filters-area .scope-chip{max-width:100%;white-space:normal;overflow-wrap:anywhere}
+#app .selected-filters-toggle{position:static;grid-column:2;justify-self:end;display:flex;width:32px;height:28px;padding:4px;border:1px solid var(--border);border-radius:99px;background:var(--bg);color:#315e4e}
+@media(max-width:600px),(pointer:coarse){
+ #app .selected-filters-area{grid-template-columns:minmax(0,1fr) 44px}
+ #app .selected-filters-toggle{width:44px;height:44px}
+ #app .selected-filters-area .scope-chip{min-height:36px;display:inline-flex;align-items:center}
+}
+
+/* Same visible size as toolbar controls, with a separate phone hit area. */
+#app .selected-filters-toggle{position:relative;width:calc(28px * var(--interface-scale,1));height:calc(28px * var(--interface-scale,1));justify-self:center}
+@media(max-width:600px),(pointer:coarse){
+ #app .selected-filters-toggle::before{content:"";position:absolute;left:50%;top:50%;width:max(44px,100%);height:max(44px,100%);transform:translate(-50%,-50%)}
+}
+
+#app .page-filter-pin .scope-right>.customization-action{height:calc(28px * var(--interface-scale,1));box-sizing:border-box}
+#app .page-filter-pin .customization-action.filter-icon-only{width:calc(28px * var(--interface-scale,1));padding:4px;flex:0 0 auto}
+#app .page-filter-pin [data-view-toggle][aria-pressed="true"]{background:var(--accent);color:var(--paper);border-color:var(--accent)}
+
+/* The selected-chip toggle handles tall selections without disabling pinning. */
+#app .topic-paper>.page-filter-pin.filters-too-tall{position:sticky;top:var(--header-height,82px)}
+:root[data-reading-header="static"] #app .topic-paper>.page-filter-pin.filters-too-tall{top:0}

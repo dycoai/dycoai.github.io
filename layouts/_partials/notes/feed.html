@@ -1,5 +1,5 @@
 {{- $pages := .pages -}}
-{{- $registry := partialCached "subjects/registry.html" site -}}
+{{- $registry := partial "subjects/registry.html" site -}}
 {{- $variations := hugo.Data.topic_variations.variations -}}
 {{- $orderedSubjects := partial "subjects/display-list.html" (dict "pages" $pages "registry" $registry) -}}
 {{- $variationCounts := dict -}}
@@ -22,6 +22,8 @@
 <section class="notes-section" id="{{ .id | default "topics" }}" data-feed data-feed-url="{{ $paginator.First.URL }}" data-initial-page="{{ $paginator.PageNumber }}" data-default-mode="{{ site.Params.feed.defaultmode | default "list" }}">
   <div class="topic-paper">
   <div class="page-filter-pin">
+<div class="filter-dropdown-panel" id="{{ .id | default "topics" }}-filter-popup" hidden>
+<div class="filter-dropdown-header"><div data-filter-selection-controls></div><button type="button" class="filter-clear" data-clear-filters aria-label="Clear filters" title="Clear filters">Clear</button></div>
 <div class="filter-rows" id="{{ .id | default "topics" }}-filter-choices">
     <div class="filter-row" role="group" aria-label="Filter by Subject">
       <span class="filter-row-label">Subjects</span>
@@ -40,12 +42,14 @@
       </div>
     </div>
   </div>
-  <div class="topic-scope" aria-live="polite"><div class="scope-summary" data-topic-scope></div>
+  </div>
+  <div class="topic-scope" aria-live="polite"><div class="filter-scope-left"><button type="button" class="filter-dropdown-trigger" data-filter-dropdown aria-expanded="false" aria-controls="{{ .id | default "topics" }}-filter-popup">Subjects &amp; Topics <span class="filter-result-count" data-filter-result-count></span><span class="filter-dropdown-chevron">{{ partial "ui/icon.html" "chevron-right" }}</span></button></div>
   <div class="scope-right">
-    <div class="filter-fold-control">
-      <button type="button" data-filter-fold="collapse" aria-expanded="true" aria-label="Collapse filters" title="Collapse filters" aria-controls="{{ .id | default "topics" }}-filter-choices"><svg class="filter-fold-triangle" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 3 11 9H1Z" fill="currentColor"/></svg></button>
-    </div>
     {{ partial "notes/mode-switch.html" .page }}
+  </div>
+  <div class="selected-filters-area">
+  <div class="scope-summary" id="{{ .id | default "topics" }}-selected-filters" data-topic-scope hidden></div>
+  <button type="button" class="selected-filters-toggle" data-selected-filters-toggle aria-expanded="true" aria-controls="{{ .id | default "topics" }}-selected-filters" aria-label="Show selected filters" title="Show selected filters" hidden><svg class="selected-filters-triangle" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 3 11 9H1Z" fill="currentColor"/></svg></button>
   </div>
   </div>
   </div>

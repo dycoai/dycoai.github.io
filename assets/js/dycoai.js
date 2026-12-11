@@ -217,28 +217,48 @@
 
     let html = st.subjects.length
       ? `<span class="scope-group"><span class="scope-label">${st.subjects.length === 1 ? 'Subject:' : 'Subjects:'}</span>${chips(st.subjects, 'is-subject', 'subject', subjectName)}</span>`
-      : `<span class="scope-all">All Subjects</span>`;
+      : '';
 
-    html += `<button type="button" class="scope-multi-toggle" data-multi-select aria-pressed="${st.multi}" title="Switch between Single Selection and Multiple Selection"><span class="mini-switch" aria-hidden="true"></span><span>Multi-select</span></button>`;
+    let selectionControls = `<button type="button" class="scope-multi-toggle" data-multi-select aria-pressed="${st.multi}" title="Switch between Single Selection and Multiple Selection"><span class="mini-switch" aria-hidden="true"></span><span>${st.multi?'Multi-select':'Single-select'}</span></button>`;
     if(st.multi){
       const exactTitle=exactUsable
         ? `Show ${exactCount} ${exactCount===1?'topic':'topics'} assigned to exactly the selected subjects`
         : 'No exact matches for the current selection';
-      html += `<span class="match-toggle"><span class="match-switch" role="group" aria-label="Subject match mode">`
+      selectionControls += `<span class="match-toggle"><span class="match-switch" role="group" aria-label="Subject match mode">`
         + `<button type="button" class="match-button${st.match==='loose'?' active':''}" data-match-mode="loose" aria-pressed="${st.match==='loose'}" title="Show ${looseCount} topics that include any of the selected subjects" aria-label="Loose match: ${looseCount} ${looseCount===1?'topic':'topics'}">Loose <span class="loose-match-count" data-loose-count>${looseCount}</span></button>`
         + `<button type="button" class="match-button${st.match==='exact'?' active':''}${exactUsable?'':' is-off'}" data-match-mode="exact" aria-pressed="${st.match==='exact'}"${exactUsable?'':' disabled'} title="${exactTitle}" aria-label="Exact match: ${exactCount} ${exactCount===1?'topic':'topics'}">Exact <span class="exact-match-count" data-exact-count>${exactCount}</span></button>`
         + `</span></span>`;
     }
 
-    html += `<span class="scope-dot" aria-hidden="true">·</span>`;
+    if(st.subjects.length && st.variations.length) html += `<span class="scope-dot" aria-hidden="true">·</span>`;
 
     html += st.variations.length
       ? `<span class="scope-group"><span class="scope-label">${st.variations.length === 1 ? 'Topic:' : 'Topics:'}</span>${chips(st.variations, 'is-variation', 'variation', variationName)}</span>`
-      : `<span class="scope-all">All Topics</span>`;
+      : '';
 
     const count = matchingNotes(feed).length;
-    html += `<span class="scope-dot" aria-hidden="true">·</span><span class="scope-count">${count} ${count === 1 ? 'topic' : 'topics'}</span>`;
+    const total=feed.querySelectorAll('[data-list-panel] [data-note]').length;
+    const filtered=st.subjects.length>0||st.variations.length>0;
+    const resultCount=feed.querySelector('[data-filter-result-count]');
+    if(resultCount)resultCount.textContent='· '+(filtered?count+'/'+total:total);
+    const filterTrigger=feed.querySelector('[data-filter-dropdown]');
+    if(filterTrigger){
+      const resultLabel=filtered?`${count} of ${total} topics match`:`${total} topics`;
+      filterTrigger.setAttribute('aria-label',`Subjects & Topics, ${resultLabel}`);
+      filterTrigger.title=resultLabel;
+    }
     scope.innerHTML = html;
+    const selectedToggle=feed.querySelector('[data-selected-filters-toggle]');
+    if(selectedToggle){
+      if(!filtered)selectedToggle.setAttribute('aria-expanded','true');
+      selectedToggle.hidden=!filtered;
+      scope.hidden=!filtered||selectedToggle.getAttribute('aria-expanded')!=='true';
+      const selectedLabel=scope.hidden?'Show selected filters':'Hide selected filters';
+      selectedToggle.setAttribute('aria-label',selectedLabel);selectedToggle.title=selectedLabel;
+      feed.querySelector('.page-filter-pin').classList.toggle('has-selected-filters',filtered);
+    }
+    const selectionHost=feed.querySelector("[data-filter-selection-controls]");
+    if(selectionHost)selectionHost.innerHTML=selectionControls;
 
     const multiToggle = feed.querySelector('[data-multi-select]');
     if (multiToggle) multiToggle.setAttribute('aria-pressed', String(st.multi));
