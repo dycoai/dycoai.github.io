@@ -113,3 +113,16 @@
 /* The selected-chip toggle handles tall selections without disabling pinning. */
 #app .topic-paper>.page-filter-pin.filters-too-tall{position:sticky;top:var(--header-height,82px)}
 :root[data-reading-header="static"] #app .topic-paper>.page-filter-pin.filters-too-tall{top:0}
+
+/* Global preview: icon-only eye with a solid pupil. Disclosure precedes Search. */
+#app .page-filter-pin [data-view-toggle] .icon circle{fill:var(--ink);stroke:var(--ink)}
+#app .page-filter-pin [data-view-toggle][aria-pressed="true"] .icon circle{fill:currentColor;stroke:currentColor}
+#app .page-filter-pin .scope-right>.selected-filters-toggle{position:relative;grid-column:auto;flex:0 0 auto;margin:0;width:calc(28px * var(--interface-scale,1));height:calc(28px * var(--interface-scale,1))}
+#app .page-filter-pin .scope-right>.selected-filters-toggle[hidden]{display:none}
+#app .selected-filters-area{display:block;flex:1 0 100%;width:100%}
+#app .selected-filters-area:not(:has(.selected-filters-toggle:not([hidden]))){display:block}
+#app .selected-filters-area:not(:has(.scope-summary:not([hidden]):not(:empty))){display:none}
+@media(max-width:600px),(pointer:coarse){#app .page-filter-pin .scope-right{gap:8px}}
+
+/* Clear the old corner offsets now that the disclosure sits in the toolbar. */
+#app .page-filter-pin .scope-right>.selected-filters-toggle{inset:auto;align-self:center}

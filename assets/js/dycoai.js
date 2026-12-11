@@ -303,9 +303,15 @@
     if (st.variations.length > 1) st.variations = [st.variations[st.variations.length - 1]];
     if (st.match === 'exact') st.match = 'loose';
   }
-  // Per-note inline preview: the eye/eye-off button fetches the Topic page once,
-  // extracts its rendered content and shows it inside the row. Titles keep linking
-  // to the full page; nothing else about the row changes.
+  // Reuse the same preloaded preview as All. Inert source preserves original
+  // math/diagram markup independently of renderer changes to the visible card.
+  function preloadedNotePreview(btn) {
+    const row=btn.closest('[data-note]'),feed=row?.closest('[data-feed]');
+    if(!row||!feed)return null;
+    const card=[...feed.querySelectorAll('[data-content-panel] [data-content-note]')]
+      .find(card=>card.dataset.topic===row.dataset.topic);
+    return card?.querySelector('template[data-note-preview-source]') ?? null;
+  }
   const previewCache = new Map();
   async function loadNotePreview(url) {
     if (previewCache.has(url)) return previewCache.get(url);
@@ -334,6 +340,13 @@
   async function openPreview(panel, btn) {
     panel.hidden = false;
     if (panel.dataset.loaded) {
+      await renderInjectedPreview(panel);
+      return;
+    }
+    const preloaded=preloadedNotePreview(btn);
+    if(preloaded){
+      panel.replaceChildren(preloaded.content.cloneNode(true));
+      panel.dataset.loaded='true';
       await renderInjectedPreview(panel);
       return;
     }

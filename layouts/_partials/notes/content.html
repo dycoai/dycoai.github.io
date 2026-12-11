@@ -8,6 +8,7 @@
 <article class="content-note note-card" data-content-note{{ if .hidden }} hidden{{ end }} data-topic="{{ $note.Params.topic_id | default $note.File.ContentBaseName }}">
   {{ partial "notes/preview-metadata.html" (dict "note" $note "registry" $registry) }}
   <h3 class="content-note-heading"><a class="content-title-button" href="{{ $note.RelPermalink }}">{{ $note.Title }}</a></h3>
+  <template data-note-preview-source>{{ $preview | safeHTML }}</template>
   <div class="content-prose prose">{{ $preview | safeHTML }}</div>
   {{ if $hasPreview }}<div class="content-note-footer"><a class="content-read" href="{{ $note.RelPermalink }}">Read full topic {{ partial "ui/icon.html" "arrow-right" }}</a></div>{{ end }}
 </article>

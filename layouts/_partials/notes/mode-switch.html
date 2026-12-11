@@ -1,3 +1,3 @@
 <button type="button" class="customization-action filter-icon-only" data-search-open aria-label="Search Topics" aria-haspopup="dialog" aria-controls="topic-search" title="Search Topics (Ctrl/⌘ K)">{{ partial "ui/icon.html" "search" }}</button>
 <button type="button" class="customization-action filter-icon-only" data-page-reset aria-label="Reset page filters and display" title="Reset page filters and display">{{ partial "ui/icon.html" "reset" }}</button>
-{{ if site.Params.feed.allowmodeswitch }}<button type="button" class="customization-action" data-view-toggle aria-pressed="false" aria-label="Show all previews" title="Show all previews">{{ partial "ui/icon.html" "eye" }}<span>All</span></button>{{ end }}
+{{ if site.Params.feed.allowmodeswitch }}<button type="button" class="customization-action filter-icon-only" data-view-toggle aria-pressed="false" aria-label="Show all previews" title="Show all previews">{{ partial "ui/icon.html" "eye" }}</button>{{ end }}
