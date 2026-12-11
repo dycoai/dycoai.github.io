@@ -46,9 +46,6 @@
 #app .filter-dropdown-panel>.filter-rows{gap:14px}
 #app .filter-dropdown-panel .filter-row{align-items:start}
 #app .filter-dropdown-panel .filter-row-label{padding-top:6px}
-@media(pointer:coarse){
- #app .filter-dropdown-panel .filter-pills>button{height:auto;min-height:44px;font-size:calc(12px * var(--interface-scale,1));padding:8px 12px}
-}
 
 /* Clear is a compact action, styled consistently with the other controls. */
 #app .filter-dropdown-panel .filter-clear{display:inline-flex;align-items:center;justify-content:center;height:calc(28px * var(--interface-scale,1));box-sizing:border-box;padding:4px 10px;border:1px solid var(--border);border-radius:99px;background:var(--bg);color:var(--muted);font-size:calc(11px * var(--interface-scale,1));font-weight:500;white-space:nowrap;cursor:pointer}
