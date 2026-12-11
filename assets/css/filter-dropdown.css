@@ -126,3 +126,6 @@
 
 /* Clear the old corner offsets now that the disclosure sits in the toolbar. */
 #app .page-filter-pin .scope-right>.selected-filters-toggle{inset:auto;align-self:center}
+
+/* Compact phone toolbar spacing while preserving control sizes. */
+@media(max-width:600px){#app .page-filter-pin .scope-right{gap:3px}#app .page-filter-pin>.topic-scope{column-gap:4px}}
