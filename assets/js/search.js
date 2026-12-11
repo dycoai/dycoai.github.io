@@ -69,7 +69,7 @@
   homeURL.pathname = homeURL.pathname.replace(/search-index\.json$/, '');
   homeURL.search = '';homeURL.hash = '';
   let initialParams = readRoute();
-  let includeTasks = initialParams.get('tasks') === '1';
+  let includeTasks = initialParams.get('tasks') !== '0';
   function routeSegment(value){return String(value).split(' ').map(word=>encodeURIComponent(word).replace(/-/g,'%2D')).join('-');}
   function decodeSegment(value){return value.split('-').map(word=>decodeURIComponent(word)).join(' ');}
   function readRoute(){
@@ -88,7 +88,7 @@
   function integratedURL(params){
     const extra=new URLSearchParams(params);extra.delete('q');extra.delete('variation');
     if(extra.get('scope')==='all')extra.delete('scope');
-    if(extra.get('tasks')==='0')extra.delete('tasks');
+    if(extra.get('tasks')==='1')extra.delete('tasks');
     if(extra.get('preview')==='0')extra.delete('preview');
     if(extra.get('from')===homeURL.pathname)extra.delete('from');
     return new URL(readingURL).pathname+'#/'+routeSegment(params.get('q')||'')+'/'+routeSegment((params.get('variation')||'all').toLowerCase())+(extra.size?'?'+extra:'');
@@ -442,6 +442,7 @@
       }
       for(const attr of ['aria-labelledby','aria-describedby'])if(node.hasAttribute(attr))node.setAttribute(attr,node.getAttribute(attr).split(/\s+/).map(id=>ids.get(id)||id).join(' '));
     });
+    window.DycoaiCodeControls?.enhance(body);
     return body;
   }
   async function integratedPage(){
@@ -489,7 +490,7 @@
     if(['ArrowDown','ArrowUp'].includes(event.key)&&links.length){event.preventDefault();active=(active+(event.key==='ArrowDown'?1:-1)+links.length)%links.length;links.forEach((a,i)=>a.classList.toggle('search-selected',i===active));links[active].scrollIntoView({block:'nearest'});}
     if(event.key==='Enter'&&links.length&&document.activeElement===input){event.preventDefault();links[Math.max(0,active)].click();}
   });
-  document.addEventListener('dycoai:search-reset',()=>{selectedSubject='';selectedVariation='';facetSignature='';includeTasks=false;taskToggle.disabled=false;taskToggle.setAttribute('aria-checked','false');previewMode=false;previewToggle.setAttribute('aria-checked','false');input.value='';scope='all';scopeToggle.setAttribute('aria-checked','false');if(dialog.open)void search();});
+  document.addEventListener('dycoai:search-reset',()=>{selectedSubject='';selectedVariation='';facetSignature='';includeTasks=true;taskToggle.disabled=false;taskToggle.setAttribute('aria-checked','true');previewMode=false;previewToggle.setAttribute('aria-checked','false');input.value='';scope='all';scopeToggle.setAttribute('aria-checked','false');if(dialog.open)void search();});
   document.addEventListener('dycoai:mermaid-rendered',event=>{if(dialog.contains(event.detail))highlight(event.detail,wordsFor(input.value));});
   // Preserve previously shared /notes/?q= links, now opening the global console.
   scopeToggle.setAttribute('aria-checked',String(scope==='title'));
@@ -504,7 +505,7 @@
       initialParams=next;
       if(before.toString()===after.toString()){
         const id=next.get('note');if(id)document.getElementById(id)?.scrollIntoView({block:'start'});
-      }else {includeTasks=next.get('tasks')==='1';scope=next.get('scope')==='title'?'title':'all';void integratedPage();}
+      }else {includeTasks=next.get('tasks')!=='0';scope=next.get('scope')==='title'?'title':'all';syncTaskToggle();void integratedPage();}
     });
   }
   else {const initial=initialParams.get('q');if(initial){input.value=initial;open();}}

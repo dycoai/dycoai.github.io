@@ -1,7 +1,9 @@
 /* Ordinary fenced code only; rendered algorithms and Mermaid retain their own UI. */
 (() => {
   'use strict';
-  document.querySelectorAll('.prose pre > code').forEach(code => {
+  function enhance(root=document){
+  root.querySelectorAll('pre > code').forEach(code => {
+    if(!code.closest('.prose'))return;
     const pre = code.parentElement;
     if (pre.closest('.code-block-tools, .dycoai-algorithm, [data-algorithm], [data-mermaid], .mermaid, .pseudocode-block') || pre.closest('.lntd:first-child')) return;
     const sourceNode = code.cloneNode(true);
@@ -48,5 +50,11 @@
       status.textContent = copied ? 'Code copied.' : 'Copy failed. Select the code and copy it manually.';
       timer = setTimeout(() => {copy.textContent='Copy';status.textContent='';},3000);
     });
+  });
+  }
+  window.DycoaiCodeControls={enhance};
+  enhance();
+  document.addEventListener('dycoai:preview-content',event=>{
+    if(event.detail?.querySelectorAll)enhance(event.detail);
   });
 })();
