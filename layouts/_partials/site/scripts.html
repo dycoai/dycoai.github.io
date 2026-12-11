@@ -1,4 +1,4 @@
-{{ range (slice "js/dycoai.js" "js/search.js" "js/search-resize.js" "js/subject-explorer.js" "js/breadcrumbs.js" "js/reading-preferences.js" "js/renderers/code-controls.js" "js/renderers/scientific-rendering.js" "js/renderers/references.js" "js/filter-dropdown.js") }}
+{{ range (slice "js/math-render.js" "js/dycoai.js" "js/search.js" "js/search-resize.js" "js/subject-explorer.js" "js/breadcrumbs.js" "js/reading-preferences.js" "js/renderers/code-controls.js" "js/renderers/scientific-rendering.js" "js/renderers/references.js" "js/filter-dropdown.js") }}
   {{ with resources.Get . }}{{ $res := . | minify | fingerprint }}<script defer src="{{ $res.RelPermalink }}" integrity="{{ $res.Data.Integrity }}"></script>{{ end }}
 {{ end }}
 {{ if site.Params.mermaid.enabled }}{{ with resources.Get "js/renderers/mermaid.js" }}{{ $res := . | minify | fingerprint }}<script type="module" src="{{ $res.RelPermalink }}" integrity="{{ $res.Data.Integrity }}"></script>{{ end }}{{ end }}

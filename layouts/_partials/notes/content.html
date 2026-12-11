@@ -9,6 +9,6 @@
   {{ partial "notes/preview-metadata.html" (dict "note" $note "registry" $registry) }}
   <h3 class="content-note-heading"><a class="content-title-button" href="{{ $note.RelPermalink }}">{{ $note.Title }}</a></h3>
   <template data-note-preview-source>{{ $preview | safeHTML }}</template>
-  <div class="content-prose prose">{{ $preview | safeHTML }}</div>
+  <div class="content-prose prose math-render-deferred math-coordinated" data-math-state="pending" aria-busy="true">{{ $preview | safeHTML }}</div>
   {{ if $hasPreview }}<div class="content-note-footer"><a class="content-read" href="{{ $note.RelPermalink }}">Read full topic {{ partial "ui/icon.html" "arrow-right" }}</a></div>{{ end }}
 </article>

@@ -10,3 +10,10 @@
 #app :is(.note-meta,.topic-reading-time,.single-note-subject-links,.topic-search .search-subject-prefix,.note-footer span){font-size:calc(12px * var(--interface-scale,1))}
 #app .topic-paper button[data-topic-variation],#app .topic-search .search-recent-variation{font-size:calc(12px * var(--interface-scale,1))}
 #app .topic-paper .topic-card-metadata .topic-reading-time{white-space:normal}
+
+/* Reveal note text and equations together after one successful typeset pass. */
+#app .math-coordinated[data-math-state="pending"],#app .math-coordinated[data-math-state="error"]{position:relative;visibility:hidden;max-height:84px;min-height:64px;overflow:hidden}
+#app .math-coordinated[data-math-state="pending"]::before,#app .math-coordinated[data-math-state="error"]::before{position:absolute;inset:12px auto auto 0;visibility:visible;color:var(--muted);font:calc(13px * var(--interface-scale,1))/1.6 system-ui,sans-serif;content:"Preparing content…"}
+#app .math-coordinated[data-math-state="error"]::before{content:"Math rendering unavailable. Reload to retry."}
+#app .note-inline-preview[data-math-state="pending"]+.note-preview-footer,#app .note-inline-preview[data-math-state="error"]+.note-preview-footer{display:none}
+#app .math-coordinated[data-math-state="pending"]>*,#app .math-coordinated[data-math-state="error"]>*{visibility:hidden}

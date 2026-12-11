@@ -326,18 +326,13 @@
   // here: MathJax for inline/display math, and the editor-tag/algorithm renderers
   // via their event hooks. Tables and writing blocks are already styled server-side.
   async function renderInjectedPreview(panel) {
-    document.dispatchEvent(new CustomEvent('dycoai:preview-content', {detail: panel}));
-    document.dispatchEvent(new Event('dycoai:mode'));
-    for (let waited = 0; waited < 10000 && !(window.MathJax && typeof window.MathJax.typesetPromise === 'function'); waited += 200) {
-      await new Promise(r => setTimeout(r, 200));
-    }
-    try {
-      if (window.MathJax && typeof window.MathJax.typesetPromise === 'function') {
-        await window.MathJax.typesetPromise([panel]);
-      }
-    } catch (_) { /* raw TeX remains visible if MathJax cannot load */ }
+    return window.DycoaiMath.render(panel,0);
   }
   async function openPreview(panel, btn) {
+    if(!panel.dataset.loaded){
+      panel.classList.add('math-render-deferred','math-coordinated');
+      panel.dataset.mathState='pending';panel.setAttribute('aria-busy','true');
+    }
     panel.hidden = false;
     if (panel.dataset.loaded) {
       await renderInjectedPreview(panel);
@@ -357,6 +352,8 @@
       panel.dataset.loaded = 'true';
       await renderInjectedPreview(panel);
     } catch (_) {
+      panel.classList.remove('math-coordinated','math-render-deferred');
+      panel.removeAttribute('aria-busy');
       panel.innerHTML = '<span class="note-preview-loading">Preview unavailable.</span>';
     }
   }
