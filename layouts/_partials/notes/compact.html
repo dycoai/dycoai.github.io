@@ -9,6 +9,6 @@
    <span class="note-meta">{{ partial "notes/subject-links.html" (dict "note" $note "registry" $registry) }}</span>
    {{ partial "notes/preview-metadata.html" (dict "note" $note "registry" $registry) }}
    <a class="note-title" href="{{ $note.RelPermalink }}">{{ $note.Title }}</a><span class="note-summary">{{ $description | truncate 190 }}</span>
-   <div class="note-inline-preview prose content-prose" hidden></div>{{ partial "notes/card-metadata.html" $note }}
+   <div class="note-inline-preview prose content-prose" hidden></div><div class="note-preview-footer"><button type="button" class="note-preview-toggle note-preview-bottom-close" aria-expanded="true" data-note-preview-close aria-label="Close preview" title="Close preview">{{ partial "ui/icon.html" "eye-off" }}</button></div>{{ partial "notes/card-metadata.html" $note }}
   </span></div><button type="button" class="note-end note-preview-toggle" data-note-preview="{{ $note.RelPermalink }}" aria-expanded="false" aria-label="Preview this Topic"><span class="icon-open">{{ partial "ui/icon.html" "eye" }}</span><span class="icon-close">{{ partial "ui/icon.html" "eye-off" }}</span><span class="note-preview-label">Preview</span></button>
 </article>

@@ -361,6 +361,21 @@
     }
   }
   document.addEventListener('click', async e => {
+    const bottomClose=e.target.closest('[data-note-preview-close]');
+    if(bottomClose){
+      const row=bottomClose.closest('.note-row'),toggle=row?.querySelector('[data-note-preview]');
+      if(!toggle||toggle.getAttribute('aria-expanded')!=='true')return;
+      const visibleRows=[...row.parentElement.querySelectorAll(':scope > .note-row:not([hidden])')];
+      const next=visibleRows[visibleRows.indexOf(row)+1];
+      const anchor=next||row;
+      const edge=next?'top':'bottom';
+      const before=anchor.getBoundingClientRect()[edge];
+      toggle.click();
+      const shift=anchor.getBoundingClientRect()[edge]-before;
+      window.scrollBy({top:shift,behavior:'instant'});
+      (next?.querySelector('[data-note-preview]')||toggle).focus({preventScroll:true});
+      return;
+    }
     const btn = e.target.closest('[data-note-preview]');
     if (!btn) return;
     const row = btn.closest('.note-row');

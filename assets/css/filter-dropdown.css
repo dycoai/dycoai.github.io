@@ -129,3 +129,10 @@
 
 /* Compact phone toolbar spacing while preserving control sizes. */
 @media(max-width:600px){#app .page-filter-pin .scope-right{gap:3px}#app .page-filter-pin>.topic-scope{column-gap:4px}}
+
+/* Reuse the original close-preview control, aligned below its top counterpart. */
+#app .note-preview-footer{display:flex;justify-content:flex-end;padding:8px 25px 12px}
+#app .note-inline-preview[hidden]+.note-preview-footer{display:none}
+#app .note-row:has(.note-inline-preview:not([hidden])) .note-preview-bottom-close{position:static;inset:auto;margin:0;flex:0 0 auto}
+#app .note-row .note-inline-preview.content-prose{margin-bottom:0;padding-bottom:0}
+#app .note-inline-preview>:last-child,#app .note-inline-preview>.writing-block:last-of-type{margin-bottom:0}
