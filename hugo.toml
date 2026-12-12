@@ -2,7 +2,16 @@
 # Set baseURL to your published site URL before deployment.
 baseURL = "https://www.dycoai.com/"
 title = "DyCoAI | Learning Math with AI"
-enableRobotsTXT = true
+# robots.txt is maintained in static/robots.txt.
+enableRobotsTXT = false
+enableGitInfo = true
+disableKinds = ["taxonomy", "term"]
+
+# Prefer an explicit correction, then the note's latest committed change.
+# Never use checkout/build timestamps as content modification dates.
+[frontmatter]
+  lastmod = ["lastmod", "modified", ":git", "date", "publishdate", "pubdate", "published"]
+
 [markup]
   [markup.goldmark]
     [markup.goldmark.renderer]
