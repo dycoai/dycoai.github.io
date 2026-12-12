@@ -115,3 +115,8 @@ title = "Mathematical Notation"
 description = "Symbols and written forms, including short and long division notation."
 weight = 100
 active = true
+
+[draft]
+title = "Draft"
+weight = 100
+active = false
