@@ -12,4 +12,7 @@
   {{ end }}
 {{ end }}
 
-{{ .AddPage (dict "kind" "page" "path" "reveal" "title" "Reveal on localhost" "type" "reveal" "params" (dict "sitemap" false)) }}
+{{/* The editor's source-to-URL helper is only needed by the local preview server. */}}
+{{ if hugo.IsServer }}
+  {{ .AddPage (dict "kind" "page" "path" "reveal" "title" "Reveal on localhost" "type" "reveal" "params" (dict "sitemap" false)) }}
+{{ end }}

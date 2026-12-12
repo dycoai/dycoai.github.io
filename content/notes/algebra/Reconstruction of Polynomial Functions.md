@@ -1,5 +1,5 @@
 +++
-title = "Polynomial Function Reconstruction"
+title = "Reconstruction of Polynomial Functions"
 description = ""
 date = 2026-12-12T11:54:10+08:00
 draft = false
