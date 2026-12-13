@@ -1,0 +1,1 @@
+<figure class="media-figure">{{ $src := .Get "src" }}<img src="{{ $src | relURL }}" alt="{{ .Get "alt" }}" loading="lazy" decoding="async">{{ with .Get "caption" }}<figcaption>{{ . }}</figcaption>{{ end }}</figure>

@@ -1,0 +1,27 @@
+{{/* The first folder below notes is automatic; front matter adds Subjects. */}}
+{{- $ids := slice -}}
+{{- $existing := slice -}}
+{{- range where site.Pages "Params.subject_id" "!=" nil -}}
+  {{- $existing = $existing | append .Params.subject_id -}}
+{{- end -}}
+{{- with .Params.subject_id -}}{{- $ids = $ids | append . -}}{{- end -}}
+{{- with .File -}}
+  {{- $parts := split (replace .Dir "\\" "/") "/" -}}
+  {{- if and (ge (len $parts) 3) (eq (index $parts 0) "notes") -}}
+    {{- $ids = $ids | append (index $parts 1 | urlize) -}}
+  {{- end -}}
+{{- end -}}
+{{- with .Params.subjects -}}
+  {{- if not (reflect.IsSlice .) -}}{{- errorf "%s: subjects must be a list, e.g. subjects = [\"prompt-engineering\"]" $.Path -}}
+  {{- else -}}
+    {{- range . -}}
+      {{- if ne (printf "%T" .) "string" -}}{{- errorf "%s: each subjects entry must be a Subject name or ID" $.Path -}}
+      {{- else -}}
+        {{- $id := strings.TrimSpace . | urlize -}}
+        {{- if not $id -}}{{- errorf "%s: subjects cannot contain an empty entry" $.Path -}}
+        {{- else if in $existing $id -}}{{- $ids = $ids | append $id -}}{{- end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return (uniq $ids) -}}

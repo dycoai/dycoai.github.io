@@ -1,0 +1,124 @@
+/* DyCoAI Chroma styling. This file owns syntax colors and the code surface.
+   Full token classifications follow the public Catppuccin Macchiato palette.
+   Layout, code font size, and code-copy logic remain owned
+   by the existing independent DyCoAI modules. */
+
+:root { --dycoai-highlight-surface: #1c1d21; }
+:root[data-appearance="dark"] { --dycoai-highlight-surface: #2e2e33; }
+@media (prefers-color-scheme: dark) {
+  :root:not([data-appearance="light"]) { --dycoai-highlight-surface: #2e2e33; }
+}
+
+/* Keep the current DyCoAI containers and copy-button layout unchanged. */
+.prose .highlight,
+.prose .highlight pre,
+.prose .highlight pre.chroma,
+.prose pre.chroma,
+.prose pre:not(.mermaid):not(.pseudocode-source):not(.dycoai-algorithm-input) {
+  background: var(--dycoai-highlight-surface);
+  color: #d5d5d6;
+}
+.prose .highlight { border-radius: 9px; margin: 1.1em 0; overflow: hidden; }
+.prose .highlight pre { border: 0; margin: 0; overflow-x: auto; }
+.prose .highlight table { background: transparent; border: 0; margin: 0; width: 100%; }
+.prose .highlight td { padding: 0; border: 0; background: transparent; }
+.prose .highlight .lnt,
+.prose .highlight .ln { color: #8087a2; }
+.prose .highlight .lntd:first-child { user-select: none; min-width: 2.8em; }
+.prose .chroma .hl { background-color: #474733; }
+
+/* Complete Macchiato Chroma token palette. Names match Hugo's HTML class output. */
+.prose .chroma .err,
+.prose .chroma .kd,
+.prose .chroma .kt,
+.prose .chroma .sa,
+.prose .chroma .gr,
+.prose .chroma .gt { color: #ed8796; }
+
+.prose .chroma .k,
+.prose .chroma .kp,
+.prose .chroma .kr,
+.prose .chroma .nt { color: #c6a0f6; }
+
+.prose .chroma .kc,
+.prose .chroma .ne,
+.prose .chroma .nn,
+.prose .chroma .py,
+.prose .chroma .m,
+.prose .chroma .mb,
+.prose .chroma .mf,
+.prose .chroma .mh,
+.prose .chroma .mi,
+.prose .chroma .il,
+.prose .chroma .mo { color: #f5a97f; }
+
+.prose .chroma .kn,
+.prose .chroma .ni,
+.prose .chroma .sr { color: #8bd5ca; }
+
+.prose .chroma .na,
+.prose .chroma .nf,
+.prose .chroma .fm,
+.prose .chroma .dl,
+.prose .chroma .se { color: #8aadf4; }
+
+.prose .chroma .nb,
+.prose .chroma .bp,
+.prose .chroma .nl { color: #91d7e3; }
+
+.prose .chroma .nc,
+.prose .chroma .no { color: #eed49f; }
+
+.prose .chroma .nv,
+.prose .chroma .vc,
+.prose .chroma .vg,
+.prose .chroma .vi,
+.prose .chroma .vm { color: #f4dbd6; }
+
+.prose .chroma .s,
+.prose .chroma .sb,
+.prose .chroma .sc,
+.prose .chroma .s2,
+.prose .chroma .si,
+.prose .chroma .sx,
+.prose .chroma .s1,
+.prose .chroma .ss { color: #a6da95; }
+
+.prose .chroma .sd,
+.prose .chroma .sh { color: #6e738d; }
+
+.prose .chroma .nd { color: #8aadf4; font-weight: bold; }
+
+.prose .chroma .o,
+.prose .chroma .ow { color: #91d7e3; font-weight: bold; }
+
+.prose .chroma .c,
+.prose .chroma .ch,
+.prose .chroma .cm,
+.prose .chroma .c1,
+.prose .chroma .cs,
+.prose .chroma .cp { color: #6e738d; font-style: italic; }
+
+.prose .chroma .cpf { color: #6e738d; font-weight: bold; font-style: italic; }
+
+.prose .chroma .gd { color: #ed8796; background-color: #363a4f; }
+
+.prose .chroma .gi { color: #a6da95; background-color: #363a4f; }
+
+.prose .chroma .gh,
+.prose .chroma .gu { color: #f5a97f; font-weight: bold; }
+
+.prose .chroma .ge { font-style: italic; }
+
+.prose .chroma .gs { font-weight: bold; }
+
+.prose .chroma .gl { text-decoration: underline; }
+
+/* The existing code-copy button is still styled by DyCoAI. */
+.prose .code-wrapper { position: relative; }
+.prose .code-wrapper .copy-button {
+  z-index: 2;
+  background: #494b62;
+  color: #f0f1f8;
+  border-color: #70738b;
+}

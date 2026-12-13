@@ -1,0 +1,78 @@
+.config-info h3{font:400 calc(24px * var(--interface-scale,1)) Georgia,serif;letter-spacing:-.35px;margin:5px 0 10px}
+.config-intro{font-size:calc(12px * var(--interface-scale,1));line-height:1.75;color:var(--muted);margin-bottom:22px}
+.config-vertical{position:relative;border:1px solid var(--border);border-radius:11px;overflow:hidden;background:var(--paper);margin-bottom:15px}
+.config-vertical:before{content:"";position:absolute;top:35px;bottom:35px;left:33px;width:1px;background:var(--border)}
+.config-level-row{display:flex;align-items:center;gap:13px;padding:13px 15px 13px 19px;position:relative;border-bottom:1px solid var(--border)}
+.config-level-row:last-child{border-bottom:0}
+.config-level-row.is-hidden{background:var(--reading)}
+.config-level-icon{width:29px;height:29px;display:grid;place-items:center;flex:none;border:1px solid var(--border);border-radius:7px;background:var(--paper);color:var(--accent);z-index:1}
+.config-level-icon svg{height:16px;width:16px}
+.config-level-row.is-hidden .config-level-icon{color:var(--muted)}
+.config-level-copy{flex:1;min-width:0;display:flex;flex-direction:column;gap:4px}
+.config-level-copy strong{font-size:calc(13px * var(--interface-scale,1));font-weight:700;color:var(--ink)}
+.config-level-copy small{font-size:calc(10px * var(--interface-scale,1));line-height:1.35;color:var(--muted)}
+.config-toggle{width:43px;height:25px;flex:none;border:1px solid var(--border);border-radius:30px;background:var(--rail);position:relative;padding:2px;display:flex;align-items:center;justify-content:flex-start;color:var(--muted)}
+.config-toggle span{display:block;height:19px;width:19px;background:var(--paper);border-radius:50%;box-shadow:0 1px 3px rgba(0,0,0,.12);transition:transform .12s}
+.config-toggle.on{background:var(--accent);border-color:var(--accent)}
+.config-toggle.on span{background:var(--paper);transform:translateX(17px)}
+.config-toggle:disabled{opacity:.64;cursor:not-allowed}
+.config-summary{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:calc(11px * var(--interface-scale,1));font-weight:670;color:var(--accent);margin:16px 0}
+.config-summary small{font-size:calc(10px * var(--interface-scale,1));font-weight:400;color:var(--muted);text-align:right}
+.config-live{border:1px solid var(--border);background:var(--reading);padding:17px;border-radius:10px;margin-top:14px}
+.config-live-title{text-transform:uppercase;letter-spacing:1.25px;font-size:calc(10px * var(--interface-scale,1));font-weight:750;color:var(--accent);margin-bottom:12px}
+.config-live-items{display:flex;flex-wrap:wrap;gap:7px;align-items:center}
+.config-live-row{display:inline-flex;align-items:center;gap:5px;background:var(--paper);border:1px solid var(--border);border-radius:6px;padding:6px 8px;font-size:calc(11px * var(--interface-scale,1));font-weight:650}
+.config-live-row .icon{height:12px;width:12px;color:var(--muted)}
+.config-live-num{font-size:calc(9px * var(--interface-scale,1));color:var(--muted);font-weight:500}
+.config-live p{font-size:calc(11px * var(--interface-scale,1));line-height:1.6;color:var(--muted);margin:12px 0 0}
+.config-preview-link{width:100%;margin-top:17px;border:1px solid var(--accent);background:var(--accent);color:var(--paper);border-radius:8px;padding:12px 15px;font-size:calc(12px * var(--interface-scale,1));font-weight:700;text-align:center}
+#app.dark .config-preview-link{color:var(--bg)}
+.config-footnote{margin:16px 0 24px;font-size:calc(10px * var(--interface-scale,1));line-height:1.65;color:var(--muted)}
+
+@media(max-width:700px){.config-level-row{padding:12px 10px 12px 13px;gap:10px}.config-vertical:before{left:27px}.config-summary{align-items:start;flex-direction:column}}
+
+.config-info .config-preview-link{display:block;text-decoration:none;box-sizing:border-box}.config-info button{cursor:pointer}.config-info button:disabled{cursor:not-allowed}.config-info .config-toggle:focus-visible,.config-info .config-preview-link:focus-visible{outline:2px solid var(--accent);outline-offset:3px}.config-info{font-family:system-ui,sans-serif}
+
+#site-settings .config-header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-bottom:21px}
+#site-settings .config-header h2{font:400 calc(30px * var(--interface-scale,1)) Georgia,serif;letter-spacing:-.7px;margin:3px 0 0}
+#site-settings .config-eyebrow{font:750 calc(10px * var(--interface-scale,1))/1.4 system-ui,sans-serif;letter-spacing:1.6px;text-transform:uppercase;color:var(--accent)}
+#site-settings .config-close{display:grid;place-items:center}
+#site-settings .config-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;background:var(--reading);border:1px solid var(--border);border-radius:9px;padding:4px;margin-bottom:23px}
+#site-settings .config-tabs button{padding:10px 5px;border:0;background:transparent;color:var(--muted);border-radius:6px;font-size:calc(11px * var(--interface-scale,1));font-weight:650}
+#site-settings .config-tabs button[aria-selected="true"]{background:var(--accent-soft);color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+
+#site-settings .config-header{margin-bottom:0}#site-settings .config-tabs{gap:4px;margin-bottom:23px}#site-settings .config-tabs button{min-height:0;padding:10px 5px;line-height:normal;cursor:pointer}#site-settings .config-close{cursor:pointer}#site-settings .config-tabs [aria-selected="true"]{border:0}
+@media(max-width:700px){#site-settings .config-tabs button{font-size:calc(10px * var(--interface-scale,1))}}
+/* Reference right-edge placement; the page stays undimmed and interactive. */
+#app #site-settings{position:fixed;left:auto;right:0;top:0;bottom:0;width:min(465px,100%);height:100dvh;max-height:100dvh;border-radius:0;padding:28px 31px 20px;align-content:start}
+@media(max-width:700px){#app #site-settings{left:auto;right:0;top:0;bottom:0;width:min(450px,100%);padding:21px 20px 18px}}
+
+/* Keep the action readable in every link state, overriding generic link hover. */
+#app #site-settings .config-preview-link,
+#app #site-settings .config-preview-link:visited,
+#app #site-settings .config-preview-link:hover,
+#app #site-settings .config-preview-link:focus-visible{color:var(--paper);background:var(--accent)}
+#app.dark #site-settings .config-preview-link,
+#app.dark #site-settings .config-preview-link:visited,
+#app.dark #site-settings .config-preview-link:hover,
+#app.dark #site-settings .config-preview-link:focus-visible{color:var(--bg);background:var(--accent)}
+
+.config-page-size{padding-bottom:22px;margin-bottom:22px;border-bottom:1px solid var(--border)}
+.config-page-size-heading{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:5px 0 12px;font-size:calc(12px * var(--interface-scale,1))}
+.config-page-size-heading output{color:var(--accent);font-variant-numeric:tabular-nums}
+.config-page-size .topic-size-presets{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:8px}
+.config-page-size .settings-choice{min-height:44px}
+
+.config-page-size .topic-size-presets:has(> :nth-child(4)){grid-template-columns:repeat(4,minmax(0,1fr))}
+
+/* Category icons only; existing field controls retain their styling. */
+#site-settings .config-tabs button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px}
+.settings-category-icon{display:flex;align-items:center;justify-content:center;width:34px;height:21px;flex:none}
+.settings-category-icon .icon{width:21px;height:21px;stroke-width:1.5}
+.settings-layout-icon .icon{width:34px;height:17px;stroke-width:7}
+#app #site-settings #reading-preferences{width:100%;max-width:none;padding:0}
+@media(max-width:420px){#site-settings .config-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}#site-settings .config-tabs button{flex-direction:row;gap:7px}}
+
+/* Width controls now live in a single Settings category, not a popup layout. */
+#site-settings .reading-width-groups{display:block}
+#site-settings #reading-preferences .reading-width+.reading-width{border-left:0;border-top:0;padding:0;margin-top:18px}

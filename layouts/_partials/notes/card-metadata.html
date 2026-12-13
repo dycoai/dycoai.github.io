@@ -1,0 +1,10 @@
+{{- $note := . -}}
+{{- $ids := partial "notes/variation-ids.html" $note -}}
+<span class="note-meta topic-card-metadata">
+  {{- range $ids -}}
+    {{- $id := . -}}{{- $label := humanize $id -}}
+    {{- range hugo.Data.topic_variations.variations -}}{{- if eq .id $id -}}{{- $label = .label -}}{{- end -}}{{- end -}}
+    <button type="button" class="note-kind topic-variation" data-topic-variation="{{ $id }}">{{ $label }}</button>
+  {{- end -}}
+  <span class="topic-reading-time">{{ with $note.PublishDate }}<time datetime="{{ .Format "2006-01-02" }}">{{ .Format "Jan 2, 2006" }}</time> · {{ end }}{{ $note.ReadingTime }} min read</span>
+</span>

@@ -1,0 +1,83 @@
+[[variations]]
+id = "definition"
+label = "Definition"
+
+[[variations]]
+id = "procedure"
+label = "Procedure"
+
+[[variations]]
+id = "algorithm"
+label = "Algorithm"
+
+[[variations]]
+id = "mechanism"
+label = "Mechanism"
+
+[[variations]]
+id = "question"
+label = "Question"
+
+[[variations]]
+id = "explanation"
+label = "Explanation"
+
+[[variations]]
+id = "example"
+label = "Example"
+
+[[variations]]
+id = "pattern"
+label = "Pattern"
+
+[[variations]]
+id = "theorem"
+label = "Theorem"
+
+[[variations]]
+id = "proof"
+label = "Proof"
+
+[[variations]]
+id = "operation"
+label = "Operation"
+
+[[variations]]
+id = "task"
+label = "Task"
+
+[[variations]]
+id = "task-instructions"
+label = "Task Instructions"
+
+[[variations]]
+id = "characteristics"
+label = "Characteristics"
+
+[[variations]]
+id = "formula"
+label = "Formula"
+
+[[variations]]
+id = "framework"
+label = "Framework"
+
+[[variations]]
+id = "forms"
+label = "Forms"
+
+[[variations]]
+id = "method"
+label = "Method"
+
+[[variations]]
+id = "comparison"
+label = "Comparison"
+
+[[variations]]
+id = "notation"
+label = "Notation"
+
+[[variations]]
+id = "graph"
+label = "Graph"

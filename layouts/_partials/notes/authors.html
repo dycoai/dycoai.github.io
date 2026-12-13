@@ -1,0 +1,21 @@
+{{- /* Priority: named entries in authors, then note author, then site defaults.
+     A note-specific name never inherits another author's site URL. */ -}}
+{{- $authors := slice -}}
+{{- range .Params.authors -}}
+  {{- $name := strings.TrimSpace (.name | default "") -}}
+  {{- if $name -}}
+    {{- $authors = $authors | append (dict "name" $name "url" (strings.TrimSpace (.url | default ""))) -}}
+  {{- end -}}
+{{- end -}}
+{{- if not (len $authors) -}}
+  {{- $name := strings.TrimSpace (.Params.author | default "") -}}
+  {{- $url := strings.TrimSpace (.Params.author_url | default "") -}}
+  {{- if not $name -}}
+    {{- $name = strings.TrimSpace (site.Params.author | default "") -}}
+    {{- if not $url -}}{{- $url = strings.TrimSpace (site.Params.author_url | default "") -}}{{- end -}}
+  {{- end -}}
+  {{- if $name -}}{{- $authors = slice (dict "name" $name "url" $url) -}}{{- end -}}
+{{- end -}}
+{{- if len $authors -}}
+<span class="note-authors">{{ if gt (len $authors) 1 }}Authors:{{ else }}Author:{{ end }} {{ range $index, $author := $authors }}{{ if $index }}, {{ end }}{{ if $author.url }}<a href="{{ $author.url }}" rel="author">{{ $author.name }}</a>{{ else }}{{ $author.name }}{{ end }}{{ end }}</span>
+{{- end -}}

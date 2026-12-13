@@ -1,0 +1,19 @@
+/* Science, proof and preview shortcodes. Original DyCoAI source. */
+.pseudocode-block{background:var(--soft);border:1px solid var(--line);border-radius:9px;margin:22px 0;overflow:hidden;font:13px/1.8 ui-monospace,monospace}
+.pseudocode-caption{padding:8px 14px;border-bottom:1px solid var(--line);font:700 12px ui-sans-serif,system-ui;color:var(--muted)}
+.pseudocode-source{margin:0!important;background:transparent!important;border:0!important}
+.pseudo-lines{padding:12px 10px}
+.pseudo-line{display:flex;gap:8px;padding:1px 0;min-height:22px}
+.pseudo-number{width:23px;flex:none;text-align:right;color:var(--muted);user-select:none}
+.pseudo-text{display:block;min-width:0;overflow-wrap:anywhere;white-space:normal}
+.pseudo-comment{color:var(--muted);font-style:italic}
+.scientific-box{margin:24px 0;border:1px solid var(--line);border-left:4px solid var(--accent);background:var(--soft);border-radius:6px;padding:15px 19px}
+.scientific-heading{font:700 13px ui-sans-serif,system-ui;color:var(--accent)}
+.scientific-content p:first-child{margin-top:6px}
+.scientific-content p:last-child{margin-bottom:4px}
+.scientific-proof{border-left-color:#888}
+.bibliography{border-top:1px solid var(--line);margin-top:35px}
+.bibliography h2{font:700 20px ui-sans-serif,system-ui}
+.bibliography li{margin:10px 0;font-size:14px;overflow-wrap:anywhere}
+.cite-ref{font-size:.8em}
+.bib-status{font-size:12px;color:var(--muted)}

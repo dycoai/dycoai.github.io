@@ -1,0 +1,25 @@
+{{/* Shared initial Subject display rules for feeds and the Subjects overview.
+     Input: pages (the relevant note collection), registry (Subject pages).
+     Output: entries with item, count, and key, already filtered and sorted.
+     Exact/Loose cross-filter counts remain interactive and do not reorder this list. */}}
+{{- $hideEmpty := true -}}
+{{- $sortByCountDescending := true -}}
+{{- $pages := .pages -}}
+{{- $counts := dict -}}
+{{- range $pages -}}
+  {{- range partial "subjects/ids.html" . -}}
+    {{- $counts = merge $counts (dict . (add (index $counts . | default 0) 1)) -}}
+  {{- end -}}
+{{- end -}}
+{{- $entries := slice -}}
+{{- range .registry.ordered -}}
+  {{- $id := .Params.subject_id -}}
+  {{- $count := index $counts $id | default 0 -}}
+  {{- if and $id (or (not $hideEmpty) (gt $count 0)) -}}
+    {{- $rank := $count -}}
+    {{- if $sortByCountDescending -}}{{- $rank = sub (len $pages) $count -}}{{- end -}}
+    {{- $key := printf "%09d|%s|%s" $rank (lower .Title) $id -}}
+    {{- $entries = $entries | append (dict "item" . "count" $count "key" $key) -}}
+  {{- end -}}
+{{- end -}}
+{{- return (sort $entries "key") -}}

@@ -1,0 +1,73 @@
+/* Mermaid is the only renderer affected by these styles.
+   Light mode uses neutral diagrams. Dark mode uses monochrome SVGs
+   matching the surrounding page background. */
+.prose pre.mermaid,
+.prose pre[data-mermaid] {
+  display: block;
+  box-sizing: border-box;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  /* MERMAID COMPACT LAYOUT SETTINGS: outer whitespace only.
+     Node/actor/row spacing belongs to assets/js/renderers/mermaid.js. */
+  padding: 6px;
+  margin-block: 14px;
+  border: none;
+  background: #f5f6f7;
+  color: #242424;
+  color-scheme: light;
+}
+
+.prose pre.mermaid svg,
+.prose pre[data-mermaid] svg {
+  display: block;
+  max-width: none;
+  margin-inline: auto;
+}
+
+/* Neutral Mermaid has pale sequence lifelines. Make those visible on light. */
+.prose pre.mermaid svg .actor-line,
+.prose pre[data-mermaid] svg .actor-line {
+  stroke: #727272 !important;
+}
+
+:root[data-appearance="dark"] .prose pre[data-mermaid],
+:root[data-appearance="dark"] .prose pre.mermaid {
+  background: var(--bg);
+  color: var(--fg);
+  color-scheme: dark;
+}
+
+:root[data-appearance="dark"] .prose pre[data-mermaid] svg .actor-line,
+:root[data-appearance="dark"] .prose pre.mermaid svg .actor-line {
+  stroke: #c9c9ce !important;
+}
+
+/* Respect automatic dark mode when no explicit light/dark selection is set. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-appearance="light"]):not([data-appearance="dark"]) .prose pre[data-mermaid],
+  :root:not([data-appearance="light"]):not([data-appearance="dark"]) .prose pre.mermaid {
+    background: var(--bg);
+    color: var(--fg);
+    color-scheme: dark;
+  }
+  :root:not([data-appearance="light"]):not([data-appearance="dark"]) .prose pre[data-mermaid] svg .actor-line,
+  :root:not([data-appearance="light"]):not([data-appearance="dark"]) .prose pre.mermaid svg .actor-line {
+    stroke: #c9c9ce !important;
+  }
+}
+
+/* Isolate HTML node labels from article paragraph margins and line spacing.
+   Mermaid measures these styles while laying out boxes; do not scale text later.
+   Keep native Mermaid alignment for class members, ER attributes and messages. */
+#app .prose pre[data-mermaid] .nodeLabel p,
+#app .prose pre[data-mermaid] .edgeLabel p {margin:0;line-height:1.4}
+#app .prose pre[data-mermaid] .nodeLabel {line-height:1.4}
+#app .prose pre[data-mermaid] svg[aria-roledescription^="flowchart"] .nodeLabel {text-align:center}
+/* Journey HTML labels must wrap inside their fixed-size task boxes instead of
+   inheriting white-space:pre from the surrounding diagram source container. */
+#app .prose pre[data-mermaid] svg[aria-roledescription="journey"] foreignObject>div {table-layout:fixed;white-space:normal}
+#app .prose pre[data-mermaid] svg[aria-roledescription="journey"] foreignObject .label {white-space:normal;overflow-wrap:anywhere;line-height:1.4}
+
+/* Mermaid's dark branch scale can turn mind-map links black on a dark canvas. */
+:root[data-appearance="dark"] .prose pre[data-mermaid] svg[aria-roledescription="mindmap"] path.edge {stroke:#c9c9ce!important}

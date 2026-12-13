@@ -1,0 +1,21 @@
+{{- /* Plain-text summary for Topic lists and cards.
+  Explicit front-matter descriptions win. Otherwise derive the summary from the
+  RENDERED content (via notes/preview.html), so editor-style writing-block tags
+  such as [task-instruction]…[/task-instruction] are converted to their blocks
+  and never leak into lists as raw markup. Hugo's raw .Summary is not used for
+  that reason; keep it only as a last-resort fallback for pages without content.
+*/ -}}
+{{- $note := . -}}
+{{- $summary := "" -}}
+{{- with $note.Description -}}
+  {{- $summary = . | plainify -}}
+{{- else -}}
+  {{- $rendered := partial "notes/preview.html" $note -}}
+  {{- $summary = $rendered | plainify | htmlUnescape -}}
+  {{- $summary = replaceRE `\s+` " " $summary | strings.TrimSpace -}}
+  {{- if not $summary -}}
+    {{- $summary = $note.Summary | plainify | htmlUnescape -}}
+    {{- $summary = replaceRE `\s+` " " $summary | strings.TrimSpace -}}
+  {{- end -}}
+{{- end -}}
+{{- return $summary -}}

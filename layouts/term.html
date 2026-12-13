@@ -1,0 +1,13 @@
+{{ define "main" }}
+<div class="page-heading">
+  <div class="eyebrow">Explore topics</div>
+  <h1>{{ .Title }}</h1>
+  <p>Published Topics associated with this {{ .Data.Singular }}.</p>
+</div>
+{{- $topics := (where .Pages "Section" "notes").ByDate.Reverse -}}
+{{- if gt (len $topics) 0 -}}
+  {{ partial "notes/feed.html" (dict "page" . "pages" $topics "title" "Topics" "subtitle" "Switch between List and Content views, or filter the Topics below." "id" "term-topics") }}
+{{- else -}}
+  <div class="empty-message">No published Topics are associated with this term.</div>
+{{- end -}}
+{{ end }}

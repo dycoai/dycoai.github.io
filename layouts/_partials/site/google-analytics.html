@@ -1,0 +1,18 @@
+{{- if hugo.IsProduction -}}
+{{- with site.Config.Services.GoogleAnalytics.ID -}}
+<script>
+(function () {
+  // Production output may be previewed locally without recording test visits.
+  if (!["www.dycoai.com", "dycoai.com"].includes(window.location.hostname)) return;
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+  window.gtag('js', new Date());
+  window.gtag('config', {{ . }});
+  var script = document.createElement('script');
+  script.async = true;
+  script.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent({{ . }});
+  document.head.appendChild(script);
+})();
+</script>
+{{- end -}}
+{{- end -}}

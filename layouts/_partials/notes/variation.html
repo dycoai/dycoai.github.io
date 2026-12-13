@@ -1,0 +1,8 @@
+{{- $id := .Params.variation | default "" -}}
+{{- $label := $id | humanize -}}
+{{- with hugo.Data.topic_variations.variations -}}
+  {{- range . -}}
+    {{- if eq .id $id -}}{{- $label = .label -}}{{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $label -}}

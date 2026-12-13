@@ -1,0 +1,7 @@
+{{- /* Hugo resolves theme.toml from the project and installed theme roots. */ -}}
+{{- $metadata := os.ReadFile "theme.toml" | transform.Unmarshal (dict "format" "toml") -}}
+{{- $version := "Not specified" -}}
+{{- with $metadata.version -}}
+  {{- $version = printf "v%s" (strings.TrimPrefix "v" (printf "%v" .)) -}}
+{{- end -}}
+{{- return $version -}}

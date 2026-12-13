@@ -1,0 +1,11 @@
+{{ define "main" }}
+<div class="integrated-reading-page" data-integrated-page>
+  <div class="reader note-body">
+    <div class="integrated-page-top"><a class="integrated-back" data-back-search href="{{ site.Home.RelPermalink }}">← Back to search</a></div>
+    <header class="integrated-page-heading"><div class="eyebrow">Integrated search results</div><h1>Search results</h1><p data-integrated-summary role="status">Loading complete notes…</p></header>
+    <section class="integrated-contents" aria-labelledby="integrated-contents-heading"><h2 id="integrated-contents-heading">On this page</h2><nav data-integrated-contents aria-label="Notes on this page"></nav></section>
+    <div data-integrated-notes></div>
+    <noscript><p>Enable JavaScript to read the matching notes on this page.</p></noscript>
+  </div>
+</div>
+{{ end }}

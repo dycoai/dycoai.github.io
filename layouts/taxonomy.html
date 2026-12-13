@@ -1,0 +1,21 @@
+{{ define "main" }}
+<div class="page-heading">
+  <div class="eyebrow">Explore topics</div>
+  <h1>{{ .Title }}</h1>
+  <p>Browse the available {{ .Title | lower }} for published Topics.</p>
+</div>
+<section class="section">
+  <div class="section-head"><div class="section-heading"><h2>{{ .Title }}</h2><span class="count">{{ len .Pages }}</span></div></div>
+  <div class="child-groups">
+  {{ range .Pages.ByTitle }}
+    <a class="child-group" href="{{ .RelPermalink }}">
+      <span class="child-icon">{{ partial "ui/icon.html" "folder" }}</span>
+      <span class="child-main"><strong>{{ .Title }}</strong><small>{{ len .Pages }} Topics</small></span>
+      {{ partial "ui/icon.html" "chevron-right" }}
+    </a>
+  {{ else }}
+    <div class="empty-message">No terms have been published yet.</div>
+  {{ end }}
+  </div>
+</section>
+{{ end }}
