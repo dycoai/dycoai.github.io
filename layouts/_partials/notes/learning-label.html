@@ -1,0 +1,6 @@
+{{- $note := .note -}}
+<div class="note-learning-label">
+<span class="note-learning-subjects">{{ range $index, $id := partialCached "subjects/ids.html" $note $note }}{{ with index $.registry.subjects $id }}{{ if $index }}<span class="note-subject-separator" aria-hidden="true">·</span>{{ end }}<button type="button" class="topic-subject-link" data-topic-subject="{{ $id }}">{{ .Title }}</button>{{ end }}{{ end }}</span>
+<span class="note-learning-as">as</span>
+<span class="note-learning-variations">{{ range partial "notes/variation-ids.html" $note }}{{ $id := . }}{{ $label := humanize . }}{{ range hugo.Data.topic_variations.variations }}{{ if eq .id $id }}{{ $label = .label }}{{ end }}{{ end }}<button type="button" class="note-kind topic-variation" data-topic-variation="{{ $id }}">{{ $label }}</button>{{ end }}</span>
+</div>

@@ -6,7 +6,7 @@
 {{- $description := partial "notes/summary.html" $note -}}
 <article class="note-row" data-note{{ if .hidden }} hidden{{ end }} data-topic="{{ $note.Params.topic_id | default $note.File.ContentBaseName }}" data-subjects="{{ $ids | jsonify }}" data-variation="{{ $note.Params.variation }}" data-variations="{{ partial "notes/variation-ids.html" $note | jsonify }}" data-search="{{ lower $note.Title }}"> 
   <div class="note-info"><span class="note-index">{{ printf "%02d" .index }}</span><span class="note-main">
-   <span class="note-meta">{{ partial "notes/subject-links.html" (dict "note" $note "registry" $registry) }}</span>
+   {{ partial "notes/learning-label.html" (dict "note" $note "registry" $registry) }}
    {{ partial "notes/preview-metadata.html" (dict "note" $note "registry" $registry) }}
    <a class="note-title" href="{{ $note.RelPermalink }}">{{ $note.Title }}</a><span class="note-summary">{{ $description | truncate 190 }}</span>
    <div class="note-inline-preview prose content-prose" hidden></div><div class="note-preview-footer"><button type="button" class="note-preview-toggle note-preview-bottom-close" aria-expanded="true" data-note-preview-close aria-label="Close preview" title="Close preview">{{ partial "ui/icon.html" "eye-off" }}</button></div>{{ partial "notes/card-metadata.html" $note }}

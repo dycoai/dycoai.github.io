@@ -1,0 +1,1 @@
+<span class="note-publication">{{ with .PublishDate }}<time datetime="{{ .Format "2006-01-02" }}">{{ .Format "Jan 2, 2006" }}</time>{{ end }}{{ with partial "notes/authors.html" . }} {{ replaceRE "Authors?:" "by" . | safeHTML }}{{ end }}</span>

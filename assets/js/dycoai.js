@@ -261,6 +261,14 @@
     if(selectionHost)selectionHost.innerHTML=selectionControls;
 
 
+    // Keep note subjects synchronized with their filter selections.
+    feed.querySelectorAll('.note-learning-label [data-topic-subject]').forEach(button => {
+      const active=st.subjects.includes(button.dataset.topicSubject);
+      button.classList.toggle('active',active);
+      button.setAttribute('aria-pressed',String(active));
+      button.title=(active?'Clear ':'Filter by ')+button.textContent.trim()+(active?' filter':'');
+    });
+
     // Sync the highlighted variation chips on visible cards (List and Content panels).
     feed.querySelectorAll('[data-topic-variation]').forEach(b => {
       const active = st.variations.includes(b.dataset.topicVariation);

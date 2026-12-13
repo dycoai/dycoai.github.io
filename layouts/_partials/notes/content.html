@@ -11,4 +11,5 @@
   <template data-note-preview-source>{{ $preview | safeHTML }}</template>
   <div class="content-prose prose math-render-deferred math-coordinated" data-math-state="pending" aria-busy="true">{{ $preview | safeHTML }}</div>
   {{ if $hasPreview }}<div class="content-note-footer"><a class="content-read" href="{{ $note.RelPermalink }}">Read full topic {{ partial "ui/icon.html" "arrow-right" }}</a></div>{{ end }}
+  {{ partial "notes/card-metadata.html" $note }}
 </article>

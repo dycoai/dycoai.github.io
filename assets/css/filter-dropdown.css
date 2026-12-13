@@ -167,7 +167,7 @@
 #app :is(.variation-pill,.topic-paper button[data-topic-variation]):hover{border-color:var(--accent)}
 
 
-/* Neutral choices, distinct selected Subject and Topic colors. */
+/* Review proposal: neutral choices, distinct selected Subject and Topic colors. */
 #app :is(.filter-dropdown-panel,.search-result-facets) :is(.subject-pill,.variation-pill):not(.active){background:var(--paper);color:var(--muted);border-color:var(--border)}
 #app .subject-pill.active,#app .scope-chip.is-subject{background:var(--accent);color:var(--paper);border-color:var(--accent)}
 #app.dark .subject-pill.active,#app.dark .scope-chip.is-subject{color:#1c221e}
@@ -182,3 +182,30 @@
 #app :is(.filter-dropdown-panel,.search-result-facets) .filter-pills .subject-pill[data-filter-subject="all"],#app .topic-search .search-result-facets .filter-pills .subject-pill[data-search-facet-value=""]{background:var(--accent);color:var(--paper);border-color:var(--accent)}
 
 #app.dark :is(.filter-dropdown-panel,.search-result-facets) .filter-pills .subject-pill[data-filter-subject="all"],#app.dark .topic-search .search-result-facets .filter-pills .subject-pill[data-search-facet-value=""]{color:#1c221e}
+
+/* Review: plain Subject as Topic metadata above each note title. */
+#app .note-learning-label{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 6px;font:calc(12px * var(--interface-scale,1))/1.5 system-ui,sans-serif;color:var(--accent);letter-spacing:0;text-transform:none}
+#app .note-learning-subjects,#app .note-learning-variations{display:inline-flex;align-items:baseline;flex-wrap:wrap;gap:4px 6px}
+#app .note-learning-as{color:var(--ink);font-weight:400}
+#app .topic-paper .note-learning-label :is(button.topic-subject-link,button[data-topic-variation]),#app .note-learning-label .search-recent-variation{display:inline;padding:0;margin:0;min-height:0;background:none;border:0;border-radius:0;color:var(--accent);font:inherit;letter-spacing:inherit;text-transform:inherit;box-shadow:none}
+#app .topic-paper .note-learning-label button.active{background:none;color:var(--accent);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+#app .topic-paper .note-learning-label button.active::after{content:none}
+#app .note-learning-subjects{text-transform:uppercase;font-weight:700;letter-spacing:.06em}
+#app .note-learning-variations>:not(:last-child)::after{content:","}
+#app .topic-paper .note-row:has(.note-inline-preview:not([hidden])) .note-main>.note-learning-label{display:none}
+#app .topic-search .note-learning-label{padding:12px 0 0}
+#app .topic-search .search-recent-titleline{padding-top:6px}
+#app .note-learning-label .search-recent-variations{margin:0}
+
+/* Publication details remain below the note, in normal sentence case. */
+#app .note-publication{display:block;color:var(--muted);font:calc(12px * var(--interface-scale,1))/1.6 system-ui,sans-serif;letter-spacing:0;text-transform:none;font-weight:400;white-space:normal}
+#app .note-publication .note-authors{font:inherit;letter-spacing:inherit;text-transform:none}
+#app .note-publication a{color:inherit}
+#app .note-publication-footer,#app .search-result>.note-publication,#app .integrated-page-note>.note-publication{margin-top:14px}
+#app .topic-paper .note-row:has(.note-inline-preview:not([hidden])) .note-main>.topic-card-metadata{display:flex;padding:0 clamp(21px,3.7vw,48px) 18px}
+
+/* Clickable text labels: selected subjects and variations use underlines. */
+#app .note-learning-label :is(button.topic-subject-link,button[data-topic-variation],button[data-note-search-subject],button[data-note-search-variation]){cursor:pointer}
+#app .topic-paper .note-learning-label button.active,#app .topic-search .note-learning-label button.active{display:inline;background:none;color:var(--accent);border:0;border-radius:0;padding:0;font:inherit;letter-spacing:inherit;text-transform:inherit;text-decoration:underline;text-underline-offset:3px}
+#app .topic-search .note-learning-label button{background:none;border:0;border-radius:0;padding:0;color:var(--accent);font:inherit;letter-spacing:inherit;text-transform:inherit}
+#app .note-learning-label button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}

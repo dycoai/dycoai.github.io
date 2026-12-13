@@ -143,7 +143,7 @@
     visit(template.content);
     const titleBox = document.createElement('textarea');titleBox.innerHTML = record.title;
     const title = titleBox.value;
-    return {publishDate:record.publishDate,fullHTML:template.innerHTML,integrationHTML:cleanHTML(record.html,true).innerHTML,subjects:record.subjects || [],variations:record.variations || (record.variation ? [record.variation] : []),title,titleText:normalize(title),url:safeURL(record.url),variation:record.variation || 'Topic',blocks,contentText:blocks.map(b=>b.search).join(' ')};
+    return {publishDate:record.publishDate,byline:record.byline || '',fullHTML:template.innerHTML,integrationHTML:cleanHTML(record.html,true).innerHTML,subjects:record.subjects || [],variations:record.variations || (record.variation ? [record.variation] : []),title,titleText:normalize(title),url:safeURL(record.url),variation:record.variation || 'Topic',blocks,contentText:blocks.map(b=>b.search).join(' ')};
   }
   async function loadIndex() {
     if (!indexPromise) indexPromise = fetch(dialog.dataset.indexUrl, {credentials:'same-origin'})
@@ -235,32 +235,14 @@
       const article=make('article','search-result'+(!words.length?' search-recent-note':''));
       const title=make('a','search-result-title',note.title);title.href=note.url;
       title.replaceChildren();
-      if (note.subjects.length) {
-        const prefix=make('span','search-subject-prefix');
-        prefix.append(make('span','search-subject-label',note.subjects[0]+': '));title.append(prefix);
-      }
       const titleText=make('span','search-note-title-text',note.title);title.append(titleText);
       const line=make('div','search-recent-titleline');line.append(title);
-      const variations=make('span','search-recent-variations');
-      note.variations.forEach(label=>variations.append(make('span','search-recent-variation',label)));
-      line.append(variations);article.append(line);
-      if (note.subjects.length > 1) {
-        const additional=make('div','search-additional-subjects','Also in: ');
-        const labels=make('span','search-subject-prefix');
-        labels.append(make('span','search-subject-label',note.subjects.slice(1).join(' · ')));
-        additional.append(labels);article.append(additional);
-      }
+      const labelLine=make('div','note-learning-label');
+      if(note.subjects.length){const subjects=make('span','note-learning-subjects');note.subjects.forEach((subject,index)=>{if(index)subjects.append(make('span','note-subject-separator','·'));const button=make('button',selectedSubject===subject?'active':'',subject);button.type='button';button.dataset.noteSearchSubject=subject;button.setAttribute('aria-pressed',String(selectedSubject===subject));subjects.append(button)});labelLine.append(subjects,make('span','note-learning-as','as'));}
+      const variations=make('span','note-learning-variations');
+      note.variations.forEach(label=>{const active=normalize(selectedVariation)===normalize(label);const button=make('button',active?'active':'',label);button.type='button';button.dataset.noteSearchVariation=label;button.setAttribute('aria-pressed',String(active));variations.append(button)});
+      labelLine.append(variations);article.append(labelLine,line);
       enqueue(titleText,words);
-      if (previewMode && words.length) {
-        const metadata=make('div','preview-note-metadata search-preview-metadata');
-        if(note.subjects.length)metadata.append(make('span','search-subject-prefix',note.subjects.join(' · ')));
-        metadata.append(variations);
-        const details=note.publishDate;
-        metadata.append(make('span','search-preview-date',details));
-        article.insertBefore(metadata,line);
-        title.querySelector('.search-subject-prefix')?.remove();
-        article.querySelector('.search-additional-subjects')?.remove();
-      }
 
       // Scope selects matching notes; Preview independently controls body display.
       if (scope === 'title') {
@@ -269,7 +251,7 @@
           const body=make('div','search-blocks content-prose prose search-full-note');
           body.innerHTML=note.fullHTML;article.append(body);enqueue(body,words);
         }
-        results.append(article);return;
+        article.append(make('div','note-publication',[note.publishDate,note.byline].filter(Boolean).join(' ')));results.append(article);return;
       }
       // List mode adds only a short excerpt around the first body match.
       // The existing rich Preview path below is intentionally unchanged.
@@ -288,7 +270,7 @@
           snippet.append(text.slice(cursor));article.append(snippet);
           enqueue(snippet, words);
         }
-        results.append(article);return;
+        article.append(make('div','note-publication',[note.publishDate,note.byline].filter(Boolean).join(' ')));results.append(article);return;
       }
       const blocks=!words.length?[]:scope!=='title'?note.blocks.filter(b=>words.some(w=>b.search.includes(w))):note.blocks.slice(0,1);
       if(blocks.length) addBlocks(article,blocks,words,0,snippets);
@@ -296,7 +278,7 @@
         const expand=make('button','search-more-matches',`Show ${blocks.length-snippets} more matching blocks`);expand.type='button';expand.setAttribute('aria-expanded','false');
         expand.onclick=()=>{expand.setAttribute('aria-expanded','true');addBlocks(article,blocks,words,snippets,blocks.length);expand.remove();};article.append(expand);
       }
-      results.append(article);
+      article.append(make('div','note-publication',[note.publishDate,note.byline].filter(Boolean).join(' ')));results.append(article);
     });shown+=next.length;more.hidden=shown>=found.length;more.textContent=`Load ${Math.min(batch,found.length-shown)} more`;
     count.textContent=words.length?`${found.length} matching ${found.length===1?'note':'notes'} · ${shown} shown`:`${shown} of ${found.length} recently published notes`;
   }
@@ -340,6 +322,13 @@
   function applyFacets() {
     found=queryFound.filter(facetMatch);if(integrateToggle)integrateToggle.disabled=!found.length||readingNavigation;renderFacets();scroll.scrollTop=0;renderFound();
   }
+  results.addEventListener('click',event=>{
+    const button=event.target.closest('[data-note-search-subject],[data-note-search-variation]');if(!button)return;
+    if(renderedQuery!==input.value){clearTimeout(timer);void search();return;}
+    if(button.hasAttribute('data-note-search-subject')){const value=button.dataset.noteSearchSubject;selectedSubject=selectedSubject===value?'':value;}
+    else {const value=button.dataset.noteSearchVariation;selectedVariation=normalize(selectedVariation)===normalize(value)?'':value;}
+    applyFacets();
+  });
   facets.addEventListener('click',event=>{
     const button=event.target.closest('[data-search-facet]');if(!button||button.disabled)return;
     if(renderedQuery!==input.value){clearTimeout(timer);void search();return;}
@@ -469,11 +458,10 @@
         const article=make('article','integrated-page-note');article.id='integrated-note-'+(index+1);
         const title=make('h2','integrated-note-title search-recent-titleline');
         const titleLink=make('a','integrated-title-link');titleLink.href=note.url;
-        if(note.subjects.length){const prefix=make('span','search-subject-prefix');prefix.append(make('span','search-subject-label',note.subjects[0]+': '));titleLink.append(prefix);}
+        const labelLine=make('div','note-learning-label');if(note.subjects.length){labelLine.append(make('span','note-learning-subjects',note.subjects.join(' · ')));labelLine.append(make('span','note-learning-as','as'));}
         titleLink.append(make('span','search-note-title-text',note.title));title.append(titleLink);
-        const variations=make('span','search-recent-variations');note.variations.forEach(label=>variations.append(make('span','search-recent-variation',label)));title.append(variations);article.append(title);
-        if(note.subjects.length>1){const additional=make('div','search-additional-subjects','Also in: ');const labels=make('span','search-subject-prefix');labels.append(make('span','search-subject-label',note.subjects.slice(1).join(' · ')));additional.append(labels);article.append(additional);}
-        const body=completeBody(note,index);article.append(body);notesBox.append(article);
+        const variations=make('span','note-learning-variations');note.variations.forEach(label=>variations.append(make('span','search-recent-variation',label)));labelLine.append(variations);article.append(labelLine,title);
+        const body=completeBody(note,index);article.append(body,make('div','note-publication',[note.publishDate,note.byline].filter(Boolean).join(' ')));notesBox.append(article);
         const link=make('a','',String(index+1).padStart(2,'0')+' '+note.title);const destination=new URLSearchParams(initialParams);destination.set('note',article.id);link.href=integratedURL(destination);toc.append(link);
         enqueue(body,[]);
       });
