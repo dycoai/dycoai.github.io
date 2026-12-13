@@ -33,11 +33,6 @@ title = "Geometry"
 weight = 100
 active = true
 
-[new-folder]
-title = "New Folder"
-weight = 100
-active = false
-
 [paper-reading]
 title = "Paper Reading"
 weight = 100

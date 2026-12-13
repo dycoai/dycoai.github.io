@@ -20,7 +20,6 @@ related_topics = []
 
 
 
-
 [learning-task title="Learning Task"]
 Define removable discontinuities of rational functions, illustrate with a simple example, and state the conditions under which they occur.
 [/learning-task]

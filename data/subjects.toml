@@ -55,6 +55,8 @@ active = true
 [machine-learning]
 description = "Models, architectures, frameworks, and learning algorithms."
 active = true
+title = "Machine Learning"
+weight = 100
 
 [task-instructions]
 title = "Task Instructions"
@@ -95,16 +97,6 @@ title = "Mathematical Methodology"
 weight = 100
 active = true
 
-[identity-function]
-title = "Identity Function"
-weight = 100
-active = false
-
-[new-folder]
-title = "New Folder"
-weight = 100
-active = false
-
 [mathematical]
 title = "Mathematical"
 weight = 100
@@ -116,7 +108,3 @@ description = "Symbols and written forms, including short and long division nota
 weight = 100
 active = true
 
-[draft]
-title = "Draft"
-weight = 100
-active = false
