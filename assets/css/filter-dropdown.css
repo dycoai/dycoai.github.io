@@ -162,7 +162,23 @@
 
 /* Topic variations retain the same identity in filters and note metadata. */
 #app :is(.variation-pill,.topic-paper button[data-topic-variation],.search-recent-variation){background:var(--accent-soft);color:var(--accent);border-color:color-mix(in srgb,var(--accent) 30%,var(--border))}
-#app :is(.variation-pill,.topic-paper button[data-topic-variation]).active{background:var(--accent);color:var(--paper);border-color:var(--accent)}
-#app.dark :is(.variation-pill,.topic-paper button[data-topic-variation]).active{color:#1c221e}
+#app .variation-pill.active{background:var(--accent);color:var(--paper);border-color:var(--accent)}
+#app.dark .variation-pill.active{color:#1c221e}
 #app :is(.variation-pill,.topic-paper button[data-topic-variation]):hover{border-color:var(--accent)}
 
+
+/* Neutral choices, distinct selected Subject and Topic colors. */
+#app :is(.filter-dropdown-panel,.search-result-facets) :is(.subject-pill,.variation-pill):not(.active){background:var(--paper);color:var(--muted);border-color:var(--border)}
+#app .subject-pill.active,#app .scope-chip.is-subject{background:var(--accent);color:var(--paper);border-color:var(--accent)}
+#app.dark .subject-pill.active,#app.dark .scope-chip.is-subject{color:#1c221e}
+#app .scope-chip{border-radius:999px}
+#app :is(.filter-dropdown-panel,.search-result-facets) :is(.subject-pill,.variation-pill):not(.active):hover{color:var(--accent);border-color:var(--accent)}
+
+#app :is(.filter-dropdown-panel,.search-result-facets) .filter-pills .variation-pill.active,#app .scope-chip.is-variation{background:var(--accent-soft);color:var(--accent);border-color:var(--accent)}
+
+#app :is(.filter-dropdown-panel,.search-result-facets) .filter-pills .variation-pill[data-filter-variation="all"],#app .topic-search .search-result-facets .filter-pills .variation-pill:first-child{background:var(--accent-soft);color:var(--accent);border-color:var(--accent)}
+
+/* All keeps its category's default surface; selection state stays in aria-pressed. */
+#app :is(.filter-dropdown-panel,.search-result-facets) .filter-pills .subject-pill[data-filter-subject="all"],#app .topic-search .search-result-facets .filter-pills .subject-pill[data-search-facet-value=""]{background:var(--accent);color:var(--paper);border-color:var(--accent)}
+
+#app.dark :is(.filter-dropdown-panel,.search-result-facets) .filter-pills .subject-pill[data-filter-subject="all"],#app.dark .topic-search .search-result-facets .filter-pills .subject-pill[data-search-facet-value=""]{color:#1c221e}
