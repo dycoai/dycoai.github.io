@@ -143,7 +143,7 @@
     visit(template.content);
     const titleBox = document.createElement('textarea');titleBox.innerHTML = record.title;
     const title = titleBox.value;
-    return {publishDate:record.publishDate,readingTime:record.readingTime ?? 0,fullHTML:template.innerHTML,integrationHTML:cleanHTML(record.html,true).innerHTML,subjects:record.subjects || [],variations:record.variations || (record.variation ? [record.variation] : []),title,titleText:normalize(title),url:safeURL(record.url),variation:record.variation || 'Topic',blocks,contentText:blocks.map(b=>b.search).join(' ')};
+    return {publishDate:record.publishDate,fullHTML:template.innerHTML,integrationHTML:cleanHTML(record.html,true).innerHTML,subjects:record.subjects || [],variations:record.variations || (record.variation ? [record.variation] : []),title,titleText:normalize(title),url:safeURL(record.url),variation:record.variation || 'Topic',blocks,contentText:blocks.map(b=>b.search).join(' ')};
   }
   async function loadIndex() {
     if (!indexPromise) indexPromise = fetch(dialog.dataset.indexUrl, {credentials:'same-origin'})
@@ -255,7 +255,7 @@
         const metadata=make('div','preview-note-metadata search-preview-metadata');
         if(note.subjects.length)metadata.append(make('span','search-subject-prefix',note.subjects.join(' · ')));
         metadata.append(variations);
-        const details=[note.publishDate,note.readingTime+' min read'].filter(Boolean).join(' · ');
+        const details=note.publishDate;
         metadata.append(make('span','search-preview-date',details));
         article.insertBefore(metadata,line);
         title.querySelector('.search-subject-prefix')?.remove();

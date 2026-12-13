@@ -179,7 +179,7 @@
 .integrated-title-link:hover{color:var(--accent)}
 .integrated-page-note .search-subject-prefix{font:calc(10px * var(--interface-scale,1)) system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;letter-spacing:.07em;text-transform:uppercase;color:var(--accent);font-weight:750}
 .integrated-page-note .search-subject-label{padding:0;margin:0;border:0;background:transparent;display:inline;color:inherit;font:inherit;letter-spacing:.06em;text-transform:inherit;font-weight:700;line-height:inherit}
-.integrated-page-note .search-recent-variation{display:inline-flex;align-items:center;gap:5px;font:calc(10px * var(--interface-scale,1)) system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;border:1px solid var(--border);border-radius:5px;padding:3px 7px;background:var(--topic-soft);color:var(--muted);text-transform:none;letter-spacing:0;vertical-align:middle}
+.integrated-page-note .search-recent-variation{display:inline-flex;align-items:center;gap:5px;font:calc(10px * var(--interface-scale,1)) system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;border:1px solid var(--border);border-radius:999px;padding:3px 7px;background:var(--topic-soft);color:var(--muted);text-transform:none;letter-spacing:0;vertical-align:middle}
 .integrated-page-note .search-additional-subjects{padding:3px 0 0}
 @media(max-width:600px){.integrated-page-top{margin-bottom:24px}.integrated-page-note{padding:28px 0}.integrated-contents nav{grid-template-columns:minmax(0,1fr);gap:1px}.integrated-contents a{padding:4px 0}.reader .integrated-note-title.search-recent-titleline{font-size:calc(18px * var(--interface-scale,1))}}
 

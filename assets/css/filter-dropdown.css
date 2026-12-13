@@ -159,3 +159,10 @@
 #app :is(.filter-dropdown-panel,.search-result-facets) .filter-pills{gap:6px}
 #app .filter-dropdown-panel .filter-row-label{padding-top:4px}
 #app .filter-dropdown-header{margin-bottom:14px;padding-bottom:12px}
+
+/* Topic variations retain the same identity in filters and note metadata. */
+#app :is(.variation-pill,.topic-paper button[data-topic-variation],.search-recent-variation){background:var(--accent-soft);color:var(--accent);border-color:color-mix(in srgb,var(--accent) 30%,var(--border))}
+#app :is(.variation-pill,.topic-paper button[data-topic-variation]).active{background:var(--accent);color:var(--paper);border-color:var(--accent)}
+#app.dark :is(.variation-pill,.topic-paper button[data-topic-variation]).active{color:#1c221e}
+#app :is(.variation-pill,.topic-paper button[data-topic-variation]):hover{border-color:var(--accent)}
+

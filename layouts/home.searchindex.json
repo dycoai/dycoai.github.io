@@ -26,6 +26,6 @@
   {{- end -}}
   {{- $publishDate := "" -}}
   {{- with .PublishDate -}}{{- $publishDate = .Format "Jan 2, 2006" -}}{{- end -}}
-  {{- $notes = $notes | append (dict "title" .Title "publishDate" $publishDate "readingTime" .ReadingTime "url" .RelPermalink "html" (string $html) "variation" (partial "notes/variation.html" .) "subjects" $subjects "variations" (uniq $variations)) -}}
+  {{- $notes = $notes | append (dict "title" .Title "publishDate" $publishDate "url" .RelPermalink "html" (string $html) "variation" (partial "notes/variation.html" .) "subjects" $subjects "variations" (uniq $variations)) -}}
 {{- end -}}
 {{- dict "version" 1 "notes" $notes | jsonify -}}
