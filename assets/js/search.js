@@ -380,7 +380,7 @@
   const taskToggle = dialog.querySelector('[data-search-tasks]');
   function syncTaskToggle() {
     const titlesOnly = scope === 'title';
-    taskToggle.disabled = titlesOnly && !previewMode;
+    taskToggle.disabled = taskToggle.hasAttribute('data-search-tasks-paused') || (titlesOnly && !previewMode);
     // Retain one preference across scopes; title-list mode has no body to control.
     taskToggle.setAttribute('aria-checked', String(!taskToggle.disabled && includeTasks));
   }
@@ -490,7 +490,7 @@
     if(['ArrowDown','ArrowUp'].includes(event.key)&&links.length){event.preventDefault();active=(active+(event.key==='ArrowDown'?1:-1)+links.length)%links.length;links.forEach((a,i)=>a.classList.toggle('search-selected',i===active));links[active].scrollIntoView({block:'nearest'});}
     if(event.key==='Enter'&&links.length&&document.activeElement===input){event.preventDefault();links[Math.max(0,active)].click();}
   });
-  document.addEventListener('dycoai:search-reset',()=>{selectedSubject='';selectedVariation='';facetSignature='';includeTasks=true;taskToggle.disabled=false;taskToggle.setAttribute('aria-checked','true');previewMode=false;previewToggle.setAttribute('aria-checked','false');input.value='';scope='all';scopeToggle.setAttribute('aria-checked','false');if(dialog.open)void search();});
+  document.addEventListener('dycoai:search-reset',()=>{selectedSubject='';selectedVariation='';facetSignature='';includeTasks=true;previewMode=false;previewToggle.setAttribute('aria-checked','false');input.value='';scope='all';scopeToggle.setAttribute('aria-checked','false');syncTaskToggle();if(dialog.open)void search();});
   document.addEventListener('dycoai:mermaid-rendered',event=>{if(dialog.contains(event.detail))highlight(event.detail,wordsFor(input.value));});
   // Preserve previously shared /notes/?q= links, now opening the global console.
   scopeToggle.setAttribute('aria-checked',String(scope==='title'));
