@@ -22,9 +22,9 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Define positive infinity, illustrate with a simple example, and state when the concept applies.
-[/task-instruction]
+[/learning-task]
 
 
 

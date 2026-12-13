@@ -22,9 +22,9 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Define the square root function, illustrate with examples, and state the conditions under which it is defined.
-[/task-instruction]
+[/learning-task]
 
 
 [llm-response title="LLM Response - DeepSeek"]

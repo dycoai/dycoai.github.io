@@ -24,9 +24,9 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Define power functions with fractional exponents, illustrate with a simple example, and state the conditions under which they are defined.
-[/task-instruction]
+[/learning-task]
 
 
 

@@ -22,9 +22,9 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Explain what it means to find higher-degree polynomial zeros and describe the challenges involved.
-[/task-instruction]
+[/learning-task]
 
 
 [llm-response title="LLM Response - DeepSeek"]
@@ -34,9 +34,9 @@ The main challenge is that there is no general formula like the quadratic formul
 [/llm-response]
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Explain the challenges of finding higher-degree polynomial zeros.
-[/task-instruction]
+[/learning-task]
 
 
 [llm-response title="LLM Response - DeepSeek"]

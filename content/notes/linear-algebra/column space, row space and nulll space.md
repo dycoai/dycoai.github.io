@@ -20,9 +20,9 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Define a matrix’s column space, row space, and null space, and illustrate each with an example.
-[/task-instruction]
+[/learning-task]
 
 
 [llm-response title="LLM Response - DeepSeek"]

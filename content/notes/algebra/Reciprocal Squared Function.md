@@ -24,9 +24,9 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Define the reciprocal squared function, illustrate with a simple example, and state the conditions under which it is defined.
-[/task-instruction]
+[/learning-task]
 
 
 [llm-response title="LLM Response - DeepSeek"]

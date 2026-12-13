@@ -25,9 +25,9 @@ related_topics = []
 [/learning-note]
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 State the factor theorem, illustrate with five examples, and state the conditions under which it applies.
-[/task-instruction]
+[/learning-task]
 
 
 [llm-response title="LLM Response - DeepSeek"]

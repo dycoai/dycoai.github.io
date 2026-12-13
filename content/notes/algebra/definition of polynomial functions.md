@@ -22,9 +22,9 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Define polynomial functions and their essential characteristics, state the conditions they satisfy, and illustrate with a simple example.
-[/task-instruction]
+[/learning-task]
 
 
 [llm-response title="LLM Response - DeepSeek"]
@@ -39,9 +39,9 @@ A simple example is \( f(x) = 2x^3 - 4x^2 + x - 7 \). Here the degree is \( 3 \)
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Define polynomial functions and their different forms, and illustrate each form with an example.
-[/task-instruction]
+[/learning-task]
 
 
 [llm-response title="LLM Response - DeepSeek"]

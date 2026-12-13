@@ -21,9 +21,9 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Define polynomial end behavior and illustrate with a simple example.
-[/task-instruction]
+[/learning-task]
 
 
 [llm-response title="LLM Response - DeepSeek"]
@@ -33,9 +33,9 @@ A simple example is \( f(x) = -2x^3 + 5x - 1 \). The degree is \( 3 \) (odd) and
 [/llm-response]
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Illustrate the four polynomial end-behavior patterns with distinct examples.
-[/task-instruction]
+[/learning-task]
 
 
 
@@ -51,9 +51,9 @@ Illustrate the four polynomial end-behavior patterns with distinct examples.
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Use Python to graph the four polynomial examples and explain how the code works.
-[/task-instruction]
+[/learning-task]
 
 
 
@@ -148,9 +148,9 @@ This block plots \( f(x) = -2x^3 + 5x - 1 \) over \( x \in [-3, 3] \), producing
 [/llm-response]
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Describe the four polynomial end-behavior patterns using symbolic expressions.
-[/task-instruction]
+[/learning-task]
 
 
 
@@ -199,9 +199,9 @@ x \to \infty,\quad f(x) \to -\infty
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Work through an example of identifying polynomial end behavior.
-[/task-instruction]
+[/learning-task]
 
 
 

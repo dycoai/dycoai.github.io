@@ -21,9 +21,9 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Explain how to find a quadratic function’s vertex, illustrate with a simple example, and state when the method applies.
-[/task-instruction]
+[/learning-task]
 
 
 

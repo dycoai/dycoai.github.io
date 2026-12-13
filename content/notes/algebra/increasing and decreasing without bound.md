@@ -22,9 +22,9 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Explain increasing and decreasing without bound, illustrate with a simple example, and state the conditions that apply.
-[/task-instruction]
+[/learning-task]
 
 
 

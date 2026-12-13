@@ -20,9 +20,9 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Explain when a divisor is a factor of the dividend and illustrate with a simple example.
-[/task-instruction]
+[/learning-task]
 
 
 

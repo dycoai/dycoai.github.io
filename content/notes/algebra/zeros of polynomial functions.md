@@ -21,9 +21,9 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Define polynomial zeros and illustrate with a simple example.
-[/task-instruction]
+[/learning-task]
 
 
 

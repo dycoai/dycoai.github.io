@@ -22,9 +22,9 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Define polynomial equations, illustrate with five examples, and state their defining conditions.
-[/task-instruction]
+[/learning-task]
 
 
 

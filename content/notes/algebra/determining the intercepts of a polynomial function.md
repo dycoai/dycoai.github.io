@@ -24,9 +24,9 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Explain how to find polynomial intercepts by factoring, illustrate with a simple example, and state when the method applies.
-[/task-instruction]
+[/learning-task]
 
 
 [llm-response title="LLM Response - DeepSeek"]

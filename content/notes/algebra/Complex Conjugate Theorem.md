@@ -22,9 +22,9 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 State the complex conjugate theorem, illustrate with five examples, and state the conditions under which it applies.
-[/task-instruction]
+[/learning-task]
 
 [llm-response title="LLM Response - DeepSeek"]
 The Complex Conjugate Theorem states that if a polynomial has real coefficients and a non-real complex number \(a + bi\) is a zero, then its complex conjugate \(a - bi\) must also be a zero. In other words, non-real zeros of polynomials with real coefficients always come in mirror-image pairs, one with a plus sign on the imaginary part and one with a minus sign. This means a polynomial with real coefficients can never have exactly one non-real zero—if one appears, its partner is guaranteed, which is why non-real zeros are counted in pairs when checking against the degree.

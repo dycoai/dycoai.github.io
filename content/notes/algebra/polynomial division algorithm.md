@@ -22,9 +22,9 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Define the polynomial division algorithm, illustrate with a simple example, and state the conditions that apply.
-[/task-instruction]
+[/learning-task]
 
 
 

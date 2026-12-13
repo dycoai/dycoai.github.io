@@ -19,9 +19,9 @@ related_topics = []
 +++
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Define quadratic minimum and maximum values, illustrate each with an example, and use Python to graph both, explaining the code.
-[/task-instruction]
+[/learning-task]
 
 
 [llm-response title="LLM Response - DeepSeek"]

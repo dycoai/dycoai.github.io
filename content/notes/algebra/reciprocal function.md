@@ -23,9 +23,9 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Define reciprocal functions with fractional powers, illustrate with a simple example, and state the conditions under which they are defined.
-[/task-instruction]
+[/learning-task]
 
 
 [llm-response title="LLM Response - DeepSeek"]

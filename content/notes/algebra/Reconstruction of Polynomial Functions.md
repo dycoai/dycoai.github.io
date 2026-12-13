@@ -23,9 +23,9 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Explain reconstruction of a polynomial from graph features or prescribed zeros and a point, work through an example, and state when the method applies.
-[/task-instruction]
+[/learning-task]
 
 
 [llm-response title="LLM Response - DeepSeek"]

@@ -21,9 +21,9 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Define addition, subtraction, multiplication, and division.
-[/task-instruction]
+[/learning-task]
 
 
 
@@ -38,9 +38,9 @@ Define addition, subtraction, multiplication, and division.
 [/llm-response]
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Work through five addition examples and explain the calculation steps.
-[/task-instruction]
+[/learning-task]
 
 
 
@@ -58,9 +58,9 @@ Work through five addition examples and explain the calculation steps.
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Work through five subtraction examples and explain the calculation steps.
-[/task-instruction]
+[/learning-task]
 
 
 [llm-response title="LLM Response - DeepSeek"]
@@ -76,9 +76,9 @@ Work through five subtraction examples and explain the calculation steps.
 [/llm-response]
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Work through five multiplication examples and explain the calculation steps.
-[/task-instruction]
+[/learning-task]
 
 
 [llm-response title="LLM Response - DeepSeek"]
@@ -94,9 +94,9 @@ Work through five multiplication examples and explain the calculation steps.
 [/llm-response]
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Work through five division examples and explain the calculation steps.
-[/task-instruction]
+[/learning-task]
 
 
 

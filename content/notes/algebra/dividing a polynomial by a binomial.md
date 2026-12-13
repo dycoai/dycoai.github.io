@@ -21,9 +21,9 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Explain division of a polynomial by a binomial, work through an example, and state when the method applies.
-[/task-instruction]
+[/learning-task]
 
 
 

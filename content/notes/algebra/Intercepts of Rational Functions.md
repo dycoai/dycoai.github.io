@@ -23,9 +23,9 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Define intercepts of rational functions, illustrate with a simple example, and state the conditions under which they occur.
-[/task-instruction]
+[/learning-task]
 
 [llm-response title="LLM Response - DeepSeek"]
 The intercepts of a rational function are the points where its graph crosses the horizontal axis and the vertical axis: the \(x\)-intercepts are the inputs that make the function's value zero, and the \(y\)-intercept is the output when the input is zero. For a rational function written as one polynomial divided by another, an \(x\)-intercept occurs where the numerator equals zero while the denominator does not, since a fraction is zero exactly when its top is zero. The \(y\)-intercept is found by substituting \(x = 0\), which simply evaluates the constant terms of the numerator and denominator, provided the denominator is not zero there.

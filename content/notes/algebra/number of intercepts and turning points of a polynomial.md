@@ -20,9 +20,9 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Explain the number of intercepts and turning points of a polynomial, illustrate with a simple example, and state the conditions that apply.
-[/task-instruction]
+[/learning-task]
 
 
 [llm-response title="LLM Response - DeepSeek"]

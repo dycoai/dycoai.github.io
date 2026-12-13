@@ -21,9 +21,9 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Use Python to illustrate a polynomial with two turning points and explain how the code works.
-[/task-instruction]
+[/learning-task]
 
 
 [llm-response title="LLM Response - DeepSeek"]
@@ -51,9 +51,9 @@ This block plots \( f(x) = x^3 - 3x \), a degree-\( 3 \) polynomial, which can h
 [/llm-response]
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Use Python to graph f(x) = (x − 1)²(x + 2), highlight its turning points, and explain how the code works.
-[/task-instruction]
+[/learning-task]
 
 
 

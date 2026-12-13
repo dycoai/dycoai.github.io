@@ -26,6 +26,28 @@ insert_order = 100
 
 [[blocks]]
 name = "Task Instruction"
+heading = "Task Instruction"
+icon = "message-circle"
+style = "panel"
+width = 90
+align = "right"
+background = "#edf4ff"
+border = "#bfd7ff"
+heading_color = "#2155d6"
+text_color = "#111111"
+dark_background = "#202f46"
+dark_border = "#456a9f"
+dark_heading_color = "#a6c8ff"
+dark_text_color = "#e6eae2"
+radius = 12
+padding = 24
+content = ""
+auto_insert = false
+insert_position = "end"
+insert_order = 100
+
+[[blocks]]
+name = "Learning Task"
 heading = "Learning Task"
 icon = "message-circle"
 style = "panel"

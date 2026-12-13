@@ -22,9 +22,9 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Explain what it means to reconstruct a rational function, work through an example, and state the conditions under which the method applies.
-[/task-instruction]
+[/learning-task]
 
 
 [llm-response title="LLM Response - DeepSeek"]
@@ -84,9 +84,9 @@ This reconstruction applies under specific conditions. The vertical asymptotes a
 [/llm-response]
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Explain how to reconstruct a rational function from intercepts, asymptotes, and a point, work through an example, and state when the method applies.
-[/task-instruction]
+[/learning-task]
 
 
 [llm-response title="LLM Response - DeepSeek"]

@@ -22,9 +22,9 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Explain geometric optimization with polynomial functions, work through an example, and state when the method applies.
-[/task-instruction]
+[/learning-task]
 
 
 

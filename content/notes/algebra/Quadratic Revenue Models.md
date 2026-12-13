@@ -24,9 +24,9 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Define quadratic revenue models, illustrate with a simple example, and state when the models apply.
-[/task-instruction]
+[/learning-task]
 
 
 

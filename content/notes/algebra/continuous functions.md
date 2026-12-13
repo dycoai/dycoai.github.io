@@ -23,9 +23,9 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Define continuous functions, illustrate with a simple example, and state the conditions for continuity.
-[/task-instruction]
+[/learning-task]
 
 
 

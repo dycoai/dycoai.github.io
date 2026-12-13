@@ -23,9 +23,9 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Define a binomial divisor, illustrate with five examples, and state when binomial division applies.
-[/task-instruction]
+[/learning-task]
 
 
 

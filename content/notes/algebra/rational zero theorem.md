@@ -21,9 +21,9 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 State the rational zero theorem, illustrate with five examples, and state the conditions under which it applies.
-[/task-instruction]
+[/learning-task]
 
 
 

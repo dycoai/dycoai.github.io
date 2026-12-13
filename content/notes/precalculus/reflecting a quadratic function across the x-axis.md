@@ -21,9 +21,9 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Explain reflection of a quadratic function across the x-axis, illustrate with a simple example, and state when the transformation applies.
-[/task-instruction]
+[/learning-task]
 
 
 

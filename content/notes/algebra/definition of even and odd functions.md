@@ -21,14 +21,14 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Define even and odd functions, state their defining conditions, and illustrate each with an example.
-[/task-instruction]
+[/learning-task]
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Explain the defining conditions and symmetry of even and odd functions using examples.
-[/task-instruction]
+[/learning-task]
 
 
 [alert]

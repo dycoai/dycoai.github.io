@@ -21,9 +21,9 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Explain what it means to solve a cubic equation, work through five examples, and state when the methods apply.
-[/task-instruction]
+[/learning-task]
 
 
 [learning-note title="Learning Note"]

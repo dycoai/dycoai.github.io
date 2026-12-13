@@ -24,9 +24,9 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Explain whole-number and fractional powers, illustrate with a simple example, and state the conditions under which they are defined.
-[/task-instruction]
+[/learning-task]
 
 
 

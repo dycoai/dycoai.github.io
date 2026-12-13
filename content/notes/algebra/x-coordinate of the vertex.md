@@ -23,9 +23,9 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Explain the x-coordinate of a quadratic function’s vertex, illustrate with a simple example, and state the conditions that apply.
-[/task-instruction]
+[/learning-task]
 
 
 

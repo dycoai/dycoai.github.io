@@ -22,9 +22,9 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Explain how to use the derivative of f(x) = (x − 1)²(x + 2) to find its turning points, working through each calculation step.
-[/task-instruction]
+[/learning-task]
 
 
 

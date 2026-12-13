@@ -21,9 +21,9 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Define a power function with an even integer exponent, illustrate with a simple example, and state the conditions that apply.
-[/task-instruction]
+[/learning-task]
 
 
 

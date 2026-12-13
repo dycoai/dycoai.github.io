@@ -21,9 +21,9 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Define the vertex of a parabola, illustrate with a simple example, and state the conditions that apply.
-[/task-instruction]
+[/learning-task]
 
 
 [llm-response title="LLM Response - DeepSeek"]
@@ -60,9 +60,9 @@ and this formula works for every quadratic, whether the parabola opens up or dow
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Define the vertex as a quadratic graph’s turning point, illustrate with a simple example, and state the conditions under which it occurs.
-[/task-instruction]
+[/learning-task]
 
 
 

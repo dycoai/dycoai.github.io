@@ -22,9 +22,9 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Define the quadratic discriminant, illustrate with a simple example, and state when it applies.
-[/task-instruction]
+[/learning-task]
 
 [llm-response title="LLM Response - DeepSeek"]
 The quadratic discriminant is the expression \(b^2 - 4ac\), taken from the coefficients of a quadratic equation written in standard form

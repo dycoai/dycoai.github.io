@@ -21,9 +21,9 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Explain long division of a quadratic polynomial, work through an example, and state when the method applies.
-[/task-instruction]
+[/learning-task]
 
 
 

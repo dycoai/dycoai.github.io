@@ -26,9 +26,9 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Define direct substitution, illustrate with five examples, and state when it applies.
-[/task-instruction]
+[/learning-task]
 
 
 

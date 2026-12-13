@@ -21,9 +21,9 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Explain the general form and key features of polynomial graphs.
-[/task-instruction]
+[/learning-task]
 
 
 

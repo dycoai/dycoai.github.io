@@ -21,9 +21,9 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Explain how to identify local polynomial behavior and work through an example step by step.
-[/task-instruction]
+[/learning-task]
 
 
 [llm-response title="LLM Response - DeepSeek"]
@@ -59,9 +59,9 @@ Thus the graph of the polynomial rises to touch the x-axis at \( x = 1 \), cross
 [/llm-response]
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Explain the example’s local behavior, clarifying factors, crossing, touching, and turning back.
-[/task-instruction]
+[/learning-task]
 
 
 [llm-response title="LLM Response - DeepSeek"]
@@ -91,9 +91,9 @@ Putting it all together: the graph of the polynomial comes up from below the axi
 [/llm-response]
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Use Python to illustrate polynomial crossing and touching behavior and explain how the code works.
-[/task-instruction]
+[/learning-task]
 
 
 [llm-response title="LLM Response - DeepSeek"]

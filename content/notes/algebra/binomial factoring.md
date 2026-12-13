@@ -25,9 +25,9 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Explain binomial factoring, illustrate with a simple example, and state when it applies.
-[/task-instruction]
+[/learning-task]
 
 
 

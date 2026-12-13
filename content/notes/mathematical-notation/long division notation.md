@@ -23,9 +23,9 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Explain long division notation, illustrate with typical examples, and state when it applies.
-[/task-instruction]
+[/learning-task]
 
 
 

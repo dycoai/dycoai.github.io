@@ -21,9 +21,9 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Define polynomial roots and compare their categories.
-[/task-instruction]
+[/learning-task]
 
 
 

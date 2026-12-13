@@ -22,9 +22,9 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Define polynomial x- and y-intercepts and work through an example of finding them.
-[/task-instruction]
+[/learning-task]
 
 
 
@@ -79,9 +79,9 @@ So the graph of the polynomial crosses the horizontal axis at \( (2, 0) \) and \
 [/llm-response]
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Use Python to find the intercepts of f(x) = x² − 5x + 6 and explain how the code works.
-[/task-instruction]
+[/learning-task]
 
 
 
@@ -110,9 +110,9 @@ This block uses SymPy, a symbolic mathematics library, to find both intercepts e
 [/llm-response]
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Use Python to find and plot the intercepts of f(x) = x² − 5x + 6, and explain how the code works.
-[/task-instruction]
+[/learning-task]
 
 
 
@@ -162,9 +162,9 @@ This block first finds the intercepts symbolically and then plots the polynomial
 [/llm-response]
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Use Python to find and plot the intercepts of f(x) = x² − 5x + 6, explaining the packages and functions used.
-[/task-instruction]
+[/learning-task]
 
 
 
@@ -229,9 +229,9 @@ This block first finds the intercepts symbolically and then plots the polynomial
 - Another important point worth emphasizing is that learning Python should be an essential learning objective and that Python itself should serve as a valuable tool for learning mathematics. By using Python, we can perform calculations and generate graphs to develop a visual understanding of mathematical concepts and problems while also improving the efficiency and reliability of calculations when implemented correctly.
 [/learning-note]
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Define x- and y-intercepts and explain how many a polynomial function can have.
-[/task-instruction]
+[/learning-task]
 
 [llm-response title="LLM Response - DeepSeek"]
 **x-intercept:** An x-intercept is a point where the graph of a polynomial function meets the horizontal axis, occurring exactly where the function's value is zero—that is, where \( f(x) = 0 \). Finding x-intercepts means solving this equation, and the solutions are the real roots of the polynomial. Because a polynomial of degree \( n \) has at most \( n \) real roots, a degree-\( n \) polynomial can have at most \( n \) x-intercepts; it may have fewer, since some roots may be repeated (non-real or repeated roots reduce the count of distinct intercepts), and a constant nonzero polynomial has none.

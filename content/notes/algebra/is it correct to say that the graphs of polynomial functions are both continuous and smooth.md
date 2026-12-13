@@ -23,9 +23,9 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Explain whether polynomial graphs are continuous and smooth, and illustrate with a simple example.
-[/task-instruction]
+[/learning-task]
 
 
 
@@ -42,9 +42,9 @@ and as \( x \) moves slightly away from 2, the output changes only slightly, whi
 [/llm-response]
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Identify other function families that are continuous and smooth.
-[/task-instruction]
+[/learning-task]
 
 
 
@@ -66,9 +66,9 @@ Identify other function families that are continuous and smooth.
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Explain whether the cube root function is smooth in calculus.
-[/task-instruction]
+[/learning-task]
 
 
 [llm-response title="LLM Response - DeepSeek"]
@@ -86,9 +86,9 @@ which is undefined at \( x = 0 \) because it involves division by zero there. Ge
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Refine the comparison of continuity and smoothness across function families.
-[/task-instruction]
+[/learning-task]
 
 
 [llm-response title="LLM Response - DeepSeek"]

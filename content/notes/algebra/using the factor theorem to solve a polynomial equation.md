@@ -23,9 +23,9 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Explain how to solve a polynomial equation using the factor theorem, work through an example, and state when the method applies.
-[/task-instruction]
+[/learning-task]
 
 
 

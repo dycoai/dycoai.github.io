@@ -21,9 +21,9 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Define synthetic division, illustrate with a simple example, and state when the method applies.
-[/task-instruction]
+[/learning-task]
 
 
 
@@ -58,9 +58,9 @@ Synthetic division applies only when the divisor is linear with leading coeffici
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Explain synthetic division of polynomials, work through an example, and state when the method applies.
-[/task-instruction]
+[/learning-task]
 
 
 
@@ -116,9 +116,9 @@ Synthetic division applies only when the divisor is linear with leading coeffici
 - You can use the same task instruction as above to explore how synthetic division can be applied to higher-degree polynomials. Although DeepSeek generates only one example in this instance, you can request additional examples or examples of varying difficulty in the task instructions, depending on your specific learning needs.
 [/learning-note]
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Explain synthetic division of higher-degree polynomials, work through an example, and state when the method applies.
-[/task-instruction]
+[/learning-task]
 
 [llm-response title="LLM Response - DeepSeek"]
 Using synthetic division to divide higher-degree polynomials is the same shortcut method used for quadratics and cubics, extended to dividends of degree 4 or more. It divides a polynomial by a linear binomial of the form \( x - r \), working only with the coefficients, and it becomes especially valuable for higher degrees because long division would require many more rows of writing. The method arranges the dividend's coefficients in a row, places \( r \) to the left, brings down the first coefficient, then repeatedly multiplies by \( r \) and adds to the next coefficient. The bottom row gives the quotient's coefficients, one degree lower than the dividend, and the final number is the remainder.

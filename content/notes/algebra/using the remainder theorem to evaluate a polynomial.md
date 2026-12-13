@@ -23,9 +23,9 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Explain how to evaluate a polynomial using the remainder theorem, work through an example, and state when the method applies.
-[/task-instruction]
+[/learning-task]
 
 
 

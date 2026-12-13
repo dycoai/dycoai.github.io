@@ -19,9 +19,9 @@ related_topics = []
 +++
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Define natural numbers, explain their set notation, and state the conditions for membership.
-[/task-instruction]
+[/learning-task]
 
 
 [llm-response title="LLM Response - DeepSeek"]

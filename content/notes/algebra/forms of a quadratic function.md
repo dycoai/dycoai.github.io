@@ -20,9 +20,9 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Describe the forms of a quadratic function, illustrate with a simple example, and state when each form applies.
-[/task-instruction]
+[/learning-task]
 
 
 

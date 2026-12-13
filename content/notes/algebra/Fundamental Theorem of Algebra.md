@@ -23,9 +23,9 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 State the fundamental theorem of algebra, illustrate with five examples, and state the conditions under which it applies.
-[/task-instruction]
+[/learning-task]
 
 [llm-response title="LLM Response - DeepSeek"]
 The fundamental theorem of algebra states that every polynomial equation with complex coefficients and degree at least 1 has at least one complex solution, and therefore has exactly as many solutions as its degree when multiplicities are counted. For a polynomial written as
@@ -81,9 +81,9 @@ The theorem applies to every polynomial equation with complex coefficients and d
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Explain why real zeros are also complex zeros.
-[/task-instruction]
+[/learning-task]
 
 
 

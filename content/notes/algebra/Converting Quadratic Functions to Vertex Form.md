@@ -21,9 +21,9 @@ related_topics = []
 
 
 
-[task-instruction title="Learning Task"]
+[learning-task title="Learning Task"]
 Explain how to convert a quadratic function from general form to vertex form, work through an example, and state when the method applies.
-[/task-instruction]
+[/learning-task]
 
 
 
