@@ -210,12 +210,25 @@
 #app .topic-search .note-learning-label button{background:none;border:0;border-radius:0;padding:0;color:var(--accent);font:inherit;letter-spacing:inherit;text-transform:inherit}
 #app .note-learning-label button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 
-/* Review: selection mode stays beside the filter count, outside the dropdown. */
-#app .filter-scope-left{flex-wrap:wrap;gap:8px;max-width:100%}
-#app .filter-scope-left [data-filter-selection-controls]{display:flex;flex:0 0 auto;gap:0}
-#app .filter-scope-left .filter-selection-mode{height:calc(13px * var(--interface-scale,1) + 12px);min-height:24px;box-sizing:border-box}
-#app .filter-dropdown-header[hidden]{display:none}
-@media(max-width:600px){#app .filter-scope-left{flex:1 1 auto}#app .filter-scope-left .filter-dropdown-trigger{max-width:100%}}
-
-/* Keep the selection label visually separate from its two choices. */
-#app .filter-scope-left [data-filter-selection-controls]{gap:6px}
+/* Selection and matching belong together inside the dropdown. */
+#app .filter-dropdown-header{justify-content:flex-start;column-gap:16px;row-gap:8px}
+#app .filter-dropdown-header [data-filter-selection-controls]{gap:6px}
+#app .filter-dropdown-header [data-filter-match-controls]{display:flex;align-items:center}
+#app .filter-dropdown-header [data-filter-match-controls][hidden]{display:none}
+/* Keep the count and toolbar actions on the same heading line. */
+#app .filter-scope-left{flex:0 1 auto;flex-wrap:nowrap;min-width:0}
+#app .page-filter-pin>.topic-scope{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px}
+#app .page-filter-pin .scope-right{grid-column:2;flex-wrap:nowrap}
+#app .page-filter-pin .selected-filters-area{grid-column:1/-1}
+@media(min-width:381px) and (max-width:600px){
+ #app .page-filter-pin .scope-right{gap:2px}
+ #app .page-filter-pin .scope-right>button:is(.customization-action,.selected-filters-toggle){width:26px;height:28px;padding:3px}
+}
+@media(max-width:380px){
+ #app .topic-paper>.page-filter-pin{padding-left:8px;padding-right:8px}
+ #app .page-filter-pin>.topic-scope{gap:4px}
+ #app .page-filter-pin .scope-right{gap:2px}
+ #app .page-filter-pin .scope-right>button:is(.customization-action,.selected-filters-toggle){width:24px;height:26px;padding:3px}
+ #app .filter-dropdown-trigger{font-size:10px;padding:4px 6px;gap:4px}
+ #app .filter-dropdown-chevron .icon{width:13px;height:13px}
+}
