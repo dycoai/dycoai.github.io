@@ -12,11 +12,11 @@
    const label=expanded?'Hide selected filters':'Show selected filters';
    selectedToggle.setAttribute('aria-label',label);selectedToggle.title=label;
   });
-  feed.querySelector('[data-clear-filters]').addEventListener('click',()=>{
+  feed.querySelector('[data-clear-filters]')?.addEventListener('click',()=>{
    feed.querySelector('[data-filter-subject="all"]').click();
    feed.querySelector('[data-filter-variation="all"]').click();
   });
-  document.addEventListener('click',event=>{if(!panel.hidden&&!event.composedPath().includes(panel)&&!event.composedPath().includes(trigger))setOpen(false);});
+  document.addEventListener('click',event=>{if(!panel.hidden&&!event.composedPath().includes(panel)&&!event.composedPath().includes(trigger))setOpen(false);},true);
   document.addEventListener('keydown',event=>{if(event.key==='Escape'&&!panel.hidden){setOpen(false);trigger.focus();}});
  });
 })();

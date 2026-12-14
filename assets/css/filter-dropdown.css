@@ -209,3 +209,10 @@
 #app .topic-paper .note-learning-label button.active,#app .topic-search .note-learning-label button.active{display:inline;background:none;color:var(--accent);border:0;border-radius:0;padding:0;font:inherit;letter-spacing:inherit;text-transform:inherit;text-decoration:underline;text-underline-offset:3px}
 #app .topic-search .note-learning-label button{background:none;border:0;border-radius:0;padding:0;color:var(--accent);font:inherit;letter-spacing:inherit;text-transform:inherit}
 #app .note-learning-label button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+/* Review: selection mode stays beside the filter count, outside the dropdown. */
+#app .filter-scope-left{flex-wrap:wrap;gap:8px;max-width:100%}
+#app .filter-scope-left [data-filter-selection-controls]{display:flex;flex:0 0 auto;gap:0}
+#app .filter-scope-left .filter-selection-mode{height:calc(13px * var(--interface-scale,1) + 12px);min-height:24px;box-sizing:border-box}
+#app .filter-dropdown-header[hidden]{display:none}
+@media(max-width:600px){#app .filter-scope-left{flex:1 1 auto}#app .filter-scope-left .filter-dropdown-trigger{max-width:100%}}

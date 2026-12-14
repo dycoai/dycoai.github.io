@@ -219,12 +219,13 @@
       ? `<span class="scope-group"><span class="scope-label">${st.subjects.length === 1 ? 'Subject:' : 'Subjects:'}</span>${chips(st.subjects, 'is-subject', 'subject', subjectName)}</span>`
       : '';
 
-    let selectionControls = `<span class="filter-selection-label">Select</span><span class="filter-selection-mode" role="group" aria-label="Selection mode"><button type="button" data-selection-mode="single" aria-pressed="${!st.multi}">One</button><button type="button" data-selection-mode="multi" aria-pressed="${st.multi}">Multiple</button></span>`;
+    const selectionControls = `<span class="filter-selection-mode" role="group" aria-label="Selection mode"><button type="button" data-selection-mode="single" aria-pressed="${!st.multi}" title="Select one item">Single</button><button type="button" data-selection-mode="multi" aria-pressed="${st.multi}" title="Select multiple items">Multiple</button></span>`;
+    let matchControls='';
     if(st.multi){
       const exactTitle=exactUsable
         ? `Show ${exactCount} ${exactCount===1?'topic':'topics'} assigned to exactly the selected subjects`
         : 'No exact matches for the current selection';
-      selectionControls += `<span class="match-toggle"><span class="filter-selection-label">Match</span><span class="match-switch" role="group" aria-label="Subject match mode">`
+      matchControls = `<span class="match-toggle"><span class="filter-selection-label">Match</span><span class="match-switch" role="group" aria-label="Subject match mode">`
         + `<button type="button" class="match-button${st.match==='loose'?' active':''}" data-match-mode="loose" aria-pressed="${st.match==='loose'}" title="Show ${looseCount} topics that include any of the selected subjects" aria-label="Loose match: ${looseCount} ${looseCount===1?'topic':'topics'}">Loose <span class="loose-match-count" data-loose-count>${looseCount}</span></button>`
         + `<button type="button" class="match-button${st.match==='exact'?' active':''}${exactUsable?'':' is-off'}" data-match-mode="exact" aria-pressed="${st.match==='exact'}"${exactUsable?'':' disabled'} title="${exactTitle}" aria-label="Exact match: ${exactCount} ${exactCount===1?'topic':'topics'}">Exact <span class="exact-match-count" data-exact-count>${exactCount}</span></button>`
         + `</span></span>`;
@@ -244,7 +245,7 @@
     const filterTrigger=feed.querySelector('[data-filter-dropdown]');
     if(filterTrigger){
       const resultLabel=filtered?`${count} of ${total} topics match`:`${total} topics`;
-      filterTrigger.setAttribute('aria-label',`Subjects & Topics, ${resultLabel}`);
+      filterTrigger.setAttribute('aria-label',`Select Subjects & Topics, ${resultLabel}`);
       filterTrigger.title=resultLabel;
     }
     scope.innerHTML = html;
@@ -259,6 +260,9 @@
     }
     const selectionHost=feed.querySelector("[data-filter-selection-controls]");
     if(selectionHost)selectionHost.innerHTML=selectionControls;
+    const matchHost=feed.querySelector('[data-filter-match-controls]');
+    if(matchHost){matchHost.innerHTML=matchControls;matchHost.hidden=!st.multi;}
+
 
 
     // Keep note subjects synchronized with their filter selections.
