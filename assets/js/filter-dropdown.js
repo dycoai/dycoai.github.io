@@ -16,7 +16,11 @@
    feed.querySelector('[data-filter-subject="all"]').click();
    feed.querySelector('[data-filter-variation="all"]').click();
   });
-  document.addEventListener('click',event=>{if(!panel.hidden&&!event.composedPath().includes(panel)&&!event.composedPath().includes(trigger))setOpen(false);},true);
+  const selectionControls=feed.querySelector('[data-filter-selection-controls]');
+  document.addEventListener('click',event=>{
+   const path=event.composedPath();
+   if(!panel.hidden&&!path.includes(panel)&&!path.includes(trigger)&&!path.includes(selectionControls))setOpen(false);
+  },true);
   document.addEventListener('keydown',event=>{if(event.key==='Escape'&&!panel.hidden){setOpen(false);trigger.focus();}});
  });
 })();
