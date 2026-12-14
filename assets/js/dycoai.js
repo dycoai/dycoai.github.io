@@ -219,7 +219,7 @@
       ? `<span class="scope-group"><span class="scope-label">${st.subjects.length === 1 ? 'Subject:' : 'Subjects:'}</span>${chips(st.subjects, 'is-subject', 'subject', subjectName)}</span>`
       : '';
 
-    const selectionControls = `<span class="filter-selection-mode" role="group" aria-label="Selection mode"><button type="button" data-selection-mode="single" aria-pressed="${!st.multi}" title="Select one item">Single</button><button type="button" data-selection-mode="multi" aria-pressed="${st.multi}" title="Select multiple items">Multiple</button></span>`;
+    const selectionControls = `<span class="filter-selection-label">Select</span><span class="filter-selection-mode" role="group" aria-label="Selection mode"><button type="button" data-selection-mode="single" aria-pressed="${!st.multi}" title="Select one item">One</button><button type="button" data-selection-mode="multi" aria-pressed="${st.multi}" title="Select multiple items">Multiple</button></span>`;
     let matchControls='';
     if(st.multi){
       const exactTitle=exactUsable
@@ -245,7 +245,7 @@
     const filterTrigger=feed.querySelector('[data-filter-dropdown]');
     if(filterTrigger){
       const resultLabel=filtered?`${count} of ${total} topics match`:`${total} topics`;
-      filterTrigger.setAttribute('aria-label',`Select Subjects & Topics, ${resultLabel}`);
+      filterTrigger.setAttribute('aria-label',`Subjects & Topics, ${resultLabel}`);
       filterTrigger.title=resultLabel;
     }
     scope.innerHTML = html;

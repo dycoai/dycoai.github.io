@@ -216,3 +216,6 @@
 #app .filter-scope-left .filter-selection-mode{height:calc(13px * var(--interface-scale,1) + 12px);min-height:24px;box-sizing:border-box}
 #app .filter-dropdown-header[hidden]{display:none}
 @media(max-width:600px){#app .filter-scope-left{flex:1 1 auto}#app .filter-scope-left .filter-dropdown-trigger{max-width:100%}}
+
+/* Keep the selection label visually separate from its two choices. */
+#app .filter-scope-left [data-filter-selection-controls]{gap:6px}
