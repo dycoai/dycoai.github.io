@@ -20,15 +20,6 @@ related_topics = []
 
 
 
-
-
-
-
-[task-instruction title="Task Instruction"]
-Define permutations and combinations, providing their general forms and concise explanations in the opening paragraphs. In the following paragraphs, provide two worked examples that illustrate how they differ, with concise explanations of each calculation step. Present individual variables and short mathematical expressions inline within the prose, while displaying longer mathematical expressions and calculation steps on separate, centered lines. Write for readers with little background in college-level mathematics.
-[/task-instruction]
-
-
 [learning-task title="Learning Task"]
 Understand what permutations and combinations are, how they differ based on whether order matters, and what their general forms look like; then explore this distinction through worked examples that show how to identify which counting method applies and carry out the calculation step by step.
 [/learning-task]
