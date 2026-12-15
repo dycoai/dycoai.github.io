@@ -495,3 +495,9 @@ body {background:var(--bg);}
 /* Filter controls: keep actions at the right edge, including wrapped rows. */
 #app .page-filter-pin .scope-right{margin-left:auto;margin-right:-17px}
 @media(max-width:760px){#app .page-filter-pin .scope-right{margin-right:-6px}}
+
+/* Keep these subject descriptions fully readable at narrow card widths. */
+.subjects-illustrated .agentic-ai .subject-copy p,
+.subjects-illustrated .agentic-language .subject-copy p,
+.subjects-illustrated .agentic-tasks .subject-copy p,
+.subjects-illustrated .mathematical-methodology .subject-copy p{-webkit-line-clamp:unset;line-clamp:unset;display:block}

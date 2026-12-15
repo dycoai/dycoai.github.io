@@ -1,6 +1,6 @@
 {{/* Decorative, subject-specific diagrams matching the About page graph style. */}}
 <svg class="subject-illustration" viewBox="0 0 250 200" aria-hidden="true" focusable="false">
-<g class="plot-grid"><path d="M25 30H225M25 65H225M25 100H225M25 135H225M25 170H225M45 20V180M85 20V180M125 20V180M165 20V180M205 20V180"/></g>{{ if and (ne . "machine-learning") (ne . "task-instructions") (ne . "linear-algebra") (ne . "probability") (ne . "agentic-ai") (ne . "geometry") (ne . "neural-network") (ne . "paper-reading") (ne . "mathematical-notation") }}<g class="plot-axes"><path d="M20 135H233M125 16V183"/></g>{{ end }}
+<g class="plot-grid"><path d="M25 30H225M25 65H225M25 100H225M25 135H225M25 170H225M45 20V180M85 20V180M125 20V180M165 20V180M205 20V180"/></g>{{ if and (ne . "machine-learning") (ne . "task-instructions") (ne . "linear-algebra") (ne . "probability") (ne . "agentic-ai") (ne . "geometry") (ne . "neural-network") (ne . "paper-reading") (ne . "mathematical-notation") (ne . "discrete-mathematics") (ne . "agentic-language") (ne . "agentic-tasks") (ne . "mathematical-methodology") }}<g class="plot-axes"><path d="M20 135H233M125 16V183"/></g>{{ end }}
 {{ if eq . "mathematical-notation" }}
 <g class="plot-line"><path d="M93 65H190M87 65Q99 86 87 108"/></g>
 <g class="plot-labels" style="font-size:24px;text-anchor:middle;font-style:normal">
@@ -48,42 +48,152 @@
 <circle class="plot-dots" cx="122" cy="100" r="2.5"/>
 <g class="plot-labels" style="font-size:11px"><text x="48" y="188" text-anchor="middle">input</text><text x="122" y="188" text-anchor="middle">learn</text><text x="202" y="188" text-anchor="middle">output</text></g>
 {{ else if eq . "task-instructions" }}
-<g fill="var(--card-tint,var(--accent-soft))" stroke="currentColor" stroke-width="1.7"><rect x="46" y="29" width="118" height="141" rx="9"/><rect x="72" y="20" width="66" height="19" rx="5"/></g>
-<g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M62 67l5 5 9-11M62 101l5 5 9-11M62 135l5 5 9-11"/><path d="M88 67h55M88 101h43M88 135h31" opacity=".55"/><path d="M165 104h32m-7-7 7 7-7 7"/></g>
-<g fill="var(--card-tint,var(--accent-soft))" stroke="currentColor" stroke-width="1.7"><rect x="182" y="126" width="45" height="32" rx="8"/><path d="M205 126v-8"/><circle cx="205" cy="115" r="2.5"/></g>
-<g class="plot-dots"><circle cx="196" cy="140" r="2"/><circle cx="214" cy="140" r="2"/></g><path d="M198 149h13" stroke="currentColor" stroke-width="1.5"/><g class="plot-labels" style="font-size:11px"><text x="105" y="189" text-anchor="middle">task</text><text x="204" y="180" text-anchor="middle">agent</text></g>
-{{ else if eq . "agentic-ai" }}
-<g transform="translate(15 12) scale(.88)">
-<!-- An agent coordinates a repeating plan, act, and observe cycle. -->
+<!-- Structured instructions flow into an abstract agent, without a face. -->
+<g fill="var(--card-tint,var(--accent-soft))" stroke="currentColor" stroke-width="1.7">
+<rect x="29" y="30" width="111" height="137" rx="8"/><rect x="54" y="21" width="61" height="19" rx="5"/>
+<rect x="178" y="79" width="48" height="48" rx="8"/>
+</g>
 <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-<path d="M145 43Q201 52 207 104M201 96L207 105L213 96"/>
-<path d="M195 137Q167 183 112 164M121 162L111 164L116 173"/>
-<path d="M68 144Q31 102 72 58M63 61L73 57L72 68"/>
-<path d="M125 65V78M169 121L151 112M82 132L101 116" stroke-dasharray="3 4" opacity=".45"/>
+<path d="M44 65l5 5 8-10M44 99l5 5 8-10M44 133l5 5 8-10"/>
+<path d="M68 65h51M68 99h39M68 133h28" opacity=".55"/>
+<path d="M140 103h38M171 97l7 6-7 6"/>
+<rect x="188" y="89" width="15" height="15" rx="2"/><rect x="201" y="102" width="15" height="15" rx="2"/>
+<path d="M203 96h12v6M188 104v12h13" opacity=".6"/>
+</g>
+<g class="plot-labels" style="font-size:12px;text-anchor:middle;font-style:normal"><text x="85" y="188">instructions</text><text x="202" y="150">agent</text></g>
+{{ else if eq . "agentic-ai" }}
+<!-- Solid routes show established uses; the dashed route suggests a potential task. -->
+<g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M85 94C120 94 128 45 167 45M160 40l7 5-7 5M85 100H167M160 95l7 5-7 5"/>
+<path d="M85 106C120 106 128 155 167 155M160 150l7 5-7 5" stroke-dasharray="4 5" opacity=".65"/>
 </g>
 <g fill="var(--card-tint,var(--accent-soft))" stroke="currentColor" stroke-width="1.6">
-<rect x="91" y="22" width="68" height="42" rx="9"/>
-<rect x="171" y="110" width="61" height="42" rx="9"/>
-<rect x="25" y="132" width="69" height="42" rx="9"/>
-<circle cx="125" cy="102" r="25"/>
+<rect x="29" y="72" width="56" height="56" rx="9"/>
+<rect x="169" y="25" width="43" height="40" rx="8"/>
+<rect x="169" y="80" width="43" height="40" rx="8"/>
+<rect x="169" y="135" width="43" height="40" rx="8" stroke-dasharray="4 4"/>
 </g>
-<g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-<path d="M105 35l3 3 5-6M119 35h24M105 48l3 3 5-6M119 48h18"/>
-<path d="M191 122l-7 8 7 8M209 122l7 8-7 8M203 120l-6 20"/>
-<path d="M43 153q16-19 32 0-16 19-32 0Z"/><circle cx="59" cy="153" r="4"/>
-<path d="M114 111h22M125 77v-6"/>
+<g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<!-- Interlocking modules represent capabilities without a face. -->
+<rect x="41" y="84" width="17" height="17" rx="2"/><rect x="56" y="99" width="17" height="17" rx="2"/><path d="M58 92h14v7M41 101v14h15" opacity=".6"/>
+<circle cx="187" cy="42" r="8"/><path d="M193 48l7 7M183 94l-5 6 5 6M198 94l5 6-5 6M194 92l-5 16"/>
+<path d="M184 154h13M190.5 147.5v13" opacity=".7"/>
 </g>
-<g class="plot-dots"><circle cx="117" cy="98" r="2.5"/><circle cx="133" cy="98" r="2.5"/></g>
-<g class="plot-labels" style="font-size:11px;text-anchor:middle"><text x="125" y="16">plan</text><text x="202" y="169">act</text><text x="59" y="189">observe</text></g>
-</g>
+<g class="plot-labels" style="font-size:12px;text-anchor:middle;font-style:normal"><text x="57" y="148">agent</text><text x="190" y="16">tasks</text><text x="126" y="193">current + potential uses</text></g>
 {{ else if eq . "geometry" }}
 <path class="plot-plane" d="M43 151L117 34L210 151Z"/><path class="plot-line" d="M43 151L117 34L210 151Z"/><path class="plot-guide" d="M117 34V151"/><path d="M117 137H131V151M67 151Q68 133 59 126" stroke-width="1.5"/><g class="plot-dots"><circle cx="43" cy="151" r="3"/><circle cx="117" cy="34" r="3"/><circle cx="210" cy="151" r="3"/></g><g class="plot-labels"><text x="28" y="169">A</text><text x="113" y="24">B</text><text x="214" y="169">C</text><text x="128" y="100">h</text></g>
 {{ else if eq . "neural-network" }}
-<g opacity=".35" stroke-width="1.2"><path d="M44 57L105 38M44 57L105 100M44 57L105 162M44 143L105 38M44 143L105 100M44 143L105 162M105 38L165 65M105 38L165 135M105 100L165 65M105 100L165 135M105 162L165 65M105 162L165 135M165 65L218 100M165 135L218 100"/></g><path class="plot-line" d="M44 57L105 100L165 65L218 100"/><g fill="var(--card-tint,var(--accent-soft))" stroke="currentColor" stroke-width="1.8"><circle cx="44" cy="57" r="7"/><circle cx="44" cy="143" r="7"/><circle cx="105" cy="38" r="7"/><circle cx="105" cy="100" r="7"/><circle cx="105" cy="162" r="7"/><circle cx="165" cy="65" r="7"/><circle cx="165" cy="135" r="7"/><circle cx="218" cy="100" r="7"/></g>
+<!-- Four explicit layers: input, two hidden layers, and output. -->
+<g fill="currentColor" opacity=".055"><rect x="17" y="25" width="28" height="154" rx="9"/><rect x="77" y="25" width="28" height="154" rx="9"/><rect x="137" y="25" width="28" height="154" rx="9"/><rect x="197" y="25" width="28" height="154" rx="9"/></g>
+<g fill="none" stroke="currentColor" stroke-width=".9" opacity=".24">
+<path d="M31 65L91 45"/>
+<path d="M31 65L91 85"/>
+<path d="M31 65L91 125"/>
+<path d="M31 65L91 165"/>
+<path d="M31 105L91 45"/>
+<path d="M31 105L91 85"/>
+<path d="M31 105L91 125"/>
+<path d="M31 105L91 165"/>
+<path d="M31 145L91 45"/>
+<path d="M31 145L91 85"/>
+<path d="M31 145L91 125"/>
+<path d="M31 145L91 165"/>
+<path d="M91 45L151 45"/>
+<path d="M91 45L151 85"/>
+<path d="M91 45L151 125"/>
+<path d="M91 45L151 165"/>
+<path d="M91 85L151 45"/>
+<path d="M91 85L151 85"/>
+<path d="M91 85L151 125"/>
+<path d="M91 85L151 165"/>
+<path d="M91 125L151 45"/>
+<path d="M91 125L151 85"/>
+<path d="M91 125L151 125"/>
+<path d="M91 125L151 165"/>
+<path d="M91 165L151 45"/>
+<path d="M91 165L151 85"/>
+<path d="M91 165L151 125"/>
+<path d="M91 165L151 165"/>
+<path d="M151 45L211 85"/>
+<path d="M151 45L211 125"/>
+<path d="M151 85L211 85"/>
+<path d="M151 85L211 125"/>
+<path d="M151 125L211 85"/>
+<path d="M151 125L211 125"/>
+<path d="M151 165L211 85"/>
+<path d="M151 165L211 125"/>
+</g>
+<path class="plot-line" d="M31 105L91 85L151 125L211 85" style="stroke-width:2;opacity:.85"/>
+<g fill="var(--card-tint,var(--accent-soft))" stroke="currentColor" stroke-width="1.6">
+<circle cx="31" cy="65" r="5.5"/>
+<circle cx="31" cy="105" r="5.5"/>
+<circle cx="31" cy="145" r="5.5"/>
+<circle cx="91" cy="45" r="5.5"/>
+<circle cx="91" cy="85" r="5.5"/>
+<circle cx="91" cy="125" r="5.5"/>
+<circle cx="91" cy="165" r="5.5"/>
+<circle cx="151" cy="45" r="5.5"/>
+<circle cx="151" cy="85" r="5.5"/>
+<circle cx="151" cy="125" r="5.5"/>
+<circle cx="151" cy="165" r="5.5"/>
+<circle cx="211" cy="85" r="5.5"/>
+<circle cx="211" cy="125" r="5.5"/>
+</g>
+<g class="plot-labels" style="font-size:11px;text-anchor:middle;font-style:normal"><text x="31" y="17">input</text><text x="121" y="17">hidden layers</text><text x="211" y="17">output</text><text x="91" y="195">1</text><text x="151" y="195">2</text></g>
 {{ else if eq . "paper-reading" }}
 <g fill="var(--card-tint,var(--accent-soft))" stroke="currentColor" stroke-width="1.7"><rect x="51" y="27" width="121" height="146" rx="7"/></g><path d="M72 52h78M72 66h58M72 88h78M72 100h78M72 112h52M72 143h33M72 154h45" stroke-width="2" opacity=".5"/><rect x="67" y="82" width="87" height="23" rx="3" fill="currentColor" opacity=".12"/><circle cx="173" cy="133" r="28" fill="var(--card-tint,var(--accent-soft))" stroke="currentColor" stroke-width="2.3"/><path class="plot-line" d="M193 153L216 176"/><path d="M159 133l9 8 18-19" stroke-width="2"/>
 {{ else if eq . "trigonometry" }}
 <circle cx="111" cy="101" r="65" fill="none" stroke="currentColor" stroke-width="1.6" opacity=".5"/><path class="plot-line" d="M111 101L157 55V101Z"/><path class="plot-guide" d="M157 55H218M157 101H218"/><path d="M132 101Q133 91 126 86M146 101V90H157" stroke-width="1.4"/><g class="plot-dots"><circle cx="157" cy="55" r="4"/></g><g class="plot-labels"><text x="134" y="91">θ</text><text x="166" y="81">sin θ</text><text x="115" y="120">cos θ</text></g>
+{{ else if eq . "mathematical-methodology" }}
+<!-- A mathematical idea is explored, tested, and justified, with room to revise. -->
+<g fill="var(--card-tint,var(--accent-soft))" stroke="currentColor" stroke-width="1.6">
+<rect x="26" y="30" width="83" height="51" rx="7"/>
+<rect x="141" y="30" width="83" height="51" rx="7"/>
+<rect x="141" y="124" width="83" height="51" rx="7"/>
+</g>
+<g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M109 55h32M134 49l7 6-7 6M182 81v43M176 117l6 7 6-7"/>
+<path d="M141 150H67V81M61 88l6-7 6 7" stroke-dasharray="4 5" opacity=".55"/>
+<circle cx="178" cy="51" r="10"/><path d="M185 58l9 9M168 145l8 8 20-20M161 164h43"/>
+</g>
+<g class="plot-labels" style="text-anchor:middle;font-style:normal"><text x="67" y="63" style="font-size:22px">x + y</text><text x="67" y="20" style="font-size:12px">explore</text><text x="182" y="20" style="font-size:12px">test</text><text x="182" y="193" style="font-size:12px">justify</text><text x="67" y="171" style="font-size:11px">revise</text></g>
+{{ else if eq . "agentic-tasks" }}
+<!-- Different models feed an agent that creates and reshapes tasks. -->
+<g fill="var(--card-tint,var(--accent-soft))" stroke="currentColor" stroke-width="1.6">
+<rect x="26" y="26" width="39" height="30" rx="5"/><rect x="26" y="70" width="39" height="30" rx="5"/>
+<rect x="91" y="49" width="52" height="52" rx="8"/>
+<rect x="177" y="25" width="48" height="44" rx="6"/>
+<rect x="177" y="119" width="48" height="44" rx="6"/>
+</g>
+<g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M36 36h19M36 45h12M36 80h12M36 89h19" opacity=".65"/>
+<path d="M65 41h11v34h15M65 85h11v-10M85 70l6 5-6 5"/>
+<rect x="103" y="61" width="15" height="15" rx="2"/><rect x="117" y="75" width="14" height="14" rx="2"/>
+<path d="M143 75h15V47h19M171 42l6 5-6 5M158 75v66h19M171 136l6 5-6 5"/>
+<path d="M194 47h14M201 40v14"/>
+<path d="M188 132h22M188 141h14M188 150h19" opacity=".5"/>
+<path d="M197 152l13-13 4 4-13 13-5 1Z"/>
+</g>
+<g class="plot-labels" style="font-size:12px;text-anchor:middle;font-style:normal"><text x="45" y="119">models</text><text x="117" y="119">agent</text><text x="201" y="86">new</text><text x="201" y="181">reimagined</text></g>
+{{ else if eq . "agentic-language" }}
+<!-- A shared message grammar branches to different agents and models. -->
+<g fill="var(--card-tint,var(--accent-soft))" stroke="currentColor" stroke-width="1.6">
+<rect x="49" y="29" width="152" height="78" rx="8"/>
+<rect x="29" y="146" width="82" height="35" rx="7"/><rect x="139" y="146" width="82" height="35" rx="7"/>
+</g>
+<g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M75 47h-5v15l-5 6 5 6v15h5M175 47h5v15l5 6-5 6v15h-5"/>
+<path d="M88 52h43M88 67h66M88 82h30M128 82h26" opacity=".55"/>
+<path d="M125 107v17H70v22M125 124h55v22M65 140l5 6 5-6M175 140l5 6 5-6"/>
+</g>
+<g class="plot-labels" style="font-size:12px;text-anchor:middle;font-style:normal"><text x="125" y="20">grammar + rules</text><text x="70" y="168">agent</text><text x="180" y="168">model</text></g>
+{{ else if eq . "discrete-mathematics" }}
+<!-- A finite undirected graph: six vertices and seven edges. -->
+<g class="plot-line" style="stroke-width:1.8"><path d="M125 34L193 72L193 132L125 170L57 132L57 72Z"/><path d="M57 72L193 132" class="secondary"/></g>
+<g fill="var(--card-tint,var(--accent-soft))" stroke="currentColor" stroke-width="1.8">
+<circle cx="125" cy="34" r="6"/><circle cx="193" cy="72" r="6"/><circle cx="193" cy="132" r="6"/><circle cx="125" cy="170" r="6"/><circle cx="57" cy="132" r="6"/><circle cx="57" cy="72" r="6"/>
+</g>
+<g class="plot-labels" style="font-size:12px;text-anchor:middle"><text x="125" y="193">6 vertices · 7 edges</text></g>
 {{ else if eq . "probability" }}
 <rect x="27" y="42" width="196" height="124" rx="8" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".35"/>
 <path d="M125 63.76A47 47 0 0 1 125 144.24A47 47 0 0 1 125 63.76Z" style="fill:currentColor;fill-opacity:.22;stroke:none"/>

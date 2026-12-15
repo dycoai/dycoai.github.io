@@ -24,7 +24,7 @@ active = true
 
 [agentic-ai]
 title = "Agentic AI"
-description = "Agents, tools, planning, and autonomous workflows."
+description = "Discovering AI agents’ current and potential uses across tasks."
 weight = 100
 active = true
 
@@ -84,16 +84,19 @@ active = true
 
 [agentic-tasks]
 title = "Agentic Tasks"
+description = "Creating and reimagining tasks through agents powered by different AI models."
 weight = 100
 active = true
 
 [agentic-language]
 title = "Agentic Language"
+description = "Grammars and rules for efficient, reliable, flexible AI communication."
 weight = 100
 active = true
 
 [mathematical-methodology]
 title = "Mathematical Methodology"
+description = "Ways to explore mathematical ideas, solve problems, and justify results."
 weight = 100
 active = true
 
@@ -108,3 +111,13 @@ description = "Symbols and written forms, including short and long division nota
 weight = 100
 active = true
 
+[new-folder]
+title = "New Folder"
+weight = 100
+active = false
+
+[discrete-mathematics]
+title = "Discrete Mathematics"
+description = "Counting, logic, sets, and graphs of distinct objects."
+weight = 100
+active = true
