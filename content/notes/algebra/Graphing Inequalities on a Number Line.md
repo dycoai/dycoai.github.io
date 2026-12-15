@@ -42,6 +42,11 @@ Step 4 — State the result. The graph shows an open circle at 3 with shading ex
 (3, \infty)
 \]
 
+
+
+
+
+
 **Worked example 2: graph \( x \le -2 \) on a number line.**
 
 Step 1 — Identify the boundary value. The inequality is \( x \le -2 \), so the boundary is \( x = -2 \).
@@ -55,6 +60,10 @@ Step 4 — State the result. The graph shows a solid dot at \( -2 \) with shadin
 \[
 (-\infty, -2]
 \]
+
+
+
+
 
 **Worked example 3: graph \( -1 < x \le 4 \) on a number line.**
 
@@ -70,6 +79,9 @@ Step 4 — State the result. The graph shows an open circle at \( -1 \), a solid
 (-1, 4]
 \]
 
+
+
+
 **Worked example 4: graph \( x < -3 \) or \( x \ge 2 \) on a number line.**
 
 Step 1 — Identify the two boundary values. The boundaries are \( x = -3 \) and \( x = 2 \).
@@ -83,6 +95,10 @@ Step 4 — State the result. The graph shows an open circle at \( -3 \) with sha
 \[
 (-\infty, -3) \cup [2, \infty)
 \]
+
+
+
+
 
 In every example the procedure is the same: locate each boundary value, choose a solid dot when equality is allowed and an open circle when it is not, and shade the side or region where the inequality holds. The direction of shading follows the inequality sign, with \( > \) and \( \ge \) shading to the right and \( < \) and \( \le \) shading to the left for a single boundary. Compound inequalities with "and" shade the overlap between the two conditions, while those with "or" shade everything satisfying either condition. Interval notation records the same information using parentheses for excluded endpoints and brackets for included ones. When these steps are followed carefully, the number-line graph and the interval notation agree exactly.
 [/llm-response]

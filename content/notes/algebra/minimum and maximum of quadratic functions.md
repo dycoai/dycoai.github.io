@@ -89,6 +89,10 @@ plt.grid(True)                          # Add a grid for readability
 plt.show()                              # Display the graph
 ```
 
+
+
+
+
 Python code for Example 2 (maximum), with detailed comments for each line:
 
 ```python
@@ -115,6 +119,8 @@ plt.grid(True)                          # Add a grid for readability
 plt.show()                              # Display the graph
 ```
 [/llm-response]
+
+
 
 
 
