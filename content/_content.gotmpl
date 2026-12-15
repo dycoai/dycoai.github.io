@@ -1,15 +1,22 @@
-{{/* Generate navigation pages; authors only maintain notes/<subject>/topic.md. */}}
+{{/* Defined subjects do not require matching folders. Keep folder-only subjects too. */}}
 {{ .AddPage (dict "kind" "section" "path" "subjects" "title" "Subjects" "type" "subjects") }}
+{{ $subjectPaths := dict }}
+{{ range $id, $meta := hugo.Data.subjects }}
+  {{ $subjectPaths = merge $subjectPaths (dict $id $id) }}
+{{ end }}
 {{ if os.FileExists "content/notes" }}
   {{ range os.ReadDir "content/notes" }}
     {{ if and .IsDir (not (hasPrefix .Name ".")) }}
       {{ $id := .Name | urlize }}
-      {{ $meta := index (hugo.Data.subjects | default dict) $id | default dict }}
-      {{ $title := $meta.title | default (.Name | humanize | title) }}
-      {{ $params := dict "subject_id" $id }}
-      {{ $.AddPage (dict "kind" "section" "path" (printf "notes/%s" .Name) "title" $title "description" ($meta.description | default "") "weight" ($meta.weight | default 100) "type" "notes" "layout" "subject" "params" $params "aliases" ($meta.aliases | default slice)) }}
+      {{ $subjectPaths = merge $subjectPaths (dict $id .Name) }}
     {{ end }}
   {{ end }}
+{{ end }}
+{{ range $id, $folder := $subjectPaths }}
+  {{ $meta := index (hugo.Data.subjects | default dict) $id | default dict }}
+  {{ $title := $meta.title | default ($folder | humanize | title) }}
+  {{ $params := dict "subject_id" $id }}
+  {{ $.AddPage (dict "kind" "section" "path" (printf "notes/%s" $folder) "title" $title "description" ($meta.description | default "") "weight" ($meta.weight | default 100) "type" "notes" "layout" "subject" "params" $params "aliases" ($meta.aliases | default slice)) }}
 {{ end }}
 
 {{/* The editor's source-to-URL helper is only needed by the local preview server. */}}
