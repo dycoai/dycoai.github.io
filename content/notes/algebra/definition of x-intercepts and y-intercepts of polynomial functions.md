@@ -221,8 +221,6 @@ This block first finds the intercepts symbolically and then plots the polynomial
 **Drawing the graph (Matplotlib):** `plt.plot(xs, ys, ...)` draws the curve, while `plt.axhline(0)` and `plt.axvline(0)` draw the horizontal and vertical axes. The loop over `x_intercepts` places a red dot at each root using `plt.scatter(float(xi), 0, ...)`, where `float(xi)` converts each symbolic solution into an ordinary number for plotting; the extra `plt.scatter([], [], ...)` with a label adds a legend entry without drawing an extra point. `plt.scatter(0, float(y_intercept), ...)` places a green dot at the y-intercept, and `plt.title`, `plt.xlabel`, `plt.ylabel`, `plt.legend`, and `plt.grid` add the title, axis labels, legend, and grid, with `plt.show()` displaying the final figure.
 [/llm-response]
 
-
-
 [learning-note title="Learning Note"]
 - We can see that LLM-generated output can be guided by the constraints we incorporate into mathematical task instructions. By specifying different requirements in the instructions, we can encourage the LLM to understand and follow these requirements and generate constraint-based output that largely or fully satisfies our information needs.
 
