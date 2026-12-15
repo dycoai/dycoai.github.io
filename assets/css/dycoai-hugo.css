@@ -404,7 +404,6 @@ body {background:var(--bg);}
 /* Subjects overview cards only; preserve shared cards and theme controls. */
 
 .subjects-illustrated .illustrated{--card-tint:var(--accent-soft);background:var(--card-tint);padding:24px 24px 19px;min-height:230px;overflow:hidden;isolation:isolate}
-.subjects-illustrated .linear-algebra{--card-tint:color-mix(in srgb,var(--accent-soft) 62%,var(--reading))}
 .subjects-illustrated .subject-copy{position:relative;z-index:1;width:57%;padding-bottom:24px}
 .subjects-illustrated .illustrated h3{margin:10px 0 10px}
 .subjects-illustrated .illustrated p{line-height:1.7;-webkit-line-clamp:3;max-width:260px}
@@ -438,9 +437,6 @@ body {background:var(--bg);}
 .subjects-illustrated .illustrated h3{font-size:calc(23px * var(--interface-scale,1))}
 .subjects-illustrated .subject-illustration{width:39%;right:1px;top:30px}
 .subjects-illustrated .subject-copy{width:61%}}
-.subjects-illustrated .calculus{--card-tint:color-mix(in srgb,var(--accent-soft) 78%,var(--reading))}
-.subjects-illustrated .precalculus{--card-tint:color-mix(in srgb,var(--accent-soft) 55%,var(--paper))}
-.subjects-illustrated .statistics{--card-tint:color-mix(in srgb,var(--accent-soft) 68%,var(--reading))}
 
 /* Keep the Task Instructions subject description readable in full. */
 .subjects-illustrated .task-instructions .subject-copy p{-webkit-line-clamp:unset;line-clamp:unset;display:block}
@@ -501,3 +497,17 @@ body {background:var(--bg);}
 .subjects-illustrated .agentic-language .subject-copy p,
 .subjects-illustrated .agentic-tasks .subject-copy p,
 .subjects-illustrated .mathematical-methodology .subject-copy p{-webkit-line-clamp:unset;line-clamp:unset;display:block}
+
+/* Subjects overview color families (all cards within a group share one tint).
+   subjects/index.html assigns subject-group-math using its explicit mathIDs list;
+   all remaining subjects receive subject-group-other automatically. When adding
+   a mathematics subject, update that list rather than adding a CSS selector.
+   Mathematics: light green; other subjects: light blue with a blue accent.
+   The paired dark-mode rules preserve these families on dark backgrounds.
+   Change a group palette here to update every current and future member;
+   avoid subject-specific tint overrides that introduce inconsistent intensity.
+*/
+.subjects-illustrated .illustrated.subject-group-math{--card-tint:#eef3ed}
+.subjects-illustrated .illustrated.subject-group-other{--card-tint:#edf4fb;--accent:#3b688c}
+#app.dark .subjects-illustrated .illustrated.subject-group-math{--card-tint:#304639}
+#app.dark .subjects-illustrated .illustrated.subject-group-other{--card-tint:#2b3d4e;--accent:#a5c9e8}

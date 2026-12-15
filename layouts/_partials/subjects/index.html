@@ -1,7 +1,27 @@
 {{ $registry := partialCached "subjects/registry.html" site }}
 {{ $subjects := partial "subjects/display-list.html" (dict "pages" (where site.RegularPages "Section" "notes") "registry" $registry) }}
+{{/* Subject card groups (Subjects overview only):
+     Add a new subject's exact registry ID to mathIDs below when its primary
+     subject matter is mathematics, including mathematical notation or methods.
+     Every ID outside this list automatically belongs to the other group.
+     Classify by the subject's main purpose: Machine Learning, Neural Networks,
+     and agentic subjects remain other even though they may use mathematics.
+     New non-mathematics subjects need no change here. A new mathematics subject
+     must be added to mathIDs; titles and folder names do not determine the group.
+     Group classes select the shared light/dark palettes in dycoai-hugo.css;
+     do not add individual subject tint overrides, so each group stays uniform.
+     Mathematics appears first; each group retains display-list.html's Topic
+     count descending order, with alphabetical titles breaking ties.
+*/}}
+{{ $mathIDs := slice "algebra" "linear-algebra" "statistics" "geometry" "precalculus" "calculus" "trigonometry" "probability" "mathematical-methodology" "mathematical-notation" "discrete-mathematics" }}
+{{ $grouped := slice }}
+{{ range $subjects }}
+  {{ $group := "other" }}{{ $rank := "1" }}
+  {{ if in $mathIDs .item.Params.subject_id }}{{ $group = "math" }}{{ $rank = "0" }}{{ end }}
+  {{ $grouped = $grouped | append (dict "item" .item "count" .count "group" $group "key" (printf "%s|%s" $rank .key)) }}
+{{ end }}
 <div class="page-heading"><div class="eyebrow">Subject collection</div><h1>Subjects</h1><p>Explore the published Subjects and their Topics.</p></div>
-<div class="subjects subjects-illustrated">{{ range $entry := $subjects }}{{ with $entry.item }}
+<div class="subjects subjects-illustrated">{{ range $entry := sort $grouped "key" }}{{ with $entry.item }}
 {{ $count := $entry.count }}
-<a class="subject subject-link illustrated {{ .Params.subject_id }}" href="{{ .RelPermalink }}"><div class="subject-copy"><span class="subject-number">Subject</span><h3>{{ .Title }}</h3><p>{{ .Description | plainify }}</p></div>{{ partial "subjects/illustration.html" .Params.subject_id }}<span class="subject-foot">{{ $count }} Topics {{ partial "ui/icon.html" "arrow-right" }}</span></a>
+<a class="subject subject-link illustrated subject-group-{{ $entry.group }} {{ .Params.subject_id }}" href="{{ .RelPermalink }}"><div class="subject-copy"><span class="subject-number">Subject</span><h3>{{ .Title }}</h3><p>{{ .Description | plainify }}</p></div>{{ partial "subjects/illustration.html" .Params.subject_id }}<span class="subject-foot">{{ $count }} Topics {{ partial "ui/icon.html" "arrow-right" }}</span></a>
 {{ end }}{{ end }}</div>
