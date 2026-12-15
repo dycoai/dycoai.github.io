@@ -20,15 +20,6 @@ related_topics = []
 
 
 
-
-
-
-
-[task-instruction title="Task Instruction"]
-Explain how to multiply and divide rational numbers, providing a concise explanation of the procedures and their purposes in the first paragraph. In the following paragraphs, provide two worked examples of multiplying and dividing rational numbers, with concise explanations of each calculation step in sequential order. Present individual variables and short mathematical expressions inline within the prose, while displaying longer mathematical expressions and calculation steps on separate, centered lines. Write for readers with little background in college algebra.
-[/task-instruction]
-
-
 [learning-task title="Learning Task"]
 Understand how to multiply and divide rational numbers by multiplying numerators and denominators, using the reciprocal to turn division into multiplication, and cancelling common factors to simplify the result; then explore these procedures through worked examples that show each calculation step in order.
 [/learning-task]
