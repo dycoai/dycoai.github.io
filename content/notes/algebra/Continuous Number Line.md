@@ -19,6 +19,9 @@ related_topics = []
 +++
 
 
+
+
+
 [learning-task title="Learning Task"]
 Understand what the continuous number line is and how it relates one-to-one with the real numbers, and explore this concept through examples that show how integers mark regular positions, fractions and irrationals fill the spaces between them, ordering and distance work on the line, and what kinds of numbers lie outside it.
 [/learning-task]

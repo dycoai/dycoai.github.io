@@ -20,6 +20,7 @@ related_topics = []
 
 
 
+
 [learning-task title="Learning Task"]
 Understand how to classify real numbers by placing them into the nested categories of the real number system—natural numbers, whole numbers, integers, rational numbers, and irrational numbers—and explore this procedure through worked examples that show how to simplify a number first, check the categories from most specific to least specific, and identify every set a number belongs to.
 [/learning-task]

@@ -21,6 +21,7 @@ related_topics = []
 
 
 
+
 [learning-task title="Learning Task"]
 Understand what irrational numbers are, including how they differ from rational numbers and how they fit within the real number system, and explore this concept through examples that illustrate non-terminating, non-repeating decimals and show that irrationals are genuine real numbers occupying definite positions on the number line.
 [/learning-task]
