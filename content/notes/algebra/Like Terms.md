@@ -21,8 +21,6 @@ related_topics = []
 
 
 
-
-
 [learning-task title="Learning Task"]
 Understand what like terms are and how they are identified by comparing only the variable part of each term, and explore this concept through examples that show how like terms are recognized, combined by adding or subtracting their coefficients, and kept separate when their variable parts differ.
 [/learning-task]
