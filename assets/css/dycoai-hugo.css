@@ -502,14 +502,14 @@ body {background:var(--bg);}
    subjects/index.html assigns subject-group-math using its explicit mathIDs list;
    all remaining subjects receive subject-group-other automatically. When adding
    a mathematics subject, update that list rather than adding a CSS selector.
-   Mathematics: light green (#EEF3ED); other subjects: light sky blue (#EDF2F3)
-   with a blue accent. Both backgrounds use similar lightness and saturation;
-   preserve this visual balance when adjusting or extending the palettes.
+   Mathematics keeps its existing light green; other subjects use the same
+   green hue and saturation with a lighter light-mode tint. Both groups inherit
+   the same green accent. The other group is slightly lighter in dark mode.
    The paired dark-mode rules preserve these families on dark backgrounds.
    Change a group palette here to update every current and future member;
    avoid subject-specific tint overrides that introduce inconsistent intensity.
 */
 .subjects-illustrated .illustrated.subject-group-math{--card-tint:#eef3ed}
-.subjects-illustrated .illustrated.subject-group-other{--card-tint:#edf2f3;--accent:#3b688c}
+.subjects-illustrated .illustrated.subject-group-other{--card-tint:#f7f9f6}
 #app.dark .subjects-illustrated .illustrated.subject-group-math{--card-tint:#304639}
-#app.dark .subjects-illustrated .illustrated.subject-group-other{--card-tint:#303f46;--accent:#a5c9e8}
+#app.dark .subjects-illustrated .illustrated.subject-group-other{--card-tint:#3c5847}

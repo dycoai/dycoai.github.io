@@ -20,8 +20,6 @@ related_topics = []
 
 
 
-
-
 [learning-task title="Learning Task"]
 Understand what it means to simplify an algebraic expression and why simplification is useful, and explore the procedure through worked examples that show how to remove parentheses by distributing, identify and combine like terms, handle negative factors carefully, and rewrite expressions in a shorter equivalent form.
 [/learning-task]
