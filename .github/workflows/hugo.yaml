@@ -3,6 +3,10 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    # Daily at 06:00, 06:30, ... 11:30, following PST/PDT automatically.
+    - cron: '0,30 6-11 * * *'
+      timezone: America/Los_Angeles
 permissions:
   contents: read
   pages: write
