@@ -25,6 +25,8 @@ related_topics = []
 +++
 
 
+
+
 [learning-task title="Learning Task"]
 Understand how to calculate the square root of a negative number within the complex number system by splitting the radicand into \(-1\) times a positive number, replacing \(\sqrt{-1}\) with \(i\), and simplifying the positive part by pulling out perfect square factors—and explore this procedure through worked examples that check each result by squaring it back to the original negative number.
 [/learning-task]
