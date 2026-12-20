@@ -19,9 +19,8 @@ related_topics = []
 +++
 
 
-
 [learning-task title="Learning Task"]
-Understand what the slope-intercept form is and how the equation y = mx + b reveals a line's slope and y-intercept directly, and explore this concept through worked examples that show how to read the slope and intercept from the equation, plot the y-intercept, use rise over run to locate a second point, and draw the line for both positive and negative slopes.
+Understand what the slope-intercept form is and how the equation $y = mx + b$ reveals a line's slope and y-intercept directly, and explore this concept through worked examples that show how to read the slope and intercept from the equation, plot the y-intercept, use rise over run to locate a second point, and draw the line for both positive and negative slopes.
 [/learning-task]
 
 

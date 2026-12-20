@@ -20,7 +20,7 @@ related_topics = []
 
 
 [learning-task title="Learning Task"]
-Understand what the standard form of a linear equation in two variables is—Ax + By = C with both variables on one side and a constant on the other—and why its conventions make it useful for handling vertical lines and finding intercepts, and explore this form through worked examples that show how to rewrite an equation in standard form by clearing fractions and adjusting signs, and how to find the intercepts and slope directly from a standard-form equation.
+Understand what the standard form of a linear equation in two variables is — $Ax + By = C$ with both variables on one side and a constant on the other—and why its conventions make it useful for handling vertical lines and finding intercepts, and explore this form through worked examples that show how to rewrite an equation in standard form by clearing fractions and adjusting signs, and how to find the intercepts and slope directly from a standard-form equation.
 [/learning-task]
 
 [llm-response title="LLM Response - DeepSeek"]
