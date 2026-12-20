@@ -1,7 +1,7 @@
 +++
 title = "Square Roots of Negative Numbers"
 description = ""
-date = 2026-12-19T23:29:23-08:00
+date = 2026-12-20T15:29:23-08:00
 draft = false
 # Empty author fields inherit the site defaults.
 # A nonempty author uses its own author_url (empty means no link).
