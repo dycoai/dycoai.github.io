@@ -1,7 +1,7 @@
 +++
 title = "One-Sided Arrow Notation"
 description = ""
-date = 2026-12-12T12:43:30+08:00
+date = 2026-12-12T12:43:30-08:00
 draft = false
 type = "notes"
 weight = 100

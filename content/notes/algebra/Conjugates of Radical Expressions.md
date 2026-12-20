@@ -1,7 +1,7 @@
 +++
 title = "Conjugates of Radical Expressions"
 description = ""
-date = 2026-12-18T12:57:29+08:00
+date = 2026-12-18T12:57:29-08:00
 draft = false
 type = "notes"
 weight = 100

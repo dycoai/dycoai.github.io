@@ -1,7 +1,7 @@
 +++
 title = "Translation Between Verbal and Algebraic Expressions"
 description = ""
-date = 2026-12-15T10:36:13+08:00
+date = 2026-12-15T10:36:13-08:00
 draft = false
 type = "notes"
 weight = 100

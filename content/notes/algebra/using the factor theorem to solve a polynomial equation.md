@@ -1,7 +1,7 @@
 +++
 title = "Using the Factor Theorem to Solve a Polynomial Equation"
 description = ""
-date = 2026-12-10T13:00:47+08:00
+date = 2026-12-10T13:00:47-08:00
 draft = false
 type = "notes"
 weight = 100

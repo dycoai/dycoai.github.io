@@ -1,7 +1,7 @@
 +++
 title = "Rational and Irrational Numbers"
 description = ""
-date = 2026-12-16T20:27:00+08:00
+date = 2026-12-16T20:27:00-08:00
 draft = false
 type = "notes"
 weight = 100

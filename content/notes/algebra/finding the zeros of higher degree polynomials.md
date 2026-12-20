@@ -1,7 +1,7 @@
 +++
 title = "Finding the Zeros of Higher Degree Polynomials"
 description = ""
-date = 2026-12-05T12:46:02+08:00
+date = 2026-12-05T12:46:02-08:00
 draft = false
 type = "notes"
 weight = 100

@@ -1,7 +1,7 @@
 +++
 title = "Adding and Subtracting Rational Numbers"
 description = ""
-date = 2026-12-15T08:22:43+08:00
+date = 2026-12-15T08:22:43-08:00
 draft = false
 type = "notes"
 weight = 100

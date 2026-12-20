@@ -1,7 +1,7 @@
 +++
 title = "Factoring Out the Greatest Common Factor"
 description = ""
-date = 2026-12-18T15:34:58+08:00
+date = 2026-12-18T15:34:58-08:00
 draft = false
 type = "notes"
 weight = 100

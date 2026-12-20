@@ -1,7 +1,7 @@
 +++
 title = "Quadratic Formula"
 description = ""
-date = 2026-12-08T17:35:28+08:00
+date = 2026-12-08T17:35:28-08:00
 draft = false
 type = "notes"
 weight = 100

@@ -1,7 +1,7 @@
 +++
 title = "Fundamental Theorem of Algebra"
 description = ""
-date = 2026-12-13T07:55:20+08:00
+date = 2026-12-13T07:55:20-08:00
 draft = false
 type = "notes"
 weight = 100

@@ -1,7 +1,7 @@
 +++
 title = "The Remainder Theorem"
 description = ""
-date = 2026-12-10T09:13:24+08:00
+date = 2026-12-10T09:13:24-08:00
 draft = false
 type = "notes"
 weight = 100

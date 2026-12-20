@@ -1,7 +1,7 @@
 +++
 title = "Factored Form of Polynomial Functions"
 description = ""
-date = 2026-12-05T13:02:13+08:00
+date = 2026-12-05T13:02:13-08:00
 draft = false
 type = "notes"
 weight = 100

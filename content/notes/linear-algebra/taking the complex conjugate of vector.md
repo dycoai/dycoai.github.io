@@ -1,7 +1,7 @@
 +++
 title = "taking the complex conjugate of vector"
 description = ""
-date = 2026-11-27T06:19:31+08:00
+date = 2026-11-27T06:19:31-08:00
 draft = false
 type = "notes"
 weight = 100

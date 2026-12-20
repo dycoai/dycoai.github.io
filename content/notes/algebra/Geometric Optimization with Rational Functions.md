@@ -1,7 +1,7 @@
 +++
 title = "Geometric Optimization with Rational Functions"
 description = ""
-date = 2026-12-12T14:20:44+08:00
+date = 2026-12-12T14:20:44-08:00
 draft = false
 type = "notes"
 weight = 100

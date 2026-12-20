@@ -1,7 +1,7 @@
 +++
 title = "Learned Vector"
 description = ""
-date = 2026-11-30T13:25:33+08:00
+date = 2026-11-30T13:25:33-08:00
 draft = false
 type = "notes"
 weight = 100

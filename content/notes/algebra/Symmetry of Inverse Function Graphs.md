@@ -1,7 +1,7 @@
 +++
 title = "Symmetry of Inverse Function Graphs"
 description = ""
-date = 2026-12-14T08:31:36+08:00
+date = 2026-12-14T08:31:36-08:00
 draft = false
 type = "notes"
 weight = 100

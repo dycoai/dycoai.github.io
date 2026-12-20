@@ -1,7 +1,7 @@
 +++
 title = "Algebraic Expressions"
 description = ""
-date = 2026-12-17T14:40:31+08:00
+date = 2026-12-17T14:40:31-08:00
 draft = false
 type = "notes"
 weight = 100

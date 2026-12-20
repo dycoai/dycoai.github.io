@@ -1,7 +1,7 @@
 +++
 title = "Linear Factor as a First-Degree Polynomial Factor"
 description = ""
-date = 2026-12-10T07:57:02+08:00
+date = 2026-12-10T07:57:02-08:00
 draft = false
 type = "notes"
 weight = 100

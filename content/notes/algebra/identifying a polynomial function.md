@@ -1,7 +1,7 @@
 +++
 title = "Identifying a Polynomial Function"
 description = ""
-date = 2026-11-30T15:03:41+08:00
+date = 2026-11-30T15:03:41-08:00
 draft = false
 type = "notes"
 weight = 100

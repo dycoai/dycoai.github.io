@@ -1,7 +1,7 @@
 +++
 title = "Product Rule for Exponents"
 description = ""
-date = 2026-12-18T07:09:47+08:00
+date = 2026-12-18T07:09:47-08:00
 draft = false
 type = "notes"
 weight = 100

@@ -1,7 +1,7 @@
 +++
 title = "Domain of a Quadratic Function"
 description = ""
-date = 2026-12-08T15:05:31+08:00
+date = 2026-12-08T15:05:31-08:00
 draft = false
 type = "notes"
 weight = 100

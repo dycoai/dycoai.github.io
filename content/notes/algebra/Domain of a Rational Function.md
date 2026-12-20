@@ -1,7 +1,7 @@
 +++
 title = "Domain of a Rational Function"
 description = ""
-date = 2026-12-13T14:35:17+08:00
+date = 2026-12-13T14:35:17-08:00
 draft = false
 type = "notes"
 weight = 100

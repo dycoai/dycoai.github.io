@@ -1,7 +1,7 @@
 +++
 title = "Complex Conjugate Pair"
 description = ""
-date = 2026-11-29T05:06:19+08:00
+date = 2026-11-29T05:06:19-08:00
 draft = false
 type = "notes"
 weight = 100

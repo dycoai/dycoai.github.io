@@ -1,7 +1,7 @@
 +++
 title = "Converting Between Radical and Rational Exponent Notation"
 description = ""
-date = 2026-12-18T13:17:40+08:00
+date = 2026-12-18T13:17:40-08:00
 draft = false
 type = "notes"
 weight = 100

@@ -1,7 +1,7 @@
 +++
 title = "Midpoint Formula"
 description = ""
-date = 2026-12-20T07:25:43+08:00
+date = 2026-12-20T07:25:43-08:00
 draft = false
 type = "notes"
 weight = 100

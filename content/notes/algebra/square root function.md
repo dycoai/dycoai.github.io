@@ -1,7 +1,7 @@
 +++
 title = "Square Root Function"
 description = ""
-date = 2026-12-06T07:08:51+08:00
+date = 2026-12-06T07:08:51-08:00
 draft = false
 type = "notes"
 weight = 100

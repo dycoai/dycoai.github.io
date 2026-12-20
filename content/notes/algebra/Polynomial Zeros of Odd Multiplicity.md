@@ -1,7 +1,7 @@
 +++
 title = "Polynomial Zeros of Odd Multiplicity"
 description = ""
-date = 2026-12-13T08:48:06+08:00
+date = 2026-12-13T08:48:06-08:00
 draft = false
 type = "notes"
 weight = 100

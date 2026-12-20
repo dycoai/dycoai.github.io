@@ -1,7 +1,7 @@
 +++
 title = "Polynomial Function of Degree 4"
 description = ""
-date = 2026-12-08T15:22:47+08:00
+date = 2026-12-08T15:22:47-08:00
 draft = false
 type = "notes"
 weight = 100

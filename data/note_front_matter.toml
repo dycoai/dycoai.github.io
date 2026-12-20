@@ -1,7 +1,7 @@
 # Default front matter for notes inserted by DyCoWrite.
 # Edit this file directly or choose it in Options > Front matter.
-# {{filename}} supplies the note title; {{timestamp}} uses the UTC offset below.
-timezone = "+08:00"
+# {{filename}} supplies the note title; {{timestamp}} uses the time zone below.
+timezone = "America/Los_Angeles"
 
 template = '''
 +++

@@ -1,7 +1,7 @@
 +++
 title = "Inverses of Quadratic Functions"
 description = ""
-date = 2026-12-14T11:11:01+08:00
+date = 2026-12-14T11:11:01-08:00
 draft = false
 type = "notes"
 weight = 100

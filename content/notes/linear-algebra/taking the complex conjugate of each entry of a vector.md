@@ -1,7 +1,7 @@
 +++
 title = "Taking the Complex Conjugate of Each Entry of a Vector"
 description = ""
-date = 2026-11-29T05:11:43+08:00
+date = 2026-11-29T05:11:43-08:00
 draft = false
 type = "notes"
 weight = 100

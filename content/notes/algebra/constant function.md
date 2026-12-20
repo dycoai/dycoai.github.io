@@ -1,7 +1,7 @@
 +++
 title = "Constant Function"
 description = ""
-date = 2026-12-08T17:49:53+08:00
+date = 2026-12-08T17:49:53-08:00
 draft = false
 type = "notes"
 weight = 100

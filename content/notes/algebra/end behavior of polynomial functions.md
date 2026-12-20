@@ -1,7 +1,7 @@
 +++
 title = "End Behavior of Polynomial Functions"
 description = ""
-date = 2026-11-30T15:47:47+08:00
+date = 2026-11-30T15:47:47-08:00
 draft = false
 type = "notes"
 weight = 100

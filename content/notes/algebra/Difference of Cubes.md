@@ -1,7 +1,7 @@
 +++
 title = "Difference of Cubes"
 description = ""
-date = 2026-12-18T16:05:40+08:00
+date = 2026-12-18T16:05:40-08:00
 draft = false
 type = "notes"
 weight = 100

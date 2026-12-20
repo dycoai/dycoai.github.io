@@ -1,7 +1,7 @@
 +++
 title = "Horizontal and Vertical Lines"
 description = ""
-date = 2026-12-20T09:54:56+08:00
+date = 2026-12-20T09:54:56-08:00
 draft = false
 type = "notes"
 weight = 100

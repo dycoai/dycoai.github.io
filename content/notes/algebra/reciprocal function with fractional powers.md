@@ -1,7 +1,7 @@
 +++
 title = "Reciprocal Function with Fractional Powers"
 description = ""
-date = 2026-12-08T17:14:52+08:00
+date = 2026-12-08T17:14:52-08:00
 draft = false
 type = "notes"
 weight = 100

@@ -1,7 +1,7 @@
 +++
 title = "Maximum Number of Turning Points of a Polynomial"
 description = ""
-date = 2026-11-29T04:52:12+08:00
+date = 2026-11-29T04:52:12-08:00
 draft = false
 type = "notes"
 weight = 100

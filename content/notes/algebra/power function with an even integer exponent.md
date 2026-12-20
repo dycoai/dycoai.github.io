@@ -1,7 +1,7 @@
 +++
 title = "Power Function with an Even Integer Exponent"
 description = ""
-date = 2026-12-09T04:37:27+08:00
+date = 2026-12-09T04:37:27-08:00
 draft = false
 type = "notes"
 weight = 100

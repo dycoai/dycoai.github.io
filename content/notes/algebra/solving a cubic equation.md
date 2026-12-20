@@ -1,7 +1,7 @@
 +++
 title = "Solving a Cubic Equation"
 description = ""
-date = 2026-12-10T09:03:36+08:00
+date = 2026-12-10T09:03:36-08:00
 draft = false
 type = "notes"
 weight = 100

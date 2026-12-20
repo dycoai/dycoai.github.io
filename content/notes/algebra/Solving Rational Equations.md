@@ -1,7 +1,7 @@
 +++
 title = "Solving Rational Equations"
 description = ""
-date = 2026-12-20T08:59:06+08:00
+date = 2026-12-20T08:59:06-08:00
 draft = false
 type = "notes"
 weight = 100

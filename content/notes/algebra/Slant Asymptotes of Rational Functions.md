@@ -1,7 +1,7 @@
 +++
 title = "Slant Asymptotes of Rational Functions"
 description = ""
-date = 2026-12-12T13:53:29+08:00
+date = 2026-12-12T13:53:29-08:00
 draft = false
 type = "notes"
 weight = 100

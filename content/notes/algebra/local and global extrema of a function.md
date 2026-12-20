@@ -1,7 +1,7 @@
 +++
 title = "Local and Global Extrema of a Function"
 description = ""
-date = 2026-12-09T06:49:25+08:00
+date = 2026-12-09T06:49:25-08:00
 draft = false
 type = "notes"
 weight = 100

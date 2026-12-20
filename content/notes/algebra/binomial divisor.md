@@ -1,7 +1,7 @@
 +++
 title = "Binomial Divisor"
 description = ""
-date = 2026-12-10T08:02:32+08:00
+date = 2026-12-10T08:02:32-08:00
 draft = false
 type = "notes"
 weight = 100

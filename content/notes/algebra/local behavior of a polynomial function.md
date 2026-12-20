@@ -1,7 +1,7 @@
 +++
 title = "Local Behavior of a Polynomial Function"
 description = ""
-date = 2026-12-09T05:01:36+08:00
+date = 2026-12-09T05:01:36-08:00
 draft = false
 type = "notes"
 weight = 100

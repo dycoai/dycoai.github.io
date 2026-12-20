@@ -1,7 +1,7 @@
 +++
 title = "Vertical Shift of a Parabola"
 description = ""
-date = 2026-12-08T13:37:39+08:00
+date = 2026-12-08T13:37:39-08:00
 draft = false
 type = "notes"
 weight = 100

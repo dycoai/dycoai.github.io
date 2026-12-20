@@ -1,7 +1,7 @@
 +++
 title = "Polynomial Function with Two Turning Points"
 description = ""
-date = 2026-12-06T06:06:14+08:00
+date = 2026-12-06T06:06:14-08:00
 draft = false
 type = "notes"
 weight = 100

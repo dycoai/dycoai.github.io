@@ -1,7 +1,7 @@
 +++
 title = "Rational Zero Theorem"
 description = ""
-date = 2026-12-10T13:30:50+08:00
+date = 2026-12-10T13:30:50-08:00
 draft = false
 type = "notes"
 weight = 100

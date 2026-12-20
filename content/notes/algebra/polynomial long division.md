@@ -1,7 +1,7 @@
 +++
 title = "Polynomial Long Division"
 description = ""
-date = 2026-12-09T06:59:06+08:00
+date = 2026-12-09T06:59:06-08:00
 draft = false
 type = "notes"
 weight = 100

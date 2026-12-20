@@ -1,7 +1,7 @@
 +++
 title = "Simple and Repeated Polynomial Zeros"
 description = ""
-date = 2026-12-13T09:16:52+08:00
+date = 2026-12-13T09:16:52-08:00
 draft = false
 type = "notes"
 weight = 100

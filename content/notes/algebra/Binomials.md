@@ -1,7 +1,7 @@
 +++
 title = "Binomials"
 description = ""
-date = 2026-12-18T14:05:17+08:00
+date = 2026-12-18T14:05:17-08:00
 draft = false
 type = "notes"
 weight = 100

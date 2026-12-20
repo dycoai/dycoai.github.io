@@ -1,7 +1,7 @@
 +++
 title = "Simplifying Expressions with Rational Exponents"
 description = ""
-date = 2026-12-18T13:24:49+08:00
+date = 2026-12-18T13:24:49-08:00
 draft = false
 type = "notes"
 weight = 100

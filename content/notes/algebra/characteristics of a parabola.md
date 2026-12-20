@@ -1,7 +1,7 @@
 +++
 title = "Characteristics of a Parabola"
 description = ""
-date = 2026-12-07T13:14:04+08:00
+date = 2026-12-07T13:14:04-08:00
 draft = false
 type = "notes"
 weight = 100

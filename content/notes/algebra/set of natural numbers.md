@@ -1,7 +1,7 @@
 +++
 title = "Set of Natural Numbers"
 description = ""
-date = 2026-11-27T06:34:33+08:00
+date = 2026-11-27T06:34:33-08:00
 draft = false
 type = "notes"
 weight = 100

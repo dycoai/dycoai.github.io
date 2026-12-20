@@ -1,7 +1,7 @@
 +++
 title = "Linear Models"
 description = ""
-date = 2026-12-20T10:27:26+08:00
+date = 2026-12-20T10:27:26-08:00
 draft = false
 type = "notes"
 weight = 100

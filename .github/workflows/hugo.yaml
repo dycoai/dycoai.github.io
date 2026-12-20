@@ -12,7 +12,6 @@ concurrency:
   cancel-in-progress: false
 env:
   HUGO_VERSION: 0.166.0
-  TZ: Asia/Shanghai
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -29,7 +28,7 @@ jobs:
           tar -xzf "$RUNNER_TEMP/hugo.tar.gz" -C "$RUNNER_TEMP/hugo"
           echo "$RUNNER_TEMP/hugo" >> "$GITHUB_PATH"
       - name: Build website
-        run: hugo --gc --minify --baseURL "https://www.dycoai.com/"
+        run: python3 scripts/hugo.py --gc --minify --baseURL "https://www.dycoai.com/"
       - uses: actions/upload-pages-artifact@v5
         with:
           path: public

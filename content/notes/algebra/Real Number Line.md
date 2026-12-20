@@ -1,7 +1,7 @@
 +++
 title = "Real Number Line"
 description = ""
-date = 2026-12-17T09:24:28+08:00
+date = 2026-12-17T09:24:28-08:00
 draft = false
 type = "notes"
 weight = 100

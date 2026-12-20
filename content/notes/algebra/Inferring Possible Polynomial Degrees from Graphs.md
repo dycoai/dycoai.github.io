@@ -1,7 +1,7 @@
 +++
 title = "Inferring Possible Polynomial Degrees from Graphs"
 description = ""
-date = 2026-12-14T14:16:34+08:00
+date = 2026-12-14T14:16:34-08:00
 draft = false
 type = "notes"
 weight = 100

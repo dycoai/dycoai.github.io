@@ -1,7 +1,7 @@
 +++
 title = "Zero Exponent Rule"
 description = ""
-date = 2026-12-18T07:53:39+08:00
+date = 2026-12-18T07:53:39-08:00
 draft = false
 type = "notes"
 weight = 100

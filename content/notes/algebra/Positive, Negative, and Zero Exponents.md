@@ -1,7 +1,7 @@
 +++
 title = "Positive, Negative, and Zero Exponents"
 description = ""
-date = 2026-12-18T13:27:06+08:00
+date = 2026-12-18T13:27:06-08:00
 draft = false
 type = "notes"
 weight = 100

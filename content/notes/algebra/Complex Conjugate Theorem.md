@@ -1,7 +1,7 @@
 +++
 title = "Complex Conjugate Theorem"
 description = ""
-date = 2026-12-13T07:58:58+08:00
+date = 2026-12-13T07:58:58-08:00
 draft = false
 type = "notes"
 weight = 100
