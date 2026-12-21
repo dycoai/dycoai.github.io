@@ -35,3 +35,6 @@
 .prose [data-writing-style="alert"] .writing-block-content p+p{margin-top:8px}
 .prose .writing-block:has(+[data-writing-style="alert"]){margin-bottom:0}
 @media(max-width:640px){.prose .writing-block[data-writing-style="alert"]{padding:12px 14px;gap:10px}}
+
+/* Full original portrait at the existing writing-icon size. */
+.writing-block-title .writing-block-portrait{object-fit:contain;display:block;background:transparent;border:0;border-radius:0}

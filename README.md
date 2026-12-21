@@ -1,4 +1,4 @@
-# DyCoAI.com | Learning Math with AI
+# DyCoAI.com | Learning Math for AI
 
 https://www.dycoai.com/
 
