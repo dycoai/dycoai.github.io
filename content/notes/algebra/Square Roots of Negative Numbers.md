@@ -13,7 +13,7 @@ type = "notes"
 weight = 100
 summary = ""
 topic_id = ""
-variation = ""
+variation = "definition"
 subjects = ["algebra"]
 math = true
 related_topics = []
@@ -23,7 +23,6 @@ related_topics = []
 # url = ""
 # aliases = []
 +++
-
 
 
 
