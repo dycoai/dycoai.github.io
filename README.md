@@ -1,8 +1,6 @@
-# DyCoAI.com
+# DyCoAI.com | Learning Math with AI
 
 https://www.dycoai.com/
-
-Learning Math with AI
 
 [![DyCoAI subjects](docs/images/subject-cards.png)](https://www.dycoai.com/subjects/)
 
