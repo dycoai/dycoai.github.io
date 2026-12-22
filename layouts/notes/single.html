@@ -12,7 +12,7 @@
   <div class="eyebrow">Topic · {{ $variation }}</div>
   <h1>{{ .Title }}</h1>
   <div class="single-note-header-details">
-    {{ if $ids }}<div class="single-note-assigned-subjects" role="group" aria-label="Assigned subjects"><span class="filter-row-label">Subjects</span><div class="single-note-subject-links">{{ range $ids }}{{ with index $registry.subjects . }}<a class="topic-subject-link" href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}{{ end }}</div></div>{{ end }}
+    {{ if $ids }}<div class="single-note-assigned-subjects" role="group" aria-label="Assigned subjects"><span class="filter-row-label">Subjects</span><div class="single-note-subject-links">{{ range $index, $id := $ids }}{{ with index $registry.subjects $id }}{{ if $index }}<span class="note-subject-separator" aria-hidden="true">·</span>{{ end }}<a class="topic-subject-link" href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}{{ end }}</div></div>{{ end }}
   </div>
   <div class="note-title-publication">{{ partial "notes/publication.html" . }}</div>
   {{ with .Description }}<p class="reader-desc">{{ . }}</p>{{ end }}
