@@ -24,7 +24,7 @@ related_topics = []
 Understand what radical notation is and how an index and radicand specify a root, and explore this concept through examples covering square, cube, and higher roots, negative radicands, variables under radicals, conversion to fractional exponents, distribution over products, and cases where an even root of a negative number falls outside the real numbers.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Radical notation is a way of writing roots using the radical symbol \( \sqrt{\phantom{x}} \), where the small index in the corner tells which root is being taken. Its general mathematical form is
 
 \[
@@ -84,7 +84,7 @@ so the radical distributes over a product, and the absolute value appears becaus
 **Example 7: a non-example with an even root of a negative.** The expression \( \sqrt{-4} \) has no real value, since no real number squares to \( -4 \). Its value is the complex number \( 2i \), showing that even roots of negative radicands fall outside the real numbers.
 
 In every example the radical asks for the number that produces the radicand when raised to the index, and the index determines which root is meant. Odd roots accept negative radicands and give negative results, while even roots require nonnegative radicands for real results and produce nonnegative values. A radical can be rewritten as a fractional exponent with the index in the denominator, and radicals distribute over products but not over sums. When a variable is raised to an even power under an even root, the result is an absolute value to ensure the output stays nonnegative. Even roots of negative numbers leave the real numbers and require complex values. When these examples are compared, the pattern is clear: the index selects the root, the radicand is the quantity inside, and the result is the number whose matching power returns the radicand.
-[/llm-response]
+[/detailed-explanation]
 
 [alert]
 Learning with AI: read carefully, think critically, and verify thoroughly.

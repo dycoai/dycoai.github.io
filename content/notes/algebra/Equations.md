@@ -23,7 +23,7 @@ related_topics = []
 Understand what an equation is and how the equals sign expresses that two expressions have the same value, and explore this concept through examples covering arithmetic equations, solvable linear equations, identities that are always true, contradictions with no solution, formulas relating several variables, and equations with infinitely many solution pairs.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 An equation is a mathematical statement that two expressions have the same value, and the notation used to express this equality is the equals sign \( = \). Writing \( A = B \) means the expression on the left and the expression on the right name the same quantity, so the statement is true only for the values of the variables that make both sides equal. Equations often contain one or more variables, and solving an equation means finding the value or values of the variable that make the statement true. The equals sign is the central symbol, and it can appear in equations ranging from simple arithmetic facts to complicated algebraic relationships.
 
 **Example 1: an arithmetic equation.** The statement
@@ -75,7 +75,7 @@ y = 2x + 1
 relates two variables, and it is true for infinitely many pairs of values, such as \( (0, 1) \) and \( (1, 3) \). This shows that an equation with two variables can describe a whole set of solutions rather than a single number.
 
 In every example the equals sign states that the two sides have the same value, and the equation is true only for the values that make that statement hold. An equation with no variables is either true or false as written, an equation with one variable may have one solution, no solution, or infinitely many, and an equation with two variables typically describes a relationship with infinitely many solution pairs. Identities are equations true for all values, while contradictions are equations true for none. Solving an equation means finding the values that make the equality hold, and the equals sign is what distinguishes an equation from an expression, which has no equality claim. When these examples are compared, the role of the equals sign is clear: it turns two expressions into a statement that can be true or false and can be solved.
-[/llm-response]
+[/detailed-explanation]
 
 
 

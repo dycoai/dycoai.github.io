@@ -24,7 +24,7 @@ related_topics = []
 Understand what the slope of a line is—the ratio of vertical change to horizontal change between any two points—and how its sign and value describe a line's direction and steepness, and explore this concept through worked examples that show how to label the points, compute the rise and run, form the ratio, and simplify it while handling negative coordinates carefully.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The slope of a line is a number that measures how steeply the line rises or falls, defined as the ratio of the vertical change to the horizontal change between any two points on the line. For two points \((x_1, y_1)\) and \((x_2, y_2)\) on the line, the slope \(m\) is given by
 
 \[
@@ -98,7 +98,7 @@ m = -2
 The slope is \(-2\), which is negative, so the line falls from left to right, dropping \(2\) units vertically for every \(1\) unit it moves horizontally. Notice that the subtraction \(3 - (-1)\) required adding the opposite, a common place where sign errors occur.
 
 These calculations hold under clear conditions. The points chosen must be distinct, since using the same point twice gives \(0/0\), which is undefined rather than a slope. The order of subtraction must be consistent—both coordinates subtracted in the same direction, either second minus first or first minus second—because reversing one subtraction but not the other flips the sign of the slope incorrectly. The denominator \(x_2 - x_1\) must not be zero; if it is, the line is vertical and its slope is undefined rather than infinite in the ordinary arithmetic sense. The slope is the same no matter which two points on the line are selected, so any pair works, and the sign of the result tells the direction of the line while the absolute value tells its steepness. Finally, the formula with solidus notation \(m = (y_2 - y_1)/(x_2 - x_1)\) is convenient for inline use, but the centered fraction form is clearer when the calculation is carried out step by step.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

@@ -23,7 +23,7 @@ related_topics = []
 Understand what a binomial is—a polynomial with exactly two unlike terms separated by a plus or minus sign—and explore this concept through examples that identify a binomial's terms, signs, variables, and degree, and contrast it with expressions that are not binomials because they have three terms or contain variables in denominators.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A binomial is a polynomial with exactly two terms, separated by a plus or minus sign, where each term has a real coefficient and nonnegative whole-number exponents on its variables. Its general mathematical form is
 
 \[
@@ -57,7 +57,7 @@ which shows the distinction between a two-term binomial and a three-term trinomi
 **Example 6: a non-example with a variable in the denominator.** The expression \( \frac{2}{x} + 3 \) is not a binomial even though it has two parts separated by a plus sign, because the term \( \frac{2}{x} \) puts a variable in the denominator, violating the requirement of nonnegative whole-number exponents. This shows that having two parts is not enough; each part must also be a valid polynomial term.
 
 In every example the binomial has exactly two terms separated by a plus or minus sign, with each term being a valid monomial and the two terms not like terms. The minus sign belongs to the term that follows it, so subtraction is handled by treating the second term as negative. A binomial may involve one variable or several, and its degree is the larger of the degrees of its two terms. Expressions with three terms, variables in denominators, or negative or fractional exponents are not binomials. When these features are checked, a two-term polynomial expression is identified as a binomial and its terms, signs, variables, and degree are read directly from the expression.
-[/llm-response]
+[/detailed-explanation]
 
 [alert]
 Learning with AI: read carefully, think critically, and verify thoroughly.

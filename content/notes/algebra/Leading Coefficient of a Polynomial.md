@@ -27,7 +27,7 @@ Define the leading coefficient of a polynomial, illustrate with a simple example
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The leading coefficient of a polynomial is the number multiplying the term with the highest power of the variable once the polynomial is written in descending order. For a polynomial written as
 
 \[
@@ -45,7 +45,7 @@ y = -7x^5 + 4x^3 + 2x - 9
 so the leading coefficient is \( -7 \), and because it is negative with an odd degree, the graph rises on the far left and falls on the far right.
 
 The definition holds for any polynomial once it is fully simplified and arranged in descending order, as long as at least one term contains the variable; if all variable terms cancel and only a nonzero constant remains, the polynomial is constant and that constant is its leading coefficient, with degree 0. The leading coefficient must be nonzero, since a zero coefficient would eliminate the highest-power term and change the true degree. Combining like terms before identifying it is essential, since an unsimplified expression can hide the true leading term, as when \( 3x^2 \) and \( -3x^2 \) cancel. The leading coefficient may be positive or negative, whole, fractional, or decimal, and it applies to polynomials of any degree. It does not by itself describe the middle of the graph, where lower-power terms create turning points and intercepts, so it governs only the end behavior and not the local shape. When these conditions are met, the coefficient on the highest-power term gives the leading coefficient exactly.
-[/llm-response]
+[/detailed-explanation]
 
 
 

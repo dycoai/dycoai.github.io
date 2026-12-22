@@ -24,7 +24,7 @@ Explain the maximum number of polynomial turning points and illustrate with exam
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The maximum number of turning points of a polynomial is one less than its degree, meaning a polynomial of degree \( n \) can have at most \( n - 1 \) turning points, where a turning point is a place where the graph changes direction from increasing to decreasing or vice versa; this limit exists because each turning point corresponds to a change in the sign of the slope, and the slope of a polynomial of degree \( n \) is a polynomial of degree \( n - 1 \), which can change sign at most \( n - 1 \) times.
 
 For example, consider the polynomial
@@ -66,7 +66,7 @@ f(x) = x^4 + x^2
 \]
 
 also has degree 4 and so may have up to 3 turning points, but its graph has just one — a single low point — showing that \( n - 1 \) is an upper limit, not a guarantee.
-[/llm-response]
+[/detailed-explanation]
 
 
 

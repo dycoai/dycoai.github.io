@@ -26,7 +26,7 @@ Describe the forms of a quadratic function, illustrate with a simple example, an
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A quadratic function can be written in three common forms, and each one highlights different information. The standard form is \( y = ax^2 + bx + c \), which shows the y-intercept \( c \) directly. The vertex form is \( y = a(x - h)^2 + k \), which shows the vertex \( (h, k) \) directly. The factored form is \( y = a(x - r)(x - s) \), which shows the x-intercepts \( r \) and \( s \) directly. In all three forms, the constant \( a \) is the same stretch factor and must be nonzero, and its sign tells whether the parabola opens upward or downward.
 
 A simple example is the quadratic function \( y = x^2 - 6x + 8 \), which is already in standard form with \( a = 1 \), \( b = -6 \), and \( c = 8 \). Rewriting it in vertex form by completing the square gives
@@ -44,7 +44,7 @@ y = (x - 2)(x - 4)
 so the x-intercepts are \( x = 2 \) and \( x = 4 \). All three expressions describe the same parabola, just emphasizing different features.
 
 These forms hold for any quadratic function as long as \( a \neq 0 \); if \( a = 0 \), the squared term disappears and the function is linear rather than quadratic. Standard form always applies, since every quadratic can be written as \( ax^2 + bx + c \). Vertex form always applies as well, because completing the square is always possible. Factored form, however, requires the parabola to have real x-intercepts; if the quadratic has no real zeros, it cannot be factored into real linear factors, so factored form does not hold over the real numbers. The value of \( a \) stays the same across all three forms.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

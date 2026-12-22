@@ -25,7 +25,7 @@ Understand what the additive inverse is, including its general form and why each
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The additive inverse of a number is the number that, when added to it, gives the additive identity, which is zero. Its general mathematical form is
 
 \[
@@ -91,7 +91,7 @@ which shows that the opposite of the opposite is the original value.
 so the negative sign distributes to every term, showing that the concept extends to algebraic expressions.
 
 In every example the number and its additive inverse add to zero, whether the number is whole, negative, fractional, decimal, or an algebraic expression. Each real number has exactly one additive inverse, found by changing its sign, and zero is the only number that is its own inverse. The additive inverse is distinct from the multiplicative inverse, which is the reciprocal that multiplies to 1 instead of adding to 0. The inverse of an inverse returns the original number, and for expressions the negative sign must be distributed to every term. When these examples are combined, the pattern is clear: the additive inverse of any real number is its opposite, and adding the two always produces zero.
-[/llm-response]
+[/detailed-explanation]
 
 
 

@@ -26,7 +26,7 @@ Understand what it means to simplify a square root and why the result should hav
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Simplifying a square root means rewriting it so that no perfect square factor remains inside the radical, with all perfect squares pulled out in front. The procedure is to factor the radicand into a perfect square part and a remaining part, apply the product rule for square roots, take the square root of the perfect square, and leave the rest under the radical. The purpose is to put the radical in its simplest exact form, which makes it easier to compare, combine, and use in further calculations, since a simplified radical has the smallest possible number under the root.
 
 **Worked example 1: simplify \( \sqrt{72} \).**
@@ -82,7 +82,7 @@ Step 4 — Check that no perfect square remains. The radicand 5 is prime, so it 
 \]
 
 In both examples the procedure is the same: find the largest perfect square factor of the radicand, split the radical using the product rule, take the square root of the perfect square, and confirm that no perfect square factor remains inside. Choosing the largest perfect square in one step is fastest, but factoring out smaller perfect squares repeatedly gives the same result, as \( \sqrt{72} = \sqrt{4}\sqrt{18} = 2\sqrt{18} = 2 \cdot 3\sqrt{2} = 6\sqrt{2} \). A radical is fully simplified when the radicand has no perfect square factor greater than 1 and no fraction remains under the radical. When variables appear, even powers come out as half the exponent and odd powers split into a perfect square part and a leftover factor, with absolute values used when the variable could be negative. When these steps are followed, any square root can be reduced to its simplest exact form.
-[/llm-response]
+[/detailed-explanation]
 
 
 

@@ -27,7 +27,7 @@ Define average cost functions, illustrate with a simple example, and state when 
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 An average cost function describes the cost per unit of producing a good, found by dividing total cost by the number of units made. If a company's total cost for producing \(x\) units is a polynomial such as \(C(x)\), then the average cost is
 
 \[
@@ -69,7 +69,7 @@ A(200) = \frac{200}{200} + 5 = 6
 so each unit costs \$6. The average cost keeps falling toward \$5 but never drops below it, because the \$5 of variable cost per unit is unavoidable; the fixed cost simply gets spread thinner and thinner as \(x\) grows.
 
 These models hold under specific conditions. The total cost must be expressed as a polynomial in the number of units \(x\), with fixed costs appearing as the constant term and variable costs as the higher-degree terms, so that dividing by \(x\) produces a genuine rational function. The variable \(x\) must be positive, since producing zero units makes the average cost undefined—division by zero—and negative production has no meaning, so the model describes only \(x > 0\) even though the formula itself might be written for other values. The cost relationship must be stable over the range considered, with no bulk discounts, overtime premiums, or capacity limits suddenly changing the cost per unit, since those would break the single-polynomial description. The model also assumes all units are identical and that total cost depends only on how many are made, ignoring factors like storage, waste, or quality differences. Finally, the long-run behavior of the average cost depends on the degrees of the polynomials involved: when the numerator's degree equals the denominator's, the average cost levels off at a horizontal asymptote set by the leading coefficients, as in the example where it approaches \$5, but if the numerator's degree is higher, the average cost grows without bound instead.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

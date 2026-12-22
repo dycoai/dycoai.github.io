@@ -24,7 +24,7 @@ related_topics = []
 Understand what a complex rational expression is—a fraction that contains one or more fractions inside its numerator, denominator, or both—and explore this concept through examples that show how to simplify it into a single fraction, either by combining the inner fractions first or by multiplying top and bottom by a common denominator, while noting every value excluded from the domain.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A complex rational expression is a rational expression that contains one or more fractions inside its numerator, its denominator, or both, so it is a fraction within a fraction. Its general mathematical form is
 
 \[
@@ -74,7 +74,7 @@ so the simplified form is
 with \( x = 0 \) excluded from the original domain and \( x = -\frac{3}{2} \) excluded because it makes the simplified denominator zero.
 
 In both examples the complex rational expression is a fraction containing one or more inner fractions, and simplifying it means rewriting it as a single fraction with no fraction inside another. Two approaches work: combine the inner fractions first and then divide, or multiply the numerator and denominator by the least common denominator of all the inner fractions to clear them in one step. Every value that makes any inner or outer denominator zero must be recorded as excluded from the domain, even if it cancels during simplification. When these steps are followed, complex rational expressions are simplified correctly and their domains are described accurately.
-[/llm-response]
+[/detailed-explanation]
 
 
 

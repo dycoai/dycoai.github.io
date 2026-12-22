@@ -27,7 +27,7 @@ Explain the stretch factor of a quadratic function, illustrate with a simple exa
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The stretch factor of a quadratic function is the constant \( a \) that multiplies the squared term, appearing in both standard form \( y = ax^2 + bx + c \) and vertex form \( y = a(x - h)^2 + k \). It controls how wide or narrow the parabola is compared with the basic parabola \( y = x^2 \). When the absolute value of \( a \) is greater than 1, the graph is stretched vertically and looks narrower; when it is between 0 and 1, the graph is compressed vertically and looks wider. The sign of \( a \) also decides direction: positive values open upward and negative values open downward.
 
 A simple example is \( y = 3(x - 1)^2 + 2 \), where the stretch factor is \( a = 3 \). Because 3 is greater than 1, the parabola is narrower than \( y = x^2 \), and because 3 is positive, it opens upward. Comparing a point one unit to the right of the vertex shows the effect clearly: for \( y = x^2 \) the point is \( (1, 1) \), while here
@@ -39,7 +39,7 @@ y = 3(2 - 1)^2 + 2 = 5
 so the graph rises three times as fast from the vertex, which is exactly what the stretch factor measures.
 
 The stretch factor holds for any quadratic function as long as \( a \neq 0 \); if \( a = 0 \), the squared term vanishes and the function is linear rather than quadratic, so no parabola exists. The value of \( a \) can be any nonzero real number, positive or negative, and the stretching or compressing effect is always measured relative to \( y = x^2 \). When \( a = 1 \) or \( a = -1 \), there is no stretch or compression and the parabola is the same width as the basic one, only possibly flipped. The stretch factor is unchanged when a quadratic is rewritten between standard and vertex form, since it is the same constant \( a \) in both.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

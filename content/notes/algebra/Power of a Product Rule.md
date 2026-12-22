@@ -24,7 +24,7 @@ related_topics = []
 Understand what the power of a product rule is and when it applies, and explore this rule through examples showing how an exponent outside parentheses distributes to every factor inside a product—whether numbers, variables, fractions, or negative values—while noting that the rule does not apply to sums.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The power of a product rule states that when a product is raised to a power, the exponent applies to each factor in the product separately. Its general mathematical form is
 
 \[
@@ -96,7 +96,7 @@ so the exponent applies to the fraction as well as the variable, squaring both t
 which is not \( x^2 + y^2 \), showing that the exponent cannot be distributed over addition the way it is distributed over multiplication.
 
 In every example the exponent outside the parentheses applies to each factor inside, whether the factors are numbers, variables, fractions, or negative values. The rule extends to any number of factors, and each factor is raised to the outside power separately. The sign of a negative factor follows the usual power rules, so an even exponent gives a positive result and an odd exponent gives a negative result. The rule fails for sums inside the parentheses, since \( (x + y)^n \) is not \( x^n + y^n \), which is why the parentheses must contain a product for the rule to apply. When these examples are compared, the pattern is clear: an exponent outside a product distributes to every factor in the product.
-[/llm-response]
+[/detailed-explanation]
 
 
 

@@ -25,7 +25,7 @@ Understand what a linear equation in one variable is—an equation where the var
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A linear equation in one variable is an equation that can be written with the variable raised only to the first power, so its general mathematical form is
 
 \[
@@ -83,7 +83,7 @@ x^2 + 2x = 8
 is not a linear equation in one variable, because the term \( x^2 \) raises the variable to the second power. It is a quadratic equation instead, and its solutions require factoring or the quadratic formula rather than the simple isolation steps used for linear equations.
 
 In every example the linear equation has the variable raised only to the first power, and solving it means isolating the variable through addition, subtraction, multiplication, or division. A linear equation may have the variable on one side or both sides, may contain fractional or decimal coefficients, and may produce exactly one solution, no solution, or infinitely many solutions depending on what remains after simplifying. Equations with squared or higher powers of the variable, variables in denominators, or variables under radicals fall outside the linear family. When these features are checked, a linear equation in one variable is identified and solved by isolating the variable step by step.
-[/llm-response]
+[/detailed-explanation]
 
 
 

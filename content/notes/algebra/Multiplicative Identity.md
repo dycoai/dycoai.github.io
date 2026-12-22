@@ -28,7 +28,7 @@ Understand what the multiplicative identity is, including its general form and w
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The multiplicative identity is the number that leaves any other number unchanged when multiplied by it, and that number is one. Its general mathematical form is
 
 \[
@@ -88,7 +88,7 @@ so one is its own multiplicative identity, which is consistent with the definiti
 **Example 7: a non-example with another number.** Multiplying 9 by 2 gives \( 9 \cdot 2 = 18 \), which is not 9, so 2 is not the multiplicative identity. Only one leaves every number unchanged under multiplication.
 
 In every example multiplying by one leaves the original number exactly as it was, whether the number is whole, negative, fractional, or decimal. The property holds for all real numbers and works on either side of the multiplication because multiplication is commutative. One is the only number with this behavior, since multiplying by any other nonzero number changes the value, and multiplying by zero gives zero rather than the original number. The multiplicative identity is distinct from the additive identity, which is 0 and leaves numbers unchanged under addition instead. When these examples are combined, the pattern is clear: one is the unique number that can multiply any real number without changing it, which is why it is called the multiplicative identity.
-[/llm-response]
+[/detailed-explanation]
 
 
 

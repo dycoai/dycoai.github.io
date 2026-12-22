@@ -23,7 +23,7 @@ related_topics = []
 Understand how to solve a linear equation in one variable by simplifying each side, clearing fractions, collecting variable terms on one side and constants on the other, and isolating the variable through balanced inverse operations, and explore this procedure through worked examples that show each solution step and check the result by substitution.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Solving a linear equation in one variable means finding the single value of the variable that makes the equation true, using a sequence of inverse operations that undo what was done to the variable. The procedure is to simplify each side first by distributing and combining like terms, then collect all variable terms on one side and all constant terms on the other, and finally isolate the variable by dividing by its coefficient. The purpose is to work backward through the operations until the variable stands alone, and because every step applies the same operation to both sides, the equation remains balanced and the solution is preserved.
 
 **Worked example 1: solve \( 4(x - 2) + 3 = 2x + 9 \).**
@@ -89,7 +89,7 @@ x = -3 - 12 = -15
 Step 4 — Check the solution. Substituting \( x = -15 \) into the original equation gives \( \frac{2}{3}(-15) + 4 = -10 + 4 = -6 \) on the left and \( \frac{1}{3}(-15) - 1 = -5 - 1 = -6 \) on the right, so both sides agree and \( x = -15 \) is correct.
 
 In both examples the procedure is the same: simplify each side by distributing and combining like terms, clear any fractions by multiplying by the common denominator, collect the variable terms on one side and the constant terms on the other, and divide by the coefficient to isolate the variable. Every operation is applied to both sides so the equation stays balanced, and the final answer is checked by substituting it back into the original equation. If the variable terms cancel and leave a false statement the equation has no solution, while a true statement means infinitely many solutions. When these steps are followed, any linear equation in one variable is solved accurately.
-[/llm-response]
+[/detailed-explanation]
 
 
 

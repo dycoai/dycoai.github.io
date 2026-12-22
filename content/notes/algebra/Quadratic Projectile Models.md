@@ -29,7 +29,7 @@ Define quadratic projectile models, illustrate with a simple example, and state 
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A quadratic projectile model describes the height of an object thrown or launched into the air as a quadratic function of time, capturing the idea that gravity pulls the object downward at a constant rate while its initial upward speed carries it higher. If an object starts at an initial height with an initial upward velocity, its height \(h\) after time \(t\) is given by a downward-opening parabola. Because the graph is a parabola, the object rises to a maximum height and then falls back down, which is why these models are used to find peak height, time aloft, and landing time.
 
 A simple example makes this concrete. Suppose a ball is thrown upward from ground level with an initial velocity of \(20\) meters per second, and gravity pulls it down at about \(5\) meters per second squared (a rounded value for convenience). The height in meters after \(t\) seconds is
@@ -53,7 +53,7 @@ h(2) = 20(2) - 5(2)^2 = 40 - 20 = 20
 so the ball reaches 20 meters at 2 seconds. Setting \(h(t) = 0\) and factoring gives \(t(20 - 5t) = 0\), so the ball returns to the ground at \(t = 4\) seconds.
 
 These models hold under specific conditions. Gravity must act as the only vertical force, so air resistance, wind, and spin are ignored, which works reasonably well for dense, slow-moving objects over short flights but not for light objects or long distances. The launch must be near the Earth's surface, where the acceleration due to gravity is roughly constant at about \(9.8\) meters per second squared, or \(32\) feet per second squared in customary units; the simplified value of \(5\) used above corresponds to half of \(9.8\) rounded, since the standard model writes the gravity term as \(-\tfrac{1}{2}gt^2\). The object must be treated as a single point with no size or shape effects, and the initial height and initial velocity must be known and constant. The model also assumes time \(t\) is nonnegative and stops at the moment the object lands, since the parabola continues below ground mathematically but the physical motion does not. Finally, the leading coefficient must be negative so the parabola opens downward and a genuine maximum height exists.
-[/llm-response]
+[/detailed-explanation]
 
 
 

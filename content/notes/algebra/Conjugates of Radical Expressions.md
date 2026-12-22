@@ -23,7 +23,7 @@ related_topics = []
 Understand what conjugates of radical expressions are, how they are formed by changing the sign between two terms, and why multiplying a conjugate pair eliminates the radicals through the difference-of-squares pattern, and explore this concept through examples with a single radical term and with two radical terms.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Conjugates of radical expressions are pairs of expressions that have the same two terms but opposite signs between them, usually involving square roots. Their general algebraic forms are
 
 \[
@@ -73,7 +73,7 @@ and multiplying the pair gives
 so again the radicals disappear and the product is the whole number 5, showing that the conjugate pattern works when both terms are radicals.
 
 In both examples the conjugate is formed by changing the sign between the two terms, and the product of a conjugate pair follows the difference-of-squares pattern \( (u + v)(u - v) = u^2 - v^2 \), which cancels the square roots because squaring each radical returns its radicand. The conjugate of a sum is the matching difference, and the conjugate of a difference is the matching sum, so the two expressions are conjugates of each other. Conjugates are most often used to rationalize a denominator, where both numerator and denominator are multiplied by the conjugate of the denominator to remove the radical from the bottom. The expressions must have the same two terms in the same order for the pattern to work, and the radicands must be nonnegative for the square roots to be real. When these conditions are met, multiplying a radical expression by its conjugate produces a rational result with no radical remaining.
-[/llm-response]
+[/detailed-explanation]
 
 
 

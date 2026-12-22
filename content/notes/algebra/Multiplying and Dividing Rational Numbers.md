@@ -24,7 +24,7 @@ related_topics = []
 Understand how to multiply and divide rational numbers by multiplying numerators and denominators, using the reciprocal to turn division into multiplication, and cancelling common factors to simplify the result; then explore these procedures through worked examples that show each calculation step in order.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Multiplying and dividing rational numbers means combining fractions by multiplying or dividing their numerators and denominators, with division requiring one extra step of flipping the second fraction. A rational number is any number that can be written as a ratio of two integers, such as \( \frac{2}{3} \) or \( -\frac{5}{4} \), and the procedures are the same whether the fractions are numeric or algebraic. To multiply, multiply the numerators together and the denominators together, then simplify; to divide, multiply by the reciprocal of the divisor, meaning flip the second fraction and then multiply as usual. The purpose of these rules is to keep the arithmetic organized, and simplifying before multiplying by cancelling common factors keeps the numbers small and avoids large products.
 
 **Worked example 1: multiply \( \frac{3}{4} \cdot \frac{8}{9} \).**
@@ -82,7 +82,7 @@ Step 4 — Check that the result is simplified. The fraction \( \frac{3}{4} \) h
 which matches the direct computation \( \frac{5 \cdot 9}{6 \cdot 10} = \frac{45}{60} \) simplified by dividing by 15.
 
 In both examples the procedure is the same: for multiplication, cancel common factors between numerators and denominators and then multiply straight across; for division, flip the second fraction and then follow the multiplication steps. Cancelling before multiplying is optional but keeps the numbers small, and the result should always be checked for further simplification. The sign rules are the same as for ordinary numbers, so a negative times a negative gives a positive and a negative times a positive gives a negative. Division by zero is never allowed, since flipping a fraction with numerator zero would put zero in the denominator. The same steps apply to algebraic fractions, where the numerators and denominators are polynomials and cancelling means dividing out common polynomial factors. When these steps are followed carefully, the product or quotient is found exactly and in lowest terms.
-[/llm-response]
+[/detailed-explanation]
 
 
 

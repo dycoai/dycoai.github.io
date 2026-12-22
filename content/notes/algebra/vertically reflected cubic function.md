@@ -28,7 +28,7 @@ Define a vertically reflected cubic function, illustrate with a simple example, 
 
 
 
-[llm-response title="LLM Response"]
+[detailed-explanation title="Detailed Explanation"]
 A vertically reflected cubic function is a cubic function that has been flipped over the horizontal axis, turning its usual S-shaped curve upside down. If the original cubic is \( y = f(x) \), the vertically reflected version is \( y = -f(x) \), which negates every output. In terms of the standard cubic \( y = ax^3 + bx^2 + cx + d \), the reflection replaces \( a \), \( b \), \( c \), and \( d \) with their opposites, which is equivalent to changing the sign of the entire expression. The key effect is that every point \( (x, y) \) moves to \( (x, -y) \), so peaks become valleys and valleys become peaks, while x-intercepts stay fixed because negating zero changes nothing.
 
 A simple example is comparing \( y = x^3 - 3x \) with its vertical reflection \( y = -(x^3 - 3x) = -x^3 + 3x \). The original cubic rises on the far right and falls on the far left, with a local peak at \( (-1, 2) \) and a local valley at \( (1, -2) \). After reflecting, the new function falls on the far right and rises on the far left, with the peak and valley swapped to \( (-1, -2) \) and \( (1, 2) \). Checking a point confirms the flip: the original passes through
@@ -40,7 +40,7 @@ A simple example is comparing \( y = x^3 - 3x \) with its vertical reflection \(
 while the reflection passes through \( (2, -2) \), the mirror image across the x-axis.
 
 The definition holds for any cubic function, provided the expression is genuinely cubic with a nonzero \( x^3 \) coefficient; negating it keeps the degree 3, since the leading coefficient merely changes sign and stays nonzero. The reflection always changes the sign of every coefficient, so a positive leading coefficient becomes negative and vice versa, which reverses the end behavior: a cubic that rose on the right now falls on the right. Points on the x-axis are fixed, since their height is zero and negating zero leaves them unchanged, so the x-intercepts of the original and the reflection are identical. The reflection preserves the absolute value of every coefficient, so the steepness and overall shape are unchanged, only the vertical orientation is flipped. Reflecting twice returns the original function, since negating twice gives back the original expression. The rule applies whether the cubic is written in standard form or another form, as long as the entire expression is negated.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

@@ -23,7 +23,7 @@ related_topics = []
 Understand what a polynomial is and how its general form is built from terms with real coefficients and nonnegative whole-number exponents, and explore this concept through examples covering constant, linear, quadratic, and cubic polynomials, polynomials with missing terms and multiple variables, and non-examples that violate the polynomial rules.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A polynomial is a mathematical expression made by adding or subtracting terms, where each term is a constant multiplied by a variable raised to a nonnegative whole-number power. Its general mathematical form is
 
 \[
@@ -47,7 +47,7 @@ where \( x \) is the variable, the coefficients \( a_n, a_{n-1}, \ldots, a_0 \) 
 **Example 7: non-examples.** The expressions \( \frac{1}{x} \), \( \sqrt{x} \), and \( x^{-2} \) are not polynomials, because the first has a variable in the denominator, the second has a variable inside a radical, and the third has a negative exponent. Each violates the requirement that exponents be nonnegative whole numbers and that variables not appear in denominators or radicals.
 
 In every example the expression qualifies as a polynomial because it consists of terms with real coefficients and nonnegative whole-number exponents on the variables, with no variables in denominators or radicals. Polynomials may be constant, linear, quadratic, cubic, or higher degree, and they may have missing terms whose coefficients are zero. They may also involve more than one variable, as long as every exponent remains a nonnegative whole number. Expressions with negative or fractional exponents, variables in denominators, or variables under radicals fall outside the polynomial family. When these features are checked, any expression can be identified as a polynomial or a non-polynomial and classified by its degree and number of terms.
-[/llm-response]
+[/detailed-explanation]
 
 
 

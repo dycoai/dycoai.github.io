@@ -30,7 +30,7 @@ related_topics = []
 Understand how to add and subtract complex numbers by combining the real parts with the real parts and the imaginary parts with the imaginary parts separately, keeping the result in the standard form \(a + bi\), as shown through worked examples that identify each part, perform the corresponding addition or subtraction, and check the result.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Adding and subtracting complex numbers means combining the real parts with the real parts and the imaginary parts with the imaginary parts separately, so the result stays in the standard form \(a + bi\). In general, if \(z_1 = a + bi\) and \(z_2 = c + di\), then addition is
 
 \[
@@ -102,7 +102,7 @@ z_1 - z_2 = -2 - 5i
 and checking by distributing the subtraction gives \((4 - 6) + (-2 - 3)i = -2 - 5i\), confirming the difference.
 
 In both examples the real parts are combined with real parts and the imaginary parts with imaginary parts, and the result is written as a real part plus an imaginary coefficient times \(i\). Addition adds the corresponding parts, while subtraction subtracts the corresponding parts, with signs carried carefully, especially when a negative imaginary coefficient or a negative real part is involved. The imaginary unit \(i\) stays in the final answer and is never changed during addition or subtraction. When these steps are followed, complex numbers are added and subtracted accurately and the results are checked.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

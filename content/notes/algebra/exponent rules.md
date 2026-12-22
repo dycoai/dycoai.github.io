@@ -24,7 +24,7 @@ related_topics = []
 Understand the main exponent rules—product, quotient, power, power of a product, power of a quotient, zero exponent, and negative exponent—including their general forms and when each applies, and explore them through worked examples that show how to combine matching bases, handle parentheses and coefficients, and rewrite zero and negative exponents step by step.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The exponent rules are a set of shortcuts for combining powers that share the same base, and they follow directly from the definition of an exponent as repeated multiplication. The product rule says that multiplying powers with the same base adds the exponents:
 
 \[
@@ -182,7 +182,7 @@ Step 5 — Combine the results:
 \]
 
 In every example the rule applied depends on the structure of the expression: matching bases in a product add exponents, matching bases in a quotient subtract exponents, a power raised to a power multiplies exponents, and an exponent outside parentheses applies to every factor inside. Coefficients are raised or divided separately from the variable parts, and negative and zero exponents are rewritten using their own rules. The bases must match for the product and quotient rules, and denominators must never be zero. When these rules are applied systematically, expressions with exponents can be simplified step by step to a compact form with positive exponents.
-[/llm-response]
+[/detailed-explanation]
 
 
 

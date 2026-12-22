@@ -26,7 +26,7 @@ Define squaring functions, state their defining conditions, and explain how to d
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A squaring function is a function that takes each input and returns its square, written in the form \( f(x) = x^2 \), where the exponent is exactly \( 2 \) and the coefficient of the squared term is \( 1 \). The conditions for a function to be a squaring function are: the variable appears only in a single term raised to the power \( 2 \), there is no linear term and no added constant, the coefficient of that squared term equals \( 1 \), and the domain is all real numbers. More generally, a function of the form
 
 \[
@@ -42,7 +42,7 @@ f(x) = x^2
 \]
 
 is a true squaring function.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

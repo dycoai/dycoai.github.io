@@ -29,7 +29,7 @@ Explain polynomial long division, illustrate with a simple example, and state wh
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Polynomial long division is a procedure for dividing one polynomial by another when the divisor has a lower degree, producing a quotient and a remainder much like ordinary numerical long division. It is used to rewrite a rational expression
 
 \[
@@ -47,7 +47,7 @@ A simple example is dividing \( x^3 - 2x^2 - 4 \) by \( x - 2 \). First divide t
 which can be checked by multiplying back: \( (x - 2)\left(x^2 - \frac{4}{x - 2}\right) = x^3 - 2x^2 - 4 \).
 
 The method holds whenever the divisor is a nonzero polynomial, and the division algorithm guarantees a unique quotient and remainder such that the remainder has degree strictly less than the divisor's, or is zero when the division comes out even. If the divisor's degree exceeds the dividend's, the quotient is zero and the remainder is the dividend itself. The process requires the dividend and divisor to be written in descending order with all missing powers filled in by zero terms, since skipping a power can misalign the subtraction and produce an incorrect result. The divisor must not be the zero polynomial, since division by zero is undefined. When the remainder is zero, the divisor is a factor of the dividend, which connects long division to factoring and to finding zeros. Polynomial long division works over the real numbers and also over the complex numbers, and it underlies synthetic division, a shortcut that applies when the divisor is linear. The degree of the quotient equals the degree of the dividend minus the degree of the divisor, which is a quick check that the division was set up correctly.
-[/llm-response]
+[/detailed-explanation]
 
 
 

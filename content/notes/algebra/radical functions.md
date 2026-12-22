@@ -26,7 +26,7 @@ Define radical functions, illustrate with a simple example, and state the condit
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A radical function is a function in which the input variable appears inside a root, most commonly a square root. Its general form is
 
 \[
@@ -44,7 +44,7 @@ f(x) = \sqrt{x}
 Here the index is \( 2 \) (a square root) and the expression inside is just \( x \). This says the output is the number whose square equals the input: for example, \( f(9) = 3 \) because \( 3^{2} = 9 \). The graph starts at the origin and rises to the right, curving over as \( x \) grows, and it exists only for \( x \ge 0 \) because no real number squared gives a negative result. The domain is therefore all non-negative inputs, and the graph has an endpoint at \( x = 0 \) rather than continuing to the left.
 
 These functions hold under conditions set by the index \( n \) and the expression \( g(x) \). When \( n \) is even (such as a square root or fourth root), the expression inside must be non-negative, so the domain consists of all \( x \) satisfying \( g(x) \ge 0 \); when \( n \) is odd (such as a cube root), the root is defined for all real inputs and the domain is all real numbers, because a negative number does have a real odd root (for instance, the cube root of \( -8 \) is \( -2 \)). The output of an even root is always non-negative, while an odd root can be negative, positive, or zero. In practice, radical functions model relationships involving roots and inverse powers, as long as the inputs keep the expression under an even root non-negative and the expression \( g(x) \) is fixed.
-[/llm-response]
+[/detailed-explanation]
 
 
 

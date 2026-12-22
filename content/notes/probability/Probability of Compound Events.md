@@ -24,7 +24,7 @@ Understand what the probability of a compound event is and how "and" and "or" co
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The probability of a compound event is the probability that two or more simple events occur together, either as an "and" combination or an "or" combination. For an "and" event, where both events must happen, the probabilities are multiplied if the events are independent, meaning the first event does not change the chance of the second:
 
 \[
@@ -96,7 +96,7 @@ P(\text{king or heart}) = \frac{4}{13}
 So the probability of drawing a king or a heart is \( \frac{4}{13} \), or about 30.8 percent.
 
 In both examples the procedure is the same: identify the simple events, find each probability separately, decide whether the combination is "and" or "or," and then apply the matching rule while checking for independence or overlap. The multiplication rule for "and" requires independent events; if the first event changes the chances of the second, as when drawing cards without replacement, the second probability must be adjusted before multiplying. The addition rule for "or" always subtracts the overlap so that outcomes counted twice are counted only once, and when the events are mutually exclusive the overlap is zero. The final fraction should be simplified, and the answer should always fall between 0 and 1 as a check. Writing the probabilities as fractions with a common denominator, as with 52 in the card example, makes the addition and subtraction straightforward. When these steps are followed, the probability of the compound event is found exactly and in simplest form.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

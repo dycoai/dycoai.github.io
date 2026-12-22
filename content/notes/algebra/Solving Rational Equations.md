@@ -23,7 +23,7 @@ related_topics = []
 Understand how to solve a rational equation by identifying the excluded values that make any denominator zero, multiplying both sides by the least common denominator to clear the fractions, solving the resulting polynomial equation, and checking each candidate solution against the excluded values, and explore this procedure through worked examples that show each step in order.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Solving a rational equation means finding every value of the variable that makes an equation containing fractions true, where the variable appears in at least one denominator. The procedure is to identify the excluded values that make any denominator zero, multiply both sides by the least common denominator to clear the fractions, solve the resulting polynomial equation, and then check each candidate against the excluded values and the original equation. The purpose is to turn the fraction equation into a simpler polynomial equation that can be solved by familiar methods, while the excluded values and the final check ensure that no extraneous solution is accepted and no valid solution is lost.
 
 **Worked example 1: an equation with two fractions and linear denominators.** Solve
@@ -117,7 +117,7 @@ Step 7 — Check against the excluded values. Neither \( \frac{1}{5} \) nor 6 eq
 \]
 
 In both examples the procedure is the same: identify the excluded values from every denominator, multiply both sides by the least common denominator, solve the resulting polynomial equation, and check each candidate against the excluded values and the original equation. The excluded values catch extraneous solutions that may appear after clearing fractions, and the final substitution confirms that each kept solution truly satisfies the original equation. A candidate that matches an excluded value is rejected even if it satisfies the cleared equation. When these steps are followed, rational equations are solved accurately and the solution set is complete.
-[/llm-response]
+[/detailed-explanation]
 
 
 

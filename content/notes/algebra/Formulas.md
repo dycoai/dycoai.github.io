@@ -27,7 +27,7 @@ Understand what a formula is and how it expresses a general mathematical relatio
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A formula is an equation that expresses a general mathematical relationship among quantities, using letters to stand for the quantities involved. Unlike an equation with a single unknown to solve for, a formula is a reusable rule that holds for many situations, and it can be rearranged to solve for any one of its variables in terms of the others. Each letter in a formula represents a quantity such as length, area, time, or cost, and the constants in the formula are fixed numbers that belong to the relationship itself. Formulas are the main tool for turning a real-world relationship into something that can be calculated and manipulated.
 
 **Example 1 (easy): the perimeter of a rectangle.** The formula
@@ -91,7 +91,7 @@ x = \frac{5 \pm \sqrt{25 - 24}}{2} = \frac{5 \pm 1}{2}
 so \( x = 3 \) or \( x = 2 \), showing how a formula can solve an entire family of equations at once.
 
 In every example the formula is a general rule that relates several quantities, and specific values are substituted to produce a result. Rearranging a formula by solving for a different variable lets the same relationship answer different questions, and formulas with exponents, roots, or fractions require careful attention to the order of operations. Formulas differ from single-variable equations in that they usually describe a relationship among several quantities and hold for many situations rather than one unknown value. Constants built into a formula, such as the \( \frac{9}{5} \) and 32 in the temperature conversion, belong to the relationship and do not change. When these examples are compared, the pattern is clear: a formula encodes a general relationship, substitution produces specific values, and rearrangement lets any variable be found from the others.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

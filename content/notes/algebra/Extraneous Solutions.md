@@ -31,7 +31,7 @@ related_topics = []
 Understand what an extraneous solution is—a value that appears to solve an equation after valid-looking algebraic steps but does not actually satisfy the original equation—and why such values arise when a step enlarges the set of possible solutions, such as squaring both sides or multiplying by an expression that could be zero, and explore this concept through worked examples that show how checking candidates in the original equation catches and rejects these values.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 An extraneous solution is a value that appears to solve an equation after valid-looking algebraic steps but does not actually satisfy the original equation, so it must be rejected. Its defining characteristic is that it arises when a step enlarges the possible solutions, such as squaring both sides of an equation, multiplying both sides by an expression that could be zero, or cancelling a factor that could be zero. These steps can introduce values that satisfy the transformed equation but not the original, so every candidate must be checked in the original equation, where an extraneous solution will produce a false statement or an undefined expression.
 
 **Worked example 1: an extraneous solution introduced by squaring both sides.** Solve
@@ -103,7 +103,7 @@ Step 4 — Check against the excluded value and the original equation. The clear
 \]
 
 In both examples the extraneous solution appeared because an algebraic step enlarged the set of possible values: squaring both sides removed the sign restriction of the square root, and multiplying by a variable expression removed the restriction that the denominator cannot be zero. Checking every candidate in the original equation catches these values, since an extraneous solution either makes the original equation false, as \(x = 1\) did in the first example, or makes it undefined, as \(x = 2\) did in the second. When these steps are followed, extraneous solutions are identified and rejected and the true solution set is reported accurately.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

@@ -27,7 +27,7 @@ Define negative infinity, illustrate with a simple example, and state when the c
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Negative infinity is not an ordinary number but a symbol, written \( -\infty \), that describes values decreasing without bound. When we say a quantity approaches negative infinity, we mean it becomes smaller than any fixed number you could name, with no floor or stopping point. In interval notation it marks the left end of the number line, as in the interval
 
 \[
@@ -45,7 +45,7 @@ y \to -\infty \quad \text{as} \quad x \to \infty
 meaning the y-values decrease without bound. The same happens as \( x \to -\infty \), since squaring removes the sign of \( x \). The graph of this parabola opens downward and its arms extend ever lower, which is exactly what negative infinity describes.
 
 The symbol \( -\infty \) is used only in descriptions of behavior and in interval notation, never as a value you can substitute into a function or treat with ordinary arithmetic; expressions like \( -\infty - (-\infty) \) are undefined, and only certain limit rules apply. It holds in interval notation as the left endpoint of an unbounded interval, always written with a parenthesis, as in \( (-\infty, k) \) or \( (-\infty, \infty) \). A function's output approaches negative infinity only when its values decrease without any lower bound, which for a quadratic happens when the parabola opens downward, so the range extends to \( -\infty \) but never includes it. The direction of approach matters separately for the left and right sides, so a function may approach \( -\infty \) as \( x \to \infty \) but not as \( x \to -\infty \), or the reverse. Negative infinity is distinct from positive infinity \( \infty \), which describes values increasing without bound, and the two are never combined as if they were numbers.
-[/llm-response]
+[/detailed-explanation]
 
 [alert]
 Learning with AI: read carefully, think critically, and verify thoroughly.

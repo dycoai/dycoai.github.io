@@ -27,7 +27,7 @@ Define reciprocal functions with fractional powers, illustrate with a simple exa
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A reciprocal function with fractional powers combines two ideas: the reciprocal, which puts the variable expression in a denominator, and a fractional exponent, which involves a root. It has the form \( y = x^{-m/n} \), where \( m \) and \( n \) are whole numbers with \( n \neq 0 \), and the negative exponent means reciprocal, since
 
 \[
@@ -45,7 +45,7 @@ y = \frac{1}{\sqrt{x}}
 Here \( m = 1 \) and \( n = 2 \), so the rule takes the square root of the input and then takes the reciprocal. At \( x = 4 \) the output is \( y = \frac{1}{\sqrt{4}} = \frac{1}{2} \), and at \( x = 9 \) the output is \( \frac{1}{3} \). The graph exists only for \( x > 0 \): negative inputs fail because the square root of a negative number is not real, and \( x = 0 \) fails because it would put zero in the denominator. As \( x \) grows large, the outputs shrink toward zero, and as \( x \) approaches zero from the right, the outputs grow without bound.
 
 The definition holds for any expression \( y = x^{-m/n} \) with whole-number \( m \) and \( n \), \( n \neq 0 \), and \( m \neq 0 \); if \( m = 0 \), the exponent is zero and the function becomes the constant 1 wherever it is defined, which is not usually treated as a reciprocal function. The domain depends on both the root and the denominator: even roots require the input to be nonnegative, and the reciprocal further excludes any input that makes the denominator zero, so for \( y = x^{-1/2} \) the domain is \( x > 0 \), excluding zero entirely. When the root is odd, negative inputs are allowed, as in \( y = x^{-1/3} \), which is defined for all nonzero real numbers because cube roots of negatives exist and only zero is excluded. Reducing the fraction first matters, since \( x^{-2/4} \) simplifies to \( x^{-1/2} \) and the reduced form reveals the true root and domain. These functions are not polynomials, since polynomial exponents must be nonnegative whole numbers, and they are not ordinary fractional power functions either, because the negative exponent adds the reciprocal and the extra exclusion of zero. Their ranges are also restricted: for \( y = x^{-1/2} \) the outputs are always positive, so the range is \( (0, \infty) \), and the graph never touches either axis.
-[/llm-response]
+[/detailed-explanation]
 
 
 

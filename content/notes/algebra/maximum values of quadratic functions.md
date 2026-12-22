@@ -26,7 +26,7 @@ Explain maximum values of quadratic functions, illustrate with a simple example,
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The maximum value of a quadratic function is the highest output the function can produce, and it occurs at the vertex when the parabola opens downward. A quadratic function \( y = ax^2 + bx + c \) opens downward exactly when \( a < 0 \), which means the vertex is the top of the parabola and its y-coordinate is the largest value of \( y \). The maximum value is therefore the y-coordinate of the vertex, found by first computing
 
 \[
@@ -50,7 +50,7 @@ The maximum value exists only when \( a < 0 \); if \( a > 0 \), the parabola ope
 \]
 
 where \( k \) is that maximum value.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

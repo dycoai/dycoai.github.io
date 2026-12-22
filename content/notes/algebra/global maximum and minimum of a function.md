@@ -30,7 +30,7 @@ Define the global maximum and minimum of a function, illustrate with a simple ex
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The global maximum of a function is its single highest output over the entire domain, and the global minimum is its single lowest output over the entire domain. Together they are called the global extrema, and they describe the absolute highest and lowest values the function can produce. A value \( M \) is the global maximum if \( f(x) \leq M \) for every input in the domain, and a value \( m \) is the global minimum if
 
 \[
@@ -48,7 +48,7 @@ y = -x^2 + 4
 has a global maximum of 4 at \( x = 0 \) and no global minimum, since its outputs fall without bound.
 
 The definitions hold for any function, with the global maximum requiring that no output exceed \( M \) and the global minimum requiring that no output fall below \( m \), across the entire domain. A function may have both, one, or neither: even-degree polynomials with a positive leading coefficient always have a global minimum but no global maximum, even-degree polynomials with a negative leading coefficient always have a global maximum but no global minimum, and odd-degree polynomials have neither, since their two ends run off in opposite directions. A constant function has every output equal to the same value, so that value is both the global maximum and the global minimum simultaneously. A global extremum must be an actual output of the function, so a value the function merely approaches without reaching, such as a horizontal asymptote, does not count. When the domain is restricted, the global extrema may occur at endpoints rather than at turning points, so on a closed interval the endpoints must always be checked alongside the critical points. A global maximum is never smaller than any local maximum, and a global minimum is never larger than any local minimum, since the global one is the most extreme output anywhere on the graph.
-[/llm-response]
+[/detailed-explanation]
 
 
 

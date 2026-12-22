@@ -27,7 +27,7 @@ Understand what the multiplicative inverse is, including its general form and wh
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The multiplicative inverse of a number is the number that, when multiplied by it, gives the multiplicative identity, which is one. Its general mathematical form is
 
 \[
@@ -87,7 +87,7 @@ so one is its own multiplicative inverse, which is consistent with the definitio
 but every product with zero is zero, never one, so zero has no multiplicative inverse and division by zero is undefined.
 
 In every example the nonzero number and its multiplicative inverse multiply to one, whether the number is whole, negative, fractional, or decimal. Each nonzero real number has exactly one multiplicative inverse, found by taking the reciprocal, and one is the only number that is its own inverse. Zero is the sole exception, since no number multiplied by zero gives one. The multiplicative inverse is distinct from the additive inverse, which is the opposite that adds to zero instead of multiplying to one. The reciprocal of a reciprocal returns the original number, and for fractions the inverse is found by flipping numerator and denominator. When these examples are combined, the pattern is clear: the multiplicative inverse of any nonzero real number is its reciprocal, and multiplying the two always produces one.
-[/llm-response]
+[/detailed-explanation]
 
 
 

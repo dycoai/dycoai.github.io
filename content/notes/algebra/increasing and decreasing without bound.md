@@ -29,7 +29,7 @@ Explain increasing and decreasing without bound, illustrate with a simple exampl
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Increasing without bound means a quantity grows larger than any fixed number you could name, with no ceiling or stopping point, and it is described by saying the quantity approaches positive infinity. Decreasing without bound means a quantity falls below any fixed number you could name, with no floor, and it is described by saying the quantity approaches negative infinity. These phrases describe the long-run behavior of a function's outputs or inputs, not a value that is ever actually reached. In symbols, "the outputs increase without bound" is written as
 
 \[
@@ -47,7 +47,7 @@ y \to \infty \quad \text{as} \quad x \to \pm\infty
 For the downward-opening parabola \( y = -x^2 \), the outputs decrease without bound instead, since at \( x = 10 \) the output is \( -100 \) and it keeps falling, so \( y \to -\infty \). Both cases show that the phrase describes the direction of the outputs, not a final destination.
 
 The phrases hold when a function's values keep growing past every fixed number (increasing without bound) or keep falling below every fixed number (decreasing without bound), and they are statements about behavior, never about reaching a value, so infinity is never substituted into the function. For polynomials, the leading term determines which happens: an even-degree polynomial with a positive leading coefficient increases without bound in both directions, while a negative leading coefficient makes it decrease without bound in both directions. An odd-degree polynomial with a positive leading coefficient decreases without bound on the left and increases without bound on the right, and a negative leading coefficient reverses those directions. A function may increase without bound in one direction and decrease without bound in the other, as odd-degree polynomials do, so the two directions are described separately. These phrases do not apply to functions whose outputs stay bounded, such as constant functions or the sine function, whose values never grow past a fixed ceiling. The same language can describe inputs, as when we say \( x \) increases without bound to mean \( x \to \infty \), so the context tells whether inputs or outputs are being described.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

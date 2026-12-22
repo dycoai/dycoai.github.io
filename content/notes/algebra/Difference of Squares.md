@@ -25,7 +25,7 @@ Understand what the difference of squares is—a perfect square subtracted from 
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The difference of squares is a special factoring pattern in which one perfect square is subtracted from another, and it factors into the product of a sum and a difference. Its general algebraic form is
 
 \[
@@ -59,7 +59,7 @@ Step 2 — Match the pattern. With \( a = 3x \) and \( b = 4y \), the expression
 Step 3 — Check by multiplying back. Using FOIL gives \( (3x + 4y)(3x - 4y) = 9x^2 - 12xy + 12xy - 16y^2 = 9x^2 - 16y^2 \), confirming the factorization.
 
 In both examples the procedure is the same: check that each term is a perfect square, identify the square roots \( a \) and \( b \), and write the factorization as the product of a sum and a difference. The middle terms cancel when the factors are multiplied back, which is why only the two squared terms remain. A sum of squares such as \( x^2 + 25 \) does not fit the pattern and cannot be factored over the real numbers, so the minus sign between the terms is essential. The pattern applies to whole numbers, variables, coefficients, fractions, and negative terms, as long as both terms are perfect squares and the operation between them is subtraction. When these steps are followed, any difference of squares is factored quickly and checked by expanding the result.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

@@ -26,7 +26,7 @@ Understand what the graph of an equation in two variables is—the set of all or
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The graph of an equation in two variables is the set of all ordered pairs \( (x, y) \) that make the equation true, plotted as points in the Cartesian coordinate plane. In other words, it is the picture of every solution to the equation, so a point lies on the graph exactly when substituting its coordinates into the equation produces a true statement. The graph can be a straight line, a curve such as a parabola or circle, or a more complicated shape depending on the equation, and the usual approach is to find several solution pairs, plot them, and connect them smoothly. The graph makes the equation's behavior visible, showing where it crosses the axes, where it rises or falls, and how the two variables are related.
 
 **Worked example 1: graph the linear equation \( y = 2x - 1 \).**
@@ -102,7 +102,7 @@ Step 3 — List the solution pairs. The equation produces the ordered pairs
 Step 4 — Plot the points and connect them. Plot each ordered pair and join them with a smooth U-shaped curve, since the equation is quadratic and the graph is a parabola. The vertex is \( (0, -4) \), the lowest point, and the x-intercepts are at \( (-2, 0) \) and \( (2, 0) \), so the parabola opens upward and is symmetric about the y-axis.
 
 In both examples the procedure is the same: choose convenient input values, compute the matching output values to form ordered pairs, plot the pairs in the coordinate plane, and connect them with the appropriate shape—a straight line for a linear equation and a smooth curve for a quadratic. The graph is the set of all solutions, so every point on it satisfies the equation and every solution lies on it. Intercepts and key features such as the vertex become visible once the points are plotted. When these steps are followed, the graph of an equation in two variables is drawn accurately and its main features are easy to read.
-[/llm-response]
+[/detailed-explanation]
 
 
 

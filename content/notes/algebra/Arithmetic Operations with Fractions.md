@@ -24,7 +24,7 @@ related_topics = []
 Understand the four basic procedures for arithmetic with fractions—finding a common denominator to add or subtract, multiplying straight across, and multiplying by the reciprocal to divide—and explore them through worked examples that show each calculation step in order, including cancelling common factors and simplifying the result.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Arithmetic with fractions uses four basic procedures, each built on the idea that a fraction represents a part of a whole. To add or subtract fractions, first find a common denominator, rewrite each fraction with that denominator, then add or subtract the numerators while keeping the denominator unchanged, and simplify the result. To multiply fractions, multiply the numerators together and the denominators together, cancelling common factors beforehand when possible to keep the numbers small. To divide fractions, multiply by the reciprocal of the divisor, meaning flip the second fraction and then follow the multiplication procedure. The purpose of each procedure is to combine fractions accurately while keeping the result in simplest form, and the denominator must never be zero.
 
 **Worked example 1: add \( \frac{2}{3} + \frac{1}{4} \).**
@@ -108,7 +108,7 @@ Step 3 — Cancel and multiply. Dividing 4 and 8 by 4 gives \( \frac{1}{2} \), a
 So the quotient is \( \frac{3}{2} \), which matches the direct computation \( \frac{4 \cdot 21}{7 \cdot 8} = \frac{84}{56} \) simplified by dividing by 28.
 
 In every example the procedure matches the operation: addition and subtraction require a common denominator before the numerators can be combined, while multiplication and division work straight across with cancellation beforehand. Cancelling before multiplying keeps the numbers small, and every result should be checked for further simplification. Subtraction requires subtracting the second numerator from the first in that order, and division requires flipping the second fraction before multiplying. The same steps apply to algebraic fractions, where the numerators and denominators are expressions and cancelling means dividing out common factors. When these procedures are followed carefully, fractions are added, subtracted, multiplied, and divided accurately and in simplest form.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

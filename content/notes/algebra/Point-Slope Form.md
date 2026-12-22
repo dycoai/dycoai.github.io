@@ -24,7 +24,7 @@ Understand what the point-slope form is and how it writes a line's equation from
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The point-slope form is a way of writing the equation of a straight line when you know the slope of the line and one point that lies on it. Its general equation form is
 
 \[
@@ -88,7 +88,7 @@ y = -\frac{2}{3}x - \frac{2}{3} + \frac{12}{3} = -\frac{2}{3}x + \frac{10}{3}
 So the equation of the line is \( y - 4 = -\frac{2}{3}(x + 1) \) in point-slope form, or \( y = -\frac{2}{3}x + \frac{10}{3} \) in slope-intercept form, and the line has slope \( -\frac{2}{3} \) and y-intercept \( \frac{10}{3} \).
 
 In both examples the procedure is the same: identify the slope \( m \) and the known point \( (x_1, y_1) \), substitute them into \( y - y_1 = m(x - x_1) \), and simplify. Distributing the slope and solving for \( y \) converts the equation to slope-intercept form, which makes the y-intercept visible and confirms the slope. Subtracting a negative \( x \)-coordinate becomes addition inside the parentheses, and fractions should be combined carefully when solving for \( y \). When these steps are followed, the equation of a line is written accurately from a slope and a point.
-[/llm-response]
+[/detailed-explanation]
 
 
 

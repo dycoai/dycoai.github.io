@@ -24,7 +24,7 @@ Understand what the slope-intercept form is and how the equation $y = mx + b$ re
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The slope-intercept form is a way of writing the equation of a straight line so that both its slope and its y-intercept can be read directly from the equation. Its general equation form is
 
 \[
@@ -66,7 +66,7 @@ Step 4 — Use the slope to find a second point. A slope of \( -\frac{1}{2} \) m
 Step 5 — Draw the line. Plot \( (2, 3) \) and draw a straight line through \( (0, 4) \) and \( (2, 3) \), extending it in both directions. The line falls from left to right because the slope is negative.
 
 In both examples the equation is read directly from the slope-intercept form: the coefficient of \( x \) gives the slope and the constant term gives the y-intercept. Graphing starts at the y-intercept \( (0, b) \), and the slope is used as rise over run to locate a second point, with a positive slope moving up and right and a negative slope moving down and right. A horizontal line has slope 0 and equation \( y = b \), while a vertical line cannot be written in slope-intercept form because its slope is undefined. When these steps are followed, the slope and y-intercept are identified immediately and the line is graphed accurately.
-[/llm-response]
+[/detailed-explanation]
 
 
 

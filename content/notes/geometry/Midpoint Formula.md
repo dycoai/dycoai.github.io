@@ -24,7 +24,7 @@ related_topics = []
 Understand what the midpoint formula is and why it works by averaging the coordinates of two endpoints, and explore this formula through worked examples that show how to average the x-coordinates and the y-coordinates separately, handle negative values, and write the result as an ordered pair representing the point exactly halfway between the two given points.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The midpoint formula gives the point exactly halfway between two points in the coordinate plane, found by averaging their coordinates. Its general mathematical form is
 
 \[
@@ -82,7 +82,7 @@ Step 4 — Write the midpoint. Combining the two averages gives the midpoint
 which is exactly halfway between the two given points, even though one point lies in the second quadrant and the other in the fourth.
 
 In both examples the procedure is the same: identify the two coordinate pairs, average the x-coordinates, average the y-coordinates, and write the two averages as an ordered pair. Adding a negative coordinate means subtracting its absolute value, and the averages may be whole numbers, fractions, or decimals depending on the endpoints. The order of the endpoints does not matter, and the midpoint always lies exactly halfway along the segment joining the two points. When these steps are followed, the midpoint between any two points is found accurately.
-[/llm-response]
+[/detailed-explanation]
 
 
 

@@ -24,7 +24,7 @@ related_topics = []
 Understand how to solve uniform motion problems using the relationship \( d = rt \) by choosing a variable for the unknown, expressing each object's distance, rate, or time with consistent units, setting up an equation based on how the objects' distances or times relate, solving it, and checking the result—as shown through worked examples of objects moving toward each other and objects moving in the same direction with a head start.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Uniform motion problems involve objects moving at a constant rate, and they rest on the relationship
 
 \[
@@ -84,7 +84,7 @@ meaning the car catches the cyclist after 1 hour of car travel.
 Step 5 — Check the answer. In 1 hour the car travels \( 45(1) = 45 \) miles, and the cyclist travels for \( 1 + 2 = 3 \) hours at 15 miles per hour, covering \( 15(3) = 45 \) miles, so both are at the same distance and the answer is confirmed.
 
 In both examples the procedure is the same: choose a variable for the unknown time or distance, express each object's distance using \( d = rt \) with consistent units, write an equation based on the relationship in the problem, solve it, and check that the distances and times agree. For objects moving toward each other, the distances add to the total separation; for objects moving in the same direction, the distances are equal when one catches the other, and any head start is added to the slower object's time. Careful unit matching and a final check keep the solution accurate. When these steps are followed, uniform motion problems are solved correctly and the answer is verified.
-[/llm-response]
+[/detailed-explanation]
 
 
 

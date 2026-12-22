@@ -30,7 +30,7 @@ related_topics = []
 Understand how to solve an absolute value inequality by interpreting \(|A|\) as distance and rewriting the statement as a compound inequality according to its relation and the sign of the bound—less-than forms becoming an "and" inequality that yields a single bounded interval, greater-than forms becoming an "or" inequality that yields two separate rays, and negative or zero bounds producing special cases—as shown through worked examples that also illustrate endpoint inclusion and check results with test values.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Solving an absolute value inequality means finding every real value of the variable whose distance from a target value satisfies the given bound, using the interpretation of \(|A|\) as the distance between \(A\) and zero on the number line. The procedure is to isolate the absolute value expression, rewrite the inequality as a compound inequality according to its relation, and then solve each part. When the absolute value is less than a positive bound \(k\), the statement \(|A| < k\) means the distance is less than \(k\), so it becomes the compound inequality \(-k < A < k\), which is an "and" statement giving a single bounded interval; the same holds for \(\le\) with endpoints included. When the absolute value is greater than a positive bound \(k\), the statement \(|A| > k\) means the distance is more than \(k\), so it becomes \(A > k\) or \(A < -k\), which is an "or" statement giving two separate rays; the same holds for \(\ge\) with endpoints included. If the bound is negative, the inequality has no solution for a less-than relation and is satisfied by all real numbers for a greater-than relation, while a bound of zero produces a single point or all numbers except that point.
 
 **Worked example 1: a less-than absolute value inequality.** Solve
@@ -108,7 +108,7 @@ Step 5 — State the solution as a union and check. Combining the two results gi
 drawn with an open circle at \( -3 \) and shading to the left, and an open circle at \(\frac{7}{3}\) and shading to the right. Checking \(x = -4\) gives \(|3(-4) + 1| = |-11| = 11 > 8\), which is true, and checking \(x = 3\) gives \(|9 + 1| = 10 > 8\), which is true, while \(x = 0\) gives \(|1| = 1 > 8\), which is false, confirming the two separate rays.
 
 In both examples the absolute value inequality is translated into a compound inequality according to its relation: the less-than form becomes an "and" statement giving one bounded interval, and the greater-than form becomes an "or" statement giving two separate rays. The direction of the inequality signs stays the same when adding, subtracting, or dividing by a positive number, and endpoints are solid when equality is included and open when it is strict. The sign of the bound matters: a negative bound makes a less-than inequality impossible and a greater-than inequality true for all real numbers, while a zero bound produces a single point or all numbers except that point. When these steps are followed, absolute value inequalities are solved accurately and the solution is written in interval notation.
-[/llm-response]
+[/detailed-explanation]
 
 
 

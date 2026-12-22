@@ -31,7 +31,7 @@ related_topics = []
 Understand how to divide complex numbers by multiplying the numerator and denominator by the complex conjugate of the denominator, simplifying the denominator to a real number, expanding the numerator using \( i^2 = -1 \), and writing the result in standard form \( a + bi \), as shown through worked examples that handle positive and negative imaginary parts and verify the quotient by multiplying back.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Dividing complex numbers means writing the quotient of two complex numbers in standard form \(a + bi\), which is done by multiplying the numerator and the denominator by the complex conjugate of the denominator. In general, for \(z_1 = a + bi\) and \(z_2 = c + di\) with \(z_2 \ne 0\), the quotient is
 
 \[
@@ -101,7 +101,7 @@ Step 5 — Write the quotient and separate the parts:
 so the quotient is \(\frac{23}{25} + \frac{14}{25}i\), and checking by multiplying \(\left(\frac{23}{25} + \frac{14}{25}i\right)(3 - 4i)\) gives \(\frac{69}{25} - \frac{92}{25}i + \frac{42}{25}i - \frac{56}{25}i^2 = \frac{69}{25} + \frac{56}{25} + \left(-\frac{92}{25} + \frac{42}{25}\right)i = \frac{125}{25} - \frac{50}{25}i = 5 - 2i\), confirming the result.
 
 In both examples the procedure is the same: multiply numerator and denominator by the conjugate of the denominator, simplify the denominator to the real number \(c^2 + d^2\), expand the numerator using \(i^2 = -1\), and split the result into real and imaginary parts in standard form. The conjugate removes the imaginary unit from the denominator because a complex number times its conjugate is always a nonnegative real number, and the final answer is checked by multiplying the quotient back by the original denominator. When these steps are followed, complex numbers are divided accurately and the results are verified.
-[/llm-response]
+[/detailed-explanation]
 
 
 

@@ -28,7 +28,7 @@ Define joint variation, illustrate with five worked examples, and state when it 
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Joint variation describes a relationship where one quantity varies directly with the product of two or more other quantities, so that changing any one of them changes the first quantity proportionally. It is written in the form
 
 \[
@@ -78,7 +78,7 @@ F = k \cdot \frac{m_1 m_2}{d^2}
 Here the joint part is the product of the masses, while the inverse part is the squared distance in the denominator, showing that joint variation can combine with inverse variation in a single relationship.
 
 Joint variation applies when one quantity is proportional to the product of two or more other quantities, with a single constant of variation multiplying that product. The constant \( k \) must be nonzero, since \( k = 0 \) would make the varying quantity always zero and the quantities would not genuinely vary together. All variables involved must be allowed to take values consistent with the context, and none of the quantities in a denominator may be zero, since division by zero is undefined. The relationship assumes pure proportionality, so an added constant such as \( z = kxy + 5 \) would break the joint variation and represent a more general relationship. The constant of variation can be found from one known set of values and then used to predict other sets, and the exponent on each variable must match the stated relationship, as when a squared radius appears in the cylinder volume. When these conditions are met, the joint variation equation gives the quantity exactly for any allowed values of the other variables.
-[/llm-response]
+[/detailed-explanation]
 
 [alert]
 Learning with AI: read carefully, think critically, and verify thoroughly.

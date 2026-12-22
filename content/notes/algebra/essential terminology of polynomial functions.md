@@ -26,7 +26,7 @@ Define the essential terms used to describe polynomial functions.
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 **Degree:** The degree is the highest exponent with a nonzero coefficient in a polynomial. It sets the maximum number of x-intercepts and turning points and largely determines the graph's overall shape and end behavior.
 
 **Leading coefficient:** The leading coefficient is the coefficient of the highest-degree term, and it must be nonzero. It controls the end behavior of the graph—whether the ends rise or fall as \( x \to \infty \) and \( x \to -\infty \)—and, combined with the degree, determines the function's long-run behavior.
@@ -56,7 +56,7 @@ Define the essential terms used to describe polynomial functions.
 **Smooth and continuous:** A polynomial graph is smooth (no sharp corners or cusps) and continuous (no breaks, holes, or jumps) across all real numbers. These properties follow from the non-negative integer exponents and real coefficients and guarantee the graph can be drawn without lifting the pen.
 
 **Domain:** The domain of a polynomial function is all real numbers, \( (-\infty, \infty) \). Because every term is defined for every real input, polynomials impose no restrictions on \( x \), unlike rational or radical functions.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

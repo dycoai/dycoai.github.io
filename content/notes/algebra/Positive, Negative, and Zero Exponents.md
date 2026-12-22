@@ -24,7 +24,7 @@ related_topics = []
 Understand what positive, negative, and zero exponents are, including their general forms and how the sign of an exponent determines the operation—repeated multiplication for positive exponents, reciprocals for negative exponents, and a result of 1 for zero exponents—and explore these concepts through examples covering numbers, variables, fractions, and expressions.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A positive exponent is a whole-number exponent greater than zero, written in general form as
 
 \[
@@ -106,7 +106,7 @@ x^0 = 1 \qquad \text{and} \qquad (2x + 5)^0 = 1
 which shows that the zero exponent rule applies to variables and entire expressions grouped in parentheses.
 
 In every example the sign of the exponent determines the operation: a positive exponent repeats the base as a factor, a negative exponent takes the reciprocal of the matching positive power, and a zero exponent collapses any nonzero base to 1. The base must be nonzero for negative and zero exponents, since division by zero is undefined and \( 0^0 \) is not covered by the rule. Positive exponents work for any real base, including zero and negative numbers, while negative and zero exponents require the base to be nonzero. When these examples are compared, the pattern is clear: positive exponents multiply, negative exponents divide, and zero exponents give 1.
-[/llm-response]
+[/detailed-explanation]
 
 
 

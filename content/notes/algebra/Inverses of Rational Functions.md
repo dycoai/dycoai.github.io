@@ -26,7 +26,7 @@ Explain how to find inverses of rational functions, work through an example, and
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Finding the inverse of a rational function means finding a new function that undoes the original one, so that applying the original and then its inverse returns the starting input. For a rational function—one polynomial divided by another—the process is to write \(y = f(x)\), swap the roles of \(x\) and \(y\), and then solve the resulting equation for \(y\) in terms of \(x\); the result is \(f^{-1}(x)\). Because rational functions often fail to be one-to-one across their whole domain, the inverse may exist only after restricting the domain, and the algebra frequently produces another rational function rather than a polynomial.
 
 A worked example makes this concrete. Find the inverse of
@@ -98,7 +98,7 @@ Multiplying top and bottom by \(x - 1\) gives
 which confirms the inverse is correct.
 
 This method applies under specific conditions. The original function must be one-to-one on the domain considered, since otherwise an output could trace back to more than one input and the inverse would not be a function; for rational functions this often requires restricting the domain to one side of a vertical asymptote or one branch of the graph. The denominator must not be zero at any input in the domain, and after solving, the inverse's own denominator must not be zero either, so the excluded values of both functions should be identified—here \(x = 1\) is excluded from \(f\)'s domain and \(x = 2\) from \(f^{-1}\)'s. The algebra assumes the equation can be solved for \(y\), which requires that the terms containing \(y\) can be collected and factored, as they were in the fifth and sixth steps; if the original function is not rational or the equation becomes unsolvable in closed form, this approach stalls. Finally, the domain and range swap between the function and its inverse, so the horizontal asymptote of one becomes relevant to the other, and the check by composition is the reliable confirmation that the domain restrictions have been handled correctly.
-[/llm-response]
+[/detailed-explanation]
 
 
 

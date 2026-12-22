@@ -25,7 +25,7 @@ related_topics = []
 Understand what bases and exponents are and how they work together in power notation, with the base being the quantity repeated and the exponent counting how many times it is used as a factor, and explore these roles through examples that show how parentheses determine the base—especially with negative numbers, fractions, and products—and how zero and negative exponents behave.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A base is the number or variable that is being multiplied repeatedly, and an exponent is the small raised number that tells how many times the base is used as a factor. Together they form power notation, written as
 
 \[
@@ -91,7 +91,7 @@ This shows that the exponent can be zero, in which case the base appears zero ti
 The negative sign in the exponent signals division rather than a negative result, so the base is still 3 and the reciprocal is taken.
 
 In every example the base is the quantity being repeated and the exponent is the count of how many times it appears as a factor. Parentheses determine exactly what the base is, so \( (-4)^2 \) and \( -4^2 \) have different bases and different results. A zero exponent gives 1 for any nonzero base, and a negative exponent gives the reciprocal of the corresponding positive power. The same roles apply whether the base is a whole number, a negative number, a fraction, a decimal, or a variable, and the exponent is always the count of repeated factors. When these examples are compared, the pattern is clear: identify the base as the symbol or grouped expression immediately before the exponent, then use the exponent to count how many times that base is multiplied by itself.
-[/llm-response]
+[/detailed-explanation]
 
 
 

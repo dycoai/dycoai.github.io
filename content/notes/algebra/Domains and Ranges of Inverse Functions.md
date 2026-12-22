@@ -25,7 +25,7 @@ Understand how the domain and range of a function interchange in its inverse, ex
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The domain and range of an inverse function are the range and domain of the original function, swapped. If a function \(f\) takes inputs from its domain and produces outputs in its range, then its inverse \(f^{-1}\) takes those outputs back as inputs and returns the original inputs, so
 
 \[
@@ -111,7 +111,7 @@ h^{-1}(x) = \log_2 x
 The domain of \(h^{-1}\) is the range of \(h\), so \(x > 0\), and the range of \(h^{-1}\) is the domain of \(h\), so all real numbers. This is why a logarithm is defined only for positive inputs—its domain is borrowed directly from the exponential's positive range.
 
 These domain and range relationships hold under clear conditions. The original function must be one-to-one on its domain, since otherwise the inverse would not be a function and the swapped sets would not describe a single-valued relationship. The domain and range swap exactly, including any excluded values and restricted intervals, so a value missing from the original's domain reappears as a value missing from the inverse's range, and vice versa. The formula for the inverse may be defined on a larger set than the inverse actually permits, as with \(x^2 + 3\) in Example 4, so the formula must be restricted to the range of the original function rather than used on its natural domain. Vertical asymptotes of the original become horizontal asymptotes of the inverse, and horizontal asymptotes become vertical ones, since the swap exchanges the roles of \(x\) and \(y\). Finally, checking a composition on the stated domains is the reliable confirmation that the domain and range bookkeeping is correct, because a composition that simplifies to \(x\) everywhere may still be undefined at inputs outside the intended sets.
-[/llm-response]
+[/detailed-explanation]
 
 
 

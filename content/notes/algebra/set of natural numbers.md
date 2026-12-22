@@ -24,7 +24,7 @@ Define natural numbers, explain their set notation, and state the conditions for
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The set of natural numbers is the collection of counting numbers used to represent quantities of discrete objects, beginning with \(1\) and increasing without bound. It contains no fractions, decimals, or negative values, and it is the foundational number system on which arithmetic and number theory are built; some conventions also include \(0\) in this set, a point discussed below.
 
 In mathematics, the set of natural numbers is denoted by \(\mathbb{N}\). When \(0\) is excluded, one writes
@@ -48,7 +48,7 @@ a + b \in \mathbb{N} \quad \text{and} \quad a \cdot b \in \mathbb{N}.
 \]
 
 It is well ordered, so every nonempty subset \(S \subseteq \mathbb{N}\) has a least element. It also satisfies the principle of mathematical induction: if \(P(1)\) is true and \(P(k)\) implies \(P(k+1)\) for every \(k \in \mathbb{N}\), then \(P(n)\) is true for all \(n \in \mathbb{N}\). Finally, \(\mathbb{N}\) contains no additive identity unless \(0\) is included, so subtraction and division are not generally closed operations on \(\mathbb{N}\).
-[/llm-response]
+[/detailed-explanation]
 
 [alert]
 Learning with AI: read carefully, think critically, and verify thoroughly.

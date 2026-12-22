@@ -24,7 +24,7 @@ Understand what the inverse of a quadratic function is, why quadratics require a
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The inverse of a quadratic function is found by restricting the quadratic's domain so that it becomes one-to-one, then solving for the input in terms of the output. A quadratic in vertex form \( y = a(x - h)^2 + k \) opens upward or downward with vertex \( (h, k) \), and because it is symmetric about the line \( x = h \), it fails the horizontal line test on all real numbers. Restricting the domain to one side of the vertex, either \( x \geq h \) or \( x \leq h \), makes the function strictly increasing or strictly decreasing and therefore one-to-one, so an inverse function exists. The inverse then has the general form
 
 \[
@@ -112,7 +112,7 @@ f^{-1}(x) = -1 - \sqrt{\frac{8 - x}{2}}
 with domain \( x \leq 8 \) (the restricted quadratic's range) and range \( y \leq -1 \) (the restricted domain).
 
 In both examples the procedure is the same: rewrite the quadratic in vertex form, restrict to one side of the vertex, swap variables, solve for the new output, and choose the square root sign that matches the restricted domain. The sign choice is the step most often missed, and it is decided by whether the restricted values lie above or below the vertex's x-coordinate. The inverse's domain and range are then read off as the original's range and restricted domain, respectively, and a composition check confirms the result.
-[/llm-response]
+[/detailed-explanation]
 
 
 

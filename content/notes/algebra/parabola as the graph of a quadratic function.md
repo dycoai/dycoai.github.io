@@ -26,7 +26,7 @@ Define a parabola as the graph of a quadratic function, illustrate with a simple
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A parabola is the graph of a quadratic function, which is a function of the form
 
 \[
@@ -50,7 +50,7 @@ x = -\frac{b}{2a}
 \]
 
 and the parabola opens upward when \( a > 0 \) and downward when \( a < 0 \). The graph is defined for all real inputs, is symmetric about the vertical line through its vertex, and crosses the horizontal axis at the real zeros found by solving \( ax^{2} + bx + c = 0 \) — which may be two points, one point (a vertex touching the axis), or none if the solutions are not real. In practice, parabolas model relationships involving squared quantities, such as the path of a thrown object, as long as the coefficient \( a \) is nonzero and the coefficients are fixed.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

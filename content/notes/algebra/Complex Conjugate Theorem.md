@@ -26,7 +26,7 @@ related_topics = []
 State the complex conjugate theorem, illustrate with five examples, and state the conditions under which it applies.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The Complex Conjugate Theorem states that if a polynomial has real coefficients and a non-real complex number \(a + bi\) is a zero, then its complex conjugate \(a - bi\) must also be a zero. In other words, non-real zeros of polynomials with real coefficients always come in mirror-image pairs, one with a plus sign on the imaginary part and one with a minus sign. This means a polynomial with real coefficients can never have exactly one non-real zero—if one appears, its partner is guaranteed, which is why non-real zeros are counted in pairs when checking against the degree.
 
 **Example 1: A quadratic with a complex pair.** Consider \(f(x) = x^2 + 1\). The zeros are \(x = i\) and \(x = -i\), which are conjugates of each other since \(i\) has real part \(0\) and imaginary part \(1\). Here the variable \(x\) takes two non-real values that mirror each other, and the polynomial has real coefficients throughout.
@@ -70,7 +70,7 @@ x^3 - 5x^2 + 9x - 5
 which has real coefficients. The variable \(x\) has one real zero \(1\) and one complex pair \(2 \pm i\), and the total of three zeros matches the cubic's degree.
 
 The theorem applies only when the polynomial has real coefficients, since a polynomial with complex coefficients can have a non-real zero without its conjugate also being a zero. It requires the non-real zero to be written in the standard form \(a + bi\) with \(b \neq 0\), so that its conjugate \(a - bi\) is a genuinely different number; a real zero is its own conjugate and does not generate a new zero. The theorem guarantees the partner zero but does not supply it directly—the conjugate must be identified by flipping the sign of the imaginary part—and it accounts for multiplicity, so if \(a + bi\) is a zero of multiplicity \(m\), then \(a - bi\) is also a zero of multiplicity \(m\). Because non-real zeros come in pairs, a polynomial with real coefficients and odd degree must have at least one real zero, which is a useful check when counting zeros against the degree. Finally, the theorem is a statement about zeros and factors, not about the coefficients themselves, though it explains why polynomials with real coefficients can factor completely into real linear factors and real irreducible quadratics.
-[/llm-response]
+[/detailed-explanation]
 
 
 

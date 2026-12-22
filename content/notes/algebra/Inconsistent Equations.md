@@ -24,7 +24,7 @@ related_topics = []
 Understand what an inconsistent equation is—an equation that is true for no value of the variable and therefore has an empty solution set—and how it differs from a conditional equation and an identity, and explore this concept through worked examples that show how cancelling the variable terms leaves a false statement and confirms that no solution exists.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 An inconsistent equation is an equation that is true for no value of the variable, so its solution set is empty. When an inconsistent equation is simplified, the variable terms cancel and leave a false statement such as \( 3 = 7 \) or \( 0 = 5 \), showing that no value can make the equation true. This distinguishes an inconsistent equation from a conditional equation, which has specific solutions, and from an identity, which is true for every value. Inconsistent equations often arise from parallel lines that never meet or from contradictory conditions built into a problem.
 
 **Worked example 1: show that \( 4x + 5 = 4x + 9 \) is inconsistent.**
@@ -84,7 +84,7 @@ Step 4 — State the conclusion. Since the simplification produced a false state
 \]
 
 In both examples the variable terms cancel during simplification and leave a false statement, which is the signature of an inconsistent equation. The solution set is empty because no value can satisfy the contradiction, and this contrasts with an identity, which leaves a true statement and has all real numbers as solutions, and with a conditional equation, which leaves a specific value or values. Recognizing an inconsistent equation is important because it signals that a problem has no solution rather than a missing step. When these features are checked, an equation is correctly classified as inconsistent and its empty solution set is recognized.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

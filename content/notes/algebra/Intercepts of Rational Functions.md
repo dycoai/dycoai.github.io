@@ -27,7 +27,7 @@ related_topics = []
 Define intercepts of rational functions, illustrate with a simple example, and state the conditions under which they occur.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The intercepts of a rational function are the points where its graph crosses the horizontal axis and the vertical axis: the \(x\)-intercepts are the inputs that make the function's value zero, and the \(y\)-intercept is the output when the input is zero. For a rational function written as one polynomial divided by another, an \(x\)-intercept occurs where the numerator equals zero while the denominator does not, since a fraction is zero exactly when its top is zero. The \(y\)-intercept is found by substituting \(x = 0\), which simply evaluates the constant terms of the numerator and denominator, provided the denominator is not zero there.
 
 A simple example makes this concrete. Consider
@@ -57,7 +57,7 @@ g(x) = \frac{x^2 - 4}{x - 2}
 Setting the numerator to zero again suggests \(x = 2\) and \(x = -2\), but at \(x = 2\) the denominator is also zero, so that value is excluded from the domain and produces a hole rather than an intercept. After canceling, \(g(x) = x + 2\) for \(x \neq 2\), leaving only \((-2, 0)\) as a true \(x\)-intercept, while the \(y\)-intercept is \(g(0) = 2\).
 
 These intercepts follow clear conditions. The function must be a rational function with its numerator and denominator factored, since canceling shared factors determines which numerator zeros survive as actual intercepts; a factor that appears in both top and bottom cancels and leaves a hole at that input rather than a crossing. An \(x\)-intercept requires the numerator to be zero while the denominator is nonzero at that same input, so every candidate from the numerator must be checked against the denominator before being accepted. The \(y\)-intercept requires the denominator to be nonzero at \(x = 0\); if the denominator is zero there, the graph has a vertical asymptote or hole on the vertical axis and no \(y\)-intercept exists. A rational function can have several \(x\)-intercepts, at most one per distinct surviving numerator factor, but it can have at most one \(y\)-intercept, since a function assigns only one output to the input zero. Finally, the degree of the numerator limits how many \(x\)-intercepts are possible, though some may be repeated or complex and therefore not visible as crossings on the graph.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

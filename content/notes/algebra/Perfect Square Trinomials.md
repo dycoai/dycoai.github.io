@@ -23,7 +23,7 @@ related_topics = []
 Understand what a perfect square trinomial is—a trinomial that comes from squaring a binomial—and how to recognize its general forms, and explore this concept through examples that show how to check that the first and last terms are perfect squares and the middle term is twice the product of their square roots, with the sign indicating whether the binomial is a sum or a difference.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A perfect square trinomial is a trinomial that results from squaring a binomial, so it can always be factored as the square of that binomial. Its general algebraic forms are
 
 \[
@@ -67,7 +67,7 @@ so the trinomial factors as
 and checking by squaring confirms that \( (2x - 5)(2x - 5) = 4x^2 - 20x + 25 \).
 
 In both examples the trinomial is recognized as a perfect square by checking three conditions: the first term is a perfect square, the last term is a perfect square, and the middle term is twice the product of the two square roots, with its sign telling whether the binomial is a sum or a difference. When these conditions are met, the trinomial factors directly as the square of a binomial, with the sign of the middle term matching the sign inside the parentheses. If the middle term does not equal twice the product of the square roots, the trinomial is not a perfect square and must be factored by other methods. Checking the factorization by expanding the squared binomial confirms the result. When these features are identified, a perfect square trinomial is factored quickly and accurately as the square of a binomial.
-[/llm-response]
+[/detailed-explanation]
 
 
 

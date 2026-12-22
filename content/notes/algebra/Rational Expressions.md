@@ -25,7 +25,7 @@ Understand what a rational expression is—a ratio of polynomials with a nonzero
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A rational expression is a fraction in which the numerator and the denominator are polynomials, with the denominator not equal to the zero polynomial. Its general mathematical form is
 
 \[
@@ -57,7 +57,7 @@ is a rational expression whose numerator factors as \( (x - 3)(x + 3) \) and who
 The original expression is undefined at both \( x = 2 \) and \( x = 3 \), so both values are excluded from its domain, even though the simplified form is defined at \( x = 3 \). This shows that simplifying a rational expression never restores excluded values, which must still be noted from the original denominator.
 
 In both examples the rational expression is a ratio of polynomials, and its domain excludes every value that makes the original denominator zero. Simplifying a rational expression means factoring the numerator and denominator and cancelling common factors, which changes the form but not the value wherever the expression is defined. Excluded values must be identified before cancelling, since a cancelled factor still corresponds to a value missing from the original domain. The same fraction rules apply as with ordinary fractions, including finding common denominators for addition and subtracting and multiplying by reciprocals for division. When these features are checked, any ratio of polynomials is identified as a rational expression, simplified correctly, and described with its proper domain.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

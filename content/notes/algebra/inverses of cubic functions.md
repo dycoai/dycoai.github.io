@@ -23,7 +23,7 @@ related_topics = []
 Understand what the inverse of a cubic function is, why cubics are generally invertible without domain restrictions, and how the general form of the inverse uses a cube root; then explore this through worked examples that show the step-by-step process of swapping variables, isolating the cube, taking the cube root, and verifying the result.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The inverse of a cubic function is found by solving for the input in terms of the output, and unlike quadratics, cubics generally need no domain restriction because every cubic function is one-to-one on all real numbers. A cubic written in the form \( y = a(x - h)^3 + k \) is strictly increasing when \( a > 0 \) and strictly decreasing when \( a < 0 \), so it passes the horizontal line test everywhere and has an inverse defined on all real numbers. The inverse has the general form
 
 \[
@@ -101,7 +101,7 @@ f^{-1}(x) = -1 + \sqrt[3]{\frac{4 - x}{2}}
 with domain and range both all real numbers. A composition check confirms the result, since substituting \( f(x) \) returns the original input after the cube and cube root cancel.
 
 In both examples the procedure is the same: swap variables, isolate the cubed expression, take the cube root, and solve for the new output. The key difference from quadratic inverses is that the cube root requires no sign choice and no domain restriction, because cubics are one-to-one everywhere and cube roots accept every real number. The coefficient \( a \) may be positive or negative, and the inverse's domain and range remain all real numbers in every case. A composition check in both orders confirms that the two functions truly undo each other.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

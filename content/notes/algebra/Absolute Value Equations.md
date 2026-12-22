@@ -31,7 +31,7 @@ Understand what an absolute value equation is—an equation in which the variabl
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 An absolute value equation is an equation in which the variable appears inside absolute value bars, such as \(|x|\) or \(|2x - 3|\), and its mathematical structure is a statement that an absolute value expression equals a constant or another expression. The defining characteristic is that an absolute value measures distance from zero, so an equation of the form \(|A| = k\) with \(k > 0\) splits into two separate equations, \(A = k\) and \(A = -k\), while \(|A| = 0\) gives the single equation \(A = 0\) and \(|A| = k\) with \(k < 0\) has no solution because distance cannot be negative. This splitting produces up to two solutions, and each must be checked in the original equation.
 
 **Example 1: an absolute value equation with a positive constant.** Solve
@@ -87,7 +87,7 @@ Step 5 — Check both candidates. Substituting \(x = 3\) gives \(|2(3) + 1| = |7
 \]
 
 In both examples the absolute value equation is handled by splitting \(|A| = B\) into the two equations \(A = B\) and \(A = -B\), solving each separately, and checking every candidate in the original equation. Checking is essential because one of the split equations can produce a candidate that does not satisfy the original absolute value statement, especially when the right side is an expression rather than a constant. The sign condition on the right side must also be met, since an absolute value cannot equal a negative quantity. When these steps are followed, absolute value equations are solved accurately and extraneous candidates are eliminated.
-[/llm-response]
+[/detailed-explanation]
 
 
 

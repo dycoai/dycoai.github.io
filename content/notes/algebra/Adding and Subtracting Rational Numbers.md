@@ -25,7 +25,7 @@ Understand how to add and subtract rational numbers by finding a common denomina
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Adding and subtracting rational numbers means combining fractions, whether they are ordinary number fractions or algebraic fractions, by putting them over a common denominator so their numerators can be combined. A rational number is any number that can be written as a ratio of two integers, such as \( \frac{3}{4} \) or \( -\frac{2}{5} \), and the procedure is the same for both numeric and algebraic fractions: find the least common denominator, rewrite each fraction with that denominator, then add or subtract the numerators while keeping the denominator unchanged. The purpose is to make the fractions comparable, since fractions with different denominators represent different-sized pieces and cannot be combined directly. After combining, the result should be simplified by dividing out any common factors.
 
 **Worked example 1: add \( \frac{3}{4} + \frac{5}{6} \).**
@@ -75,7 +75,7 @@ Step 4 — Simplify if possible. The numerator 17 is prime and does not share a 
 \]
 
 In both examples the procedure is the same: find the least common denominator, rewrite each fraction as an equivalent fraction with that denominator, add or subtract the numerators while keeping the denominator fixed, and simplify the result. The common denominator is essential because fractions with different denominators cannot be combined directly, and using the least common denominator keeps the numbers as small as possible. When subtracting, the order matters, so the second numerator is subtracted from the first rather than the reverse. The same steps apply to algebraic fractions, where the denominators are polynomials and the common denominator is found by factoring, but the underlying idea of matching denominators before combining numerators remains unchanged. Simplifying at the end is good practice, since it gives the cleanest form and makes further calculations easier. When these steps are followed carefully, the sum or difference is found exactly and in lowest terms.
-[/llm-response]
+[/detailed-explanation]
 
 
 

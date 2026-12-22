@@ -27,7 +27,7 @@ Explain what it means to reconstruct a rational function, work through an exampl
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Reconstructing a rational function means building its equation from given information about its graph, such as its vertical asymptotes, its horizontal asymptote, its \(x\)-intercepts, its \(y\)-intercept, and any holes. Each vertical asymptote at \(x = c\) contributes a factor \((x - c)\) to the denominator, each \(x\)-intercept at \(x = r\) contributes a factor \((x - r)\) to the numerator, and the horizontal asymptote determines the ratio of the leading coefficients, which fixes an unknown constant multiplier \(a\). The goal is to assemble these factors into a single fraction that reproduces every stated feature.
 
 A worked example makes this concrete. Suppose a rational function has a vertical asymptote at \(x = 3\), an \(x\)-intercept at \(x = -1\), a horizontal asymptote at \(y = 2\), and passes through the point \((1, 4)\). Walk through the steps in order. First, translate the vertical asymptote into a denominator factor, since the denominator must be zero at \(x = 3\):
@@ -81,7 +81,7 @@ f(x) = \frac{-4(x + 1)}{x - 3}
 Ninth, check the horizontal asymptote of this result: the ratio of leading coefficients is \(-4\) over \(1\), giving \(y = -4\), which does not match the stated \(y = 2\). This shows the four given features are inconsistent—no single function of this simple form satisfies all of them—so in a well-posed problem the horizontal asymptote and the point must agree on \(a\), and one of them is redundant or the data must be adjusted.
 
 This reconstruction applies under specific conditions. The vertical asymptotes and \(x\)-intercepts must be known along with their multiplicities, since a repeated factor changes the graph's behavior near the asymptote or intercept and must be reflected in the exponent. The horizontal asymptote fixes the ratio of leading coefficients only after the degrees of the numerator and denominator are settled, so the number of factors on top and bottom must match the stated degrees; if the degrees differ, the asymptote is at \(y = 0\) or is slant, and the constant is found from a given point instead. Exactly one additional point is needed to determine the constant \(a\) when the asymptote does not already fix it, and that point must not lie on an asymptote or coincide with an intercept, since substituting such a value gives no usable information. The method assumes the function has only the stated features—no hidden holes or extra factors—and any shared factor between numerator and denominator should be identified, since it produces a hole rather than an intercept or asymptote. Finally, the reconstructed function should be checked against every given feature, because inconsistent data, as in the example above, will reveal itself when the derived constant fails to reproduce one of the stated asymptotes or points.
-[/llm-response]
+[/detailed-explanation]
 
 
 [learning-task title="Learning Task"]
@@ -89,7 +89,7 @@ Explain how to reconstruct a rational function from intercepts, asymptotes, and 
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Reconstructing a rational function from intercepts, asymptotes, and a point means building its equation from the graph's key features, using the fact that each feature corresponds to a factor in the numerator or denominator. An x-intercept at \( x = r \) contributes a factor \( x - r \) to the numerator, while a vertical asymptote at \( x = c \) contributes a factor \( x - c \) to the denominator, and a hole at \( x = d \) contributes the same factor to both. The far-away behavior fixes the degrees of the numerator and denominator, since a horizontal asymptote at a nonzero level means the degrees match and their ratio gives the leading coefficient, while a slant asymptote means the numerator's degree is one more. A single extra point is then substituted to solve for the unknown constant multiplier, completing the equation
 
 \[
@@ -141,7 +141,7 @@ f(x) = \frac{2(x - 3)(x^2 + 1)}{(x + 1)(x - 2)}
 Step 6 — Check the features. The x-intercept is at \( x = 3 \), the vertical asymptotes are at \( x = -1 \) and \( x = 2 \), the degrees match with leading coefficient ratio \( 2 \), giving the horizontal asymptote \( y = 2 \), and substituting \( x = 0 \) returns 3 as required.
 
 The method applies when the intercepts, asymptotes, and one additional point are known, and the degree information is consistent with the far-away behavior, since matching degrees fix the horizontal asymptote while a degree difference of one gives a slant asymptote. The x-intercepts must be real zeros of the numerator that are not cancelled by the denominator, and the vertical asymptotes must come from factors of the denominator that do not cancel, while a hole would require the same factor in both. The extra point must not lie on an asymptote or at an intercept, since substituting such a point would either be undefined or give \( 0 = 0 \) and leave the constant undetermined. If the degrees implied by the features do not match the stated far-away behavior, an additional factor such as an irreducible quadratic must be introduced, as in the example, and the point is then used to settle the constant. The reconstruction is not always unique, since different extra factors can sometimes satisfy the same features, so the simplest consistent choice is usually taken. When these conditions are met, the factors from the features plus the constant from the extra point give the rational function exactly.
-[/llm-response]
+[/detailed-explanation]
 
 
 

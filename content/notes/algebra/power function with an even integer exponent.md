@@ -28,7 +28,7 @@ Define a power function with an even integer exponent, illustrate with a simple 
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A power function with an even integer exponent has the form \( y = x^n \) where \( n \) is an even whole number such as 2, 4, 6, and so on. Its defining feature is the symmetry rule \( f(-x) = f(x) \), meaning negative and positive inputs produce the same output, so the graph is a mirror image across the y-axis. The graph passes through the origin when the exponent is positive, and both ends point in the same direction, either both rising or both falling. These functions are also called even power functions, and they always produce nonnegative outputs when the exponent is positive.
 
 A simple example is \( y = x^2 \), the basic parabola, where \( n = 2 \) is even. At \( x = 3 \) the output is 9, and at \( x = -3 \) the output is
@@ -46,7 +46,7 @@ The definition holds for any function \( y = x^n \) as long as \( n \) is an eve
 \]
 
 with the origin as the minimum. When a coefficient is attached, as in \( y = ax^n \) with \( a \neq 0 \), the function remains even because the constant scales outputs without breaking symmetry; if \( a > 0 \) both ends rise, and if \( a < 0 \) both ends fall and the range becomes \( (-\infty, 0] \). Even power functions are never one-to-one on their full domain, since paired inputs share an output, so they have no inverse unless the domain is restricted.
-[/llm-response]
+[/detailed-explanation]
 
 [alert]
 Learning with AI: read carefully, think critically, and verify thoroughly.

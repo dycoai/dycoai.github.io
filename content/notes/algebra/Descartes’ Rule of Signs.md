@@ -27,7 +27,7 @@ State Descartes’ rule of signs, illustrate with five examples, and state the c
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Descartes' rule of signs is a counting tool that limits how many positive and negative real zeros a polynomial can have, based on the sign changes in its coefficients. For a polynomial written in descending order with real coefficients, the number of positive real zeros is either equal to the number of sign changes between consecutive nonzero coefficients, or less than that by an even number. The number of negative real zeros is found the same way after replacing \( x \) with \( -x \), and the rule also accounts for zeros of multiplicity by counting them repeatedly. It gives possible counts, not exact ones, and it says nothing about complex zeros beyond what remains after real zeros are accounted for.
 
 **Example 1: \( f(x) = x^2 - 5x + 6 \).** The coefficients \( 1, -5, 6 \) change sign twice (from + to −, then − to +), so there are either 2 or 0 positive real zeros. Replacing \( x \) with \( -x \) gives \( x^2 + 5x + 6 \), with signs \( +, +, + \) and no sign changes, so there are 0 negative real zeros. The actual zeros are \( x = 2 \) and \( x = 3 \), both positive, matching the count of 2.
@@ -41,7 +41,7 @@ Descartes' rule of signs is a counting tool that limits how many positive and ne
 **Example 5: \( f(x) = x^3 - 2 \).** The signs \( +, - \) change once, so there is exactly 1 positive real zero. Replacing \( x \) with \( -x \) gives \( -x^3 - 2 \), whose signs \( -, - \) show no sign changes, so there are 0 negative real zeros. The single real zero is \( x = \sqrt[3]{2} \), positive, matching the count of 1.
 
 The rule applies to any polynomial with real coefficients once it is written in descending order with all like terms combined, and zero coefficients should be included for missing powers so the sign pattern is complete. A zero coefficient contributes no sign and does not count as a sign change, which is why missing terms must be written explicitly to see the pattern clearly. The rule counts zeros with multiplicity, so a repeated zero is counted as many times as its multiplicity, and the possible counts differ by even numbers because complex zeros come in conjugate pairs. The rule gives only possible numbers of positive and negative real zeros, never exact ones, so the actual count must be determined by testing or factoring. It says nothing about the locations of the zeros, only how many might exist, and it does not identify complex zeros directly, though the total degree minus the real zeros gives the number of complex zeros when multiplicities are counted. The leading coefficient must be nonzero, since otherwise the polynomial's degree would drop and the sign pattern would be misleading. The rule is most useful as a quick check that narrows the search before applying the rational zero theorem or other methods.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

@@ -27,7 +27,7 @@ Explain transformations of reciprocal functions, illustrate with a simple exampl
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Transforming a reciprocal function means taking the basic curve \(y = \frac{1}{x}\) and shifting, stretching, compressing, or flipping it to produce a related curve, using a general form that packages all the changes into one expression. The standard transformed form is
 
 \[
@@ -63,7 +63,7 @@ x = 1 + 3 = 4, \quad y = 2(1) + 1 = 3
 so the transformed graph passes through \((4, 3)\), which confirms the shifts and the stretch were applied correctly.
 
 These transformations apply under specific conditions. The denominator must be linear, of the form \(x - h\), since a more complicated denominator changes the asymptote structure and may produce more than one vertical asymptote. The value \(h\) must be subtracted inside the denominator; if the expression reads \(x + h\), rewrite it as \(x - (-h)\) so the shift is read with the correct sign, since the graph moves opposite to the sign shown. The multiplier \(a\) must be nonzero, because \(a = 0\) collapses the function to the constant \(y = k\) and destroys the reciprocal shape entirely. The variable \(x\) must be restricted away from \(x = h\), where the function is undefined, and the transformations describe the graph's shape and asymptotes rather than its value at that excluded point. Finally, the order of operations matters for reading the form correctly: horizontal and vertical shifts are applied to the asymptotes first, and the vertical stretch or flip is applied to the curve's height relative to the horizontal asymptote, so a negative \(a\) reflects the branches across the horizontal asymptote \(y = k\) rather than across the \(x\)-axis.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

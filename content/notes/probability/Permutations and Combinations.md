@@ -24,7 +24,7 @@ related_topics = []
 Understand what permutations and combinations are, how they differ based on whether order matters, and what their general forms look like; then explore this distinction through worked examples that show how to identify which counting method applies and carry out the calculation step by step.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Permutations and combinations are counting methods for choosing items from a group, and the difference is whether the order of the chosen items matters. A permutation counts arrangements where order matters, such as ranking three runners or forming a three-letter code, and its general form is
 
 \[
@@ -76,7 +76,7 @@ C(5, 3) = \frac{120}{6 \cdot 2} = \frac{120}{12} = 10
 So there are 10 different three-person committees.
 
 The two examples use the same numbers \( n = 5 \) and \( r = 3 \) but give very different answers, 60 versus 10, because the permutation counts every ordering of each group while the combination counts each group only once. The ratio between them is exactly \( 3! = 6 \), since each three-person group can be arranged in 6 different orders, and dividing the permutation count by \( 3! \) removes those duplicates to give the combination count. When reading a problem, the key question is whether swapping two chosen items produces a different outcome: if it does, use permutations, and if it does not, use combinations. The same distinction applies to codes versus sets, rankings versus teams, and schedules versus selections. When these steps are followed, the count is found exactly, and checking whether the answer seems too large is a good way to catch using the wrong formula.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

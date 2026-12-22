@@ -30,7 +30,7 @@ related_topics = []
 Understand how to solve a radical equation by isolating the radical, raising both sides to the power matching the index to remove it, solving the resulting polynomial equation, and verifying every candidate against the original equation and the radical's real domain—where an even index requires a nonnegative radicand and can introduce extraneous solutions, while an odd index allows any real radicand—as shown through worked examples.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Solving a radical equation means finding every real value of the variable that makes an equation containing a radical expression true. The procedure is to isolate the radical on one side, raise both sides to the power matching the index to remove the radical, solve the resulting polynomial equation, and then verify every candidate in the original equation while respecting the original real domain, since an even index requires a nonnegative radicand and raising both sides to an even power can introduce extraneous solutions. The purpose is to turn the radical equation into a simpler polynomial equation that can be solved by familiar methods, while the domain check and final verification ensure that only genuine solutions are kept and any extraneous candidates are rejected.
 
 **Worked example 1: a radical equation with a single square root.** Solve
@@ -114,7 +114,7 @@ Step 4 — Verify both candidates in the original equation. Substituting \(x = 2
 \]
 
 In both examples the radical is isolated and both sides are raised to the power matching the index, which removes the radical and produces a polynomial equation that is solved by factoring or the quadratic formula. Every candidate is then checked against the original domain and substituted into the original equation, since raising both sides to an even power can introduce extraneous solutions that satisfy the cleared equation but not the original. For an even index the radicand must be nonnegative and the principal root is nonnegative, which imposes a sign condition on the other side, while for an odd index the radicand may be any real number and no sign restriction is needed. When these steps are followed, radical equations are solved accurately and extraneous solutions are identified and rejected.
-[/llm-response]
+[/detailed-explanation]
 
 
 

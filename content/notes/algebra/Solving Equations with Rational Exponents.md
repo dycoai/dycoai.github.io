@@ -31,7 +31,7 @@ related_topics = []
 Understand how to solve equations with rational exponents by isolating the fractional power, raising both sides to the reciprocal power to clear the exponent, respecting the original real domain—where an even denominator requires a nonnegative radicand and an odd denominator allows any real radicand—and verifying every candidate in the original equation, as shown through worked examples.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Solving an equation with rational exponents means finding every real value of the variable that makes an equation involving a fractional exponent true, such as \(x^{m/n}\) where the denominator of the exponent is the root index and the numerator is the power. The procedure is to isolate the rational power, raise both sides to the reciprocal power to clear the exponent, account for the original real domain by noting that an even denominator requires a nonnegative radicand while an odd denominator allows any real radicand, and then verify every candidate in the original equation. The purpose is to turn the fractional-power equation into a simpler equation for the variable while respecting the root's domain and catching any extraneous solutions that can appear when both sides are raised to an even power.
 
 **Worked example 1: an equation with an even-denominator exponent.** Solve
@@ -99,7 +99,7 @@ Step 4 — Check whether a second candidate is possible. Raising both sides to a
 Step 5 — Verify the candidate in the original equation. Substituting \(x = 9\) into the reduced form gives \(9^{1/2} = \sqrt{9} = 3\), and substituting into the original form gives \(9^{2/4} = 9^{1/2} = 3\), so \(x = 9\) is valid and the solution set is \(\{9\}\).
 
 In both examples the rational exponent is cleared by raising both sides to its reciprocal, the resulting equation is solved for the variable, and every candidate is checked against the original real domain and the original equation. When the exponent has an even denominator the radicand must be nonnegative, so negative candidates are rejected even if they satisfy the cleared equation, and when the exponent has an odd denominator any real radicand is allowed. Reducing the exponent first often simplifies the equation and makes the domain condition clearer. When these steps are followed, equations with rational exponents are solved accurately and extraneous candidates are eliminated.
-[/llm-response]
+[/detailed-explanation]
 
 
 

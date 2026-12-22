@@ -28,7 +28,7 @@ Explain minimum values of quadratic functions, illustrate with a simple example,
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The minimum value of a quadratic function is the lowest output the function can produce, and it occurs at the vertex when the parabola opens upward. A quadratic function \( y = ax^2 + bx + c \) opens upward exactly when \( a > 0 \), which means the vertex is the bottom of the parabola and its y-coordinate is the smallest value of \( y \). The minimum value is therefore the y-coordinate of the vertex, found by first computing
 
 \[
@@ -52,7 +52,7 @@ The minimum value exists only when \( a > 0 \); if \( a < 0 \), the parabola ope
 \]
 
 where \( k \) is that minimum value.
-[/llm-response]
+[/detailed-explanation]
 
 
 

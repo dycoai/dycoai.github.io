@@ -27,7 +27,7 @@ Understand what exponential notation is and how it uses a base and an exponent t
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Exponential notation is a shorthand way of writing repeated multiplication of the same number or variable. Its general mathematical form is
 
 \[
@@ -93,7 +93,7 @@ so the negative sign in the exponent signals division rather than a negative res
 which shows one of the exponent rules that exponential notation makes easy to apply.
 
 In every example the base is the quantity being multiplied and the exponent counts how many times it appears as a factor. Parentheses matter because the exponent applies only to the base immediately before it, so \( (-3)^2 \) and \( -3^2 \) give different results. A zero exponent gives 1 for any nonzero base, a negative exponent gives a reciprocal, and raising a power to a power multiplies the exponents. The same notation works for whole numbers, fractions, decimals, and variables, and it is the starting point for all the rules of exponents. When these examples are compared, the pattern is clear: the base is repeated as a factor as many times as the exponent indicates, and the parentheses determine exactly what the base is.
-[/llm-response]
+[/detailed-explanation]
 
 
 

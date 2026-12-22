@@ -27,7 +27,7 @@ Define the constant of variation simply, then give several worked examples for r
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A constant of variation is the fixed number that links two quantities in a direct or inverse relationship, showing how strongly one quantity changes when the other changes. In a direct variation the quantities grow and shrink together, written as \(y = kx\), and in an inverse variation one grows as the other shrinks, written as \(y = k/x\); in both cases the number \(k\) is the constant of variation, and it stays the same for all matching pairs of \(x\) and \(y\). The constant is found by rearranging the relationship to isolate \(k\) and substituting a known pair of values, and it acts as a conversion factor between the two quantities.
 
 **Easy example (direct variation).** Suppose \(y\) varies directly with \(x\), and \(y = 12\) when \(x = 3\). Since \(y = kx\), solve for the constant:
@@ -99,7 +99,7 @@ y = \frac{40}{125} = 0.32.
 \]
 
 In every case the constant of variation is the single fixed number \(k\) that makes the relationship hold for all pairs, found once from a known pair and then used to predict new values.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

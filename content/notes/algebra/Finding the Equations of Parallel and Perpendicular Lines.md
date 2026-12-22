@@ -23,7 +23,7 @@ related_topics = []
 Understand how to find the equation of a line that is parallel or perpendicular to a given line by first determining the given line's slope, using the same slope for a parallel line or the negative reciprocal for a perpendicular line, and then applying point-slope form and rearranging into slope-intercept form, as shown through worked examples that handle fractional slopes and verify both the slope relationship and the given point.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Finding the equations of parallel and perpendicular lines means writing the equation of a new line that has a specified relationship to a given line and passes through a given point. The procedure is to first find the slope of the given line by rewriting it in slope-intercept form or reading its slope directly, then determine the needed slope: for a parallel line use the same slope, and for a perpendicular line use the negative reciprocal of the given slope, so the two slopes multiply to \( -1 \). With the new slope and the given point, substitute into point-slope form and simplify to slope-intercept form. The purpose is to describe a line that never meets the given line, in the parallel case, or that crosses it at a right angle, in the perpendicular case, using the slope relationships that guarantee those geometric conditions.
 
 **Worked example 1: finding the equation of a parallel line.** Find the equation of the line parallel to \( y = \frac{1}{2}x - 3 \) that passes through the point \( (4, 5) \).
@@ -97,7 +97,7 @@ y = \frac{5}{2}x - 11
 Step 5 — Check the perpendicular relationship and the point. The new slope \( \frac{5}{2} \) is the negative reciprocal of \( -\frac{2}{5} \), so the lines are perpendicular, and substituting \( x = 4 \) gives \( \frac{5}{2}(4) - 11 = 10 - 11 = -1 \), matching the given point \( (4, -1) \).
 
 In both examples the procedure is the same: find the slope of the given line, choose the same slope for a parallel line or the negative reciprocal for a perpendicular line, substitute the new slope and the given point into point-slope form, and simplify to slope-intercept form. The parallel and perpendicular conditions are then checked by comparing the slopes, and the point is checked by substitution. Vertical and horizontal lines form a special case, since a line perpendicular to a horizontal line is vertical and has undefined slope. When these steps are followed, the equations of parallel and perpendicular lines are found accurately and verified.
-[/llm-response]
+[/detailed-explanation]
 
 
 

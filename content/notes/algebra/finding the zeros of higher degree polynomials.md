@@ -27,11 +27,11 @@ Explain what it means to find higher-degree polynomial zeros and describe the ch
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Finding the zeros of higher degree polynomials means solving an equation like \(a_nx^n + \dots + a_1x + a_0 = 0\) where the highest power \(n\) is greater than 2, and the goal is to identify every value of \(x\) that makes the polynomial equal zero. For these polynomials, zeros can sometimes be found by factoring out common terms, grouping, or using substitution to turn a complicated expression into a simpler quadratic-like form, and each real zero still corresponds to a point where the graph crosses the horizontal axis. In general, a polynomial of degree \(n\) can have up to \(n\) zeros, though some may be repeated or may not be real numbers, so finding all of them requires a mix of algebraic tools rather than a single formula.
 
 The main challenge is that there is no general formula like the quadratic formula for polynomials of degree 5 or higher, and even degree 3 and 4 formulas are complicated and rarely practical. Higher degree polynomials often do not factor nicely, may have zeros that are irrational or complex, and can require numerical approximation methods or graphing to locate solutions. Readers without much college-level math background may find it difficult to know which technique to try, how to check whether a found zero is correct, and how to interpret zeros that are not visible on a basic graph, so building intuition with simpler examples and using technology for approximation is often the most practical approach.
-[/llm-response]
+[/detailed-explanation]
 
 
 [learning-task title="Learning Task"]
@@ -39,7 +39,7 @@ Explain the challenges of finding higher-degree polynomial zeros.
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The main challenge of finding zeros of higher degree polynomials is that there is no general formula once the degree reaches 5 or higher, so a single reliable method like the quadratic formula does not exist. Even for degree 3 and 4, closed-form formulas exist but are complicated and rarely practical, which means finding zeros often requires guessing, factoring, graphing, or numerical approximation instead of direct solving. A further difficulty is that higher degree polynomials often do not factor nicely, and their zeros may be irrational or complex, so the solutions are not always easy to recognize or verify by hand. Readers without much college-level math background may also struggle to know which technique to try first and how to check whether a candidate zero is actually correct. For instance, a degree-5 polynomial such as
 
 \[
@@ -59,7 +59,7 @@ x^4 - x - 1 = 0
 \]
 
 where the real zeros are not simple integers or fractions, so technology or iterative methods may be needed to locate them accurately.
-[/llm-response]
+[/detailed-explanation]
 
 
 

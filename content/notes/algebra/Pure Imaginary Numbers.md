@@ -23,7 +23,7 @@ related_topics = []
 Understand what a pure imaginary number is—a complex number with zero real part, written in the form \( bi \) where \( b \) is nonzero and \( i^2 = -1 \)—and explore calculations with pure imaginary numbers through worked examples that show how to add by combining coefficients, multiply by using \( i^2 = -1 \), simplify square roots of negative numbers into pure imaginary form, and divide when both terms share the factor \( i \).
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A pure imaginary number is a complex number whose real part is zero, written in the standard algebraic form
 
 \[
@@ -87,7 +87,7 @@ Step 3 — Divide the pure imaginary numbers by cancelling the common factor \( 
 so the quotient is the real number 4, which is valid as long as the divisor \( 3i \) is nonzero, and checking gives \( (3i)(4) = 12i \), confirming the result.
 
 In both examples pure imaginary numbers are handled by treating \( i \) as a symbol whose square is \( -1 \). Addition and subtraction combine the coefficients of \( i \), multiplication uses the distributive property and replaces \( i^2 \) with \( -1 \), and division cancels the common factor \( i \) when both numerator and denominator are pure imaginary. Square roots of negative numbers are rewritten as \( i \) times the square root of the positive factor, producing a pure imaginary result. When these steps are followed, calculations with pure imaginary numbers are performed accurately and the results are checked.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

@@ -26,7 +26,7 @@ Define one-sided arrow notation, illustrate with typical examples, and state whe
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 One-sided arrow notation is a shorthand way of describing how a function behaves as the input approaches a particular value from only one direction, either from below (the left) or from above (the right). Instead of saying "as \(x\) gets closer and closer to \(c\) from values smaller than \(c\)," you write \(x \to c^-\), where the minus sign means approaching from the left; similarly, \(x \to c^+\) means approaching from the right. The notation pairs naturally with limit and value statements, such as \(f(x) \to L\) as \(x \to c^-\), which says the output settles toward \(L\) when the input creeps up on \(c\) from below. The superscript is a direction label, not an exponent and not a negative number.
 
 **Example 1: A jump in the graph.** Consider a function that equals \(2\) for all \(x < 1\) and equals \(5\) for all \(x \ge 1\). As \(x\) approaches \(1\) from the left, the output stays at \(2\), so
@@ -88,7 +88,7 @@ f(x) \to 6 \ \text{as} \ x \to 2^+
 Because both one-sided results match, the two-sided limit is \(6\), even though which formula applies depends on the direction of approach. Here \(x\) is the input, \(2\) is the boundary between the two rules, and the direction label determines which piece of the definition to use.
 
 One-sided arrow notation applies whenever a function's behavior near a point can differ depending on direction, which includes jump discontinuities, vertical asymptotes, endpoints of a domain, and piecewise definitions. It requires a point \(c\) that the variable \(x\) can approach from at least one side within the function's domain; if the function is undefined on one side—as with \(\sqrt{x}\) below zero—only the meaningful direction is written. The notation describes a trend, not an arrival, so \(x\) never actually equals \(c\), and the function need not be defined at \(c\) for the one-sided statement to make sense. The superscript must be read as a direction marker rather than an exponent or a negative sign, and the two one-sided results together determine whether the ordinary two-sided limit exists: they must agree for it to exist, and disagreement means the two-sided limit does not exist even though each one-sided trend is perfectly well defined.
-[/llm-response]
+[/detailed-explanation]
 
 
 

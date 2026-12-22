@@ -27,7 +27,7 @@ Explain the output of a function, illustrate with a simple example, and state th
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The output of a function is the result a function produces after you feed it an input value. If a function is written as \( y = f(x) \), then \( x \) is the input and \( y \) is the output, so the output is simply the value of \( f(x) \) for that chosen input. In a table or graph, inputs and outputs come in pairs, usually written as \( (x, y) \), and the output is the second number. For a quadratic function, the output is the height of the parabola at a given horizontal position.
 
 A simple example is the quadratic function \( f(x) = x^2 - 4 \). If the input is \( x = 3 \), then the output is found by substitution:
@@ -39,7 +39,7 @@ f(3) = 3^2 - 4 = 9 - 4 = 5
 So the input 3 produces the output 5, and this corresponds to the point \( (3, 5) \) on the graph. If the input is \( x = 1 \), the output is \( f(1) = 1^2 - 4 = -3 \), giving the point \( (1, -3) \). Each input has exactly one output, which is what makes the relationship a function.
 
 The idea of an output holds for any function, quadratic or otherwise, provided each input is paired with exactly one output. For a quadratic function \( y = ax^2 + bx + c \), the only requirement is \( a \neq 0 \); if \( a = 0 \), the rule becomes linear, though it still produces a single output for each input. Inputs may be any real numbers unless a domain is restricted, and outputs may be positive, negative, or zero. The set of all possible outputs is called the range, and for a quadratic it depends on the vertex and on whether the parabola opens upward or downward.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

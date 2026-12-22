@@ -26,7 +26,7 @@ Define an axis of symmetry, illustrate with a simple example, and state the cond
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The axis of symmetry is the vertical line that divides a parabola into two mirror-image halves. For a quadratic function written as
 
 \[
@@ -62,7 +62,7 @@ x = -\frac{b}{2a}
 \]
 
 and it applies whether the parabola opens upward (\( a > 0 \)) or downward (\( a < 0 \)). The symmetry means that inputs equally distant from this line on either side always produce equal outputs, and the axis is the only vertical line with this property for the parabola. If \( a = 0 \), the squared term disappears and the graph is a straight line, which has no such mirror symmetry about a vertical line, so the nonzero condition on \( a \) is essential. In practice, the axis of symmetry helps locate the vertex and the optimal value in quadratic models — such as the time at which a thrown object reaches its peak height — as long as the leading coefficient is nonzero and the coefficients are fixed.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

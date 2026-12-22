@@ -31,7 +31,7 @@ related_topics = []
 Understand how to simplify an algebraic expression by first applying the distributive property to remove parentheses—multiplying the outside factor by each term inside, with careful attention to negative signs—and then combining like terms by adding or subtracting their coefficients while keeping the variable part unchanged, as shown through worked examples that produce a shorter equivalent expression.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Simplifying an algebraic expression by applying the distributive property and combining like terms means rewriting the expression in a shorter, equivalent form without changing its value. The distributive property, \(a(b + c) = ab + ac\), is used to remove parentheses by multiplying the factor outside by each term inside, and combining like terms is used to add or subtract terms that have exactly the same variable part by combining their coefficients. The purpose is to produce a cleaner expression with fewer terms, which makes it easier to evaluate, graph, or use in later steps, and the value of the expression stays the same for every input because each step is an equality.
 
 **Worked example 1: distributing a positive factor and combining like terms.** Simplify
@@ -115,7 +115,7 @@ Step 5 — Write the simplified expression:
 So the expression simplifies to \(2x^2 + 11x - 2\), which has the same value as the original for every \(x\).
 
 In both examples the distributive property is applied first to remove parentheses, with the negative sign in the second example changing the sign of every term inside, and then like terms are combined by adding their signed coefficients while keeping the variable part unchanged. Terms with different powers or different variables are not like terms and stay separate, and the final expression is written with the combined terms, usually in descending order. Because each step is an equality, the simplified expression is equivalent to the original for every value of the variable. When these steps are followed, algebraic expressions are simplified accurately and the results are checked.
-[/llm-response]
+[/detailed-explanation]
 
 
 

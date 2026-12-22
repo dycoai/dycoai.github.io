@@ -25,7 +25,7 @@ Understand what even roots and odd roots are, how they differ in the radicands t
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 An even root is a root whose index is an even whole number, such as the square root or fourth root, written in general notation as
 
 \[
@@ -73,7 +73,7 @@ The expression \( \sqrt[3]{-16} \) is an odd root of a negative radicand, so it 
 The contrast shows that the same negative radicand produces a non-real result under an even root but a real result under an odd root.
 
 In both examples the index determines whether the negative radicand is allowed and whether the result is unique. Even roots require nonnegative radicands for real results and return the principal nonnegative root, with the negative root written separately when needed. Odd roots accept any real radicand and return the single real root that matches its sign. Negative radicands under even roots lead to complex numbers, while negative radicands under odd roots remain real. When these differences are kept in mind, radical expressions with even and odd indices can be evaluated and simplified correctly.
-[/llm-response]
+[/detailed-explanation]
 
 
 

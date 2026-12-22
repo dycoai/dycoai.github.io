@@ -25,7 +25,7 @@ Understand what similar figures and scale factors are, how corresponding angles 
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Similar figures are shapes that have the same overall form but possibly different sizes, meaning their corresponding angles are equal and the lengths of their corresponding sides are proportional. The scale factor is the constant ratio that compares corresponding side lengths between the two figures, written as
 
 \[
@@ -57,7 +57,7 @@ and the two triangles are similar with scale factor 2.5, an enlargement. Checkin
 The ratio of the areas is \( \frac{144}{16} = 9 \), which is the square of the scale factor, since \( 3^2 = 9 \). This shows that a scale factor of 3 multiplies lengths by 3 but multiplies areas by 9, and the same idea extends to volumes, which scale by the cube of the scale factor.
 
 Similar figures and scale factors apply whenever two shapes have the same angles and proportional sides, which for triangles can be checked with angle-angle similarity or by comparing side ratios. The scale factor must be positive, since lengths are positive, and it can be applied in either direction, giving a value greater than 1 for an enlargement and less than 1 for a reduction. Corresponding sides must be matched carefully, since comparing the wrong pair gives an incorrect factor, and the ratio should be the same for every pair of corresponding sides as a check. Areas scale by the square of the scale factor and volumes by its cube, so length ratios cannot be applied directly to areas or volumes. When these conditions are met, the scale factor converts any length in one figure to the matching length in the other, and its powers convert areas and volumes.
-[/llm-response]
+[/detailed-explanation]
 
 
 

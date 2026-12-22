@@ -26,7 +26,7 @@ Define the cube root function, illustrate with a simple example, and state the c
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A cube root function is a function of the form
 
 \[
@@ -68,7 +68,7 @@ These functions hold under clear conditions. The input \(x\) may be any real num
 \]
 
 which is why its graph is symmetric about the origin rather than about the vertical axis. The function is continuous and increasing everywhere, with no breaks, holes, or asymptotes, though its graph flattens near the origin and grows slowly for large inputs. Finally, transformations such as \(f(x) = a\sqrt[3]{x - h} + k\) shift and stretch the basic curve while preserving the unrestricted domain, since the horizontal shift moves the entire real line without introducing any excluded values.
-[/llm-response]
+[/detailed-explanation]
 
 
 

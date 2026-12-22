@@ -26,7 +26,7 @@ Define direct variation, illustrate with a simple example, and state the conditi
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Direct variation describes a relationship in which one quantity is a constant multiple of another, so that as one grows, the other grows in proportion, and as one shrinks, the other shrinks by the same factor. It is written in the form
 
 \[
@@ -56,7 +56,7 @@ y = 15(8) = 120
 dollars—double the hours, double the pay. Checking the ratio confirms the constant: \(\frac{60}{4} = 15\) and \(\frac{120}{8} = 15\), the same value each time, which is exactly what direct variation requires.
 
 Direct variation holds under specific conditions. The relationship must pass through the origin, so when \(x = 0\) the output \(y\) must also be \(0\); if there is a starting amount or fixed fee, the relationship is linear but not direct variation. The constant \(k\) must be fixed and nonzero, since \(k = 0\) would make \(y\) always zero and collapse the relationship to a constant. The two quantities must change together at a steady proportional rate, with no other variables influencing the outcome, which is why the ratio \(\frac{y}{x}\) stays the same across all pairs. Direct variation also assumes the quantities can be measured continuously and that negative values are interpreted sensibly—in the pay example, negative hours have no meaning, so \(x\) is restricted to nonnegative values even though the equation itself is defined for all real numbers. Finally, the graph must be a straight line through the origin, so any curve or any line not passing through the origin signals a different kind of relationship, such as inverse variation or a general linear model with an intercept.
-[/llm-response]
+[/detailed-explanation]
 
 
 

@@ -26,7 +26,7 @@ Understand what whole numbers are, including their general notation and how they
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Whole numbers are the counting numbers together with zero, forming the set \( 0, 1, 2, 3, \ldots \) with no fractions, decimals, or negative values. Their general notation is the set
 
 \[
@@ -66,7 +66,7 @@ and \( -2 \) is not a whole number, which shows that whole numbers are not close
 **Example 6: even and odd whole numbers.** A whole number is even if it is divisible by 2 with no remainder, such as \( 0, 2, 4, \) and \( 6 \), and odd if it leaves a remainder of 1, such as \( 1, 3, 5, \) and \( 7 \). Zero is even because \( 0 \div 2 = 0 \) with no remainder.
 
 In every example the number is identified as a whole number by being nonnegative and having no fractional part, and zero is included as the smallest member of the set. Whole numbers are closed under addition and multiplication but not under subtraction, which is the main difference from integers. They are ordered on the number line with no gaps between consecutive values, and every whole number is either even or odd. The set is infinite, since after any whole number there is always a larger one, and it has a smallest element, namely zero. When these properties are combined, any nonnegative counting number or zero qualifies as a whole number.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

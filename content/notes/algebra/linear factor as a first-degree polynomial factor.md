@@ -28,7 +28,7 @@ Define a linear factor as a first-degree polynomial factor, illustrate with five
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A linear factor is a first-degree polynomial factor, meaning a factor of the form \( x - r \) or more generally \( ax + b \) with \( a \neq 0 \). When a polynomial is written as a product that includes such a factor, that factor corresponds to a zero of the polynomial: the factor \( x - r \) equals zero exactly when \( x = r \), so \( r \) is a zero and the graph crosses or touches the horizontal axis at that point. Linear factors are the simplest building blocks of factored polynomials, and a polynomial of degree \( n \) can have at most \( n \) linear factors when multiplicities are counted.
 
 **Example 1: \( x - 3 \).** This is a linear factor with \( r = 3 \). It equals zero when \( x = 3 \), so any polynomial containing it as a factor has a zero at \( x = 3 \). For instance,
@@ -72,7 +72,7 @@ x^3 - 4x = x(x - 2)(x + 2)
 where the factor \( x \) produces an x-intercept at \( (0, 0) \).
 
 The idea of a linear factor applies to any polynomial that can be factored over the real numbers, with the factor being first-degree and its corresponding zero being the value that makes it equal zero. A linear factor may have a leading coefficient other than 1, as in \( 2x - 1 \), and the zero is still found by setting the factor to zero and solving, giving \( x = \frac{1}{2} \) in that case. Repeated linear factors count as multiple factors, and the exponent on a repeated factor is the multiplicity of the corresponding zero. A polynomial has a linear factor \( x - r \) exactly when \( r \) is a zero of the polynomial, which is the factor theorem, so checking for linear factors is the same as checking for zeros. Not every polynomial has linear factors over the real numbers; some have irreducible quadratic factors such as \( x^2 + 1 \), which produce no real zeros and cannot be broken into real linear factors. When a polynomial is fully factored over the real numbers, it is a product of linear factors and irreducible quadratic factors, with the leading coefficient carried out front.
-[/llm-response]
+[/detailed-explanation]
 
 
 

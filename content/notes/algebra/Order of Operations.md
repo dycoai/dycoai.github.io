@@ -23,7 +23,7 @@ related_topics = []
 Understand what the order of operations is and why a fixed sequence is needed to evaluate expressions unambiguously; then explore this concept through worked examples that show how to apply parentheses, exponents, multiplication and division, and addition and subtraction in the correct priority order step by step.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The order of operations is the agreed sequence for evaluating a mathematical expression so that everyone gets the same result. The standard order is parentheses first, then exponents, then multiplication and division from left to right, and finally addition and subtraction from left to right, often remembered by the acronym PEMDAS. The purpose is to remove ambiguity, since an expression like \( 2 + 3 \cdot 4 \) could otherwise be read as either 20 or 14 depending on which operation is done first; the order of operations fixes the answer as 14. Multiplication and division share the same priority and are done left to right, as do addition and subtraction, so the acronym is a guide to the levels rather than a strict sequence of individual letters.
 
 **Worked example 1: evaluate \( 2 + 3 \cdot 4^2 - 6 \div 2 \).**
@@ -77,7 +77,7 @@ Step 4 — Do addition and subtraction. Subtracting gives
 So the expression evaluates to 34.
 
 In both examples the procedure is the same: work through parentheses first, then exponents, then multiplication and division from left to right, and finally addition and subtraction from left to right. Parentheses override the usual order by forcing whatever is inside them to be done first, and exponents apply only to the number or expression immediately before them unless parentheses group more. Multiplication and division are done left to right rather than multiplication always before division, and the same left-to-right rule applies to addition and subtraction. A common mistake is doing addition before multiplication, which would turn \( 2 + 3 \cdot 4 \) into 20 instead of 14, so each step should be checked against the priority levels. When these steps are followed carefully, the expression has a single unambiguous value.
-[/llm-response]
+[/detailed-explanation]
 
 [alert]
 Learning with AI: read carefully, think critically, and verify thoroughly.

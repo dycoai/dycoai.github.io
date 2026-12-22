@@ -26,7 +26,7 @@ Define the factored form of f(x) = (x + 5)(x − 1)³(x − 3) and explain its f
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The factored form of a polynomial function expresses the polynomial as a product of linear factors, and for \( f(x) = (x+5)(x-1)^3(x-3) \) this form directly reveals the zeros and their multiplicities. Each factor of the form \( (x - r) \) corresponds to a zero at \( x = r \), while the exponent on that factor gives the multiplicity, which describes how the graph behaves at that zero. The degree of the polynomial is the sum of the exponents, and the leading coefficient determines the end behavior, so the factored form packs structural information into a compact expression.
 
 The factor \( x + 5 \) corresponds to the zero \( x = -5 \) with multiplicity 1, meaning the graph crosses the horizontal axis at that point. The factor \( (x - 1)^3 \) corresponds to the zero \( x = 1 \) with multiplicity 3, an odd multiplicity greater than 1, so the graph flattens as it crosses the axis there. The factor \( x - 3 \) corresponds to the zero \( x = 3 \) with multiplicity 1, so the graph crosses the axis at that point as well. The multiplicities are read directly from the exponents:
@@ -42,7 +42,7 @@ f(x) = (x+5)(x-1)^3(x-3)
 \]
 
 Thus the factored form shows at a glance that the polynomial has three distinct zeros, one of which is repeated three times, giving a total of five zeros counted with multiplicity.
-[/llm-response]
+[/detailed-explanation]
 
 
 

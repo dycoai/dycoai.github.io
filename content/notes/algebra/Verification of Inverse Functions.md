@@ -25,7 +25,7 @@ Understand how inverse functions undo each other and learn to verify that two fu
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Verifying that two functions are inverses means checking that they undo each other completely, so that composing them in either order returns the original input. If \( f \) and \( g \) are the two functions, the verification requires showing both
 
 \[
@@ -91,7 +91,7 @@ g(f(x)) = x
 Since both compositions return \( x \), the two functions are verified as inverses, with the cube root defined for all real numbers so no domain restriction is needed.
 
 In both examples the verification follows the same pattern: substitute one function into the other, simplify carefully, and confirm that the result is \( x \) in both orders. Cancellation of opposite operations, such as multiplying and dividing by 2 or cubing and taking a cube root, is what makes the compositions collapse to \( x \). The order of composition matters for the algebra even though both must give \( x \), so each direction is computed separately. Domain restrictions must be checked, since a composition that simplifies to \( x \) only on part of the domain verifies the inverse only there. When both compositions return \( x \) on the appropriate domains, the functions are confirmed as a true inverse pair.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

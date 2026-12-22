@@ -27,7 +27,7 @@ Define a power function with an odd integer exponent, illustrate with a simple e
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A power function with an odd integer exponent has the form \( y = x^n \) where \( n \) is an odd whole number such as 1, 3, 5, and so on. Its defining feature is the symmetry rule \( f(-x) = -f(x) \), meaning a negative input produces the negative of the output for the corresponding positive input, so the graph is symmetric about the origin. The graph passes through the origin when the exponent is positive, and the two ends point in opposite directions, one falling and one rising. These functions are also called odd power functions, and unlike even power functions, their outputs can be positive, negative, or zero.
 
 A simple example is \( y = x^3 \), the basic cubic, where \( n = 3 \) is odd. At \( x = 2 \) the output is 8, and at \( x = -2 \) the output is
@@ -39,7 +39,7 @@ A simple example is \( y = x^3 \), the basic cubic, where \( n = 3 \) is odd. At
 which is exactly the negative of the output for the positive input, confirming origin symmetry. The graph passes through the origin \( (0, 0) \), falls without bound on the left, and rises without bound on the right. A second example is \( y = x^5 \), which is flatter than \( y = x^3 \) near the origin but steeper farther out, while still sharing the same odd symmetry and opposite-end behavior.
 
 The definition holds for any function \( y = x^n \) as long as \( n \) is an odd whole number, meaning \( n = 1, 3, 5, \ldots \); if \( n \) is even, the function has different symmetry and is not an odd power function. The exponent must be a nonnegative whole number, so fractional or negative powers do not qualify. The domain and range are both all real numbers, since every real input is allowed and every real output is achieved. When a coefficient is attached, as in \( y = ax^n \) with \( a \neq 0 \), the function remains odd because the constant scales outputs without breaking symmetry; if \( a > 0 \) the right end rises and the left end falls, and if \( a < 0 \) the directions reverse. Odd power functions are one-to-one on their full domain, so they do have inverse functions, unlike even power functions.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

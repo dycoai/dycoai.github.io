@@ -24,7 +24,7 @@ related_topics = []
 Understand what a solution set is—the complete collection of all values that make an equation or inequality true—and explore its notation and meaning through examples covering finite lists of solutions, a single solution, an empty set, infinitely many solutions, interval notation for inequalities, and repeated solutions listed only once.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A solution set is the collection of all values of the variable that make an equation or inequality true, written using set braces around the list of solutions. Its mathematical notation is
 
 \[
@@ -118,7 +118,7 @@ is true when \( x = 1 \) or \( x = -4 \). Although the factor \( x - 1 \) appear
 which shows that repeated solutions are not repeated in the set notation, even though multiplicity counts toward the degree.
 
 In every example the solution set collects exactly the values that make the statement true, using braces for listed values, \( \varnothing \) for no solutions, and interval notation for ranges of values. The set may be finite, infinite, or empty, and repeated solutions appear only once in the set even when their multiplicity is greater than one. For inequalities, parentheses and brackets show whether endpoints are included, while equations usually produce listed values. When these features are checked, the solution set gives a complete and unambiguous answer to the solving problem.
-[/llm-response]
+[/detailed-explanation]
 
 
 

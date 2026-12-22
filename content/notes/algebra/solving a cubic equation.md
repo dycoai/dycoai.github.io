@@ -42,7 +42,7 @@ It is a sentence fragment because it lacks a main verb, such as "provide," "give
 From a prompt-engineering perspective, the second instruction is perfectly usable. Task instructions do not necessarily need to be grammatically complete sentences, provided that their intended meaning is sufficiently clear and unambiguous.
 [/learning-note]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Solving a cubic equation means finding every value of the variable that makes the equation true when the highest power present is 3. In practice this means rewriting the equation in the general form
 
 \[
@@ -92,7 +92,7 @@ x(x - 2)(x + 2) = 0
 so the real solutions are \( x = 0 \), \( x = 2 \), and \( x = -2 \).
 
 The methods used apply under specific conditions. Factoring out a common factor works whenever every term shares one, as in Example 3 and Example 5, and it should always be tried first because it simplifies everything else. The difference and sum of cubes patterns apply only when the equation has exactly two terms that are perfect cubes with opposite signs, as in Example 1 and Example 4. The rational root theorem, which tests whole-number and fractional divisors of the constant term over divisors of the leading coefficient, applies to any cubic with integer coefficients, but it only finds rational roots, so it must be paired with synthetic division to reduce the cubic to a quadratic and then with the quadratic formula or factoring for the remaining roots, as in Example 2. Every cubic equation has at least one real root, but not every cubic can be solved by factoring with nice numbers; when no rational root exists and the patterns do not apply, numerical approximation or the cubic formula is required. Before applying any method, the equation must be rearranged so that one side equals zero, since the zero-product property and the factoring patterns all assume a product equal to zero.
-[/llm-response]
+[/detailed-explanation]
 
 
 

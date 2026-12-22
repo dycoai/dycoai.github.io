@@ -23,7 +23,7 @@ related_topics = []
 Understand what the additive identity is, including its general form and why zero is the unique number that leaves any real number unchanged when added to it, and explore this concept through examples covering whole numbers, negatives, fractions, decimals, both orders of addition, and a non-example showing that no other number works.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The additive identity is the number that leaves any other number unchanged when added to it, and that number is zero. Its general mathematical form is
 
 \[
@@ -83,7 +83,7 @@ so zero is its own additive identity, which is consistent with the definition.
 **Example 7: a non-example with another number.** Adding 1 to 7 gives \( 7 + 1 = 8 \), which is not 7, so 1 is not the additive identity. Only zero leaves every number unchanged under addition.
 
 In every example adding zero leaves the original number exactly as it was, whether the number is whole, negative, fractional, or decimal. The property holds for all real numbers and works on either side of the addition because addition is commutative. Zero is the only number with this behavior, since adding any nonzero number changes the value. The additive identity is distinct from the multiplicative identity, which is 1 and leaves numbers unchanged under multiplication instead. When these examples are combined, the pattern is clear: zero is the unique number that can be added to any real number without changing it, which is why it is called the additive identity.
-[/llm-response]
+[/detailed-explanation]
 
 
 

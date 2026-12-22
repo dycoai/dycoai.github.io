@@ -25,7 +25,7 @@ Define discontinuities of rational functions, illustrate with a simple example, 
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A discontinuity of a rational function is a point where the graph is not connected, meaning the function is undefined there or the graph breaks, jumps, or has a hole. Rational functions have the form
 
 \[
@@ -49,7 +49,7 @@ f(x) = \frac{1}{x + 2} \quad \text{for} \quad x \neq 2
 which means \( x = 2 \) is a hole, a single missing point. At \( x = -2 \) the factor does not cancel, so the denominator is zero while the numerator is not, producing a vertical asymptote where the graph shoots off without bound.
 
 The idea holds for any rational function once both the numerator and denominator are fully factored, with discontinuities located exactly at the zeros of the denominator. A factor that appears in the denominator but not the numerator produces a vertical asymptote, while a factor that appears in both produces a hole at that x-value, since the cancellation removes the division by zero but leaves the original function undefined there. A factor that appears more times in the denominator than in the numerator still produces a vertical asymptote, and repeated factors can change how the graph approaches the asymptote without changing its location. The function's domain excludes every zero of the denominator, whether the discontinuity is a hole or an asymptote, so the domain is all real numbers except those values. A rational function may have several discontinuities, and each must be checked separately by factoring and comparing the numerator and denominator. If the denominator has no real zeros, as with \( x^2 + 1 \), the function has no discontinuities and its graph is continuous everywhere. When these conditions are met, the factored form identifies each discontinuity as either a hole or a vertical asymptote and gives its exact location.
-[/llm-response]
+[/detailed-explanation]
 
 
 

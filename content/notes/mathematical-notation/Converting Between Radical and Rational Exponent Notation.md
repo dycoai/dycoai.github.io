@@ -24,7 +24,7 @@ related_topics = []
 Understand how to convert between radical notation and rational exponent notation without changing a value's meaning, and explore these procedures through worked examples that show how the radical's index becomes the exponent's denominator and the radicand's power becomes its numerator—and how to reverse the process, evaluate the result, and check domain conditions.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Converting between radical notation and rational exponent notation means rewriting a root as a fractional exponent, or a fractional exponent as a root, without changing the value. To convert from radical notation to rational exponent notation, take the index of the radical as the denominator of the exponent and the power on the radicand as the numerator, writing
 
 \[
@@ -76,7 +76,7 @@ Step 4 — Check the result. Computing the other order gives \( \sqrt[4]{16^3} =
 \]
 
 In both examples the conversion follows the same pattern: the index of the radical becomes the denominator of the exponent, and the power on the radicand becomes the numerator. Converting in the reverse direction uses the denominator as the root index and the numerator as the power, and taking the root before applying the power usually keeps the numbers smaller and easier to handle. The order of root and power does not change the value when both are defined, so \( a^{m/n} = (\sqrt[n]{a})^m = \sqrt[n]{a^m} \). Domain conditions must be checked, since an even index requires a nonnegative base for a real result, while an odd index allows negative bases. When these steps are followed, expressions move freely between radical and rational exponent forms and can be evaluated or simplified in whichever form is more convenient.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

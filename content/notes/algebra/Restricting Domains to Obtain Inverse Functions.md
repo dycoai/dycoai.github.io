@@ -27,7 +27,7 @@ Explain how to restrict a function's domain so it has an inverse, then work thro
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Restricting the domain of a function to obtain an inverse means choosing a smaller set of inputs on which the function is one-to-one, so that each output can be traced back to exactly one input and an inverse function can be defined. The procedure is to identify where the original function fails the horizontal line test, split the domain at the turning point or point of symmetry, keep only one side—usually the side that includes the vertex or the nonnegative inputs—and then find the inverse on that restricted domain by writing \(y = f(x)\), solving for \(x\) in terms of \(y\), and swapping the variable names. The restricted domain of the original function becomes the range of the inverse, and the range of the restricted function becomes the domain of the inverse, so the two functions trade domains and ranges.
 
 **Example 1: Restricting a quadratic.** Consider
@@ -119,7 +119,7 @@ g(g^{-1}(x)) = \left(\sqrt{x - 1} + 3 - 3\right)^2 + 1 = (x - 1) + 1 = x \quad \
 Both compositions return the original input on the appropriate domains, confirming the inverse is correct.
 
 Restricting the domain applies whenever the original function is not one-to-one on its full domain but becomes one-to-one on a smaller piece, which is typical for even-degree polynomials, absolute values, and other functions with turning points. The restriction must be chosen so the function is strictly increasing or strictly decreasing on the kept interval, and the split is usually made at the vertex or point of symmetry so that the piece includes the turning point. The restricted domain becomes the range of the inverse, and the range of the restricted function becomes the domain of the inverse, so the square root in the inverse carries the restriction along with it. When solving for \(x\), the sign of the root must be chosen to match the restriction—nonnegative for a right-half restriction, nonpositive for a left-half restriction—since choosing the wrong sign produces the inverse of the other branch. Finally, the inverse should always be checked by composition on the restricted domains, because the algebra alone can produce a formula that is valid only on part of the intended interval.
-[/llm-response]
+[/detailed-explanation]
 
 
 

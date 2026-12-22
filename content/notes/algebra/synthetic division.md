@@ -29,7 +29,7 @@ Define synthetic division, illustrate with a simple example, and state when the 
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Synthetic division is a shortcut method for dividing a polynomial by a linear binomial of the form \( x - r \), using only the coefficients rather than the full expressions. The method writes the coefficients of the dividend in a row, places the value \( r \) to the left, brings down the first coefficient, then repeatedly multiplies by \( r \) and adds to the next coefficient until the row is finished. The bottom row gives the coefficients of the quotient, and the final number is the remainder. It produces the same result as long division but with far less writing, because the variable parts are implied by position rather than written out.
 
 A simple example is dividing \( x^2 - 5x + 6 \) by \( x - 2 \), so \( r = 2 \) and the coefficients are \( 1, -5, 6 \):
@@ -47,7 +47,7 @@ x^2 - 5x + 6 = (x - 2)(x - 3)
 As a check, the remainder 0 matches \( f(2) = 4 - 10 + 6 = 0 \), confirming that \( x - 2 \) is a factor.
 
 Synthetic division applies only when the divisor is linear with leading coefficient exactly 1, written as \( x - r \), where \( r \) can be positive, negative, zero, fractional, or decimal. If the divisor has a leading coefficient other than 1, such as \( 2x + 1 \), synthetic division cannot be used directly and long division or a preliminary adjustment is required. The dividend must be written in descending order with zero coefficients inserted for any missing powers, as in \( x^3 - 8 \) where the \( x^2 \) and \( x \) coefficients are both zero, or the columns will misalign and the result will be wrong. The method works for dividends of any degree 1 or higher, and the quotient's degree is always one less than the dividend's degree when the divisor is linear. The final number in the bottom row is the remainder, which equals the dividend evaluated at \( r \), so a final zero confirms that the divisor is a factor and \( r \) is a zero of the polynomial. The procedure can be repeated to divide further, which is how it is used to factor higher-degree polynomials completely once one zero is known. Because only coefficients are manipulated, sign errors are the most common mistake, especially when \( r \) is negative, since subtracting a negative value in the divisor becomes adding a positive value in the setup.
-[/llm-response]
+[/detailed-explanation]
 
 
 
@@ -64,7 +64,7 @@ Explain synthetic division of polynomials, work through an example, and state wh
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Synthetic division is a shortcut method for dividing a polynomial by a linear binomial of the form \( x - r \), using only the coefficients instead of the full variable expressions. It arranges the dividend's coefficients in a row, places \( r \) to the left, brings down the first coefficient, then repeatedly multiplies by \( r \) and adds to the next coefficient until the row is complete. The bottom row gives the quotient's coefficients, and the final number is the remainder. It produces exactly the same result as long division but with much less writing, since the powers of \( x \) are implied by position rather than written out.
 
 **Worked example: divide \( 2x^3 - 3x^2 - 8x + 4 \) by \( x - 2 \).**
@@ -108,7 +108,7 @@ Step 6 — Read the result. The bottom row is \( 2, 1, -6, -8 \). The last numbe
 As a check, the remainder \( -8 \) equals the dividend evaluated at \( x = 2 \), since \( 16 - 12 - 16 + 4 = -8 \), and a nonzero remainder confirms that \( x - 2 \) is not a factor.
 
 Synthetic division applies only when the divisor is linear with leading coefficient exactly 1, written as \( x - r \), where \( r \) may be positive, negative, zero, fractional, or decimal. If the divisor has a leading coefficient other than 1, such as \( 2x + 1 \), synthetic division cannot be used directly, and long division or a preliminary adjustment is required. The dividend must be written in descending order with zero coefficients inserted for any missing powers, as in \( x^3 - 8 \), which becomes coefficients \( 1, 0, 0, -8 \), or the columns will misalign and the result will be wrong. The method works for dividends of any degree 1 or higher, and the quotient's degree is always one less than the dividend's degree when the divisor is linear. The final number in the bottom row is the remainder, which equals the dividend evaluated at \( r \), so a final zero confirms that the divisor is a factor and that \( r \) is a zero of the polynomial. Sign errors are the most common mistake, especially when \( r \) is negative, since subtracting a negative in the divisor becomes adding a positive in the setup.
-[/llm-response]
+[/detailed-explanation]
 
 
 [learning-note title="Learning Note"]
@@ -120,7 +120,7 @@ Synthetic division applies only when the divisor is linear with leading coeffici
 Explain synthetic division of higher-degree polynomials, work through an example, and state when the method applies.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Using synthetic division to divide higher-degree polynomials is the same shortcut method used for quadratics and cubics, extended to dividends of degree 4 or more. It divides a polynomial by a linear binomial of the form \( x - r \), working only with the coefficients, and it becomes especially valuable for higher degrees because long division would require many more rows of writing. The method arranges the dividend's coefficients in a row, places \( r \) to the left, brings down the first coefficient, then repeatedly multiplies by \( r \) and adds to the next coefficient. The bottom row gives the quotient's coefficients, one degree lower than the dividend, and the final number is the remainder.
 
 **Worked example: divide \( x^5 - 4x^4 + 3x^3 - 2x^2 + 7x - 6 \) by \( x - 3 \).**
@@ -176,7 +176,7 @@ x^5 - 4x^4 + 3x^3 - 2x^2 + 7x - 6 = (x - 3)(x^4 - x^3 + 0x^2 - 2x + 1) - 3
 As a check, the remainder \( -3 \) equals the dividend evaluated at \( x = 3 \), since \( 243 - 324 + 81 - 18 + 21 - 6 = -3 \), and the nonzero remainder confirms that \( x - 3 \) is not a factor.
 
 The method applies only when the divisor is linear with leading coefficient exactly 1, written as \( x - r \), where \( r \) may be positive, negative, zero, fractional, or decimal. If the divisor has a leading coefficient other than 1, such as \( 2x + 1 \), synthetic division cannot be used directly, and long division or a preliminary adjustment is required. The dividend must be written in descending order with zero coefficients inserted for any missing powers, as in \( x^5 + 2x^2 - 1 \), which becomes coefficients \( 1, 0, 0, 2, 0, -1 \), or the columns will misalign and the result will be wrong. Higher-degree dividends are where the method saves the most effort, since long division would require one row per term, but the procedure is identical to the quadratic and cubic cases. The quotient's degree is always one less than the dividend's degree when the divisor is linear, so a degree-5 dividend produces a degree-4 quotient. The final number in the bottom row is the remainder, which equals the dividend evaluated at \( r \), so a final zero confirms that the divisor is a factor and that \( r \) is a zero of the polynomial. A zero remainder also means the quotient can be divided again by the same or another linear factor, which is how synthetic division is used repeatedly to factor a higher-degree polynomial completely once one zero is known. Sign errors are the most common mistake, especially when \( r \) is negative, since subtracting a negative in the divisor becomes adding a positive in the setup, and every multiplication-and-add step should be checked.
-[/llm-response]
+[/detailed-explanation]
 
 
 

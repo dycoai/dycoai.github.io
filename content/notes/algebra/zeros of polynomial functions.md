@@ -27,7 +27,7 @@ Define polynomial zeros and illustrate with a simple example.
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The zeros of a polynomial function are the values of the variable that make the function equal zero; in other words, if \( f(x) \) is a polynomial, then a zero is any number \( x = c \) such that \( f(c) = 0 \). These zeros are also called roots or solutions of the polynomial equation, and they correspond to the points where the graph of the polynomial crosses or touches the horizontal axis. Finding zeros often involves factoring the polynomial, using the quadratic formula, or applying other algebraic techniques, and the number of real zeros cannot exceed the degree of the polynomial.
 
 For example, consider the polynomial function \( f(x) = x^2 - 4 \). To find its zeros, we set the function equal to zero and solve for \( x \):
@@ -43,7 +43,7 @@ Factoring the difference of squares gives:
 \]
 
 Setting each factor equal to zero yields \( x = 2 \) and \( x = -2 \), so the polynomial has two real zeros, meaning its graph crosses the horizontal axis at those two points.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

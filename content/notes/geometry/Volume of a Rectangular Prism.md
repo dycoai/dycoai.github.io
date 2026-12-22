@@ -24,7 +24,7 @@ related_topics = []
 Understand how to use the volume formula for a rectangular prism, \( V = lwh \), by multiplying the three dimensions to compute the volume or by dividing the volume by the base area to find a missing dimension, as shown through worked examples that work through each calculation step and verify the result in cubic units.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The formula for the volume of a rectangular prism gives the amount of three-dimensional space inside the box-shaped solid, found by multiplying its length, width, and height. Its general mathematical form is
 
 \[
@@ -80,7 +80,7 @@ h = \frac{180}{30} = 6
 so the height of the rectangular prism is 6 inches, and checking gives \( V = (6)(5)(6) = 180 \) cubic inches, matching the given volume.
 
 In both examples the volume formula is used either to compute the volume from the three dimensions or to solve for a missing dimension when the volume and the other two dimensions are known. Multiplying the length and width first gives the base area, and multiplying that by the height gives the volume, while dividing the volume by the base area recovers the height. All dimensions must be in matching units so the volume comes out in cubic units. When these steps are followed, volume problems are solved accurately and the result is verified.
-[/llm-response]
+[/detailed-explanation]
 
 
 

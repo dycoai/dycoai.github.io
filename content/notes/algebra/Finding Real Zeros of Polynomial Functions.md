@@ -24,7 +24,7 @@ Understand what it means to find the real zeros of a polynomial function within 
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Finding the real zeros of a polynomial function within a given interval means locating every value of \( x \) inside that interval where the polynomial equals zero, without worrying about zeros outside it. The interval narrows the search, so the task is to determine which of the polynomial's real roots actually fall within the specified range. The usual tools are factoring to find candidate zeros, testing them with substitution or synthetic division, and using the intermediate value theorem to confirm that a sign change between the interval's endpoints guarantees at least one zero inside. A zero counts if it lies within the interval, including an endpoint when the interval is closed, and repeated zeros are counted at their location.
 
 **Worked example 1: find the real zeros of \( f(x) = x^2 - 5x + 6 \) in the interval \( [0, 4] \).**
@@ -68,7 +68,7 @@ x = 2 \quad \text{and} \quad x = 3
 \]
 
 In both examples the procedure is the same: factor or otherwise find the polynomial's real zeros, then discard any that fall outside the given interval and keep those inside, including endpoints when the interval is closed. The intermediate value theorem provides a check by confirming sign changes across the interval, since a continuous polynomial that is positive at one point and negative at another must cross zero somewhere between them. A zero exactly at an endpoint counts when the interval is closed and is excluded when the interval is open. When the polynomial has no zeros inside the interval, the answer is simply that there are none, even if the polynomial has zeros elsewhere. The factored form is the most reliable route when it is available, and the theorem is the fallback when factoring is difficult.
-[/llm-response]
+[/detailed-explanation]
 
 
 

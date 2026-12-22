@@ -25,7 +25,7 @@ Define a matrix’s column space, row space, and null space, and illustrate each
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 ## Column Space
 
 The column space of a matrix is the set of all possible linear combinations of its column vectors. When you multiply a matrix by a vector, the result is always a combination of the matrix's columns, so the column space tells you every output vector the matrix can produce. For a matrix with real number entries, the column space is a subspace of the space of all real column vectors with as many entries as the matrix has rows. To find the column space, you identify which columns are pivot columns after row reduction, and those pivot columns from the original matrix form a basis for the column space.
@@ -127,7 +127,7 @@ A basis for the null space is the single vector
 \]
 
 The null space is the set of all scalar multiples of this vector, which is a line through the origin in two-dimensional space.
-[/llm-response]
+[/detailed-explanation]
 
 [alert]
 Learning with AI: read carefully, think critically, and verify thoroughly.

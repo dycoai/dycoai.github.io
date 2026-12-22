@@ -24,7 +24,7 @@ related_topics = []
 Understand how to graph an equation by plotting points—choosing convenient input values, computing the matching outputs to form ordered pairs, plotting those pairs in the coordinate plane, and connecting them with the appropriate line or curve—and explore this procedure through worked examples that show a linear equation graphed as a straight line and a quadratic equation graphed as a smooth parabola.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Graphing an equation by plotting points means finding enough solution pairs \( (x, y) \) to make the shape of the graph clear, plotting them in the coordinate plane, and then connecting them with the appropriate line or curve. The procedure is to build a small table of values by choosing convenient inputs for \( x \), computing the matching outputs for \( y \) from the equation, plotting each ordered pair, and joining the points smoothly. The purpose is to turn an algebraic equation into a visual graph so its shape, intercepts, and behavior become easy to see, and plotting points works for any equation, whether linear, quadratic, or more complicated, though more points are usually needed for curved graphs.
 
 **Worked example 1: graph the equation \( y = -x + 4 \) by plotting points.**
@@ -104,7 +104,7 @@ Step 4 — Plot the points. Plot each ordered pair in the coordinate plane, noti
 Step 5 — Connect the points. Since the equation is quadratic, join the plotted points with a smooth U-shaped curve rather than straight segments. The vertex is \( (0, -2) \), the lowest point, and the graph crosses the x-axis near \( x = -1.41 \) and \( x = 1.41 \), so the parabola opens upward and is symmetric about the y-axis.
 
 In both examples the procedure is the same: choose convenient input values, compute the matching outputs to form ordered pairs, plot each pair in the coordinate plane, and connect the points with the shape that matches the equation—a straight line for a linear equation and a smooth curve for a quadratic. Plotting more points gives a more accurate graph, and choosing inputs on both sides of the vertex or intercepts helps reveal symmetry and shape. The intercepts and the direction of opening or slope become visible once the points are plotted and connected. When these steps are followed, the graph of an equation is drawn accurately and its main features are easy to read.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

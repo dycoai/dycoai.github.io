@@ -31,7 +31,7 @@ Define the divisor in polynomial division, illustrate with a simple example, and
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The divisor in polynomial division is the polynomial you are dividing by, the one that tells how large each piece is when the dividend is broken up. If you divide \( f(x) \) by \( d(x) \), then \( d(x) \) is the divisor, \( f(x) \) is the dividend, and the division produces a quotient \( q(x) \) and a remainder \( r(x) \) satisfying
 
 \[
@@ -49,7 +49,7 @@ x^2 + 3x + 2 = (x + 1)(x + 2)
 Because the remainder is zero, the divisor is a factor of the dividend. If instead you divide \( x^2 + 3x + 2 \) by \( x + 2 \), the divisor changes, the quotient becomes \( x + 1 \), and the remainder is again 0, showing that both \( x + 1 \) and \( x + 2 \) are divisors that divide the same dividend evenly.
 
 The role of the divisor holds for any polynomial division as long as the divisor is a nonzero polynomial, since division by the zero polynomial is undefined and no quotient or remainder can be produced. The divisor's degree must not exceed the dividend's degree for the division to yield a nonzero quotient; if the divisor's degree is larger, the quotient is zero and the remainder is the entire dividend. The remainder is always either zero or a polynomial of strictly smaller degree than the divisor, which is what guarantees the process terminates. When the divisor is linear, written as \( x - r \), the remainder is a constant equal to the dividend evaluated at \( x = r \), which is the remainder theorem and the basis for synthetic division. Synthetic division can replace long division only when the divisor is linear with leading coefficient 1, so a divisor like \( 2x + 1 \) requires long division or a preliminary adjustment. The divisor's coefficients may be positive, negative, fractional, or decimal, and missing powers in the divisor, such as the \( x \) term in \( x^2 + 1 \), should be written with zero coefficients to keep the columns aligned. A divisor that leaves a zero remainder is a factor of the dividend, while a nonzero remainder means the divisor does not divide the dividend evenly but still relates to it through the remainder equation.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

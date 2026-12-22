@@ -27,7 +27,7 @@ Explain division of a polynomial by a binomial, work through an example, and sta
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Dividing a polynomial by a binomial means rewriting the polynomial as the product of the binomial and a quotient, plus a possible remainder. When the binomial is linear, such as \( x - r \), the division can be done with long division or the faster synthetic division, and the result takes the form
 
 \[
@@ -51,7 +51,7 @@ Step 1: bring down the 2. Step 2: multiply \( 2 \times 2 = 4 \), write it under 
 As a check, the remainder 7 equals \( f(2) = 16 - 12 + 8 - 5 = 7 \), and since the remainder is not zero, \( x - 2 \) is not a factor.
 
 The method applies whenever you divide a polynomial by a nonzero binomial, with long division working for any binomial such as \( x + 3 \) or \( 2x - 1 \) and synthetic division working only when the binomial is linear with leading coefficient 1, written as \( x - r \). The polynomial's degree must be at least 1, and the divisor's degree must be no larger than the dividend's, though if it is larger the quotient is zero and the remainder is the original polynomial. The remainder is always a constant when dividing by a linear binomial, since the remainder must have smaller degree than the divisor, and it equals the polynomial evaluated at the value that makes the binomial zero. If the remainder comes out zero, the binomial is a factor, which confirms a zero of the polynomial and connects directly to factoring and to finding x-intercepts. Coefficients may be positive, negative, fractional, or decimal, but synthetic division requires writing them carefully in order and including zeros for any missing powers, as in \( x^3 + 2 \) where the \( x^2 \) and \( x \) coefficients are both zero.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

@@ -27,7 +27,7 @@ Define horizontal asymptotes of rational functions, illustrate with a simple exa
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A horizontal asymptote of a rational function is a horizontal line \(y = L\) that the graph approaches ever more closely as the input grows very large in either the positive or negative direction, describing the function's long-run behavior rather than any point it actually reaches. It arises from comparing the degrees of the numerator and denominator: the leading terms dominate for large inputs, so their ratio determines the limiting height. The graph may cross a horizontal asymptote at finite points, unlike a vertical asymptote, and the line describes only where the curve settles at the far left and far right.
 
 A simple example makes this concrete. Consider
@@ -63,7 +63,7 @@ g(x) \to 0 \ \text{as} \ x \to \pm\infty
 giving the horizontal asymptote \(y = 0\).
 
 These asymptotes follow clear conditions. The function must be a rational function with its numerator and denominator written in standard form, since the degrees are read from the highest powers present. When the numerator's degree is less than the denominator's, the horizontal asymptote is \(y = 0\). When the two degrees are equal, the asymptote is the ratio of the leading coefficients, as in the first example. When the numerator's degree is exactly one more than the denominator's, there is no horizontal asymptote but a slant asymptote instead, and when the numerator's degree exceeds the denominator's by two or more, the graph grows without bound and has no horizontal or slant asymptote. Any shared factors should be canceled before comparing degrees, since canceling can lower the effective degrees and change the asymptote. The asymptote describes behavior only as \(x \to \pm\infty\) and says nothing about the graph near the origin or near vertical asymptotes, and the graph may cross the horizontal line at finite inputs even though it approaches it at the far ends. Finally, a rational function has at most one horizontal asymptote, since the leading-term ratio is a single fixed value, and the same line governs both the positive and negative directions.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

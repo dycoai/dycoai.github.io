@@ -25,7 +25,7 @@ related_topics = []
 Understand what the distance formula is and why it follows from the Pythagorean theorem, and explore this formula through worked examples that show how to subtract the x-coordinates and y-coordinates, square each difference, add the squares, and take the square root—while handling negative differences and simplifying the result.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The distance formula gives the straight-line distance between two points in the coordinate plane, and it is a direct application of the Pythagorean theorem. Its general mathematical form is
 
 \[
@@ -95,7 +95,7 @@ d = \sqrt{61}
 which is approximately \( 7.81 \) units.
 
 In both examples the procedure is the same: identify the two coordinate pairs, subtract the x-coordinates and the y-coordinates separately, square each difference, add the squares, and take the square root. Subtracting a negative coordinate becomes addition, and squaring removes the sign of any negative difference, so the distance is always nonnegative. The order of the two points does not matter because the differences are squared, and the result should be simplified when the number under the root has a perfect square factor. When these steps are followed, the straight-line distance between any two points is found accurately.
-[/llm-response]
+[/detailed-explanation]
 
 
 

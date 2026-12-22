@@ -30,7 +30,7 @@ State the factor theorem, illustrate with five examples, and state the condition
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The Factor Theorem states that a polynomial \(f(x)\) has a factor \(x - c\) exactly when \(f(c) = 0\), meaning the value of the polynomial at \(c\) is zero. In other words, if substituting \(c\) into the polynomial gives zero, then \(x - c\) divides the polynomial evenly with no remainder, and conversely if \(x - c\) is a factor then \(f(c)\) must equal zero. This makes the theorem a practical test: instead of dividing to check whether something is a factor, you simply evaluate the polynomial at the candidate value.
 
 **Example 1: Confirming a factor.** Show that \(x - 2\) is a factor of \(f(x) = x^3 - 5x^2 + 8x - 4\). Evaluate at \(c = 2\):
@@ -80,7 +80,7 @@ f(1) = 1 - 3 + 3 - 1 = 0
 So \(x - 1\) is a factor. Dividing gives \((x - 1)^2(x - 1)\), confirming the factor repeats three times. The variable \(x\) is the polynomial's input, and \(c = 1\) is the root whose multiplicity we are checking.
 
 The Factor Theorem applies whenever the polynomial \(f(x)\) is a genuine polynomial with real or complex coefficients and the candidate factor has the linear form \(x - c\), that is, a variable term with coefficient \(1\). If the factor is \(ax - b\) with \(a \neq 1\), rewrite it as \(a\left(x - \tfrac{b}{a}\right)\) and test the value \(c = \tfrac{b}{a}\); a zero result confirms that \(x - \tfrac{b}{a}\), and hence \(ax - b\), is a factor. The theorem tells you only whether a given linear expression is a factor, not what the remaining quotient is, so after confirming a factor you still need division to find the rest. It also requires the polynomial to be written in standard form with all powers accounted for, using \(0\) for any missing terms, and it does not by itself find candidate values of \(c\)—those typically come from the rational root test or from inspection.
-[/llm-response]
+[/detailed-explanation]
 
 
 

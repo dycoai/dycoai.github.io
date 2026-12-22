@@ -27,7 +27,7 @@ Understand what the continuous number line is and how it relates one-to-one with
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The continuous number line is a straight line on which every real number has exactly one position, with zero marked somewhere in the middle, positive numbers to the right, and negative numbers to the left. It is called continuous because it has no gaps or breaks: between any two points on the line there are infinitely many other points, and every point corresponds to exactly one real number. The relationship to real numbers is one-to-one, meaning each real number maps to a single point and each point represents a single real number, which is why the real numbers are often described as filling the line completely. The rational and irrational numbers together occupy the line, with the irrationals filling the spaces the rationals leave behind, so the line is unbroken from negative infinity to positive infinity.
 
 **Example 1: integers as marked points.** The integers \( -2, -1, 0, 1, 2 \) appear as evenly spaced marks on the line, with 0 in the middle and positive integers to the right. The distance between consecutive integers is the same everywhere, which is why the integers form a regular grid on the line even though they are only a small subset of the real numbers.
@@ -57,7 +57,7 @@ which shows how the line supports measurement as well as ordering.
 **Example 7: a point that is not on the line.** The square root of \( -1 \) has no position on the real number line, since no real number squares to a negative result. This shows that the line represents only the real numbers, and numbers such as \( i \) lie outside it in the complex plane.
 
 In every example the number corresponds to exactly one point on the line, and the line has no gaps because the rationals and irrationals together fill it completely. Integers mark regular positions, fractions and irrationals fill the spaces between them, and the halving of intervals shows that infinitely many points lie between any two points. Ordering follows left-to-right position, and distance is measured by absolute value, so the line supports both comparison and measurement. The one-to-one correspondence between points and real numbers is what makes the number line a complete picture of the real number system. Numbers such as \( \sqrt{-1} \) have no place on the line, which is why the complex numbers require a different setting. When these properties are combined, the continuous number line gives a complete geometric representation of all real numbers, with every point accounted for and no gaps remaining.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

@@ -25,7 +25,7 @@ related_topics = []
 Understand what the probability of a simple event is, including its general form and the idea that it measures how likely an event is by comparing favorable outcomes to all equally likely outcomes; then explore this through worked examples that show how to count outcomes, apply the formula, and simplify the result.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The probability of a simple event is a number between 0 and 1 that measures how likely that event is, found by dividing the number of favorable outcomes by the total number of equally likely outcomes. Its general form is
 
 \[
@@ -75,7 +75,7 @@ P(\text{red}) = \frac{1}{2}
 So the probability of drawing a red card is \( \frac{1}{2} \), or 50 percent.
 
 In both examples the procedure is the same: count the total number of equally likely outcomes, count the number of outcomes that satisfy the event, divide the favorable count by the total count, and simplify the resulting fraction. The formula requires equally likely outcomes, so it applies to fair dice, fair coins, and well-shuffled decks but not to biased situations where some outcomes are more likely than others. The probability is always between 0 and 1, and a result greater than 1 or negative signals a counting error. The same fraction can be written as a decimal or a percent, so \( \frac{1}{2} \) is the same as 0.5 or 50 percent. When the event involves several favorable outcomes, they are all counted together in the numerator, while the denominator always counts every possible outcome exactly once. When these steps are followed, the probability of the simple event is found exactly and in simplest form.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

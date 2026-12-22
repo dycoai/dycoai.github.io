@@ -24,7 +24,7 @@ related_topics = []
 Understand what the complex plane is—a coordinate plane where the horizontal real axis shows the real part and the vertical imaginary axis shows the imaginary part—and how a complex number \( a + bi \) is represented as the point \( (a, b) \), as shown through worked examples that locate complex numbers by moving along the real axis and then parallel to the imaginary axis, and identify the quadrant from the signs of the two parts.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The complex plane is a coordinate plane used to represent complex numbers as points, with the horizontal axis showing the real part and the vertical axis showing the imaginary part. A complex number written as
 
 \[
@@ -66,7 +66,7 @@ Step 4 — Move parallel to the imaginary axis. Since the imaginary part is \( -
 Step 5 — Mark and interpret the point. Mark the point \( (-2, -1) \) and label it \( -2 - i \). Because both the real and imaginary parts are negative, the point lies in the third quadrant of the complex plane.
 
 In both examples the complex number \( a + bi \) is plotted as the ordered pair \( (a, b) \), with the real part giving the horizontal position and the imaginary part giving the vertical position. Starting at the origin and moving along the real axis first, then parallel to the imaginary axis, locates the point accurately, and the signs of the two parts determine the quadrant. Numbers on the real axis have imaginary part zero, numbers on the imaginary axis have real part zero, and the origin represents zero. When these steps are followed, any complex number is represented accurately as a point in the complex plane.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

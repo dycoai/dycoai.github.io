@@ -32,7 +32,7 @@ Understand what the Pythagorean theorem states—that in a right triangle, the s
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The Pythagorean theorem states that in a right triangle, the square of the length of the hypotenuse equals the sum of the squares of the lengths of the two legs. Its general mathematical form is
 
 \[
@@ -102,7 +102,7 @@ b = \sqrt{144} = 12
 So the missing leg is 12 inches, and checking gives \(5^2 + 12^2 = 25 + 144 = 169 = 13^2\), confirming the result.
 
 In both examples the Pythagorean theorem is applied by identifying the hypotenuse as the side opposite the right angle and the two legs as the sides forming the right angle, substituting the known lengths into \(a^2 + b^2 = c^2\), and solving for the missing side. When the hypotenuse is unknown, the squares of the legs are added and the positive square root is taken; when a leg is unknown, the square of the other leg is subtracted from the square of the hypotenuse before taking the positive square root. Lengths are always positive, so only the positive square root is kept. When these steps are followed, missing side lengths of right triangles are found accurately and the results are verified.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

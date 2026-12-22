@@ -26,7 +26,7 @@ Work through three examples of finding polynomial roots.
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 # Three Concrete Examples of Finding Roots
 
 ## Section 1: Factoring a Quadratic by Inspection
@@ -96,7 +96,7 @@ x + 3 = \pm 2.
 \]
 
 Solving the two linear equations \(x + 3 = 2\) and \(x + 3 = -2\) yields \(x = -1\) and \(x = -5\). As a check, substituting \(x = -1\) gives \((-1)^2 + 6(-1) + 5 = 1 - 6 + 5 = 0\), and substituting \(x = -5\) gives \(25 - 30 + 5 = 0\). The roots are therefore \(x = -1\) and \(x = -5\), and the intermediate form \((x+3)^2 = 4\) confirms that the parabola's vertex sits at \((-3, -4)\), consistent with the roots being symmetric about \(x = -3\).
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

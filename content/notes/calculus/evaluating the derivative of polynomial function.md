@@ -20,15 +20,13 @@ related_topics = []
 
 
 
-
-
 [learning-task title="Learning Task"]
 Explain how to use the derivative of f(x) = (x − 1)²(x + 2) to find its turning points, working through each calculation step.
 [/learning-task]
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Evaluating the derivative of a polynomial function to find its turning points means computing the derivative and then solving for where that derivative equals zero, because at a turning point the graph stops rising and starts falling, or stops falling and starts rising, so its slope is momentarily zero. The abstract procedure is: first, write the polynomial in expanded general form so it is a sum of power terms; second, differentiate it term by term using the power rule; third, set the derivative equal to zero to form an equation; fourth, solve that equation for the variable to get the candidate turning-point locations; and fifth, check that the derivative actually changes sign at each candidate, since a zero slope alone does not guarantee a turning point. For a polynomial written as
 
 \[
@@ -88,7 +86,7 @@ f(-1) = (-2)^2 (1) = 4, \quad f(1) = (0)^2 (3) = 0
 \]
 
 So the polynomial has a local maximum at \( (-1, 4) \) and a local minimum at \( (1, 0) \), which are exactly its two turning points.
-[/llm-response]
+[/detailed-explanation]
 
 
 

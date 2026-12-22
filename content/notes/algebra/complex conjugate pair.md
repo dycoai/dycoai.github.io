@@ -26,7 +26,7 @@ Define complex conjugate pairs and illustrate with examples.
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A **complex conjugate pair** is a pair of complex numbers that have the same real part but opposite imaginary parts. If one number is written as \(a + bi\) (where \(a\) and \(b\) are real numbers and \(i\) is the imaginary unit with \(i^2 = -1\)), then its complex conjugate is \(a - bi\). The two numbers are "mirror images" of each other across the real number line. Complex conjugate pairs matter because they often appear together as solutions to real-world equations, especially quadratic equations with real coefficients.
 
 **Example 1: A basic pair.**  
@@ -64,7 +64,7 @@ Take \(1 + 2i\) and its conjugate \(1 - 2i\). Multiplying them,
 \]
 
 The imaginary terms cancel, leaving the real number 5. This "difference of squares" pattern, \((a + bi)(a - bi) = a^2 + b^2\), is one reason conjugate pairs are useful: they turn complex expressions into real ones.
-[/llm-response]
+[/detailed-explanation]
 
 
 

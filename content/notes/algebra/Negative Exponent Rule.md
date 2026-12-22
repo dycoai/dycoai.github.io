@@ -24,7 +24,7 @@ Understand what the negative exponent rule is and why it produces a reciprocal r
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The negative exponent rule states that a nonzero base raised to a negative exponent equals the reciprocal of the base raised to the corresponding positive exponent. Its general mathematical form is
 
 \[
@@ -84,7 +84,7 @@ so the coefficient stays in the numerator while only the variable part with the 
 **Example 7: zero as a base.** The expression \( 0^{-2} \) is undefined, since it would require dividing by \( 0^2 = 0 \). This shows that the condition \( a \neq 0 \) is essential, and the rule applies only to nonzero bases.
 
 In every example a negative exponent is rewritten as a reciprocal with a positive exponent, whether the base is a whole number, a fraction, a negative number, or a variable. A negative exponent on a fraction flips the fraction, and a negative exponent in the denominator moves the power to the numerator with a positive exponent. Coefficients stay in place while only the variable part with the negative exponent moves, and the base must never be zero. The rule is used constantly to rewrite expressions with positive exponents and to simplify algebraic fractions. When these examples are compared, the pattern is clear: a negative exponent means take the reciprocal and make the exponent positive.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

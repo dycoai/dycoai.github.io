@@ -32,7 +32,7 @@ Understand what the union and intersection of solution sets are—union combinin
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The union of two solution sets is the set of all values that belong to at least one of the sets, written with the symbol \(\cup\). Its mathematical notation is
 
 \[
@@ -104,7 +104,7 @@ A \cap B = \varnothing
 which shows that disjoint sets have no common elements and their intersection contains nothing.
 
 In both examples the union combines all values from either solution set, matching the logical "or," while the intersection keeps only the values common to both sets, matching the logical "and." Overlapping sets merge under union and share a smaller overlapping set under intersection, while disjoint sets keep both pieces under union and give the empty set under intersection. Endpoints are handled according to the brackets and parentheses of the original solution sets. When these operations are applied, unions and intersections of solution sets are written correctly and membership in the resulting set is clear.
-[/llm-response]
+[/detailed-explanation]
 
 
 

@@ -23,7 +23,7 @@ related_topics = []
 Understand what equivalent equations are—equations that share exactly the same solution set—and why this idea matters for solving equations step by step, and explore this concept through examples that show how valid operations produce equivalent equations, while operations such as squaring both sides can introduce extra solutions and break equivalence.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Equivalent equations are equations that have exactly the same solution set, meaning every value that makes one equation true also makes the other true, and no value works for one without working for the other. In general mathematical terms, two equations are equivalent when
 
 \[
@@ -61,7 +61,7 @@ x^2 = 9
 whose solution set is \( \{-3, 3\} \), since both \( 3^2 = 9 \) and \( (-3)^2 = 9 \). Squaring both sides of \( x = 3 \) produced \( x^2 = 9 \), which added the extraneous solution \( x = -3 \), so the two equations are not equivalent because their solution sets differ. This shows that squaring both sides can introduce extra solutions, and every candidate from the squared equation must be checked in the original.
 
 In both examples equivalence is judged by comparing solution sets, not by how the equations look. Valid operations such as adding, subtracting, multiplying, or dividing both sides by the same nonzero quantity preserve the solution set and produce equivalent equations, which is why these steps are safe during solving. Operations that can introduce or remove solutions, such as squaring both sides, multiplying by an expression that could be zero, or cancelling a variable factor, may break equivalence and require checking the results. When these features are kept in mind, equations can be transformed step by step with confidence that the final solution set matches the original.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

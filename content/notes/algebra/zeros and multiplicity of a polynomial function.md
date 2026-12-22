@@ -28,7 +28,7 @@ Define polynomial zeros and multiplicity, explain their roles and relationship, 
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The zeros of a polynomial function are the values of the variable that make the polynomial equal zero, so if \( f(x) \) is a polynomial, then \( x = c \) is a zero whenever \( f(c) = 0 \). The multiplicity of a zero is the number of times its corresponding factor appears in the fully factored form of the polynomial, which is the exponent on the factor \( (x - c) \). Together, these two terms describe not only where the graph meets the horizontal axis but also how it behaves at each of those points.
 
 In a polynomial function, zeros serve the function of identifying the input values that produce an output of zero, which correspond to the horizontal intercepts of the graph. Multiplicity serves the function of describing the local behavior at each zero: an odd multiplicity means the graph crosses the axis, while an even multiplicity means the graph touches the axis and turns around, and a higher multiplicity produces a flatter approach to the axis. For example, a factor raised to the third power indicates a zero where the graph crosses but flattens noticeably:
@@ -60,7 +60,7 @@ A concrete example is the polynomial \( f(x) = (x + 2)^2(x - 1)(x - 4)^3 \). Set
 \]
 
 Because the multiplicity at \( x = -2 \) is even, the graph touches the axis and turns around there, while the odd multiplicities at \( x = 1 \) and \( x = 4 \) mean the graph crosses the axis at those points, with a flatter crossing at \( x = 4 \) due to the multiplicity of 3. The sum of the multiplicities is \( 2 + 1 + 3 = 6 \), so the polynomial has degree 6 and six zeros counted with multiplicity.
-[/llm-response]
+[/detailed-explanation]
 
 
 

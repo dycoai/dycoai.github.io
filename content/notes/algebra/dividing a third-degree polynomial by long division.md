@@ -30,7 +30,7 @@ Explain long division of a cubic polynomial, work through an example, and state 
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Dividing a third-degree polynomial by long division means dividing a cubic expression by another polynomial, often a linear binomial or a quadratic, to produce a quotient and a remainder. The process follows the same repeated cycle as ordinary long division: divide the leading term of the current expression by the leading term of the divisor, multiply the result by the whole divisor, subtract, then bring down the next term and repeat until the remaining degree is smaller than the divisor's degree. The result is written as
 
 \[
@@ -66,7 +66,7 @@ The remaining degree is 0, smaller than the divisor's degree 1, so the process s
 As a check, substituting \( x = 2 \) into the dividend gives \( 16 - 12 - 16 + 4 = -8 \), which matches the remainder, confirming the division.
 
 The method applies whenever you divide a third-degree polynomial by a nonzero polynomial of degree 1 or 2, with long division working for any such divisor, including ones with leading coefficients other than 1, such as \( 2x + 3 \) or \( x^2 - x + 1 \). The divisor must not be the zero polynomial, and its degree must not exceed 3, though if it exceeds the dividend's degree the quotient is zero and the remainder is the original cubic. The remainder is always either zero or a polynomial of smaller degree than the divisor, so dividing a cubic by a linear binomial leaves a constant remainder, while dividing by a quadratic leaves a remainder of degree at most 1. If the remainder is zero, the divisor is a factor of the cubic, which confirms a factorization and, for a linear divisor, a zero of the polynomial. Synthetic division can replace long division only when the divisor is linear with leading coefficient 1, so long division is needed when the divisor is quadratic or has a leading coefficient other than 1. Missing terms in the dividend, such as the \( x^2 \) term in \( x^3 + 4x - 1 \), should be written with a zero coefficient to keep the columns aligned during subtraction, and coefficients may be positive, negative, fractional, or decimal throughout.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

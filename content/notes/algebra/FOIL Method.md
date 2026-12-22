@@ -19,7 +19,7 @@ related_topics = []
 +++
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The FOIL method is a shortcut for multiplying two binomials by distributing each term of the first binomial across each term of the second in a fixed order. The letters stand for First, Outer, Inner, and Last, meaning you multiply the first terms, then the outer terms, then the inner terms, then the last terms, and finally combine any like terms. The purpose is to make sure no product is missed, since multiplying two binomials always produces four products that must all be accounted for before simplifying. FOIL applies only to the product of two binomials, and for larger polynomials the more general distributive method is used instead.
 
 **Worked example 1: multiply \( (x + 3)(x + 5) \).**
@@ -99,7 +99,7 @@ Step 6 — Combine the like terms. The two \( x \) terms combine as \( 8x - 21x 
 \]
 
 In both examples the procedure is the same: multiply the First, Outer, Inner, and Last terms in order, write all four products, and then combine the like terms. The signs travel with their terms, so a negative term like \( -7 \) carries its minus sign into the Inner and Last products. The middle two products are usually like terms and combine into a single \( x \) term, while the First product gives the squared term and the Last product gives the constant. FOIL works only for two binomials, and the result should be written in descending order with like terms combined. When these steps are followed carefully, the product of any two binomials is found accurately and in simplified form.
-[/llm-response]
+[/detailed-explanation]
 
 
 

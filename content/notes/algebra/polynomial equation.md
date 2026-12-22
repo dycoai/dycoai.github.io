@@ -29,7 +29,7 @@ Define polynomial equations, illustrate with five examples, and state their defi
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A polynomial equation is an equation in which one side is a polynomial and the other side is zero, written in the general form
 
 \[
@@ -79,7 +79,7 @@ so the solutions are \( x = 1 \), \( x = -1 \), \( x = 2 \), and \( x = -2 \), f
 so the only real solution is \( x = -1 \), while the quadratic factor produces two complex solutions; this shows that a polynomial equation can have fewer real solutions than its degree.
 
 The definition holds for any equation that can be rearranged into the form \( a_n x^n + \cdots + a_0 = 0 \) with real coefficients and a nonzero leading coefficient; if the leading coefficient were zero, the term would vanish and the true degree would drop, so the equation would no longer have that degree. The equation must be rearranged so that one side equals zero before factoring or applying any solution method, since the zero-product property and most solving techniques require a product equal to zero. A polynomial equation of degree \( n \) has exactly \( n \) solutions when complex solutions and multiplicities are counted, but the number of real solutions can be smaller, ranging from zero (for even degrees) up to \( n \). Every polynomial equation of odd degree has at least one real solution, since its graph must cross the horizontal axis somewhere. The coefficients may be positive, negative, fractional, or decimal, and the equation remains a polynomial equation regardless, though factoring and the rational root theorem are easiest when the coefficients are integers. Factoring works best when the solutions are simple numbers, while numerical methods or the quadratic and cubic formulas are needed when they are not. A polynomial equation with a repeated solution, such as \( (x - 2)^2(x + 1) = 0 \), still counts three solutions when multiplicity is counted, though only two distinct real values appear.
-[/llm-response]
+[/detailed-explanation]
 
 
 

@@ -28,7 +28,7 @@ Define positive infinity, illustrate with a simple example, and state when the c
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Positive infinity is not an ordinary number but a symbol, written \( \infty \), that describes values increasing without bound. When we say a quantity approaches positive infinity, we mean it becomes larger than any fixed number you could name, with no ceiling or stopping point. In interval notation it marks the right end of the number line, as in the interval
 
 \[
@@ -46,7 +46,7 @@ y \to \infty \quad \text{as} \quad x \to \infty
 meaning the y-values increase without bound. The same happens as \( x \to -\infty \), since squaring removes the sign of \( x \). The graph of this parabola opens upward and its arms extend ever higher, which is exactly what positive infinity describes.
 
 The symbol \( \infty \) is used only in descriptions of behavior and in interval notation, never as a value you can substitute into a function or treat with ordinary arithmetic; expressions like \( \infty - \infty \) are undefined, and only certain limit rules apply. It holds in interval notation as the right endpoint of an unbounded interval, always written with a parenthesis, as in \( (k, \infty) \) or \( (-\infty, \infty) \). A function's output approaches positive infinity only when its values increase without any upper bound, which for a quadratic happens when the parabola opens upward, so the range extends to \( \infty \) but never includes it. The direction of approach matters separately for the left and right sides, so a function may approach \( \infty \) as \( x \to \infty \) but not as \( x \to -\infty \), or the reverse. Positive infinity is distinct from negative infinity \( -\infty \), which describes values decreasing without bound, and the two are never combined as if they were numbers.
-[/llm-response]
+[/detailed-explanation]
 
 [alert]
 Learning with AI: read carefully, think critically, and verify thoroughly.

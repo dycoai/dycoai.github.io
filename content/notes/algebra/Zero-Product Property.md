@@ -30,7 +30,7 @@ Understand what the zero-product property states—that if a product of factors 
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The zero-product property states that if a product of two or more factors equals zero, then at least one of the factors must equal zero. Its general mathematical form is
 
 \[
@@ -88,7 +88,7 @@ Step 4 — Check both solutions in the original equation. Substituting \(x = 2\)
 \]
 
 In both examples the expression is written as a product equal to zero, and the zero-product property allows each factor to be set to zero separately. Solving each resulting linear equation gives the candidate solutions, and substituting each candidate back into the original equation confirms that it makes the product zero. The property applies only when the product equals zero, so factoring and setting the polynomial equal to zero are the essential first steps. When these steps are followed, quadratic and higher-degree equations in factored form are solved accurately and all solutions are verified.
-[/llm-response]
+[/detailed-explanation]
 
 
 

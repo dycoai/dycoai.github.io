@@ -30,7 +30,7 @@ related_topics = []
 Understand how to multiply complex numbers by distributing every term of one complex number across the other, replacing \( i^2 \) with \( -1 \), and combining the real and imaginary parts into standard form \( a + bi \), as shown through worked examples that handle positive and negative imaginary coefficients and track signs carefully.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Multiplying complex numbers uses the distributive property together with the defining rule \(i^2 = -1\), so the product of two complex numbers is another complex number in standard form. In general, for \(z_1 = a + bi\) and \(z_2 = c + di\), the product is
 
 \[
@@ -104,7 +104,7 @@ so the product is
 \]
 
 In both examples the procedure is the same: distribute every term of the first complex number across every term of the second, replace \(i^2\) with \(-1\), and combine the real parts and the imaginary parts into standard form. Signs must be tracked carefully, especially when a term has a negative imaginary coefficient, since the negative sign applies to both the coefficient and the \(i\). The result is always a complex number in the form \(a + bi\), and the shortcut formula \((ac - bd) + (ad + bc)i\) gives the same answer. When these steps are followed, complex numbers are multiplied accurately and the results are checked.
-[/llm-response]
+[/detailed-explanation]
 
 
 

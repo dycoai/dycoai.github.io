@@ -25,7 +25,7 @@ Understand how features visible on a polynomial's graph—such as its x-intercep
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Inferring the possible degrees of a polynomial function from its graph means using visible features of the curve to narrow down what the polynomial's degree could be, since the degree controls how many zeros and turning points the graph can have. The two key clues are the number of x-intercepts and the number of turning points: a polynomial of degree \( n \) has at most \( n \) real zeros and at most \( n - 1 \) turning points, so if the graph shows a certain number of each, the degree must be at least that large. The end behavior adds another clue, since an even degree makes both ends point the same way while an odd degree makes them point in opposite directions. Because these limits are maximums rather than exact counts, the graph usually narrows the degree to a range or a set of possibilities rather than a single value.
 
 **Worked example 1: infer the possible degree from a graph with three x-intercepts and two turning points, whose ends point in opposite directions.**
@@ -57,7 +57,7 @@ n = 4
 \]
 
 In both examples the reasoning follows the same order: count the x-intercepts and their multiplicities to get a lower bound on the degree, count the turning points to get another lower bound, use the end behavior to fix whether the degree is even or odd, and then take the smallest degree that satisfies all the clues. The graph gives only lower bounds and parity, not an exact degree, because some zeros may be non-real or repeated in ways the graph does not reveal, and some turning points may lie outside the visible window. The simplest degree consistent with all the features is usually the intended answer, and any larger degree of the same parity remains possible if extra zeros or turning points are hidden. A touch at the axis is a strong clue, since it signals an even multiplicity of at least 2 and pushes the degree higher than a simple crossing would. When these clues are combined, the graph narrows the degree to a smallest candidate and a family of larger possibilities of the same parity.
-[/llm-response]
+[/detailed-explanation]
 
 
 

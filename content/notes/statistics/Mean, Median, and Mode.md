@@ -27,7 +27,7 @@ Understand what the mean, median, and mode are, including how each is defined an
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The mean is the arithmetic average of a data set, found by adding all the values and dividing by how many there are. For values \(x_1, x_2, \dots, x_n\), the mean is written
 
 \[
@@ -87,7 +87,7 @@ Since \(n = 6\) is even, the median is the average of the two middle values, \(8
 So the median is \(9\), which stays close to the bulk of the data and ignores the pull of \(60\). Finally, find the mode: every value appears exactly once, so this data set has no mode, written \(\mathrm{Mo} = \text{none}\). The comparison shows why the median is preferred when outliers are present—the mean of \(16.67\) is far from the typical value, while the median of \(9\) sits comfortably among the five ordinary values.
 
 These three measures describe the center of a data set in different ways, and the choice among them depends on the data. The mean uses every value and is the natural choice for symmetric data without extreme values, but it is easily distorted by outliers. The median depends only on position and is more robust when the data are skewed or contain unusually large or small values. The mode identifies the most frequent value and is the only measure that applies to categories, but it may be absent or multiple, making it less useful for summarizing continuous numerical data. Together, the three measures give a fuller picture of the data than any one alone, and comparing them—as in the two examples above—often reveals whether the data are symmetric or skewed.
-[/llm-response]
+[/detailed-explanation]
 
 
 

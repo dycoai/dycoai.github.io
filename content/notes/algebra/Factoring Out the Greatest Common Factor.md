@@ -23,7 +23,7 @@ related_topics = []
 Understand what a multivariate polynomial is—a polynomial involving more than one variable with nonnegative whole-number exponents and real coefficients—and explore this concept through examples that identify its variables, terms, and degree, while noting that expressions with variables in denominators, negative exponents, or variables under radicals are not multivariate polynomials.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A multivariate polynomial is a polynomial that involves more than one variable, with each term made of a coefficient multiplied by variables raised to nonnegative whole-number powers. Its general mathematical form is
 
 \[
@@ -49,7 +49,7 @@ so the polynomial has degree 3, making it a bivariate cubic polynomial.
 so the polynomial has degree 4. By contrast, the expression \( \frac{x}{y} + 3x \) is not a multivariate polynomial because the term \( \frac{x}{y} \) places the variable \( y \) in the denominator, violating the requirement that exponents be nonnegative whole numbers. Similarly, \( \sqrt{x} + y \) is not a multivariate polynomial because the variable \( x \) appears under a radical.
 
 In both examples the multivariate polynomial consists of finitely many terms with real coefficients and nonnegative whole-number exponents on every variable, and its degree is the largest sum of exponents in any single term. A multivariate polynomial may involve two, three, or more variables, and the same variable may appear in several terms with different powers. Expressions with variables in denominators, negative exponents, or variables under radicals fall outside the multivariate polynomial family. When these features are checked, any expression involving several variables can be identified as a multivariate polynomial and its degree and variables read directly from its terms.
-[/llm-response]
+[/detailed-explanation]
 
 
 

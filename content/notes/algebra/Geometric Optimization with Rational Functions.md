@@ -27,7 +27,7 @@ Explain geometric optimization with rational functions, work through an example,
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Optimizing a geometric quantity with a rational function means finding the dimensions that make an area, volume, surface area, or similar measurement as large or as small as possible when that measurement is expressed as one polynomial divided by another. The constraint in the problem—a fixed volume, a fixed surface area, or a fixed length of material—lets you eliminate one variable so the quantity depends on a single variable, but because the constraint often appears in a denominator, the resulting function is rational rather than polynomial. The optimum is then located at a turning point of that rational curve, typically found by examining where the curve's slope is zero or by comparing values near the critical point.
 
 A worked example makes this concrete. Suppose an open-top rectangular box must have a square base and a volume of 32 cubic centimeters, and you want to minimize the amount of material used, which equals the surface area of the four sides plus the bottom. Let the side of the square base be \(x\) and the height be \(h\). The volume constraint is
@@ -93,7 +93,7 @@ S = 16 + 4(4)(2) = 16 + 32 = 48
 square centimeters, matching the value computed above.
 
 This approach applies under specific conditions. The quantity to optimize must reduce to a function of a single variable after the constraint is substituted, and the constraint must allow one variable to be solved for cleanly, as the volume equation did for \(h\). The resulting function must be rational, which typically happens when the substituted variable appears in a denominator, and the variable \(x\) must be restricted to positive values, since lengths and volumes cannot be negative; in the example, \(x > 0\) is required for the box to exist. The minimum or maximum must fall inside the physically meaningful range, and the behavior near the endpoints should be checked, since a rational function can grow without bound as \(x\) approaches zero or as \(x\) grows large, which is why the surface area here rises sharply for very small or very large bases. The model assumes the constraint holds exactly and ignores practical complications such as material thickness, waste, seams, or a lid, and it treats the box as having perfectly sharp corners. Finally, the turning point found by testing values should be confirmed as a true minimum rather than a maximum, which the shape of the rational curve and the endpoint behavior together establish.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

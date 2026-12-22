@@ -26,13 +26,14 @@ related_topics = []
 
 
 
+
 [learning-task title="Learning Task"]
 Understand what the union and intersection of intervals are, how they are written and what sets they produce, and how union corresponds to the logical "or" by combining all numbers in either interval while intersection corresponds to "and" by keeping only the numbers common to both, as shown through examples of overlapping intervals that merge or share a middle region and disjoint intervals that keep both pieces or give the empty set.
 [/learning-task]
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The union of two intervals is the set of all numbers that belong to at least one of the intervals, written with the symbol \(\cup\). Its mathematical notation is
 
 \[
@@ -92,7 +93,7 @@ A \cap B = \varnothing
 which shows that disjoint intervals have no common elements and their intersection contains nothing.
 
 In both examples the union combines all numbers from either interval, matching the logical "or," while the intersection keeps only numbers common to both intervals, matching the logical "and." Overlapping intervals merge into a single interval under union and share a smaller overlapping interval under intersection, while disjoint intervals keep both pieces under union and give the empty set under intersection. Endpoints are handled according to the brackets and parentheses of the original intervals, with a bracket including the endpoint and a parenthesis excluding it. When these operations are applied, unions and intersections of intervals are written correctly and their sets are described accurately.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

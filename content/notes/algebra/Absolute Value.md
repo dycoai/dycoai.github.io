@@ -31,7 +31,7 @@ Understand what absolute value is—the distance of a real number from zero, def
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The absolute value of a real number is its distance from zero on the real number line, regardless of direction, and it is defined piecewise as
 
 \[
@@ -83,7 +83,7 @@ which is the distance between \( -2 \) and 3 on the number line, since \( -2 \) 
 Step 3 — Interpret the pattern. Both results equal 5, showing that the expression \( |x - 3| \) measures the distance from \( x \) to 3 regardless of whether \( x \) lies to the right or the left, because subtracting and taking the absolute value removes the direction and keeps only the distance.
 
 In both examples the absolute value is evaluated by applying the piecewise definition, leaving nonnegative inputs unchanged and negating negative inputs, so the result is always nonnegative. Interpreted as distance, \( |x| \) is the distance from \( x \) to zero and \( |x - a| \) is the distance from \( x \) to \( a \), with direction ignored. Zero is the only number whose absolute value is zero, and opposite numbers share the same absolute value. When these ideas are applied, absolute value expressions are evaluated correctly and their distance meaning is clear.
-[/llm-response]
+[/detailed-explanation]
 
 
 

@@ -26,7 +26,7 @@ Define the degree of a polynomial, illustrate with a simple example, and state t
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The degree of a polynomial is the largest exponent on the variable once the polynomial is written in simplified form with all like terms combined. For a polynomial written as
 
 \[
@@ -44,7 +44,7 @@ y = -7x^5 + 4x^3 + 2x - 9
 so the degree is 5, making it a quintic polynomial, and the leading coefficient is \( -7 \).
 
 The definition holds for any polynomial once it is fully simplified, as long as at least one term contains the variable; if all variable terms cancel and only a nonzero constant remains, the polynomial is constant and its degree is 0. If every term cancels to zero, the result is the zero polynomial, for which the degree is undefined, since no term has a nonzero coefficient to serve as the leading one. The degree is always a whole number, never negative and never a fraction, because polynomial exponents must be nonnegative integers. Combining like terms before identifying the degree is essential, since an unsimplified expression can hide the true highest power, as when \( 3x^2 \) and \( -3x^2 \) cancel. A polynomial of degree \( n \) has at most \( n \) real zeros and at most \( n - 1 \) turning points, and its end behavior is governed by whether \( n \) is even or odd together with the sign of the leading coefficient. When these conditions are met, the largest exponent in the simplified form gives the degree exactly.
-[/llm-response]
+[/detailed-explanation]
 
 
 

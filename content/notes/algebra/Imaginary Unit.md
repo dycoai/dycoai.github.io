@@ -26,7 +26,7 @@ related_topics = []
 Understand what the imaginary unit \( i \) is, defined by the equation \( i^2 = -1 \), and how it allows square roots of negative numbers to be written and simplifies powers through a repeating cycle of four, as shown through worked examples that simplify powers of \( i \) and rewrite and square the square root of a negative number.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The imaginary unit is a special number, written as \( i \), defined by the equation
 
 \[
@@ -88,7 +88,7 @@ Step 4 — Replace \( i^2 \) with \( -1 \):
 which returns the original negative number, confirming that \( (6i)^2 = -36 \) and that \( 6i \) is indeed the square root of \( -36 \).
 
 In both examples the defining equation \( i^2 = -1 \) is the key tool. Powers of \( i \) are simplified by using the repeating cycle of four, breaking off the largest multiple of 4 and reducing the remaining power to \( i \), \( -1 \), \( -i \), or 1. Square roots of negative numbers are rewritten as \( i \) times the square root of the positive factor, and squaring the result replaces \( i^2 \) with \( -1 \) to recover the original negative radicand. When these steps are followed, calculations involving the imaginary unit are simplified accurately and the results are checked.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

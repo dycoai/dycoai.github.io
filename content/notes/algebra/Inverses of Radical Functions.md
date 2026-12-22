@@ -26,7 +26,7 @@ Understand what the inverses of radical functions are, including the general for
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The inverse of a radical function is the function that undoes it, sending each output back to the input that produced it. Radical functions come in two common general forms, the square-root form
 
 \[
@@ -106,7 +106,7 @@ f^{-1}(x) = \frac{(x + 4)^3 - 1}{2}.
 \]
 
 Because both the original and its inverse cover all real numbers, no domain restriction is required. In both examples the key difference is the sign choice: squaring can introduce extra solutions, so the square-root inverse must be trimmed to the original's range, while cubing never does, so the cube-root inverse is unrestricted.
-[/llm-response]
+[/detailed-explanation]
 
 
 

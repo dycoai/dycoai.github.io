@@ -30,7 +30,7 @@ related_topics = []
 Understand what an absolute value inequality is and how the distance interpretation of \(|A|\) determines its two general forms—a "less than" form that becomes a compound "and" inequality giving a bounded interval between \(-k\) and \(k\), and a "greater than" form that splits into an "or" inequality giving two unbounded rays outside that interval—as shown through worked examples.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 An absolute value inequality is an inequality in which the variable appears inside absolute value bars, and it has two general mathematical forms: the "less than" form
 
 \[
@@ -114,7 +114,7 @@ Step 5 — State the solution in interval notation. The solution is the union of
 drawn on the number line as a solid dot at \(-3\) with shading to the left and a solid dot at 2 with shading to the right, leaving the gap between \(-3\) and 2 unshaded.
 
 In both examples the absolute value inequality is translated into a distance statement and then rewritten as a compound inequality: the less-than form becomes an "and" statement giving a single bounded interval between \(-k\) and \(k\), while the greater-than form becomes an "or" statement giving two unbounded rays outside that interval. The endpoints are solid when the inequality includes equality and open when it is strict, and the solution is written in interval notation and drawn on the number line. When these steps are followed, absolute value inequalities are solved accurately and the solution set is described completely.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

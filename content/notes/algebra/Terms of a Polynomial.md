@@ -26,7 +26,7 @@ Define terms of a polynomial, illustrate with a simple example, and state the co
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The terms of a polynomial are the separate pieces that are added or subtracted together, where each term is a coefficient multiplied by a power of the variable. In an expression such as
 
 \[
@@ -50,7 +50,7 @@ g(x) = 5x^2 + 3x^2 - x + 1
 which appears to have four terms, but the first two are like terms and combine into \(8x^2\), leaving three terms: \(8x^2\), \(-x\), and \(1\). The variable \(x\) and its powers determine which terms are alike, and only like terms may be combined.
 
 These ideas hold under clear conditions. Terms are separated by plus or minus signs, and the sign in front of a term belongs to that term, so a minus sign makes the coefficient negative—reading \(-2x^2\) as a positive \(2x^2\) term would misstate the polynomial. Like terms are those with exactly the same variable part, meaning the same variable raised to the same power; coefficients may differ, and only the coefficients are added when combining, as with \(5x^2 + 3x^2 = 8x^2\). Terms with different powers, such as \(x^3\) and \(x^2\), are unlike and cannot be combined, which is why a polynomial in standard form has one term per power. The variable must appear only with nonnegative integer exponents, since a term like \(\frac{1}{x}\) or \(x^{1/2}\) is not a polynomial term at all, and a term with coefficient zero is usually omitted because it contributes nothing. Finally, the constant term can be viewed as \(a_0x^0\), since \(x^0 = 1\), which is why it counts as a term of degree zero and fits the same pattern as the others.
-[/llm-response]
+[/detailed-explanation]
 
 
 

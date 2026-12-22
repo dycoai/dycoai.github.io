@@ -23,7 +23,7 @@ related_topics = []
 Understand how to add and subtract radicals by simplifying each radical first, identifying like radicals that share the same index and radicand, and then combining only those terms by adding or subtracting their coefficients while leaving the radical part unchanged.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Adding and subtracting radicals works much like adding and subtracting like terms: only like radicals, those with the same index and the same radicand, can be combined. The procedure is to simplify each radical first so that any perfect powers are pulled out and the radicands are in simplest form, then identify the like radicals, and finally add or subtract their coefficients while keeping the radical part unchanged. The purpose is to combine all the terms that represent the same kind of root, leaving the expression shorter and easier to work with, while terms with different indices or radicands remain separate. The radical part is never added or subtracted directly, only the numbers in front of it.
 
 **Worked example 1: add \( 3\sqrt{8} + 2\sqrt{18} \).**
@@ -87,7 +87,7 @@ Step 4 — Subtract the coefficients while keeping the radical unchanged:
 So the difference is \( \sqrt{3} \), and again simplifying first revealed that the two terms were like radicals all along.
 
 In both examples the procedure is the same: simplify every radical, identify the terms that share the same index and radicand, and combine only those terms by adding or subtracting their coefficients. Terms with different radicands or different indices cannot be combined and must be left separate, as in \( 2\sqrt{3} + 5\sqrt{7} \) or \( \sqrt{2} + \sqrt[3]{2} \). The radical part is copied unchanged after combining, and the coefficients carry their signs, so subtraction means subtracting the coefficient of the second term. Simplifying before combining is essential, since radicals that look different can become like radicals after perfect squares are pulled out. When these steps are followed, radical expressions are added and subtracted correctly and in simplest form.
-[/llm-response]
+[/detailed-explanation]
 
 
 

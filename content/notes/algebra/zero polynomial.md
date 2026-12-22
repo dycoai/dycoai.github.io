@@ -26,7 +26,7 @@ Define the zero polynomial, illustrate with a simple example, and state the cond
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A zero polynomial is the polynomial whose output is zero for every input. It is written simply as
 
 \[
@@ -44,7 +44,7 @@ g(x) = 5
 which always returns \( 5 \), with the zero polynomial \( f(x) = 0 \), which always returns \( 0 \). If you evaluate the zero polynomial at any input — say \( f(3) = 0 \), \( f(-7) = 0 \), or \( f(0) = 0 \) — the answer is always zero. Its graph is the horizontal axis itself, the line \( y = 0 \), since every point on the graph has height zero.
 
 These statements hold under the usual rules of polynomial arithmetic: the zero polynomial is defined for all real inputs, and it is the additive identity, meaning adding it to any other polynomial leaves that polynomial unchanged, since \( p(x) + 0 = p(x) \). It is also the one polynomial that has every real number as a zero (root), because \( f(x) = 0 \) is satisfied by every \( x \). One caution: because the zero polynomial has no nonzero leading coefficient, the usual degree rules and the rule that a degree-\( n \) polynomial has at most \( n \) zeros do not apply to it — it is the standard exception in those statements, and it is excluded when a definition requires a nonzero leading coefficient.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

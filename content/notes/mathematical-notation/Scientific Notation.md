@@ -25,7 +25,7 @@ related_topics = []
 Understand what scientific notation is and how it writes very large or very small numbers in normalized power-of-ten form, and explore this concept through examples covering large and small numbers, negative values, zero exponents, converting back to standard form, multiplying in scientific notation, and recognizing when a coefficient must be renormalized.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Scientific notation is a way of writing very large or very small numbers as a number between 1 and 10 multiplied by a power of 10. Its normalized form is
 
 \[
@@ -91,7 +91,7 @@ and if the coefficient product is 10 or more, as in \( (6 \times 10^4)(3 \times 
 which shows that normalization requires exactly one nonzero digit before the decimal point.
 
 Scientific notation applies to any real number, whether large, small, positive, or negative, and it is especially useful in science and engineering where very large and very small quantities appear. The normalized form requires the coefficient to satisfy \( 1 \leq |a| < 10 \), so a coefficient of 12 or 0.5 must be adjusted by shifting the decimal and changing the exponent to match. The exponent is always an integer, positive for large numbers, negative for small numbers, and zero when the number already lies between 1 and 10. Arithmetic in scientific notation uses the exponent rules, with coefficients multiplied or divided and exponents added or subtracted, followed by renormalization if the coefficient falls outside the required range. The notation is not a different kind of number, only a compact way of writing the same value, so converting back to standard form always returns the original number. When these conditions are met, scientific notation gives a compact, unambiguous representation of any real number with its significant digits clearly displayed.
-[/llm-response]
+[/detailed-explanation]
 
 [alert]
 Learning with AI: read carefully, think critically, and verify thoroughly.

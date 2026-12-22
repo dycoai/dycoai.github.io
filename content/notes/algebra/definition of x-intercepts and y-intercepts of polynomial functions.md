@@ -28,7 +28,7 @@ Define polynomial x- and y-intercepts and work through an example of finding the
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The x-intercepts of a polynomial function are the points where its graph meets the horizontal axis, which happen exactly where the function's value is zero; finding them means solving the equation formed by setting the polynomial equal to zero. The y-intercept is the single point where the graph meets the vertical axis, which happens where the input variable equals zero; finding it means simply evaluating the function at zero, and for a polynomial this always reduces to the constant term. Symbolically, the x-intercepts come from solving
 
 \[
@@ -76,7 +76,7 @@ f(0) = (0)^2 - 5(0) + 6 = 6
 This gives the y-intercept at the point \( (0, 6) \), which matches the constant term of the polynomial.
 
 So the graph of the polynomial crosses the horizontal axis at \( (2, 0) \) and \( (3, 0) \), and crosses the vertical axis at \( (0, 6) \).
-[/llm-response]
+[/detailed-explanation]
 
 
 [learning-task title="Learning Task"]
@@ -85,7 +85,7 @@ Use Python to find the intercepts of f(x) = x² − 5x + 6 and explain how the c
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 ```python
 import numpy as np
 import sympy as sp
@@ -107,7 +107,7 @@ print("numpy roots:", np.roots(coeffs))       # [3. 2.]
 ```
 
 This block uses SymPy, a symbolic mathematics library, to find both intercepts exactly. The line `x = sp.symbols('x')` declares the variable as a symbolic object, and `f = x**2 - 5*x + 6` builds the polynomial expression. The function `sp.solve(f, x)` solves the equation formed by setting the polynomial equal to zero, returning the x-intercepts as the exact values \( 2 \) and \( 3 \); this works by isolating the variable through algebraic manipulation rather than numerical approximation. The method `f.subs(x, 0)` substitutes the value zero for the variable, which evaluates the function at zero and returns the constant term \( 6 \), the y-intercept. Finally, `np.roots(coeffs)` takes the list of coefficients from highest to lowest power and computes the roots numerically using NumPy, returning \( 3 \) and \( 2 \) as a cross-check that confirms the symbolic result.
-[/llm-response]
+[/detailed-explanation]
 
 
 [learning-task title="Learning Task"]
@@ -116,7 +116,7 @@ Use Python to find and plot the intercepts of f(x) = x² − 5x + 6, and explain
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 ```python
 import numpy as np
 import sympy as sp
@@ -159,7 +159,7 @@ plt.show()
 ```
 
 This block first finds the intercepts symbolically and then plots the polynomial with those intercepts marked. The line `x = sp.symbols('x')` declares the variable as a symbolic object, and `f = x**2 - 5*x + 6` builds the polynomial expression. The function `sp.solve(f, x)` solves the equation formed by setting the polynomial equal to zero, returning the exact x-intercepts \( 2 \) and \( 3 \); the method `f.subs(x, 0)` substitutes zero for the variable, evaluating the function at zero to return the constant term \( 6 \), the y-intercept. For plotting, `np.linspace(0, 5, 400)` creates 400 evenly spaced input values between \( 0 \) and \( 5 \), and `xs**2 - 5*xs + 6` computes the matching outputs numerically; note that `xs` is a NumPy array, so the expression is evaluated element-wise. The `plt.plot` call draws the curve, while `plt.axhline(0)` and `plt.axvline(0)` draw the axes. The loop over `x_intercepts` places a red dot at each root on the horizontal axis, using `float(xi)` to convert each symbolic solution into an ordinary number for plotting; the extra `plt.scatter([], [])` with a label adds a legend entry without drawing an extra point. Finally, `plt.scatter(0, float(y_intercept), ...)` places a green dot at the y-intercept on the vertical axis, and the title, labels, legend, and grid make the graph readable.
-[/llm-response]
+[/detailed-explanation]
 
 
 [learning-task title="Learning Task"]
@@ -168,7 +168,7 @@ Use Python to find and plot the intercepts of f(x) = x² − 5x + 6, explaining 
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 ```python
 import numpy as np
 import sympy as sp
@@ -219,7 +219,7 @@ This block first finds the intercepts symbolically and then plots the polynomial
 **Preparing the plot data (NumPy):** `np.linspace(0, 5, 400)` creates 400 evenly spaced input values between \( 0 \) and \( 5 \), and `xs**2 - 5*xs + 6` computes the matching outputs element-wise, since `xs` is a NumPy array.
 
 **Drawing the graph (Matplotlib):** `plt.plot(xs, ys, ...)` draws the curve, while `plt.axhline(0)` and `plt.axvline(0)` draw the horizontal and vertical axes. The loop over `x_intercepts` places a red dot at each root using `plt.scatter(float(xi), 0, ...)`, where `float(xi)` converts each symbolic solution into an ordinary number for plotting; the extra `plt.scatter([], [], ...)` with a label adds a legend entry without drawing an extra point. `plt.scatter(0, float(y_intercept), ...)` places a green dot at the y-intercept, and `plt.title`, `plt.xlabel`, `plt.ylabel`, `plt.legend`, and `plt.grid` add the title, axis labels, legend, and grid, with `plt.show()` displaying the final figure.
-[/llm-response]
+[/detailed-explanation]
 
 [learning-note title="Learning Note"]
 - We can see that LLM-generated output can be guided by the constraints we incorporate into mathematical task instructions. By specifying different requirements in the instructions, we can encourage the LLM to understand and follow these requirements and generate constraint-based output that largely or fully satisfies our information needs.
@@ -231,11 +231,11 @@ This block first finds the intercepts symbolically and then plots the polynomial
 Define x- and y-intercepts and explain how many a polynomial function can have.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 **x-intercept:** An x-intercept is a point where the graph of a polynomial function meets the horizontal axis, occurring exactly where the function's value is zero—that is, where \( f(x) = 0 \). Finding x-intercepts means solving this equation, and the solutions are the real roots of the polynomial. Because a polynomial of degree \( n \) has at most \( n \) real roots, a degree-\( n \) polynomial can have at most \( n \) x-intercepts; it may have fewer, since some roots may be repeated (non-real or repeated roots reduce the count of distinct intercepts), and a constant nonzero polynomial has none.
 
 **y-intercept:** A y-intercept is the point where the graph meets the vertical axis, occurring where the input variable equals zero—that is, at \( f(0) \). Finding it means simply evaluating the function at zero, which for a polynomial always reduces to the constant term, giving the point \( (0, a_0) \). Unlike x-intercepts, a polynomial function has exactly one y-intercept, because a function can produce only one output for the input zero; this holds for every polynomial, including constant functions.
-[/llm-response]
+[/detailed-explanation]
 
 
 

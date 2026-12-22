@@ -29,7 +29,7 @@ related_topics = []
 Understand what componentwise operations are—operations performed by combining the corresponding components of mathematical objects position by position, so the first component combines with the first, the second with the second, and so on, producing a result with the same number of components—and explore these operations through worked examples of adding and subtracting ordered pairs and triples and of multiplying an ordered triple by a scalar componentwise.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Componentwise operations are operations performed on two or more mathematical objects by combining the corresponding components of each object separately, position by position. For two ordered pairs \((a, b)\) and \((c, d)\), the general mathematical forms are
 
 \[
@@ -119,7 +119,7 @@ Step 5 — Multiply each component of the first triple by the scalar 3:
 so the sum of the triples is \((5, 4, 2)\), and the scalar multiple is \((6, -3, 12)\), with the scalar applied to each component separately.
 
 In both examples componentwise operations match corresponding positions and combine them independently, so the first components combine with the first, the second with the second, and so on. Addition and subtraction produce objects with the same number of components as the inputs, and scalar multiplication applies the scalar to every component. A component from one position never mixes with a component from another position, which is what makes the operation componentwise. When these steps are followed, componentwise operations on ordered pairs, triples, and longer lists are performed accurately and the results are checked.
-[/llm-response]
+[/detailed-explanation]
 
 
 

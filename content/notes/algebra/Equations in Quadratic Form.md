@@ -31,7 +31,7 @@ Understand what an equation in quadratic form is—an equation that becomes quad
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 An equation in quadratic form is an equation that is not obviously quadratic in the given variable but becomes quadratic when a repeated expression is treated as a single new variable. Its general mathematical form is
 
 \[
@@ -69,7 +69,7 @@ u^2 - 5u + 6 = 0
 which factors as \( (u - 2)(u - 3) = 0 \), giving \( u = 2 \) or \( u = 3 \). Substituting back \( u = \sqrt{x} \) gives \( \sqrt{x} = 2 \) or \( \sqrt{x} = 3 \), so \( x = 4 \) or \( x = 9 \). Both candidates must be checked in the original equation, and substituting gives \( 4 - 5(2) + 6 = 0 \) and \( 9 - 5(3) + 6 = 0 \), so both solutions are valid.
 
 In both examples the equation becomes a standard quadratic after substituting a new variable for the repeated expression, and the quadratic is solved by factoring or another method. Each value of the new variable is then substituted back to solve for the original variable, which may produce two solutions for each value and may require checking for extraneous solutions, especially when radicals are involved. The key is recognizing the repeated expression and confirming that the equation has the pattern \( a(u)^2 + b(u) + c = 0 \) with \( a \neq 0 \). When these features are identified, equations in quadratic form are solved accurately and all solutions are verified.
-[/llm-response]
+[/detailed-explanation]
 
 
 

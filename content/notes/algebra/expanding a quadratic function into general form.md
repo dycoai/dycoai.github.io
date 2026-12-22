@@ -27,7 +27,7 @@ Explain how to expand a quadratic function into general form and work through tw
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Expanding a quadratic function into general form means rewriting it as \( y = ax^2 + bx + c \), where \( a \), \( b \), and \( c \) are constants and \( a \neq 0 \). The most common starting point is vertex form \( y = a(x - h)^2 + k \) or factored form \( y = a(x - r)(x - s) \). The process uses two basic moves: multiply out the squared binomial or the two binomials, then distribute the constant \( a \) and combine like terms. "Like terms" are terms with the same power of \( x \), such as the \( x \) terms, which can be added together.
 
 First worked example: expand \( y = 2(x - 3)^2 + 1 \). Start by squaring the binomial:
@@ -63,7 +63,7 @@ Then distribute the 3:
 \]
 
 So the general form is \( y = 3x^2 + 6x - 24 \), with \( a = 3 \), \( b = 6 \), and \( c = -24 \).
-[/llm-response]
+[/detailed-explanation]
 
 
 [learning-task title="Learning Task"]
@@ -71,7 +71,7 @@ Work through two further examples of expanding a quadratic function into general
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Here are two more worked examples of expanding a quadratic function into general form \( y = ax^2 + bx + c \), with every step explained in order.
 
 **Worked example 1: expand \( y = -2(x + 1)^2 + 5 \).**
@@ -147,7 +147,7 @@ y = \frac{1}{2}x^2 + x - 12
 \]
 
 The general form is \( y = \frac{1}{2}x^2 + x - 12 \), with \( a = \frac{1}{2} \), \( b = 1 \), and \( c = -12 \). Because \( a \) is positive but less than 1, the parabola opens upward and is wider than the basic parabola \( y = x^2 \).
-[/llm-response]
+[/detailed-explanation]
 
 
 

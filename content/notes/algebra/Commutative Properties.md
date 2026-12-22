@@ -26,7 +26,7 @@ Understand what the commutative properties are, including their general forms fo
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The commutative properties are rules stating that the order of the numbers in certain operations does not change the result. For addition, the commutative property is written as
 
 \[
@@ -90,7 +90,7 @@ which is different, so subtraction is not commutative and the order of the numbe
 which is different, so division is not commutative either.
 
 In every example the order swap leaves the result unchanged for addition and multiplication, whether the numbers are whole, negative, or fractional. The property holds for all real numbers, so it can be used to rearrange terms and factors to make calculation easier, as when regrouping \( 2 \cdot 7 \cdot 5 \) into \( 2 \cdot 5 \cdot 7 \) to multiply \( 2 \cdot 5 = 10 \) first. Subtraction and division fail the test because swapping the numbers changes the result, so the commutative property does not apply to them. The property is about order only and says nothing about grouping, which is governed by the associative properties instead. When these examples are compared, the pattern is clear: addition and multiplication commute, while subtraction and division do not.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

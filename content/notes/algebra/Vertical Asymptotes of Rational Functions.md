@@ -30,7 +30,7 @@ Define vertical asymptotes of rational functions, illustrate with a simple examp
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A vertical asymptote of a rational function is a vertical line that the graph approaches more and more closely without ever touching, as the input gets near a value where the function is undefined. For a rational function
 
 \[
@@ -54,7 +54,7 @@ g(x) = \frac{x - 3}{x - 3}
 also has a zero denominator at \( x = 3 \), but the factor cancels, leaving \( g(x) = 1 \) for \( x \neq 3 \), so there is a hole at \( x = 3 \) rather than a vertical asymptote.
 
 The rule holds for any rational function once both the numerator and denominator are fully factored and any common factors have been cancelled, since a factor that cancels produces a hole instead of an asymptote. A value that makes the simplified denominator zero while the numerator is nonzero produces a vertical asymptote, and the function's domain excludes that value because division by zero is undefined. The multiplicity of the factor in the simplified denominator controls the shape near the asymptote: an odd multiplicity sends the two branches in opposite directions, while an even multiplicity sends them in the same direction. A rational function may have several vertical asymptotes, one for each distinct zero of the simplified denominator, and each must be found separately. If the denominator has no real zeros, as with \( x^2 + 1 \), the function has no vertical asymptotes and its graph is continuous everywhere. When these conditions are met, each zero of the simplified denominator gives the exact location of a vertical asymptote, written as a line \( x = c \).
-[/llm-response]
+[/detailed-explanation]
 
 
 

@@ -25,7 +25,7 @@ Define removable discontinuities of rational functions, illustrate with a simple
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A removable discontinuity of a rational function is a single missing point on an otherwise continuous graph, created when cancellation removes every denominator factor that vanishes at that input. For a rational function
 
 \[
@@ -55,7 +55,7 @@ g(x) = \frac{1}{x - 2}
 has a factor in the denominator only, so \( x = 2 \) is a vertical asymptote rather than a removable discontinuity.
 
 To identify removable discontinuities, cancel all common factors of the numerator and denominator, while retaining the original domain restrictions. An excluded input is a removable discontinuity only if the simplified denominator is nonzero there. If the factor \(x - c\) occurs in the original denominator, its multiplicity in the numerator must be at least as large as its multiplicity in the denominator for a hole to occur at \(x = c\). If its denominator multiplicity is larger, a denominator factor remains after cancellation, producing a vertical asymptote rather than a hole. At a removable discontinuity, substitute \(c\) into the simplified expression to find the missing y-coordinate. If a numerator factor \(x - c\) remains, that coordinate is zero, so the hole lies on the x-axis; the original graph still excludes the point. Several excluded inputs may satisfy these conditions, producing several holes. Defining the function at each hole to equal the corresponding finite limit makes it continuous at those inputs.
-[/llm-response]
+[/detailed-explanation]
 
 
 

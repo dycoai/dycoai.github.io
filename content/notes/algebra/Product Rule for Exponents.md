@@ -27,7 +27,7 @@ Understand what the product rule for exponents is and when it applies, and explo
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The product rule for exponents states that when two powers with the same base are multiplied, their exponents are added. Its general mathematical form is
 
 \[
@@ -93,7 +93,7 @@ so the product rule handles the variable part while the coefficients multiply se
 which is not \( 6^5 \) or any single power, showing that matching bases are essential.
 
 In every example the base stays the same and the exponents are added, whether the exponents are positive, negative, or zero, and whether the base is a whole number, a fraction, or a variable. When coefficients appear in front of the powers, the coefficients multiply separately while the product rule applies to the variable part. The rule extends to any number of factors as long as every factor shares the same base, and it fails when the bases differ, since different bases cannot be combined into one power. The product rule is one of the core exponent rules and is used constantly when simplifying algebraic expressions and multiplying polynomials. When these examples are compared, the pattern is clear: matching bases combine by adding exponents, and non-matching bases must be handled separately.
-[/llm-response]
+[/detailed-explanation]
 
 
 

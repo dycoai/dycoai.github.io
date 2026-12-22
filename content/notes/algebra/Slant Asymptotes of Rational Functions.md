@@ -27,7 +27,7 @@ Define slant asymptotes of rational functions, illustrate with a simple example,
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A slant asymptote (also called an oblique asymptote) is a straight slanted line that the graph of a rational function approaches more and more closely as the input grows very large in either the positive or negative direction, without ever touching it. It arises when the numerator's degree is exactly one more than the denominator's degree, so that dividing the numerator by the denominator produces a linear quotient plus a small remainder that fades away for large inputs. The graph hugs this slanted line at the far left and far right, even though it may cross the line elsewhere, and the line itself is not part of the function's graph.
 
 A simple example makes this concrete. Consider
@@ -57,7 +57,7 @@ The quotient \(x + 2\) is the slanted line, and the remainder term \(\frac{3}{x+
 So the graph approaches the line \(y = x + 2\) at the far left and far right, and that line is the slant asymptote. Checking a large input confirms the trend: at \(x = 100\), the function equals \(102 + \frac{3}{101} \approx 102.03\), barely above the line's value of \(102\), while at \(x = -100\) the function equals \(-98 + \frac{3}{-99} \approx -98.03\), barely below the line's value of \(-98\).
 
 Slant asymptotes hold under specific conditions. The function must be a rational function—one polynomial divided by another—and the numerator's degree must be exactly one more than the denominator's degree; if the degrees are equal the graph instead levels off at a horizontal asymptote, and if the numerator's degree is more than one greater, the graph curves away without settling toward any straight line. The denominator must not be zero at the inputs considered, and any shared factors should be canceled first, since canceling can lower the effective degrees and change whether a slant asymptote exists at all. The asymptote is found by dividing the numerator by the denominator and keeping only the linear quotient, discarding the remainder, which is valid because the remainder's contribution vanishes for large inputs. The graph may cross its slant asymptote at finite points, since the remainder term can change sign, so the line describes only the long-run trend rather than a barrier the graph cannot touch. Finally, the asymptote is the same line in both directions—toward \(+\infty\) and toward \(-\infty\)—because the remainder fades in both cases, and the vertical asymptotes from the denominator's zeros remain separate features that should be identified alongside it.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

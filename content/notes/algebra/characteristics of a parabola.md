@@ -27,7 +27,7 @@ Describe the characteristics of a parabola and illustrate each with a simple exa
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A parabola is the U-shaped or upside-down U-shaped curve that is the graph of a quadratic function, written as
 
 \[
@@ -61,7 +61,7 @@ f(x) = x^{2} - 4x + 3
 \]
 
 Here \( a = 1 \), \( b = -4 \), and \( c = 3 \). Opening direction: since \( a = 1 > 0 \), the parabola opens upward and is fairly wide. Vertex: the horizontal position is \( x = -\frac{-4}{2(1)} = 2 \), and \( f(2) = 4 - 8 + 3 = -1 \), so the vertex is \( (2, -1) \), the lowest point. Axis of symmetry: the vertical line \( x = 2 \), confirmed by \( f(1) = 0 \) and \( f(3) = 0 \) being equal at equal distances from \( 2 \). \( y \)-intercept: \( f(0) = 3 \), the point \( (0, 3) \). \( x \)-intercepts: solving \( x^{2} - 4x + 3 = 0 \) gives \( x = 1 \) and \( x = 3 \), so the curve crosses the horizontal axis at \( (1, 0) \) and \( (3, 0) \). Together these characteristics fully describe the parabola's shape and position.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

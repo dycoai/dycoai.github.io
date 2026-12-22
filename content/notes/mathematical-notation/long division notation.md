@@ -29,7 +29,7 @@ Explain long division notation, illustrate with typical examples, and state when
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Long division notation is the full, stacked way of writing and working a polynomial division problem, with the dividend inside a division bracket, the divisor outside to the left, the quotient written above the bracket, and the subtraction steps worked out in rows beneath. It is written as
 
 \[
@@ -71,7 +71,7 @@ Dividing \( 6x^2 \) by \( 2x \) gives \( 3x \), and dividing \( -10x \) by \( 2x
 The missing terms are filled with zeros so the columns align, and the exact zero remainder confirms that \( x - 2 \) is a factor of \( x^3 - 8 \).
 
 Long division notation applies to any polynomial division where the divisor is a nonzero polynomial, whether linear or higher degree, and whether or not the leading coefficient is 1, making it the most general division layout available. The dividend must be written in descending order with zero coefficients inserted for any missing powers, since a skipped column will misalign the subtraction rows and corrupt the result. The process stops when the remaining expression has smaller degree than the divisor, and that leftover is the remainder, which is recorded either as a final row or as a fraction over the divisor. Long division is the fallback when synthetic division does not apply, namely when the divisor is quadratic or higher, or when it is linear but has a leading coefficient other than 1. Coefficients may be positive, negative, fractional, or decimal throughout, and sign errors during the subtraction steps are the most common mistake, so each subtraction should be checked carefully. When the divisor's degree exceeds the dividend's degree, the quotient is zero and the entire dividend is the remainder, and the layout still applies even though no division steps occur.
-[/llm-response]
+[/detailed-explanation]
 
 
 

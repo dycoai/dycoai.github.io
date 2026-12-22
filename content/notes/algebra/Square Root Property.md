@@ -30,7 +30,7 @@ related_topics = []
 Understand what the square root property states—that if a squared expression equals a nonnegative number \( k \), then the expression equals \( \pm\sqrt{k} \)—and how solving a squared equation produces two solutions when \( k > 0 \), one when \( k = 0 \), and two complex solutions when \( k < 0 \), while distinguishing these solutions from the principal square root \( \sqrt{k} \), as shown through worked examples with a positive and a negative constant.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The square root property states that if a squared expression equals a positive number, then the expression equals either the positive or the negative square root of that number. Its general mathematical form is
 
 \[
@@ -94,7 +94,7 @@ Step 4 — Check both solutions. Substituting \(x = -2 + 3i\) gives \((3i)^2 = 9
 \]
 
 In both examples the square root property converts a squared equation into two cases, one with the positive square root and one with the negative square root, and each case is solved separately. When the constant is positive the solutions are real, when it is zero there is one real solution, and when it is negative the solutions are complex conjugates involving the imaginary unit \(i\). The principal square root \(\sqrt{k}\) is only the nonnegative root, so it must not be confused with the complete set of solutions \(\pm\sqrt{k}\) of the squared equation. Checking each solution in the original equation confirms that both cases are valid. When these steps are followed, squared equations are solved accurately and the distinction between principal roots and equation solutions is clear.
-[/llm-response]
+[/detailed-explanation]
 
 
 

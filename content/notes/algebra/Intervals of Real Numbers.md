@@ -32,7 +32,7 @@ Understand what an interval of real numbers is—a set containing every real num
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 An interval of real numbers is a set of real numbers that contains every real number between any two of its elements, so it corresponds to a continuous, unbroken segment of the real number line. Its general mathematical notation lists the endpoints with brackets or parentheses, as in
 
 \[
@@ -64,7 +64,7 @@ contains every real number \(x\) satisfying \(x \le 3\), extending without bound
 is not a single interval because the number 2 lies between elements of the set but is missing from it, so the set has a gap and fails the betweenness property.
 
 In both examples the interval is a continuous set of real numbers described by its endpoints and by whether each endpoint is included or excluded. The betweenness property guarantees that no number between two members is missing, which is what makes the set an unbroken segment of the number line. Bounded intervals have two finite endpoints, unbounded intervals use infinity with a parenthesis, and a set with a gap between separate pieces is not a single interval. When these features are checked, an interval is recognized from its notation and its continuous segment of the real number line is described accurately.
-[/llm-response]
+[/detailed-explanation]
 
 
 

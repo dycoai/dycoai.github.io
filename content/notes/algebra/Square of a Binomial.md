@@ -23,7 +23,7 @@ related_topics = []
 Understand the two identities for the square of a binomial—one for a sum and one for a difference—and how they produce a first squared term, a middle term of twice the product with the sign of the binomial, and a last squared term, and explore these identities through worked examples that expand each step in order and check the result against FOIL.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The square of a binomial is a special product that follows two fixed identities, one for a sum and one for a difference. The general algebraic forms are
 
 \[
@@ -99,7 +99,7 @@ Step 5 — Write all three terms with the correct signs. Since the binomial is a
 and checking by FOIL confirms that \( (3x - 5)(3x - 5) = 9x^2 - 15x - 15x + 25 = 9x^2 - 30x + 25 \).
 
 In both examples the procedure is the same: square the first term, add or subtract twice the product of the two terms according to the sign inside the binomial, and add the square of the last term. The middle term always carries the sign of the binomial, positive for a sum and negative for a difference, while the first and last terms are always positive squares. A common mistake is to write \( (a + b)^2 = a^2 + b^2 \), which omits the middle term \( 2ab \) and gives the wrong result. The identities apply to any real terms \( a \) and \( b \), including coefficients, variables, fractions, and negative values. When these steps are followed, the square of any binomial is expanded accurately using the two identities.
-[/llm-response]
+[/detailed-explanation]
 
 
 

@@ -28,7 +28,7 @@ Define rational functions, illustrate with a simple example, and state the condi
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A rational function is a function formed by dividing one polynomial by another, written as
 
 \[
@@ -46,7 +46,7 @@ f(x) = \frac{1}{x}
 Here the numerator is the constant \( 1 \) and the denominator is \( x \). This says the output is the reciprocal of the input: when \( x \) is large the output is small, and when \( x \) is close to zero the output becomes very large in size. The graph is undefined at \( x = 0 \), where the denominator is zero, and it has a vertical asymptote there — the curve approaches the vertical axis but never touches it. The horizontal axis is a horizontal asymptote, since the output approaches zero as the input grows large in either direction.
 
 These functions hold under general conditions: the numerator \( p(x) \) and denominator \( q(x) \) can be any polynomials, and the function is defined for every real input except the values that make \( q(x) = 0 \). Those excluded values are found by solving \( q(x) = 0 \), and at each one the graph typically has a vertical asymptote or a hole. The degree of the numerator and the degree of the denominator together determine the long-run behavior: if the numerator's degree is lower, the horizontal asymptote is the line \( y = 0 \); if the degrees are equal, the horizontal asymptote is the ratio of the leading coefficients; and if the numerator's degree is higher, there is no horizontal asymptote (the graph may instead follow a slant or curved asymptote). In practice, rational functions model relationships involving rates, averages, and proportions, as long as inputs avoid the values where the denominator vanishes and the polynomials involved are fixed.
-[/llm-response]
+[/detailed-explanation]
 
 
 

@@ -25,7 +25,7 @@ related_topics = []
 Understand what the difference of cubes pattern is—one perfect cube subtracted from another factoring into a binomial times a trinomial—and how its "same, opposite, always positive" sign pattern works, and explore this pattern through worked examples that show how to identify the cube roots, write the factorization, simplify the trinomial, and check by multiplying back.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The difference of cubes is a special factoring pattern in which one perfect cube is subtracted from another, and it factors into a binomial times a trinomial. Its general algebraic form is
 
 \[
@@ -75,7 +75,7 @@ so the factorization becomes
 Step 4 — Check by multiplying back. Expanding cancels the middle terms and returns \( 8x^3 - 125y^3 \), confirming the factorization.
 
 In both examples the procedure is the same: check that each term is a perfect cube, identify the cube roots \( a \) and \( b \), and write the factorization as a binomial times a trinomial using the "same, opposite, always positive" sign pattern. The binomial takes the minus sign of the original difference, the middle term of the trinomial is the product \( ab \) with a plus sign, and the last term is \( b^2 \) with a plus sign. The trinomial factor usually cannot be factored further over the real numbers, so the result is the complete factorization. Checking by multiplying the factors back confirms the answer. When these steps are followed, any difference of cubes is factored quickly and accurately.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

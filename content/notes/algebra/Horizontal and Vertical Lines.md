@@ -24,7 +24,7 @@ Understand what horizontal and vertical lines are, including their general equat
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A horizontal line is a line that runs left to right with no rise or fall, so every point on it has the same y-coordinate. Its general equation form is
 
 \[
@@ -70,7 +70,7 @@ x = -2
 crosses the x-axis at \( (-2, 0) \), has no y-intercept, and stays to the left of the y-axis at position \( -2 \) from top to bottom. The two lines are perpendicular and intersect at \( (-2, -2) \), showing that a constant y-value produces a flat line while a constant x-value produces an upright line.
 
 In both examples the horizontal line is recognized by an equation of the form \( y = b \), with slope 0 and a single y-intercept, while the vertical line is recognized by an equation of the form \( x = a \), with undefined slope and a single x-intercept. A horizontal line is parallel to the x-axis and a vertical line is parallel to the y-axis, and the two are always perpendicular to each other. Only the line \( y = 0 \) lies on the x-axis, and only the line \( x = 0 \) lies on the y-axis. When these features are checked, horizontal and vertical lines are identified immediately from their equations and their slopes and intercepts are described accurately.
-[/llm-response]
+[/detailed-explanation]
 
 
 

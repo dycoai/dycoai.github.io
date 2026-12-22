@@ -24,7 +24,7 @@ Understand what the slope formula is and why it measures steepness as the ratio 
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The slope formula gives the steepness of a line through two points as the ratio of their vertical change to their horizontal change. Its general mathematical form is
 
 \[
@@ -82,7 +82,7 @@ m = \frac{-10}{5} = -2
 So the slope is \( -2 \), meaning the line falls 2 units for every 1 unit it moves to the right, and the line falls from left to right because the slope is negative.
 
 In both examples the procedure is the same: identify the two points, subtract the y-coordinates to get the vertical change, subtract the x-coordinates to get the horizontal change, and divide the rise by the run. Subtracting a negative coordinate becomes addition, and the sign of the result tells whether the line rises or falls, while a zero numerator gives a horizontal line with slope 0 and a zero denominator gives a vertical line with undefined slope. Reversing the order of the points changes the sign of both differences, so the slope stays the same. When these steps are followed, the slope of any line through two points is found accurately.
-[/llm-response]
+[/detailed-explanation]
 
 
 

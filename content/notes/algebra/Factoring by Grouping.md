@@ -24,7 +24,7 @@ Understand what factoring by grouping is and why it is useful for polynomials wi
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Factoring by grouping is a method for factoring a polynomial with four or more terms by splitting the terms into groups, factoring out a common factor from each group, and then factoring out the shared binomial that appears. The procedure is to arrange the terms in pairs or groups that share a common factor, factor the greatest common factor out of each group, and then look for a common binomial factor that can be pulled out of the resulting expression. The purpose is to break a larger polynomial into a product of simpler factors, which is especially useful for polynomials that do not fit the standard trinomial or difference-of-squares patterns and for solving equations by setting each factor to zero.
 
 **Worked example 1: factor \( x^3 + 3x^2 + 2x + 6 \).**
@@ -80,7 +80,7 @@ Step 4 — Check by multiplying back. Expanding gives \( (2x - 3)(3x^2 + 2) = 6x
 \]
 
 In both examples the procedure is the same: group the terms so that each group shares a common factor, factor that common factor out of each group, and then factor out the common binomial that appears in both groups. The grouping may need to be rearranged if the first attempt does not produce a matching binomial, and a sign change inside one group can sometimes be used to make the binomials match. Checking by multiplying the factors back together confirms the result. When these steps are followed, a polynomial with four terms can often be factored into a product of a binomial and another polynomial.
-[/llm-response]
+[/detailed-explanation]
 
 
 

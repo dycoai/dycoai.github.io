@@ -26,7 +26,7 @@ Understand what like terms are and how they are identified by comparing only the
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Like terms are terms in an algebraic expression that have exactly the same variable part, meaning the same variables raised to the same powers, though their coefficients may differ. They are identified by ignoring the numerical coefficient and comparing only the variable part: \( 3x^2 \) and \( -7x^2 \) are like terms because both contain \( x^2 \), while \( 3x^2 \) and \( 3x \) are not because the powers differ. Constants such as 5 and \( -2 \) are also like terms with each other, since neither contains a variable. Like terms can be combined by adding or subtracting their coefficients while keeping the variable part unchanged, which simplifies the expression without changing its value.
 
 **Example 1: identifying and combining like terms in \( 4x + 7 - 2x + 3 \).** The terms are \( 4x \), \( 7 \), \( -2x \), and \( 3 \). The terms \( 4x \) and \( -2x \) are like terms because both contain \( x \) to the first power, and the constants \( 7 \) and \( 3 \) are like terms because neither contains a variable. Combining them gives
@@ -58,7 +58,7 @@ so the simplified expression is
 and the \( 3x \) and \( -4 \) terms remain separate because no other terms share their variable parts.
 
 In both examples like terms are recognized by matching the variable part exactly, and only then are their coefficients combined. The coefficient carries its sign, so \( -2x \) is combined by subtracting 2 rather than adding 2, and the variable part is copied unchanged after combining. Terms with different powers, such as \( x^2 \) and \( x \), or different variables, such as \( x \) and \( y \), are never like terms and cannot be combined. Constants are like terms with each other regardless of their values, since they all share the same empty variable part. Combining like terms is one of the main ways to simplify an expression, and it never changes the expression's value for any input. When these rules are followed, expressions are simplified correctly by grouping only the terms that truly match.
-[/llm-response]
+[/detailed-explanation]
 
 [alert]
 Learning with AI: read carefully, think critically, and verify thoroughly.

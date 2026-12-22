@@ -28,7 +28,7 @@ State the remainder theorem, illustrate with five examples, and state the condit
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The Remainder Theorem states that when a polynomial \(f(x)\) is divided by a linear divisor of the form \(x - c\), the remainder of that division is exactly equal to \(f(c)\), the value of the polynomial evaluated at \(c\). In other words, you can find the remainder without doing any division at all—just substitute \(c\) into the polynomial and compute. This is closely tied to synthetic division, where the final number below the line is both the remainder and the value \(f(c)\).
 
 **Example 1: A positive value of \(c\).** Find the remainder when \(f(x) = x^3 - 4x^2 + 5x - 3\) is divided by \(x - 2\). Here \(c = 2\), so we evaluate
@@ -72,7 +72,7 @@ f(-1) = 1 + 3 - 2 - 5 = -3
 The remainder is \(-3\).
 
 The Remainder Theorem applies whenever the divisor is linear, that is, of the form \(x - c\) with leading coefficient \(1\); if the divisor is \(ax - b\), rewrite it as \(a\left(x - \tfrac{b}{a}\right)\) and evaluate at \(c = \tfrac{b}{a}\), remembering that the actual remainder is the value \(f\!\left(\tfrac{b}{a}\right)\) only when dividing by \(x - \tfrac{b}{a}\). It requires the polynomial to be written in standard form with all powers present (using \(0\) for missing terms) and works for any real or complex value of \(c\). The theorem gives only the remainder, not the quotient; to obtain the quotient you still need synthetic or long division.
-[/llm-response]
+[/detailed-explanation]
 
 
 

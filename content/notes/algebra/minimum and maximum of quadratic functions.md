@@ -24,7 +24,7 @@ Define quadratic minimum and maximum values, illustrate each with an example, an
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A quadratic function has the form \(f(x)=ax^2+bx+c\), where \(a\neq 0\). Its graph is a parabola: a U-shaped curve that opens upward when \(a>0\) and downward when \(a<0\). The minimum or maximum of the function is the lowest or highest point on that parabola, called the vertex. If the parabola opens upward, the vertex is the minimum; if it opens downward, the vertex is the maximum.
 
 For a quadratic written as \(f(x)=a(x-h)^2+k\), the vertex is at \((h,k)\). The value \(k\) is the minimum when \(a>0\) and the maximum when \(a<0\). Equivalently, for \(f(x)=ax^2+bx+c\), the vertex occurs at
@@ -118,7 +118,7 @@ plt.legend()                            # Show the legend
 plt.grid(True)                          # Add a grid for readability
 plt.show()                              # Display the graph
 ```
-[/llm-response]
+[/detailed-explanation]
 
 
 

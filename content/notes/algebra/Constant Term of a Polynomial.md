@@ -26,7 +26,7 @@ Define the constant term of a polynomial, illustrate with a simple example, and 
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The constant term of a polynomial is the term that does not contain the variable, the number left over when every term with an \( x \) is set aside. For a polynomial written as
 
 \[
@@ -44,7 +44,7 @@ y = 4(0) - 7(0) + 2(0) - 9 = -9
 so the graph crosses the vertical axis at \( (0, -9) \), confirming that the constant term is the y-intercept. By contrast, the polynomial \( y = x^2 + 5x \) has no visible constant term, which means its constant term is 0, and its graph passes through the origin.
 
 The definition holds for any polynomial once it is fully simplified, whether the variable appears with whole-number powers or the polynomial is constant, and the constant term is always the term of degree 0. If no such term is written, the constant term is understood to be 0, as in \( y = x^3 + 2x \), which has constant term 0 and passes through the origin. The constant term may be positive, negative, or zero, and it applies to polynomials of any degree. It is unaffected by the degree or the leading coefficient, since those describe the highest-power term rather than the lowest. Combining like terms does not change the constant term unless a constant is combined with another constant, so the constant term is simply the sum of all the plain numbers in the expression. When these conditions are met, the constant term gives the y-intercept of the graph and the polynomial's value at zero exactly.
-[/llm-response]
+[/detailed-explanation]
 
 
 

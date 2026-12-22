@@ -27,7 +27,7 @@ Understand what the zero exponent rule is and why it holds, and explore this rul
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The zero exponent rule states that any nonzero base raised to the power zero equals one. Its general mathematical form is
 
 \[
@@ -93,7 +93,7 @@ which shows how the zero exponent rule arises naturally from the quotient rule w
 **Example 7: zero raised to the zero power.** The expression \( 0^0 \) is indeterminate and is not covered by the rule, since the base is zero. This shows that the condition \( a \neq 0 \) is essential, and the rule applies only to nonzero bases.
 
 In every example a nonzero base raised to the zero power equals 1, whether the base is a whole number, a negative number, a fraction, a variable, or an entire expression. The result is always positive 1, and the size or sign of the base does not matter as long as it is not zero. The rule arises from dividing a power by itself and from the quotient rule for exponents, and it is used constantly when simplifying expressions and applying the other exponent rules. The single exception is \( 0^0 \), which is undefined, so the condition \( a \neq 0 \) must always be checked. When these examples are compared, the pattern is clear: any nonzero quantity raised to the zero power collapses to 1.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

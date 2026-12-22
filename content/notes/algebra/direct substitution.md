@@ -33,7 +33,7 @@ Define direct substitution, illustrate with five examples, and state when it app
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Direct substitution means evaluating a polynomial or expression by replacing every occurrence of the variable with a specific number and then computing the result using ordinary arithmetic. In other words, if you want to know the value of \(f(x)\) at \(x = c\), you simply put \(c\) wherever \(x\) appears and work out the sum. This is the most straightforward way to evaluate a polynomial, and it serves as the natural check against shortcut methods like the Remainder Theorem or synthetic division.
 
 **Example 1: A quadratic at a positive value.** Evaluate \(f(x) = x^2 - 3x + 5\) at \(x = 4\). Substitute \(4\) for every \(x\):
@@ -77,7 +77,7 @@ f(0) = 0 - 0 + 0 - 7 = -7
 Substituting \(x = 0\) always returns the constant term \(d\), which is why the \(y\)-intercept of a polynomial graph is so easy to read off.
 
 Direct substitution applies to any polynomial or algebraic expression, for any real or complex value of the variable, and requires no special conditions beyond careful arithmetic—especially with negative numbers and fractions. It is the most general evaluation method, since it does not depend on the divisor being linear or on the polynomial being arranged in any particular order, though writing the polynomial in standard form helps avoid missed terms. Its main limitation is practical rather than theoretical: for high-degree polynomials the computation involves many powers and products, so errors creep in easily, and shortcut methods like synthetic division are often preferred for that reason. Direct substitution remains the standard way to verify a result obtained by those shortcuts.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

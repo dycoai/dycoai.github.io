@@ -28,7 +28,7 @@ Explain the range of a quadratic function, illustrate with a simple example, and
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The range of a quadratic function is the set of all output values \( y \) that the function can produce, and it depends on the vertex and on whether the parabola opens upward or downward. If the parabola opens upward, the vertex is the lowest point, so the range is all real numbers greater than or equal to the y-coordinate of the vertex, written as
 
 \[
@@ -52,7 +52,7 @@ x = -\frac{-6}{2(1)} = 3
 Substituting \( x = 3 \) gives \( y = 9 - 18 + 5 = -4 \), so the vertex is \( (3, -4) \). Because \( a = 1 \) is positive, the parabola opens upward and \( -4 \) is the minimum output, so the range is \( [-4, \infty) \). Checking confirms this: \( x = 0 \) gives \( y = 5 \), \( x = 6 \) gives \( y = 5 \), and no input ever produces a value below \( -4 \).
 
 The range rule holds for any quadratic function as long as \( a \neq 0 \); if \( a = 0 \), the function is linear and its range is all real numbers, not a half-line. The value of \( a \) determines which direction the half-line goes: \( a > 0 \) gives a minimum and a range of the form \( [k, \infty) \), while \( a < 0 \) gives a maximum and a range of the form \( (-\infty, k] \). The y-coordinate \( k \) may be positive, negative, or zero, and when \( k = 0 \) the range starts or ends exactly at zero. The range is the same regardless of which form the function is written in, since standard and vertex form describe the same parabola. If the domain is deliberately restricted, the range may shrink accordingly, but that limitation comes from the restriction, not from the quadratic function itself.
-[/llm-response]
+[/detailed-explanation]
 
 
 

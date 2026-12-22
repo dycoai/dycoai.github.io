@@ -26,7 +26,7 @@ Define rational roots, illustrate with examples, and state the conditions under 
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The Rational Root Theorem states that if a polynomial equation with integer coefficients, written in the form \(a_n x^n + a_{n-1} x^{n-1} + \cdots + a_1 x + a_0 = 0\) where \(a_n \neq 0\) and all \(a_i\) are integers, has a rational root expressed as a fraction \(p/q\) in lowest terms (meaning \(p\) and \(q\) share no common factor other than 1, and \(q > 0\)), then the numerator \(p\) must divide the constant term \(a_0\) and the denominator \(q\) must divide the leading coefficient \(a_n\). In other words, any rational root of such a polynomial must be of the form \(\pm \frac{\text{a factor of } a_0}{\text{a factor of } a_n}\). This theorem gives a finite list of candidate rational roots, which can then be tested by substitution or synthetic division; it does not guarantee that any of these candidates actually is a root, only that any rational root must appear among them.
 
 To apply the Rational Root Theorem, three conditions must hold: the polynomial must have integer coefficients (not fractions or decimals), the polynomial must be written in standard descending-power form with a nonzero leading coefficient, and you must be seeking rational roots specifically—the theorem says nothing about irrational or complex roots. Additionally, the constant term \(a_0\) must be nonzero for the numerator list to be meaningful; if \(a_0 = 0\), then \(x = 0\) is a root and you should factor out powers of \(x\) first, then apply the theorem to the remaining polynomial. The theorem is most useful when the constant term and leading coefficient have few divisors, keeping the candidate list short; if either has many divisors, the list can become large and other methods may be more efficient.
@@ -54,7 +54,7 @@ x = \frac{-5 \pm \sqrt{25 + 168}}{12} = \frac{-5 \pm \sqrt{193}}{12},
 \]
 
 which are irrational, confirming that the only rational roots were \(1\) and \(-1\). This illustrates that the theorem narrows the search but does not ensure every candidate works or that all roots are rational.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

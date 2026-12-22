@@ -25,7 +25,7 @@ Define the domain of a quadratic function, illustrate with a simple example, and
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The domain of a quadratic function is the set of all input values \( x \) for which the function produces a valid output, and for every quadratic function the domain is all real numbers. In symbols, the domain is
 
 \[
@@ -43,7 +43,7 @@ x = \frac{1}{2} \quad \text{giving} \quad y = \frac{1}{4} - 3 + 8 = 5.25
 Since no substitution ever fails, the domain is all real numbers, and the parabola continues left and right without end.
 
 The rule that the domain is all real numbers holds for every quadratic function, provided \( a \neq 0 \); if \( a = 0 \), the function is linear, and while its domain is also all real numbers, it is no longer a quadratic. The values of \( b \) and \( c \) may be any real numbers and do not restrict the domain in any way. The domain is unaffected by the parabola opening upward or downward, by horizontal or vertical shifts, or by reflections, since these transformations move the graph but never remove x-values. A restricted domain can only arise if someone deliberately limits it, for example by stating a real-world context such as time cannot be negative; in that case the restriction comes from the situation, not from the quadratic function itself.
-[/llm-response]
+[/detailed-explanation]
 
 
 

@@ -24,7 +24,7 @@ related_topics = []
 Understand how to convert between scientific notation and decimal notation without changing a number's value, and explore these procedures through worked examples that show how to use the exponent to move the decimal point right or left when converting to decimal form, and how to count decimal places to find the coefficient and exponent when converting to scientific notation.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Converting between scientific notation and decimal notation means rewriting a number from the form \( a \times 10^n \) into its ordinary decimal form, or the reverse, without changing its value. To convert from scientific notation to decimal notation, look at the exponent \( n \): a positive exponent means move the decimal point \( n \) places to the right, a negative exponent means move it \( |n| \) places to the left, and an exponent of zero means leave it where it is. To convert from decimal notation to scientific notation, move the decimal point until exactly one nonzero digit sits to its left, count how many places it moved, and use that count as the exponent, positive if the original number was large and the point moved left, negative if the number was small and the point moved right. The purpose is to make very large or very small numbers easier to read and compare while keeping the same value.
 
 **Worked example 1: convert \( 3.6 \times 10^5 \) to decimal notation.**
@@ -62,7 +62,7 @@ Step 4 — Write the result. The scientific notation is
 which shows that a negative exponent produces a small number.
 
 In both examples the conversion is controlled by the exponent and by counting how many places the decimal point moves. From scientific to decimal, a positive exponent moves the point right and a negative exponent moves it left, with zeros added as needed to fill the places. From decimal to scientific, the decimal point moves until exactly one nonzero digit is to its left, and the number of places moved becomes the exponent, negative when the original number is small and positive when it is large. The coefficient must always lie between 1 and 10 in absolute value, so a result like \( 12 \times 10^3 \) is not normalized and must be rewritten as \( 1.2 \times 10^4 \). The conversion never changes the value, only the form, so converting back always returns the original number. When these steps are followed carefully, any number can be moved between scientific and decimal notation accurately.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

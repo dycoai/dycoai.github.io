@@ -30,7 +30,7 @@ related_topics = []
 Understand what a linear inequality in one variable is—a comparison of linear expressions using an inequality sign rather than an equals sign—and how its solution is an interval of values rather than a single number, and explore this concept through examples that show how to isolate the variable, how the inequality sign reverses when multiplying or dividing by a negative number, and how to distinguish linear inequalities from non-linear ones.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A linear inequality in one variable is a statement comparing two linear expressions with an inequality sign such as \( < \), \( > \), \( \le \), or \( \ge \), rather than an equals sign. Its general mathematical forms are
 
 \[
@@ -74,7 +74,7 @@ x^2 < 9
 is not a linear inequality because the variable is squared, so it is a quadratic inequality instead and its solution requires different methods.
 
 In both examples the linear inequality has the variable only to the first power, and solving it follows the same steps as solving a linear equation except that dividing or multiplying by a negative number reverses the inequality sign. The solution is an interval of values rather than a single number, written with parentheses for strict inequalities and brackets for inequalities that include equality. Statements with squared or higher powers of the variable are not linear inequalities. When these features are checked, a linear inequality in one variable is identified and solved, and its solution is expressed as an interval on the number line.
-[/llm-response]
+[/detailed-explanation]
 
 
 

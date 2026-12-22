@@ -28,7 +28,7 @@ Explain reconstruction of a polynomial from graph features or prescribed zeros a
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Reconstructing a polynomial function from graph features or prescribed zeros and a point means working backward from information about where the graph crosses the horizontal axis and one known location on the graph to build the polynomial's equation. If the zeros are known, each one corresponds to a factor of the form \(x - r\), and the multiplicity of each zero tells you how many times that factor repeats; an unknown constant multiplier \(a\) is then determined by substituting the known point. The result is a polynomial whose graph passes through the given zeros and the given point, matching the prescribed features.
 
 A worked example makes this concrete. Suppose a polynomial has zeros at \(x = -1\), \(x = 2\), and \(x = 3\), with the zero at \(x = 2\) having multiplicity 2 (so the graph touches the axis there rather than crossing), and suppose the graph passes through the point \((0, 12)\). Start by writing each zero as a factor, repeating the factor for the zero of multiplicity 2:
@@ -82,7 +82,7 @@ f(x) = -(x + 1)(x - 2)^2(x - 3)
 This polynomial has the required zeros with the correct multiplicities and passes through \((0, 12)\), so it matches every prescribed feature.
 
 This method applies under specific conditions. The zeros must be known, along with their multiplicities, since a zero of even multiplicity makes the graph touch the axis and a zero of odd multiplicity makes it cross; if the multiplicities are not given, they must be inferred from the graph's behavior at each intercept. Exactly one additional point is needed to determine the constant \(a\), and that point must not itself be a zero, since substituting a zero would give \(0 = 0\) and leave \(a\) undetermined. The degree of the polynomial is fixed by the total of the multiplicities, so the number of factors must match the stated degree; if the graph shows additional turning points beyond those explained by the known zeros, further factors may be required. The method assumes the polynomial has only the stated zeros and no others, and it produces a unique answer only when the multiplicities and one non-zero point are both specified. Finally, if the graph's end behavior is given, it can confirm the sign of \(a\), since a positive \(a\) makes both ends rise for even degree and a negative \(a\) makes them fall.
-[/llm-response]
+[/detailed-explanation]
 
 
 

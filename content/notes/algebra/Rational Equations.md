@@ -23,7 +23,7 @@ related_topics = []
 Understand what a rational equation is—an equation containing at least one fraction whose numerator and denominator are polynomials—and why its domain excludes values that make a denominator zero, and explore how to solve such equations by identifying excluded values, multiplying both sides by the least common denominator to clear fractions, solving the resulting equation, and checking each candidate solution against the excluded values.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A rational equation is an equation that contains at least one fraction whose numerator and denominator are polynomials in the variable. Its general form is
 
 \[
@@ -153,7 +153,7 @@ while the right side gives
 so both sides agree and \(x = -1\) is the solution.
 
 These equations hold under clear conditions. Every denominator must be nonzero for the equation to be defined, so the excluded values are identified first and any candidate solution equal to an excluded value must be discarded even if it satisfies the cleared equation. The least common denominator must include every factor from every denominator, since multiplying by anything less leaves fractions behind. Multiplying both sides by the least common denominator is valid because it is the same nonzero factor applied to both sides, preserving the equality. Clearing denominators can introduce extraneous solutions—values that satisfy the cleared equation but make an original denominator zero—which is why the check against the excluded values is a required step rather than an optional one. Finally, the same strategy applies whether the equation has one fraction or several, and if the cleared equation is quadratic or higher-degree, its solutions must also be filtered through the excluded values before being accepted.
-[/llm-response]
+[/detailed-explanation]
 
 
 

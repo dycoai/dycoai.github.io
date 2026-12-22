@@ -30,7 +30,7 @@ related_topics = []
 Understand what an equation with rational exponents is—an equation in which the variable appears in a fractional power—and how to solve it by clearing the fractional exponent through raising both sides to the reciprocal power, then checking candidates and respecting the domain conditions of the exponent, as shown through worked examples.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 An equation with rational exponents is an equation in which the variable appears in a power written as a fraction, such as \(x^{1/2}\) or \(x^{2/3}\), rather than a whole-number power. Its mathematical structure follows the rule \(x^{m/n} = \sqrt[n]{x^m}\), so the denominator of the exponent is the root index and the numerator is the power, and the defining characteristic is that solving the equation usually requires raising both sides to a power that clears the fractional exponent. Because raising both sides to an even power can introduce extraneous solutions, every candidate must be checked in the original equation, and the variable must satisfy the domain conditions, with an even denominator requiring a nonnegative radicand for a real result and an odd denominator allowing any real radicand.
 
 **Example 1: an equation with a square-root exponent.** Solve
@@ -76,7 +76,7 @@ x = 8
 Step 4 — Check the candidate. Substituting \(x = 8\) into the original equation gives \(8^{2/3} = (\sqrt[3]{8})^2 = 2^2 = 4\), which matches the right side, so \(x = 8\) is a valid solution and the solution set is \(\{8\}\).
 
 In both examples the fractional exponent is cleared by raising both sides to the reciprocal power, which turns the left side into the variable itself, and the right side is then evaluated using the meaning of the fractional exponent as a root combined with a power. Checking each candidate in the original equation is essential because raising both sides to an even power can produce extraneous solutions, and the domain conditions of the fractional exponent must be respected. When the exponent has an even denominator, the radicand must be nonnegative for a real result, while an odd denominator allows any real radicand. When these steps are followed, equations with rational exponents are solved accurately and all solutions are verified.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

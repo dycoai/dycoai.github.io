@@ -24,7 +24,7 @@ Understand what the product rule for square roots is and when it applies, and ex
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The product rule for square roots states that the square root of a product equals the product of the square roots, provided both radicands are nonnegative. Its general mathematical form is
 
 \[
@@ -50,7 +50,7 @@ so the perfect square factor 36 is pulled out of the radical, simplifying the ex
 so multiplying the two radicals first produces a perfect square, which then simplifies to the whole number 6.
 
 In both examples the rule moves between a single square root of a product and a product of separate square roots. Splitting is used to pull out perfect square factors and simplify, while combining is used to multiply radicals together and check whether the product is a perfect square. The condition \( a \geq 0 \) and \( b \geq 0 \) is essential, since square roots of negative numbers are not real, and applying the rule to negatives would produce invalid real results. The rule extends to more than two factors, as in \( \sqrt{abc} = \sqrt{a}\sqrt{b}\sqrt{c} \) for nonnegative \( a \), \( b \), and \( c \). It applies only to products, not to sums, so \( \sqrt{a + b} \) is not \( \sqrt{a} + \sqrt{b} \). When these conditions are met, the product rule for square roots lets radicals be simplified and combined correctly.
-[/llm-response]
+[/detailed-explanation]
 
 
 

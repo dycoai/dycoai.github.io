@@ -29,7 +29,7 @@ Define continuous functions, illustrate with a simple example, and state the con
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A continuous function is a function whose graph can be drawn without lifting the pen, meaning it has no holes, jumps, or breaks anywhere in its domain. Informally, small changes in the input produce small changes in the output, so the graph flows smoothly from left to right. Formally, a function \( f \) is continuous at a point \( x = c \) if three things hold: the function is defined at \( c \), the limit of \( f(x) \) as \( x \) approaches \( c \) exists, and that limit equals the function's value, written as
 
 \[
@@ -47,7 +47,7 @@ y = \frac{1}{x}
 is not continuous at \( x = 0 \), because it is not defined there and its graph splits into two separate branches with a vertical asymptote between them.
 
 The definition holds for any function at any point where the function is defined and the three conditions are met; if the function is undefined at a point, or if the left and right approaches disagree, or if the limit differs from the function's value, the function is not continuous there. All polynomial functions, including every quadratic function, are continuous for all real numbers, since they involve only addition, subtraction, and multiplication, which never create breaks. Rational functions are continuous wherever their denominators are nonzero, but they fail to be continuous where the denominator equals zero. A function can be continuous on part of its domain and discontinuous elsewhere, so continuity is often described relative to an interval rather than the whole domain. Continuous functions have useful properties, such as the intermediate value property, which guarantees that a continuous function on a closed interval takes every value between its endpoint outputs.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

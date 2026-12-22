@@ -27,7 +27,7 @@ Explain long division of a quadratic polynomial, work through an example, and st
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Dividing a second-degree polynomial by long division means dividing a quadratic expression by another polynomial, usually a linear binomial, to produce a quotient and a remainder. The process mirrors ordinary long division with numbers: you divide the leading term of the current expression by the leading term of the divisor, multiply the result by the whole divisor, subtract, and repeat until the remaining degree is smaller than the divisor's degree. The result is written as
 
 \[
@@ -57,7 +57,7 @@ The remaining degree is 0, smaller than the divisor's degree 1, so the process s
 As a check, substituting \( x = -\frac{1}{2} \) into the dividend gives \( \frac{6}{4} + \frac{7}{2} - 2 = 3 \), which matches the remainder, confirming the division.
 
 The method applies whenever you divide a second-degree polynomial by a nonzero polynomial of degree 1 or lower, with long division working for any such divisor, including ones with leading coefficients other than 1, such as \( 2x + 1 \) or \( 3x - 4 \). The divisor must not be the zero polynomial, and the coefficients may be positive, negative, fractional, or decimal, though the arithmetic is simplest with whole numbers. The remainder is always either zero or a polynomial of smaller degree than the divisor, so dividing a quadratic by a linear binomial always leaves a constant remainder, which equals the dividend evaluated at the value that makes the divisor zero. If the remainder is zero, the divisor is a factor of the quadratic, which means the quadratic can be written as the product of the divisor and the quotient and the corresponding zero is confirmed. Synthetic division can replace long division only when the divisor is linear with leading coefficient 1, so long division is the more general tool when the divisor has a different leading coefficient. Missing terms in the dividend, such as the \( x \) term in \( 4x^2 - 9 \), should be written with a zero coefficient to keep the columns aligned during the subtraction steps.
-[/llm-response]
+[/detailed-explanation]
 
 
 

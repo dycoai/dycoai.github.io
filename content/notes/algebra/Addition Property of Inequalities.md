@@ -31,7 +31,7 @@ related_topics = []
 Understand what the addition property of inequalities states—that adding the same quantity to both sides of a true inequality produces another true inequality with the same direction—and why the direction is preserved, namely that both sides shift equally on the number line so their relative order does not change, and this holds whether the quantity is positive, negative, or zero, as shown through worked examples.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The addition property of inequalities states that adding the same quantity to both sides of a true inequality produces another true inequality with the same direction. Its general mathematical form is
 
 \[
@@ -99,7 +99,7 @@ which simplifies to
 and the direction is again preserved, confirming that subtracting the same quantity from both sides also keeps the inequality true.
 
 In both examples adding or subtracting the same quantity on both sides of a true inequality produces another true inequality with the same direction. The reason is that both sides shift by the same amount on the number line, so their relative order does not change, and this remains true whether the added quantity is positive, negative, or zero. Only multiplying or dividing by a negative number reverses the direction, which is a different property. When these steps are followed, the addition property of inequalities is applied correctly and the direction is preserved.
-[/llm-response]
+[/detailed-explanation]
 
 
 

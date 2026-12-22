@@ -30,7 +30,7 @@ related_topics = []
 Understand what the direction of an inequality means—the way its symbol points to indicate the relative ordering of the compared quantities, with the narrow end toward the smaller value and the wide end toward the larger one—and how the four symbols \(<\), \(>\), \(\le\), and \(\ge\) express that ordering, and explore this concept through examples that compare numbers on the number line and show that multiplying or dividing by a negative number reverses the direction while other operations keep it unchanged.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The direction of an inequality is the way its symbol points, and it indicates the relative ordering of the two quantities being compared on the number line. The general mathematical forms are
 
 \[
@@ -68,7 +68,7 @@ which means \(x\) is less than 4, so the solution lies to the left of 4 on the n
 The original statement \(x < 4\) and the new statement \(-2x > -8\) are equivalent because multiplying by a negative number flips the order of the two sides. Checking a value such as \(x = 0\), which satisfies \(x < 4\), gives \(-2(0) = 0 > -8\), which is also true, while \(x = 5\), which does not satisfy \(x < 4\), gives \(-2(5) = -10 > -8\), which is false, confirming that the reversed direction preserves the correct ordering.
 
 In both examples the inequality symbol opens toward the larger quantity and points toward the smaller one, and the direction tells which number or expression lies to the left or right on the number line. Multiplying or dividing an inequality by a negative number reverses the direction because the order of the two sides flips, while adding, subtracting, or multiplying or dividing by a positive number keeps the direction unchanged. The direction is what makes an inequality a statement about relative order rather than a single value. When these features are read correctly, the direction of an inequality is interpreted accurately and its meaning on the number line is clear.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

@@ -29,7 +29,7 @@ related_topics = []
 Understand what a linear inequality in two variables is—a comparison of a linear expression in two variables with a constant using an inequality sign—and how its solution set is a half-plane bounded by a line, and explore this concept through examples that show how to choose a solid or dashed boundary line depending on whether equality is included, and how to test a point to decide which side of the line to shade.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A linear inequality in two variables is a statement comparing a linear expression in two variables with a constant using an inequality sign such as \( < \), \( > \), \( \le \), or \( \ge \), rather than an equals sign. Its general mathematical forms are
 
 \[
@@ -73,7 +73,7 @@ x^2 + y^2 < 25
 is not a linear inequality in two variables because the variables are squared, so its graph is the interior of a circle rather than a half-plane.
 
 In both examples the linear inequality in two variables has a boundary line and a shaded half-plane, and the choice of solid or dashed line depends on whether equality is included. Testing a point not on the boundary determines which side to shade, with a true result meaning the origin's side is shaded and a false result meaning the opposite side is shaded. The solution set is a region of the plane rather than a single line, and statements with squared or higher powers are not linear inequalities. When these features are checked, a linear inequality in two variables is identified, its boundary line is drawn correctly, and the correct half-plane is shaded.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

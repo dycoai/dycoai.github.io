@@ -24,7 +24,7 @@ Understand what a trinomial is—a polynomial with exactly three unlike terms se
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A trinomial is a polynomial with exactly three terms, separated by plus or minus signs, where each term has a real coefficient and nonnegative whole-number exponents on its variables. Its general mathematical form is
 
 \[
@@ -44,7 +44,7 @@ which shows how a trinomial can often be factored into a product of two binomial
 **Example 2: a trinomial with a missing middle power and a non-example.** The expression \( 2x^4 + 3x^2 - 7 \) is a trinomial with three terms, \( 2x^4 \), \( 3x^2 \), and \( -7 \), and its degree is 4, making it a quartic trinomial. Even though the \( x^3 \) and \( x \) powers are missing, the expression still has exactly three terms, so it qualifies as a trinomial. By contrast, the expression \( 4x^2 - 9 \) is not a trinomial because it has only two terms, making it a binomial. Similarly, \( \frac{1}{x} + x + 1 \) is not a trinomial despite having three parts, since the term \( \frac{1}{x} \) puts a variable in the denominator and violates the nonnegative whole-number exponent requirement.
 
 In both examples the trinomial has exactly three terms separated by plus or minus signs, with each term being a valid polynomial term and no two terms being like terms. The minus sign belongs to the term that follows it, so subtraction is handled by treating the following term as negative. A trinomial may have missing powers, as long as exactly three terms are present, and its degree is the largest exponent among its terms. Expressions with two terms, four or more terms, or variables in denominators or radicals are not trinomials. When these features are checked, a three-term polynomial expression is identified as a trinomial and its terms, signs, variables, and degree are read directly from the expression.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

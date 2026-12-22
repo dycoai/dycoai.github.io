@@ -33,7 +33,7 @@ Understand how to solve a linear inequality in one variable by simplifying each 
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Solving a linear inequality in one variable means finding every real value of the variable that makes a first-degree inequality true, and the result is an interval of values rather than a single number. The procedure is to simplify each side by distributing and combining like terms, collect the variable terms on one side and the constant terms on the other, and isolate the variable by dividing by its coefficient, exactly as with a linear equation. The purpose is to describe the entire set of satisfying values on the number line, and the key condition is that the inequality direction must be reversed whenever both sides are multiplied or divided by a negative number, while it stays the same when adding, subtracting, or multiplying or dividing by a positive number. Endpoints are included with a bracket for \( \le \) or \( \ge \) and excluded with a parenthesis for \( < \) or \( > \).
 
 **Worked example 1: a linear inequality with a positive coefficient.** Solve
@@ -113,7 +113,7 @@ Step 3 — State the solution and graph it. The solution is the interval
 drawn with an open circle at \( -3 \) and shading to the left, since the inequality is strict. Checking a value such as \(x = -4\) gives \(-3(-4) + 5 = 12 + 5 = 17 > 14\), which is true, while a value such as \(x = 0\) gives \(5 > 14\), which is false, confirming that the direction reversal was correct.
 
 In both examples the procedure is the same: simplify each side, collect the variable terms on one side and the constants on the other, and divide by the coefficient to isolate the variable. The inequality direction stays the same when adding or subtracting and when multiplying or dividing by a positive number, and it reverses only when multiplying or dividing by a negative number, as in the second example. The solution is an interval written with parentheses for strict inequalities and brackets when equality is included, and a test value confirms the direction. When these steps are followed, linear inequalities in one variable are solved accurately and the solution is described on the number line.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

@@ -27,7 +27,7 @@ Explain a horizontal shift of a parabola, illustrate with a simple example, and 
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A horizontal shift of a parabola is a left or right movement of the entire graph along the x-axis, with no change to its shape or vertical position. In vertex form \( y = a(x - h)^2 + k \), the value \( h \) controls this shift: the vertex sits at \( (h, k) \), so the parabola moves right by \( h \) units when \( h \) is positive and left by the absolute value of \( h \) when \( h \) is negative. A useful way to remember the direction is that the sign inside the parentheses is opposite to the direction of the shift, so \( (x - 5)^2 \) shifts right 5 while \( (x + 5)^2 \) shifts left 5. The stretch factor \( a \) and the vertical position \( k \) are unaffected by the horizontal shift.
 
 A simple example is comparing \( y = x^2 \) with \( y = (x - 3)^2 \). The basic parabola \( y = x^2 \) has its vertex at \( (0, 0) \). In \( y = (x - 3)^2 \), the value \( h = 3 \), so the vertex moves to \( (3, 0) \) and every point shifts right by 3 units. To confirm, the point \( (0, 0) \) on the basic parabola becomes
@@ -45,7 +45,7 @@ h = -\frac{b}{2a}
 \]
 
 so the same rule holds once the function is rewritten in vertex form.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

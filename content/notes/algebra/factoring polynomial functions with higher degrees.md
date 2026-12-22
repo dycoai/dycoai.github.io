@@ -26,7 +26,7 @@ Explain higher-degree polynomial factoring, outline a quartic factoring procedur
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Factoring polynomial functions of higher degrees means rewriting a polynomial such as \( a_nx^n + \dots + a_1x + a_0 \) with \( n > 2 \) as a product of lower-degree factors, which then reveals its zeros directly. Because there is no general formula for degrees 5 and higher, and the formulas for degrees 3 and 4 are unwieldy, factoring relies on recognizing structure: common factors, grouping, special patterns like difference of squares, substitution to reduce a quartic to a quadratic, or the rational root theorem combined with division.
 
 A typical worked procedure for a degree-4 polynomial begins by factoring out any common factor, then checking for special patterns or using substitution to simplify the expression. If a rational zero is found by testing candidates, dividing the quartic by the corresponding linear factor reduces it to a cubic, and the process repeats until only quadratics or linear factors remain. In outline, the procedure is: factor out the greatest common factor, test for rational zeros, divide out each found factor, then factor the remaining quadratic or quartic piece:
@@ -88,7 +88,7 @@ f(x) = (x - 1)(x + 2)(x + 4)(x - 3)
 \]
 
 So the zeros are \( x = 1 \), \( x = -2 \), \( x = -4 \), and \( x = 3 \).
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

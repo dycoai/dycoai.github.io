@@ -24,7 +24,7 @@ related_topics = []
 Understand how to factor expressions with fractional or negative exponents by identifying the smallest exponent on each variable, factoring out that power as a common factor, and subtracting it from each term's exponent, and explore this procedure through worked examples that show how the remaining factor becomes simpler and how to check the factorization by multiplying back.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Factoring expressions with fractional or negative exponents means pulling out the smallest power of each variable as a common factor, so the remaining factor has only nonnegative exponents that are easier to work with. The procedure is to identify the lowest exponent on each variable across all terms, factor out that smallest power, and then rewrite each term by subtracting the factored exponent from its original exponent. The purpose is to simplify expressions that arise in calculus and algebra, where fractional and negative exponents are common, and to make it possible to combine terms, solve equations, or identify common factors that are not obvious at first glance.
 
 **Worked example 1: factor \( x^{3/2} + 2x^{1/2} \).**
@@ -84,7 +84,7 @@ Step 4 — Rewrite with positive exponents if desired. Since \( x^{-1/2} = \frac
 and checking by distributing confirms that each term returns to its original form.
 
 In both examples the procedure is the same: find the smallest exponent on each variable, factor out that power as a common factor, and subtract it from each term's exponent to write the remaining factor. The factored-out power may be fractional or negative, and the remaining exponents become simpler, often nonnegative whole numbers, which makes the expression easier to analyze. Rewriting negative exponents as fractions is optional but can make the final form clearer. Checking by multiplying the common factor back through the remaining expression confirms the factorization. When these steps are followed, expressions with fractional or negative exponents are factored correctly and simplified.
-[/llm-response]
+[/detailed-explanation]
 
 
 

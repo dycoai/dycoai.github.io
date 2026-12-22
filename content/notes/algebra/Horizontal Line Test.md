@@ -25,7 +25,7 @@ Understand what the horizontal line test is and how it determines whether a func
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The horizontal line test is a graphical check for whether a function is one-to-one, meaning whether every output comes from exactly one input. It works by imagining horizontal lines drawn across the graph: if any horizontal line crosses the graph more than once, then two different inputs share the same output and the function is not one-to-one, while if every horizontal line crosses at most once, the function is one-to-one and has an inverse function. The test is applied only after the graph passes the vertical line test, since a graph that is not a function at all cannot meaningfully be one-to-one. In symbols, the condition is that \( f(a) = f(b) \) must force \( a = b \), and the horizontal line test is the visual version of that requirement.
 
 **Worked example 1: apply the horizontal line test to \( f(x) = x^2 \).**
@@ -63,7 +63,7 @@ Step 4 — Check a general horizontal line. For any height \( c \), the equation
 Step 5 — Conclude. Because every horizontal line crosses at most once, the function is one-to-one and has an inverse on all real numbers, namely \( f^{-1}(x) = \sqrt[3]{x} \).
 
 In both examples the procedure is the same: confirm the graph is a function with the vertical line test, draw or imagine horizontal lines at various heights, count how many times each crosses the graph, and conclude that the function is one-to-one only if no horizontal line crosses more than once. A single horizontal line that crosses twice is enough to fail the test, as the parabola shows, while a cubic that crosses exactly once at every height passes. Even-degree polynomials generally fail the test because their two ends point the same way, while odd-degree polynomials with a single turning direction generally pass, though a cubic with local peaks and valleys can still fail at some heights. When the test fails, restricting the domain to a region where the graph is strictly increasing or strictly decreasing restores the one-to-one property and allows an inverse to be defined.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

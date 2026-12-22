@@ -29,7 +29,7 @@ Explain whether polynomial graphs are continuous and smooth, and illustrate with
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Yes, it is correct to say that the graphs of polynomial functions are both continuous and smooth. Continuous means the graph has no holes, jumps, or breaks, so it can be drawn without lifting the pen. Smooth means the graph has no sharp corners or cusps, so it has a well-defined tangent line (a gentle, non-vertical slope) at every point. Both properties come from the fact that polynomials are built only from powers of \( x \) multiplied by constants and added together, and these operations never create breaks or sharp points anywhere on the real number line.
 
 A simple example is the cubic polynomial \( y = x^3 - 3x \). Its graph is a single unbroken curve, so it is continuous everywhere. It has two turning points, one near \( x = -1 \) and one near \( x = 1 \), and at each of these the curve bends gradually rather than forming a sharp corner, so it is smooth there as well. Checking a point confirms there is no break: at \( x = 2 \) the output is
@@ -39,7 +39,7 @@ y = 2^3 - 3(2) = 8 - 6 = 2
 \]
 
 and as \( x \) moves slightly away from 2, the output changes only slightly, which is the everyday meaning of continuity. For contrast, the absolute value function \( y = |x| \) is continuous but not smooth, because it has a sharp corner at the origin, and the function \( y = \frac{1}{x} \) is smooth where it is defined but not continuous at \( x = 0 \), where its graph breaks into two branches. Polynomials avoid both problems everywhere.
-[/llm-response]
+[/detailed-explanation]
 
 
 [learning-task title="Learning Task"]
@@ -48,7 +48,7 @@ Identify other function families that are continuous and smooth.
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 | Function family | Example | Why continuous | Why smooth |
 |---|---|---|---|
 | Polynomial functions | \( y = x^4 - 3x^2 + 1 \) | No holes, jumps, or breaks anywhere | No sharp corners; tangent line exists everywhere |
@@ -62,7 +62,7 @@ Identify other function families that are continuous and smooth.
 | Rational functions (where denominator nonzero) | \( y = \frac{1}{x^2 + 1} \) | Continuous wherever defined | Smooth wherever defined; no sharp corners |
 | Radical functions with odd roots | \( y = \sqrt[3]{x} \) | Unbroken for all real \( x \) | Smooth everywhere, including at the origin |
 
-[/llm-response]
+[/detailed-explanation]
 
 
 
@@ -71,7 +71,7 @@ Explain whether the cube root function is smooth in calculus.
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 
 No — in the context of calculus, the cube root function \( y = \sqrt[3]{x} = x^{1/3} \) is continuous everywhere but **not smooth at \( x = 0 \)**. Its derivative is
 
@@ -81,7 +81,7 @@ y' = \frac{1}{3}x^{-2/3} = \frac{1}{3\sqrt[3]{x^2}}
 
 which is undefined at \( x = 0 \) because it involves division by zero there. Geometrically, the graph has a **vertical tangent** at the origin, so it is not differentiable at that point. Everywhere else (\( x \neq 0 \)) it is smooth. So the correct statement is: the cube root function is continuous for all real \( x \) but smooth only on \( (-\infty, 0) \cup (0, \infty) \).
 
-[/llm-response]
+[/detailed-explanation]
 
 
 
@@ -91,7 +91,7 @@ Refine the comparison of continuity and smoothness across function families.
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 | Function family | Example | Continuous? | Smooth (differentiable)? | Notes |
 |---|---|---|---|---|
 | Polynomial functions | \( y = x^4 - 3x^2 + 1 \) | Yes, for all real \( x \) | Yes, for all real \( x \) | No holes, jumps, corners, or vertical tangents anywhere |
@@ -106,7 +106,7 @@ Refine the comparison of continuity and smoothness across function families.
 | Radical functions with odd roots | \( y = \sqrt[3]{x} \) | Yes, for all real \( x \) | **No at \( x = 0 \)**; yes for \( x \neq 0 \) | Vertical tangent at origin; derivative undefined there |
 | Absolute value function | \( y = \lvert x \rvert \) | Yes, for all real \( x \) | **No at \( x = 0 \)** | Sharp corner at origin; not differentiable there |
 
-[/llm-response]
+[/detailed-explanation]
 
 
 

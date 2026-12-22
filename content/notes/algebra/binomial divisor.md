@@ -30,7 +30,7 @@ Define a binomial divisor, illustrate with five examples, and state when binomia
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A binomial divisor is a divisor in a polynomial division problem that has exactly two terms, such as \( x - 3 \), \( x + 5 \), or \( 2x - 1 \). When you divide a polynomial by a binomial divisor, the goal is to find a quotient and a remainder satisfying
 
 \[
@@ -70,7 +70,7 @@ x^3 + 3x^2 + 3x + 1 = (x + 1)(x^2 + 2x + 1)
 \]
 
 The idea of a binomial divisor applies to any polynomial division where the divisor has exactly two terms and is not the zero polynomial. A linear binomial divisor of the form \( x - r \) allows synthetic division, while a linear binomial with a leading coefficient other than 1, or a higher-degree binomial such as \( x^2 - 1 \), requires long division. The divisor's degree must not exceed the dividend's degree for the division to produce a nonzero quotient; if it does, the quotient is zero and the remainder is the entire dividend. The remainder is always either zero or of smaller degree than the divisor, so dividing by a linear binomial leaves a constant remainder, while dividing by a quadratic binomial leaves a remainder of degree at most 1. A remainder of zero means the binomial divisor is a factor of the dividend, which confirms a factorization and, for a linear divisor, a zero of the polynomial. Binomial divisors with missing terms, such as \( x^2 - 1 \) where the \( x \) term is absent, should be written with a zero coefficient to keep columns aligned during long division. The coefficients of the binomial divisor may be positive, negative, fractional, or decimal, and the division procedure is unchanged, though careful sign handling matters during the subtraction steps.
-[/llm-response]
+[/detailed-explanation]
 
 
 

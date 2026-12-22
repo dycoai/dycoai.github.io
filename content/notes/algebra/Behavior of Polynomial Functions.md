@@ -23,7 +23,7 @@ related_topics = []
 Understand what the behavior of a polynomial function means—how its degree, leading coefficient, zeros and their multiplicities, signs between zeros, and y-intercept together determine the shape of its graph—and explore this through worked examples that show how to identify end behavior, find zeros, determine whether the graph crosses or touches the axis, test signs in each interval, and locate the y-intercept.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The behavior of a polynomial function describes how its graph looks and how its outputs change as the input moves across the real line, and it is governed mainly by the degree, the leading coefficient, and the zeros. The degree tells how many zeros and turning points are possible, the leading coefficient together with the degree's parity determines the end behavior—whether both ends rise, both fall, or the two ends head in opposite directions—and the zeros with their multiplicities determine where the graph crosses or touches the horizontal axis. Between zeros the sign of the polynomial can be tested, and the y-intercept gives one more anchor point, so these features together allow the overall shape to be sketched and understood without plotting dozens of individual points.
 
 **Example 1: Analyzing a cubic.** Consider
@@ -115,7 +115,7 @@ g(0) = -(1)^2(-3) = 3
 so the graph passes through \((0, 3)\). Combining these facts, the quartic rises from the far left, touches the axis at \(x = -1\) without crossing, stays above the axis through the y-intercept at \(3\), crosses at \(x = 3\), and falls to the far right, with the even-multiplicity touch and the odd-multiplicity crossing producing the distinctive shapes at each zero.
 
 These analyses hold under clear conventions. The end behavior is read from the leading term alone, since lower-degree terms become negligible for large inputs, and the parity of the degree together with the sign of the leading coefficient gives the four possible patterns. The zeros must be read from the fully factored form, with each zero's multiplicity taken as the exponent on its factor, since the multiplicity determines whether the graph crosses or touches. The sign in each interval is found by testing one convenient value, and the sign can change only at a zero of odd multiplicity, which is why the test values need to be chosen in each region between zeros. The y-intercept is always the constant term, found by setting \(x = 0\). Finally, the degree sets upper bounds—at most \(n\) zeros and at most \(n - 1\) turning points for a degree-\(n\) polynomial—but the actual count may be smaller, and the graph should be checked for consistency with these limits.
-[/llm-response]
+[/detailed-explanation]
 
 
 

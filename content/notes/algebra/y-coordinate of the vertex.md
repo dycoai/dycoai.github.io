@@ -26,7 +26,7 @@ Explain the y-coordinate of a quadratic function’s vertex, illustrate with a s
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The y-coordinate of the vertex of a quadratic function is the vertical position of the parabola's highest or lowest point, and it equals the minimum or maximum output of the function. In vertex form \( y = a(x - h)^2 + k \), the y-coordinate of the vertex is simply \( k \), read directly from the expression. In standard form \( y = ax^2 + bx + c \), it is found by first computing the x-coordinate with
 
 \[
@@ -50,7 +50,7 @@ y = 2^2 - 4(2) + 1 = 4 - 8 + 1 = -3
 So the y-coordinate of the vertex is \( -3 \), and the vertex is \( (2, -3) \). As a check, completing the square gives \( y = (x - 2)^2 - 3 \), where \( k = -3 \) matches. Because \( a = 1 \) is positive, this y-value is the minimum output of the function.
 
 The rule holds for any quadratic function as long as \( a \neq 0 \); if \( a = 0 \), the function is linear, has no turning point, and therefore no vertex. The y-coordinate may be positive, negative, or zero, and it is zero exactly when the vertex lies on the x-axis, meaning the parabola touches the axis at one point. It is always the same value regardless of which form the function is written in, since standard and vertex form describe the same parabola. When the parabola opens upward the y-coordinate is the smallest output, and when it opens downward it is the largest output, so it also defines one endpoint of the function's range.
-[/llm-response]
+[/detailed-explanation]
 
 
 

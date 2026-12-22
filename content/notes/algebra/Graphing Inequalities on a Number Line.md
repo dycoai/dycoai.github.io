@@ -25,7 +25,7 @@ Understand how to graph inequalities on a number line by locating the boundary v
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Graphing an inequality on a number line means drawing the set of all values that satisfy the inequality as a shaded region on the line. The procedure is to locate the boundary value, decide whether to use a solid dot or an open circle based on whether the inequality includes equality, and then shade the side of that boundary where the satisfying values lie. A solid dot is used for \( \le \) or \( \ge \), since the boundary value itself is included, while an open circle is used for \( < \) or \( > \), since the boundary value is excluded. For inequalities involving two boundaries, such as compound inequalities, the shaded region lies between or outside the two points depending on the signs.
 
 **Worked example 1: graph \( x > 3 \) on a number line.**
@@ -101,7 +101,7 @@ Step 4 — State the result. The graph shows an open circle at \( -3 \) with sha
 
 
 In every example the procedure is the same: locate each boundary value, choose a solid dot when equality is allowed and an open circle when it is not, and shade the side or region where the inequality holds. The direction of shading follows the inequality sign, with \( > \) and \( \ge \) shading to the right and \( < \) and \( \le \) shading to the left for a single boundary. Compound inequalities with "and" shade the overlap between the two conditions, while those with "or" shade everything satisfying either condition. Interval notation records the same information using parentheses for excluded endpoints and brackets for included ones. When these steps are followed carefully, the number-line graph and the interval notation agree exactly.
-[/llm-response]
+[/detailed-explanation]
 
 
 

@@ -25,7 +25,7 @@ State the intermediate value theorem, illustrate with a simple example, and stat
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The intermediate value theorem states that if a function is continuous on a closed interval and takes two different values at the endpoints, then it must take every value between those two values somewhere inside the interval. In symbols, if \( f \) is continuous on \( [a, b] \) and \( N \) is any number between \( f(a) \) and \( f(b) \), then there exists at least one point \( c \) in the open interval \( (a, b) \) such that
 
 \[
@@ -43,11 +43,11 @@ x = 2
 which lies inside the interval and confirms the guaranteed value. This is exactly the reasoning used to show a polynomial has a real zero: if the outputs at the endpoints have opposite signs, the continuous graph must cross the axis somewhere between them.
 
 The theorem holds only when both conditions are met: the function must be continuous on the closed interval, and the target value must lie strictly between the endpoint values. If the function has a break or jump inside the interval, it may skip the target value entirely, so continuity is essential. If the target value is outside the range between the endpoint outputs, nothing is guaranteed, since the function need not ever reach it. The theorem asserts existence only, not uniqueness, so there may be several points where the function equals the target value, and it gives no method for locating them beyond knowing one exists. Polynomial functions satisfy the continuity condition everywhere, so the theorem applies to any polynomial on any closed interval, which is why it is a standard tool for proving that polynomial equations have real solutions. The theorem is also the basis for numerical methods like the bisection method, which repeatedly narrows an interval to approximate a zero.
-[/llm-response]
+[/detailed-explanation]
 
 
 
-[llm-response title="LLM Response - ChatGPT"]
+[detailed-explanation title="Detailed Explanation"]
 The **Intermediate Value Theorem (IVT)** states that if a function \\(f(x)\\) is continuous on a closed interval \\([a,b]\\), then it must take every value between \\(f(a)\\) and \\(f(b)\\) at least once. In other words, a continuous function cannot skip any intermediate value between its two endpoint values. This theorem is particularly useful for determining whether a polynomial function has a real zero within a given interval.
 
 For example, consider the polynomial function \\(f(x)=x^2-4\\) on the interval \\([1,3]\\). Evaluating the function at the endpoints gives:
@@ -59,7 +59,7 @@ For example, consider the polynomial function \\(f(x)=x^2-4\\) on the interval \
 Since the function is continuous and zero lies between \\(-3\\) and \\(5\\), the Intermediate Value Theorem guarantees that at least one real zero exists between \\(x=1\\) and \\(x=3\\). In this example, the real zero is \\(x=2\\).
 
 For the Intermediate Value Theorem to apply, two conditions must be satisfied: the function \\(f(x)\\) must be continuous on the closed interval \\([a,b]\\), meaning it has no breaks, holes, or jumps, and the desired value \\(k\\) must lie between \\(f(a)\\) and \\(f(b)\\). If \\(k\\) lies strictly between these endpoint values, then there must be at least one value \\(c\\) in the open interval \\((a,b)\\) such that \\(f(c)=k\\). Since all polynomial functions are continuous everywhere, opposite signs at the endpoints guarantee at least one real zero between them.
-[/llm-response]
+[/detailed-explanation]
 
 
 

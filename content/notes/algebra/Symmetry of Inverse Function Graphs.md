@@ -23,7 +23,7 @@ related_topics = []
 Understand why the graphs of inverse functions are reflections of each other across the line \\(y=x\\), explore this symmetry through two simple examples, and learn how one-to-one functions, domain restrictions, and the interchange of domain and range ensure that the reflected graph represents a valid inverse function.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The graph of an inverse function is the mirror image of the original function's graph across the line \(y = x\), because the inverse swaps the roles of input and output. If a point \((a, b)\) lies on the graph of \(f\), then the point \((b, a)\) lies on the graph of \(f^{-1}\), and reflecting across \(y = x\) exchanges the coordinates exactly this way. This symmetry is a visual signature of inverse pairs: whenever two curves are reflections of each other across that diagonal line, the functions they represent undo each other, and the line \(y = x\) itself is the fixed reference that neither curve crosses in a way the other does not mirror.
 
 **Example 1: A linear pair.** Consider
@@ -49,7 +49,7 @@ f^{-1}(x) = \sqrt{x}, \quad x \ge 0
 The graph of \(f\) is the right half of a parabola, passing through \((0, 0)\), \((1, 1)\), and \((2, 4)\). The graph of \(f^{-1}\) is the square-root curve, passing through \((0, 0)\), \((1, 1)\), and \((4, 2)\). The shared point \((1, 1)\) sits on the line \(y = x\) itself, so it is its own mirror image, while \((2, 4)\) on the parabola corresponds to \((4, 2)\) on the square root. Reflecting the right half of the parabola across \(y = x\) produces the square-root curve, and the restriction \(x \ge 0\) is essential—without it, the full parabola would not pass the horizontal line test and no inverse function would exist.
 
 These symmetries hold under clear conditions. The original function must be one-to-one on its domain, since otherwise the reflection across \(y = x\) would fail the vertical line test and would not represent a function; this is why the quadratic in Example 2 had to be restricted to \(x \ge 0\). The line \(y = x\) is the fixed reference for the reflection, and any point where the graph crosses that line is its own mirror image, as with \((1, 1)\) above. The domain and range swap between the pair: the domain of \(f\) becomes the range of \(f^{-1}\), and the range of \(f\) becomes the domain of \(f^{-1}\), so the reflected graph occupies exactly the region the original's swapped coordinates require. Vertical and horizontal asymptotes also swap roles under the reflection—a vertical asymptote of \(f\) becomes a horizontal asymptote of \(f^{-1}\)—and the symmetry describes the entire graphs rather than isolated points. Finally, the reflection is exact only when the inverse is defined on the full reflected domain, so excluded values and restricted intervals must be carried through the reflection along with the curve itself.
-[/llm-response]
+[/detailed-explanation]
 
 
 

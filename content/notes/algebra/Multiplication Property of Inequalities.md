@@ -31,7 +31,7 @@ related_topics = []
 Understand what the multiplication property of inequalities states—that multiplying both sides of a true inequality by the same nonzero quantity produces another true inequality, with the direction preserved when the multiplier is positive and reversed when it is negative—and why this happens, since positive scaling keeps the relative order of the two numbers on the number line while negative scaling flips it, with the same rule applying to division, as shown through worked examples.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The multiplication property of inequalities states that multiplying both sides of a true inequality by the same nonzero quantity produces another true inequality, but the direction of the inequality sign depends on the sign of that quantity. Its general mathematical forms are
 
 \[
@@ -105,7 +105,7 @@ which simplifies to
 and the direction is again reversed, confirming that dividing by a negative number also flips the inequality relation.
 
 In both examples multiplying or dividing both sides of a true inequality by the same nonzero quantity produces another true inequality, with the direction preserved when the quantity is positive and reversed when the quantity is negative. The reason is that a positive scaling keeps the relative order of the two numbers, while a negative scaling flips it on the number line. The rule applies to all four inequality signs and to both multiplication and division, since division is multiplication by the reciprocal. When these steps are followed, the multiplication property of inequalities is applied correctly and the direction is handled accurately.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

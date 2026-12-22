@@ -25,7 +25,7 @@ related_topics = []
 Understand what an ordered pair is and why the order of its two values matters, and explore this concept through examples that show how swapping the coordinates changes a point's location in the coordinate plane, and how ordered pairs represent input-output combinations in a function.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 An ordered pair is a pair of values written in a fixed order inside parentheses, where the first value and the second value play different roles and cannot be swapped without changing the meaning. Its general mathematical notation is
 
 \[
@@ -51,7 +51,7 @@ is located 7 units right and 2 units up, so the two points sit in different plac
 and the input \( x = 0 \) produces the output \( y = 1 \), giving the ordered pair \( (0, 1) \). The order matters here too, since the input always comes first and the output always comes second, so \( (7, 3) \) would mean a different input-output combination.
 
 In both examples the ordered pair fixes which value is first and which is second, and swapping the values changes the meaning. In the coordinate plane, the first coordinate gives the horizontal position and the second gives the vertical position, so the order determines the location of the point. In function notation, the first coordinate is the input and the second is the output, so the order reflects the direction of the relationship. Two ordered pairs are equal only when both their first coordinates match and their second coordinates match, which is why \( (2, 7) \neq (7, 2) \). When these features are kept in mind, ordered pairs represent points and input-output pairs unambiguously.
-[/llm-response]
+[/detailed-explanation]
 
 
 

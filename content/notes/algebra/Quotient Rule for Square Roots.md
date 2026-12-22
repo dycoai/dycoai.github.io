@@ -24,7 +24,7 @@ Understand what the quotient rule for square roots is and when it applies, and e
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The quotient rule for square roots states that the square root of a quotient equals the quotient of the square roots, provided the radicand in the numerator is nonnegative and the denominator is positive. Its general mathematical form is
 
 \[
@@ -50,7 +50,7 @@ so the square root applies to the numerator and denominator separately, and each
 so dividing the radicands first produces a perfect square, which then simplifies to the whole number 5.
 
 In both examples the rule moves between a single square root of a quotient and a quotient of separate square roots. Splitting is used to simplify fractions under a radical, while combining is used to divide radicals and check whether the resulting radicand is a perfect square. The conditions \( a \geq 0 \) and \( b > 0 \) are essential: the numerator must be nonnegative for a real square root, and the denominator must be strictly positive because division by zero is undefined and a negative denominator would not give a real result under an even root. The rule applies only to quotients, not to sums or differences, so \( \sqrt{a - b} \) is not \( \sqrt{a} - \sqrt{b} \). When these conditions are met, the quotient rule for square roots lets radicals be simplified and divided correctly.
-[/llm-response]
+[/detailed-explanation]
 
 
 

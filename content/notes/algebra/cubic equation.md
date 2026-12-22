@@ -30,7 +30,7 @@ Define cubic equations, illustrate with five examples, and state their defining 
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A cubic equation is an equation in which the highest power of the variable is 3, written in the general form
 
 \[
@@ -80,7 +80,7 @@ x(x - 2)(x + 2) = 0
 so the solutions are \( x = 0 \), \( x = 2 \), and \( x = -2 \), showing that a missing constant term means \( x = 0 \) is automatically a solution.
 
 The definition holds for any equation whose highest power of the variable is 3 with a nonzero leading coefficient \( a \); if \( a = 0 \), the \( x^3 \) term vanishes and the equation becomes quadratic or lower, so it is no longer cubic. The constants \( b \), \( c \), and \( d \) may be positive, negative, or zero, and the equation remains cubic regardless. Every cubic equation has at least one real solution and at most three, counting multiplicities, and the real solutions correspond to the x-intercepts of the cubic graph. Factoring works best when the solutions are whole numbers or simple fractions, which can often be found with the rational root theorem, but when the solutions are irrational or complex, numerical methods or the cubic formula are needed. A cubic with a repeated factor, such as \( (x - 2)^2(x + 1) = 0 \), still counts three solutions when multiplicity is counted, though only two distinct real values appear. The equation must be rearranged so that one side equals zero before factoring or applying any solution method, since the zero-product property requires a product equal to zero.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

@@ -25,7 +25,7 @@ Understand what an identity equation is—an equation that is true for every val
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 An identity equation is an equation that is true for every value of the variable, so its solution set is all real numbers where the expressions are defined. Simplifying an identity eventually produces a statement that is always true, such as \( 5 = 5 \) or \( 0 = 0 \), with the variable disappearing entirely. This distinguishes an identity from a conditional equation, which is true only for specific values, and from a contradiction, which is true for no value at all. Identities often arise from algebraic rules, such as the distributive property or the square of a binomial, and recognizing them helps confirm that two expressions are equivalent.
 
 **Worked example 1: verify that \( 3(x + 4) = 3x + 12 \) is an identity.**
@@ -77,7 +77,7 @@ which is always true.
 Step 4 — Conclude. Since the two sides are identical after simplification, the equation is true for every real value of \( x \), so it is an identity and its solution set is all real numbers.
 
 In both examples simplifying the equation eventually eliminates the variable and leaves a statement that is always true, which is the signature of an identity. The two sides are equivalent expressions, so no particular value of the variable is singled out and every real number works. This contrasts with a conditional equation, which leaves a specific solution after simplifying, and with a contradiction, which leaves a false statement such as \( 3 = 7 \). Checking by expanding or simplifying one side to match the other is a reliable way to confirm an identity. When these features are checked, an equation is correctly classified as an identity and its solution set is recognized as all real numbers.
-[/llm-response]
+[/detailed-explanation]
 
 
 

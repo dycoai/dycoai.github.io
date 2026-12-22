@@ -25,7 +25,7 @@ related_topics = []
 Understand how to compare linear cost models by writing each cost function, setting them equal to find the break-even quantity, and comparing costs on either side of that point to decide which model is cheaper for small versus large production levels, as shown through worked examples that identify the break-even quantity and evaluate each model at specific quantities.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Comparing linear cost models means examining two or more cost functions of the form \( C(x) = F + vx \), where \( F \) is the fixed cost and \( v \) is the variable cost per unit, to decide which model is cheaper at a given production level or to find the production level where the two costs are equal. The procedure is to write each cost function clearly, set the two functions equal to find the break-even quantity where the costs match, and then compare the costs on either side of that quantity to see which model is lower for small production and which is lower for large production. The purpose is to support decisions such as choosing a pricing plan or a supplier, since a model with lower fixed cost may be cheaper for small quantities while a model with lower variable cost becomes cheaper once production is large enough.
 
 **Worked example 1: comparing two cost models with different fixed and variable costs.** Model A has a fixed cost of 500 dollars and a variable cost of 4 dollars per unit, while Model B has a fixed cost of 200 dollars and a variable cost of 7 dollars per unit. Find where the costs are equal and determine which model is cheaper for 50 units and for 200 units.
@@ -153,7 +153,7 @@ C_Q(30) = 6(30) = 180
 so Plan P is cheaper for larger print jobs, costing 140 dollars compared with 180 dollars. The break-even point at 20 pages separates the range where the flat-fee plan is cheaper from the range where the per-page plan is cheaper.
 
 In both examples the procedure is the same: write each cost function in the form \( C(x) = F + vx \), set the two functions equal to find the break-even quantity, solve for that quantity, and then compare the costs at specific production levels on either side of it. The model with the lower fixed cost is cheaper for small quantities, while the model with the lower variable cost becomes cheaper for large quantities, and the break-even point marks where the advantage switches. When these steps are followed, two cost models are compared accurately and the cheaper choice is identified for any production level.
-[/llm-response]
+[/detailed-explanation]
 
 
 

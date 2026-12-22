@@ -31,7 +31,7 @@ Understand what an interval is—a continuous set of real numbers with no gaps, 
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 An interval is a continuous set of real numbers that corresponds to a connected segment of the real number line, with no gaps between any two of its points. Its general mathematical notation uses endpoints and either brackets or parentheses, written as
 
 \[
@@ -63,7 +63,7 @@ contains every real number \(x\) satisfying \(x > 3\), excluding 3 because of th
 is not a single interval because there is a gap between 1 and 2 where numbers such as 1.5 are missing, so the set is disconnected rather than continuous.
 
 In both examples the interval is described by its endpoints and by whether each endpoint is included or excluded, with brackets for included endpoints and parentheses for excluded ones. The set is continuous on the number line, meaning no number between two members is missing, and bounded intervals have two finite endpoints while unbounded intervals use infinity with a parenthesis. A union of separate pieces with a gap between them is not a single interval. When these features are checked, an interval is identified from its notation and its connected segment of the real number line is described accurately.
-[/llm-response]
+[/detailed-explanation]
 
 
 

@@ -24,7 +24,7 @@ related_topics = []
 Understand what it means to rationalize a denominator and why the process keeps a fraction's value unchanged while removing radicals from the bottom, and explore the procedure through worked examples that show how to clear a single square-root denominator by multiplying by that radical, clear a binomial denominator by multiplying by its conjugate, and simplify radicals before rationalizing.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Rationalizing a denominator means rewriting a fraction so that no radical remains in the denominator, while keeping the fraction's value unchanged. The process is to multiply both the numerator and the denominator by a factor that will clear the radical, which is the same radical itself when the denominator is a single square root, or the conjugate of the denominator when it is a sum or difference involving a square root. The purpose is to put the expression in a standard simplified form, since fractions with radicals in the denominator are awkward to compare and compute with, and the rationalized form is often easier to add, subtract, and combine. The fraction's value never changes because multiplying by a clever form of 1 leaves the number the same.
 
 **Worked example 1: rationalize \( \frac{3}{\sqrt{5}} \).**
@@ -92,7 +92,7 @@ Step 2 — Multiply numerator and denominator by \( \sqrt{2} \):
 So the rationalized form is \( \frac{3\sqrt{2}}{2} \), and simplifying the radical first kept the numbers small.
 
 In every example the process is the same: identify whether the denominator is a single radical or a sum or difference involving radicals, multiply numerator and denominator by the matching radical or conjugate so the denominator becomes rational, simplify the denominator, and reduce the fraction if possible. A single radical denominator is cleared by multiplying by that radical, while a binomial denominator is cleared by multiplying by its conjugate and using the difference-of-squares pattern. Simplifying radicals before rationalizing often makes the arithmetic easier, and the final answer should have no radical in any denominator. When these steps are followed, any fraction with a radical denominator can be rewritten in rationalized form without changing its value.
-[/llm-response]
+[/detailed-explanation]
 
 
 

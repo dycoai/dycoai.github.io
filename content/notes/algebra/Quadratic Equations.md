@@ -32,7 +32,7 @@ Understand what a quadratic equation is—an equation whose variable appears squ
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A quadratic equation is an equation in which the highest power of the variable is 2, written in the general mathematical form
 
 \[
@@ -70,7 +70,7 @@ has \( a = 1 \), \( b = 0 \), and \( c = 4 \), so it is quadratic, but subtracti
 is not quadratic because the highest power of \( x \) is 1, so it is a linear equation with the single solution \( x = -\frac{7}{3} \).
 
 In both examples the equation qualifies as quadratic because the variable appears squared with a nonzero coefficient, and the number and type of solutions depend on the discriminant. A positive discriminant gives two distinct real solutions, as in the first example, a zero discriminant gives one repeated real solution, and a negative discriminant gives two complex conjugate solutions, as in the second example. Equations whose highest power is 1 or whose \( x^2 \) coefficient is zero are linear rather than quadratic. When these features are checked, a quadratic equation is identified and its solutions are found using factoring, completing the square, or the quadratic formula.
-[/llm-response]
+[/detailed-explanation]
 
 
 

@@ -24,7 +24,7 @@ Understand the properties of equality—addition, subtraction, multiplication, a
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The properties of equality are rules stating that performing the same operation on both sides of a true equation keeps it true, and they are the basis for solving equations step by step. The main properties are the addition property, which says that if \( a = b \) then \( a + c = b + c \); the subtraction property, which says that if \( a = b \) then \( a - c = b - c \); the multiplication property, which says that if \( a = b \) then \( ac = bc \); and the division property, which says that if \( a = b \) and \( c \neq 0 \) then
 
 \[
@@ -90,7 +90,7 @@ x = 15
 Step 3 — Check the solution. Substituting \( x = 15 \) into the original equation gives \( \frac{2}{5}(15) + 3 = 6 + 3 = 9 \), matching the right side, so \( x = 15 \) is correct and each step preserved the equality.
 
 In both examples the properties of equality are applied to both sides at every step, keeping the equation balanced and producing equivalent equations. The addition and subtraction properties undo addition and subtraction, while the multiplication and division properties undo multiplication and division, and the division property is used only with a nonzero divisor. Checking the final answer by substitution confirms that the solution set was preserved throughout. When these properties are applied carefully, any equation can be solved step by step while maintaining equality at every stage.
-[/llm-response]
+[/detailed-explanation]
 
 
 

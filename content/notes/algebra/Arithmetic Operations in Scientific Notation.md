@@ -24,7 +24,7 @@ related_topics = []
 Understand how to perform multiplication, division, addition, and subtraction with numbers in scientific notation, and explore these procedures through worked examples that show how to combine coefficients while adding or subtracting exponents, match exponents before adding or subtracting, and renormalize results so the coefficient stays between 1 and 10.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Arithmetic with numbers in scientific notation uses the exponent rules together with ordinary arithmetic on the coefficients, keeping the numbers in the compact form \( a \times 10^n \) throughout. To multiply, multiply the coefficients and add the exponents; to divide, divide the coefficients and subtract the exponents; to add or subtract, first rewrite both numbers with the same exponent so the coefficients can be combined directly. The purpose is to handle very large or very small quantities efficiently, since multiplying and dividing powers of 10 is just a matter of adding or subtracting exponents, and the coefficients stay in a manageable range. After each operation the result should be renormalized so the coefficient lies between 1 and 10, adjusting the exponent if necessary.
 
 **Worked example 1: multiply \( (4.2 \times 10^5)(2.5 \times 10^{-3}) \).**
@@ -128,7 +128,7 @@ Step 4 — Renormalize. Since 19 is not between 1 and 10, move the decimal one p
 So the difference is \( 1.9 \times 10^{-1} \), or 0.19.
 
 In every example the exponent rules do most of the work: multiplication adds exponents, division subtracts them, and addition or subtraction requires matching exponents before combining coefficients. After each operation the coefficient is checked against the range \( 1 \leq |a| < 10 \), and if it falls outside that range the decimal is shifted and the exponent adjusted by the same number of places. The same rules apply to negative exponents and negative numbers, with careful attention to signs in both the coefficients and the exponents. Renormalizing at the end keeps the answer in standard scientific form, and converting back to decimal notation provides a check on the result. When these procedures are followed, arithmetic with very large and very small numbers becomes straightforward and stays accurate.
-[/llm-response]
+[/detailed-explanation]
 
 
 

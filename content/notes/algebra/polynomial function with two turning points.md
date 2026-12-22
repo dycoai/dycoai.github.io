@@ -26,7 +26,7 @@ Use Python to illustrate a polynomial with two turning points and explain how th
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 ```python
 import numpy as np
 import matplotlib.pyplot as plt
@@ -48,7 +48,7 @@ plt.show()
 ```
 
 This block plots \( f(x) = x^3 - 3x \), a degree-\( 3 \) polynomial, which can have at most \( 2 \) turning points. The red point at \( (-1, 2) \) marks a local maximum, where the graph changes from increasing to decreasing; the green point at \( (1, -2) \) marks a local minimum, where the graph changes from decreasing to increasing—together illustrating the two turning points of the function.
-[/llm-response]
+[/detailed-explanation]
 
 
 [learning-task title="Learning Task"]
@@ -57,7 +57,7 @@ Use Python to graph f(x) = (x − 1)²(x + 2), highlight its turning points, and
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 ```python
 import numpy as np
 import matplotlib.pyplot as plt
@@ -87,7 +87,7 @@ plt.show()
 ```
 
 This block plots \( f(x) = (x - 1)^2(x + 2) \), a degree-\( 3 \) polynomial, which can have at most \( 2 \) turning points. Expanding gives \( f(x) = x^3 - 3x + 2 \), whose derivative \( 3x^2 - 3 \) vanishes at \( x = -1 \) and \( x = 1 \), so these are the turning points. The red points mark the local maximum at \( (-1, 4) \), where the graph changes from increasing to decreasing, and the local minimum at \( (1, 0) \), where the graph changes from decreasing to increasing—the latter coinciding with the even-multiplicity root where the graph touches the x-axis. The green point at \( (-2, 0) \) marks the odd-multiplicity root where the graph crosses the x-axis, showing how the turning points relate to the local behavior of the function.
-[/llm-response]
+[/detailed-explanation]
 
 
 

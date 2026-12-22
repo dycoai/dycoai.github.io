@@ -27,7 +27,7 @@ related_topics = []
 State the fundamental theorem of algebra, illustrate with five examples, and state the conditions under which it applies.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The fundamental theorem of algebra states that every polynomial equation with complex coefficients and degree at least 1 has at least one complex solution, and therefore has exactly as many solutions as its degree when multiplicities are counted. For a polynomial written as
 
 \[
@@ -77,7 +77,7 @@ x = \pm\frac{\sqrt{2}}{2} \pm \frac{\sqrt{2}}{2} i
 showing that all four guaranteed zeros can lie off the real number line.
 
 The theorem applies to every polynomial equation with complex coefficients and degree at least 1, which includes all polynomials with real coefficients as a special case. The polynomial must be written in expanded form with a nonzero leading coefficient, since a zero leading coefficient would reduce the true degree and change the guaranteed count. The zeros are counted with multiplicity, so a repeated factor contributes as many zeros as its exponent, and the total always equals the degree exactly. The theorem guarantees existence only, not a method, so finding the zeros still requires factoring, the quadratic formula, or numerical methods. For polynomials with real coefficients, any non-real zeros occur in conjugate pairs, so a real polynomial of odd degree must have at least one real zero. The theorem does not apply to equations that are not polynomial, such as those involving exponentials or logarithms, and a constant polynomial of degree 0 is excluded since it has no zeros unless it is identically zero.
-[/llm-response]
+[/detailed-explanation]
 
 
 
@@ -87,7 +87,7 @@ Explain why real zeros are also complex zeros.
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The fundamental theorem of algebra states that every polynomial equation with complex coefficients and degree at least 1 has at least one complex solution, and therefore has exactly as many solutions as its degree when multiplicities are counted. For a polynomial written as
 
 \[
@@ -137,7 +137,7 @@ x = \pm\frac{\sqrt{2}}{2} \pm \frac{\sqrt{2}}{2} i
 showing that all four guaranteed zeros can lie off the real number line.
 
 The theorem applies to every polynomial equation with complex coefficients and degree at least 1, which includes all polynomials with real coefficients as a special case. The polynomial must be written in expanded form with a nonzero leading coefficient, since a zero leading coefficient would reduce the true degree and change the guaranteed count. The zeros are counted with multiplicity, so a repeated factor contributes as many zeros as its exponent, and the total always equals the degree exactly. The theorem guarantees existence only, not a method, so finding the zeros still requires factoring, the quadratic formula, or numerical methods. For polynomials with real coefficients, any non-real zeros occur in conjugate pairs, so a real polynomial of odd degree must have at least one real zero. Remember that every real zero is automatically a complex zero, since real numbers are complex numbers with zero imaginary part, which is why the theorem's guarantee of complex zeros covers real zeros too. The theorem does not apply to equations that are not polynomial, such as those involving exponentials or logarithms, and a constant polynomial of degree 0 is excluded since it has no zeros unless it is identically zero.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

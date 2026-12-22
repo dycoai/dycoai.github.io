@@ -32,7 +32,7 @@ related_topics = []
 Understand the two types of compound inequalities—those joined by "and," which require every condition at once and yield the intersection as a single bounded interval, and those joined by "or," which require at least one condition and yield the union as two separate rays—and how their logical meanings shape their solution sets, as shown through worked examples.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A compound inequality joined by "and" is a statement that requires two or more inequalities to be true at the same time, written in general form as
 
 \[
@@ -114,7 +114,7 @@ Step 4 — State the solution as a union. Combining the two results gives
 which consists of two separate rays with a gap between \( -1 \) and 3, showing how the "or" condition produces two disconnected pieces rather than one interval.
 
 In both examples the "and" compound inequality required every condition simultaneously and produced a single bounded interval by keeping only the overlap, while the "or" compound inequality required only one condition and produced two separate rays by keeping the union. The "and" type corresponds to intersection and narrows the solution, while the "or" type corresponds to union and broadens it, and endpoints are included or excluded according to the original inequality signs. When these features are checked, compound inequalities are classified correctly and their solution sets are written in interval notation accurately.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

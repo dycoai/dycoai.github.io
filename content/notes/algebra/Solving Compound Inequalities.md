@@ -30,7 +30,7 @@ related_topics = []
 Understand how to solve a compound inequality by solving each inequality separately and then combining the solution sets according to the logical connective—"and" requires every condition at once and yields the intersection, usually a single bounded interval, while "or" requires at least one condition and yields the union, usually two separate rays—as shown through worked examples that also illustrate reversing the inequality direction only when multiplying or dividing by a negative number and confirming the result with test values.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Solving a compound inequality means finding every real value of the variable that satisfies a statement combining two or more inequalities, and the logical connective determines how the solution sets are combined. For a compound inequality joined by "and," every condition must hold at the same time, so the solution set is the intersection of the individual solution sets and usually forms a single bounded interval where the shaded regions overlap. For a compound inequality joined by "or," at least one condition must hold, so the solution set is the union of the individual solution sets and usually forms two separate rays. The procedure is to solve each inequality separately using the same steps as a linear inequality, reverse the direction when multiplying or dividing by a negative number, and then combine the results with intersection for "and" or union for "or," writing the final answer in interval notation and checking a test value in each region.
 
 **Worked example 1: a compound inequality joined by "and."** Solve
@@ -108,7 +108,7 @@ Step 4 — State the solution as a union. Combining the two results gives
 drawn with an open circle at \( -2 \) and shading to the left, and a solid dot at 4 with shading to the right, leaving the gap between \( -2 \) and 4 unshaded. Checking a value such as \(x = -3\) gives \(2(-3) + 1 = -5 < -3\), which is true, and checking \(x = 5\) gives \(2(5) + 1 = 11 \ge 9\), which is true, while \(x = 0\) gives \(1\), which satisfies neither condition, confirming the two separate rays.
 
 In both examples each inequality is solved separately using the standard linear inequality steps, and the results are combined according to the connective: "and" takes the intersection and produces one bounded interval, while "or" takes the union and produces two separate rays. The inequality direction reverses only when multiplying or dividing by a negative number, and the endpoints are included or excluded according to the original signs. Test values in each region confirm the final solution set. When these steps are followed, compound inequalities are solved accurately and the solution is written in interval notation.
-[/llm-response]
+[/detailed-explanation]
 
 
 

@@ -27,7 +27,7 @@ Explain how to find all complex zeros of a polynomial, work through an example, 
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Finding all complex zeros of a polynomial function means determining every value of the variable—whether real or non-real—that makes the polynomial equal to zero, and counting each zero as many times as its multiplicity requires. The Fundamental Theorem of Algebra guarantees that a polynomial of degree \(n\) has exactly \(n\) complex zeros when counted with multiplicity, so the task is to locate all of them, not just the ones visible on a graph. In practice this means factoring the polynomial as far as possible, using tools such as the Rational Zero Theorem, synthetic division, the quadratic formula, and the Complex Conjugate Theorem to work down from higher degrees to linear and quadratic pieces.
 
 A worked example makes this concrete. Find all complex zeros of
@@ -137,7 +137,7 @@ x = 2i, \quad x = -2i, \quad x = 1 + i, \quad x = 1 - i
 which is four zeros for a degree-4 polynomial, matching the Fundamental Theorem of Algebra. The non-real zeros appear in conjugate pairs, \(2i\) with \(-2i\) and \(1 + i\) with \(1 - i\), exactly as the Complex Conjugate Theorem requires for a polynomial with real coefficients.
 
 This process applies under specific conditions. The polynomial must have real or complex coefficients and be written in standard form with all powers present, using \(0\) for missing terms, so that the degree and coefficients are unambiguous. The Fundamental Theorem of Algebra guarantees that the total number of zeros equals the degree when multiplicity is counted, so the count serves as a check that none have been missed. The Rational Zero Theorem narrows the search only when the coefficients are integers, and if no rational zeros exist—as in the example—factoring into quadratics or using numerical methods becomes necessary, since the theorem supplies candidates but not guarantees. The quadratic formula handles any remaining quadratic factor, producing complex zeros when the discriminant is negative, and the Complex Conjugate Theorem confirms that non-real zeros of real-coefficient polynomials arrive in pairs. Finally, the method assumes the polynomial can be factored into linear and quadratic pieces with reasonable effort; for higher-degree polynomials with no rational zeros and no obvious structure, graphical or numerical approximation may be needed to locate the zeros before the exact algebra can proceed.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

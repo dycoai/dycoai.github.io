@@ -29,7 +29,7 @@ Explain how to solve a polynomial equation using the factor theorem, work throug
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Using the factor theorem to solve a polynomial equation means testing candidate values to find a zero, then using that zero to build a linear factor and divide it out, reducing the equation to a simpler one that can be solved by familiar methods. The factor theorem says that \( x - r \) is a factor of a polynomial exactly when \( f(r) = 0 \), so each successful test both confirms a solution and provides a factor to divide by. The process repeats on the reduced polynomial until what remains is quadratic or linear, at which point factoring or the quadratic formula finishes the job.
 
 **Worked example: solve \( x^3 - 2x^2 - 5x + 6 = 0 \).**
@@ -71,7 +71,7 @@ x = 1, \quad x = 3, \quad x = -2
 \]
 
 The method applies to any polynomial equation with real coefficients once it is rearranged so that one side equals zero, and it works best when the polynomial has at least one rational solution. The rational root theorem supplies candidates only when the coefficients are integers, so fractional or decimal coefficients should first be cleared by multiplying through if possible. Each successful test requires the factor theorem's condition \( f(r) = 0 \), and each division requires a linear factor of the form \( x - r \) with leading coefficient 1; if a factor like \( 2x - 1 \) appears, the test uses \( r = \frac{1}{2} \) and the division needs long division or an adjustment. The process reduces the degree by one each time, so a cubic needs one successful test to reach a quadratic, a quartic needs up to two, and so on, until the remaining polynomial is quadratic or linear and can be solved directly. A candidate that gives a nonzero value is not a solution and is discarded, but its nonzero result is the remainder from the remainder theorem and can be checked against the division. The theorem finds only linear factors with real zeros, so a polynomial with no rational roots, such as \( x^3 - 2 \), cannot be solved this way and requires numerical methods or the cubic formula. Repeated roots are handled by testing the same value again after division, since a factor like \( (x - 2)^2 \) requires two successful tests at \( x = 2 \) to be fully removed.
-[/llm-response]
+[/detailed-explanation]
 
 
 

@@ -24,7 +24,7 @@ related_topics = []
 Understand what it means to simplify expressions with integer exponents and why the result should have positive exponents and combined like bases, and explore the procedure through worked examples that show how to apply the exponent rules—power, product, quotient, and negative exponent—in sequence, handle coefficients separately from variable parts, and finish with a clean standard form.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Simplifying expressions with integer exponents means rewriting the expression so that all exponents are positive and like bases are combined, using the exponent rules. The procedure is to apply the product rule, quotient rule, power rule, zero exponent rule, and negative exponent rule in a sensible order, then combine coefficients and simplify any remaining fractions. The purpose is to produce a single clean expression that is easier to read, evaluate, and use in later algebra, since negative exponents and repeated powers can be rewritten in a standard form with positive exponents and no unnecessary parentheses.
 
 **Worked example 1: simplify \( \frac{(2x^3)^2 \cdot x^{-4}}{4x^5} \).**
@@ -128,7 +128,7 @@ So the simplified expression is
 \]
 
 In both examples the procedure is the same: apply the power rule and power of a product or quotient rule to remove parentheses, use the product rule to combine matching bases in the numerator, use the quotient rule to combine matching bases across the fraction bar, and finish by rewriting any negative exponents as positive exponents in a fraction. Coefficients are multiplied or divided separately from the variable parts, and like bases are combined by adding or subtracting exponents. The final answer should have positive exponents and no remaining parentheses, and it should be checked for any excluded values that would make a denominator zero. When these steps are followed carefully, any expression with integer exponents can be reduced to a clean standard form.
-[/llm-response]
+[/detailed-explanation]
 
 
 

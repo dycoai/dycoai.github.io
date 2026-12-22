@@ -27,7 +27,7 @@ Explain how to find a quadratic function’s vertex, illustrate with a simple ex
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The vertex of a quadratic function is the highest or lowest point on its parabola, and it can be found directly from either common form. In vertex form \( y = a(x - h)^2 + k \), the vertex is simply the point \( (h, k) \), which is why this form is so convenient. In standard form \( y = ax^2 + bx + c \), the x-coordinate of the vertex is found with the formula
 
 \[
@@ -57,7 +57,7 @@ x = -\frac{b}{2a}
 \]
 
 so the parabola is a mirror image on either side of that line. When the function is already in vertex form, no formula is needed, since \( h \) and \( k \) are read directly from the expression.
-[/llm-response]
+[/detailed-explanation]
 
 
 

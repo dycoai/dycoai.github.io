@@ -25,7 +25,7 @@ State the linear factorization theorem and illustrate with three examples.
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The **Linear Factorization Theorem** says that any polynomial of degree \( n \) (where \( n \geq 1 \)) can be broken down completely into \( n \) linear factors, as long as we allow complex numbers. In plain terms, every polynomial can be written as a constant times a product of terms like \( (x - r) \), where each \( r \) is a root (a value that makes the polynomial equal zero). This works because of the Fundamental Theorem of Algebra, which guarantees that every nonconstant polynomial has at least one complex root; applying that fact repeatedly gives you all \( n \) linear factors.
 
 **Example 1 (distinct real roots):** Take the polynomial \( x^2 - 5x + 6 \). Its roots are 2 and 3, so it factors neatly into two linear pieces:
@@ -51,7 +51,7 @@ x^2 + 1 = (x - i)(x + i)
 \]
 
 Again the degree is 2 and we get 2 linear factors — this example shows why allowing complex numbers matters.
-[/llm-response]
+[/detailed-explanation]
 
 
 

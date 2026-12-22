@@ -26,7 +26,7 @@ Understand what variables and constants are and how they function in mathematica
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A variable is a symbol, usually a letter such as \( x \) or \( y \), that stands for a value that can change or is not yet known, while a constant is a fixed value that does not change. In mathematical notation, variables let us write general rules and relationships that hold for many values at once, and constants provide the fixed numbers those rules are built from. A coefficient is a constant that multiplies a variable, as in \( 3x \) where 3 is the coefficient, and a constant term is a term with no variable at all. Variables and constants work together in expressions and equations, with variables representing the changing quantities and constants fixing the specific numbers involved.
 
 **Example 1: a variable in a formula.** In the formula \( A = lw \) for the area of a rectangle, \( A \), \( l \), and \( w \) are variables, since the area, length, and width can take different values for different rectangles. The formula is a general rule that works for every rectangle, and substituting specific numbers for \( l \) and \( w \) produces a specific area.
@@ -48,7 +48,7 @@ so \( x = 4 \), showing how a variable is determined from the constants around i
 **Example 6: a constant function.** In the function \( y = 5 \), the output is always 5 no matter what input is used, so 5 is a constant and the function has no variable in its output. This shows that a constant can stand alone as a complete value, while a variable is what allows a quantity to vary.
 
 In every example the variable represents what can change or what is unknown, and the constant represents what stays fixed. Coefficients and constant terms are specific kinds of constants that appear alongside variables, and formulas combine variables and constants into general rules that apply to many situations. Solving an equation means finding the value of the variable that makes the equation true, using the constants as given information. When a quantity never changes, it is written as a constant, and when it can take different values, it is written as a variable. When these roles are kept clear, expressions, equations, and formulas can be read and manipulated correctly.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

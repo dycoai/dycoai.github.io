@@ -27,7 +27,7 @@ Understand what the quotient rule for exponents is and when it applies, and expl
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The quotient rule for exponents states that when two powers with the same base are divided, the exponent of the denominator is subtracted from the exponent of the numerator. Its general mathematical form is
 
 \[
@@ -93,7 +93,7 @@ so the quotient rule handles the variable part while the coefficients divide sep
 which is not \( 3^1 \) or any single power, showing that matching bases are essential.
 
 In every example the base stays the same and the exponents are subtracted in the order numerator minus denominator, whether the exponents are positive, negative, or zero, and whether the base is a whole number, a fraction, or a variable. When coefficients appear in front of the powers, the coefficients divide separately while the quotient rule applies to the variable part. The rule also explains the zero-exponent rule when the exponents are equal and the negative-exponent rule when the denominator's exponent is larger. It fails when the bases differ, since different bases cannot be combined into one power, and the denominator must never be zero. When these examples are compared, the pattern is clear: matching bases combine by subtracting exponents, and non-matching bases must be handled separately.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

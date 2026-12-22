@@ -28,7 +28,7 @@ Explain geometric optimization with polynomial functions, work through an exampl
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Optimizing a geometric quantity with a polynomial function means finding the dimensions that make an area, volume, or similar measurement as large or as small as possible, where that measurement is expressed as a polynomial in one variable. Typically a constraint—such as a fixed amount of fencing or a fixed volume—lets you write the quantity as a function of a single variable, and the graph of that polynomial has a highest or lowest point at its vertex or turning point. The optimization is then just a matter of locating that peak or valley and reading off the dimensions that produce it.
 
 A worked example makes this concrete. Suppose you have 40 meters of fencing and want to enclose a rectangular garden against a straight wall, so only three sides need fencing. Let the two sides perpendicular to the wall each have length \(x\). The side parallel to the wall then has length \(40 - 2x\), since the three fenced sides must total 40 meters. The area \(A\) is width times length:
@@ -76,7 +76,7 @@ A(10) = 40(10) - 2(10)^2 = 400 - 200 = 200
 The largest possible area is 200 square meters, achieved with dimensions 10 meters by 20 meters.
 
 This approach applies under specific conditions. The quantity being optimized must be expressible as a polynomial in a single variable, which requires a constraint that links the dimensions together—without a fixed perimeter, area, or volume, there is nothing to optimize. The constraint must be linear or simple enough that substituting it leaves a polynomial, and the resulting polynomial must have a genuine maximum or minimum, which for a quadratic means the leading coefficient must be negative for a maximum or positive for a minimum. The variable must be restricted to physically meaningful values: in the example, \(x\) must be positive and \(40 - 2x\) must be positive, so \(0 < x < 20\), and the vertex must fall inside that range for the answer to make sense. For higher-degree polynomials, the optimum occurs at a turning point rather than a vertex, and finding it may require factoring the derivative or inspecting the graph, so the quadratic case is the one most commonly handled at this level. Finally, the model assumes the constraint holds exactly and ignores practical complications such as wasted material, gate openings, or uneven ground.
-[/llm-response]
+[/detailed-explanation]
 
 
 

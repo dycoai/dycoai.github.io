@@ -24,7 +24,7 @@ Understand what the distributive property is, including its general form for mul
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The distributive property is a rule stating that multiplying a number by a sum gives the same result as multiplying the number by each part of the sum and then adding. Its general form is
 
 \[
@@ -76,7 +76,7 @@ which shows that the property can pull a common factor out of a sum as well as p
 **Example 6: a non-example with addition over multiplication.** The expression \( 2 + (3 \cdot 4) \) equals \( 2 + 12 = 14 \), while distributing the addition would give \( (2 + 3)(2 + 4) = 5 \cdot 6 = 30 \), which is different. This shows that addition does not distribute over multiplication.
 
 In every example the factor outside the parentheses is applied to each term inside, and the results are added or subtracted to match the original expression. The property holds for all real numbers, including negatives and fractions, and it is the basis for expanding expressions like \( 2(x + 3) = 2x + 6 \) and for factoring expressions like \( 6x + 9 = 3(2x + 3) \). Negative factors must be distributed carefully, since the sign applies to every term inside. The property works for multiplication over both addition and subtraction, but not for addition over multiplication, which is why the non-example fails. When these examples are compared, the pattern is clear: a factor outside parentheses multiplies every term inside, and the sum or difference of those products equals the original expression.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

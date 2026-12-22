@@ -30,7 +30,7 @@ related_topics = []
 Understand how to collect variable terms on one side of an equation by adding or subtracting the same term from both sides to move all variable terms to one side and all constants to the other—keeping the equation balanced—so the equation takes the form of a coefficient times the variable equals a constant, which can then be solved by dividing by the coefficient, as shown through worked examples that choose the side to avoid a negative coefficient and check the solution by substitution.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Collecting variable terms on one side of an equation means moving every term that contains the variable to one side of the equals sign and every constant term to the other side, using the addition and subtraction properties of equality so the equation stays balanced. The procedure is to choose a side for the variable terms, add or subtract the same term from both sides to cancel unwanted terms on the chosen side and move them to the opposite side, combine the resulting like terms, and then isolate the variable by dividing by its coefficient. The purpose is to gather all the variable terms into a single term on one side so the equation takes the form of a coefficient times the variable equals a constant, which makes the final step of dividing by the coefficient straightforward and preserves the solution set at every step.
 
 **Worked example 1: collecting variable terms when the coefficient of the moved term is positive.** Solve
@@ -128,7 +128,7 @@ or equivalently \(x = 2\).
 Step 5 — Check the solution. Substituting \(x = 2\) into the original equation gives \(4 - 3(2) = -2\) on the left and \(7(2) - 16 = -2\) on the right, so both sides agree and \(x = 2\) is correct.
 
 In both examples the variable terms are collected on one side by adding or subtracting the same term from both sides, and the constant terms are collected on the other side the same way, keeping the equation balanced at every step. Choosing the side that makes the variable's coefficient positive can make the final division simpler, as in the second example. Once the equation is in the form of a coefficient times the variable equals a constant, dividing by the coefficient isolates the variable, and substituting the answer back into the original equation confirms the solution. When these steps are followed, variable terms are collected correctly and linear equations are solved accurately.
-[/llm-response]
+[/detailed-explanation]
 
 
 

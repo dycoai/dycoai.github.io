@@ -27,7 +27,7 @@ Understand what real numbers are, including how they fill the continuous number 
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Real numbers are all the numbers that can be placed on a continuous number line, including every rational number and every irrational number. They are the numbers used in ordinary measurement and calculation, covering positive values, negative values, and zero, with no gaps between them. The set of real numbers is written as \( \mathbb{R} \), and it is made up of two non-overlapping groups: the rational numbers, which can be written as a fraction of two integers, and the irrational numbers, whose decimals neither terminate nor repeat. Every real number has a definite position on the number line, and the rationals and irrationals together fill the line completely, so between any two real numbers there is always another real number.
 
 **Example 1: integers.** The numbers \( -3, 0, 5, \) and \( 12 \) are real numbers. Each is an integer, and every integer is rational because it can be written as itself over 1, as in
@@ -57,7 +57,7 @@ and they still occupy definite positions on the number line, between the rationa
 **Example 7: a non-example.** The square root of \( -1 \), written as \( \sqrt{-1} \) or \( i \), is not a real number, because no real number squares to a negative result. Such numbers belong to the complex numbers instead, which extend beyond the real number line.
 
 In every example the number is real because it has a definite position on the number line, whether it is an integer, a fraction, a terminating or repeating decimal, or an irrational number such as \( \sqrt{2} \) or \( \pi \). Real numbers include all rational and irrational numbers, and the two groups do not overlap but together cover the entire line. They can be positive, negative, or zero, and they can be ordered, added, subtracted, multiplied, and divided (except by zero) like ordinary numbers. The real numbers are closed under these operations except division by zero, and every real number has an absolute value measuring its distance from zero. Expressions such as \( \sqrt{-1} \) fall outside the real numbers, which is why the complex numbers are needed for them. When these properties are combined, any number that occupies a position on the continuous number line qualifies as a real number.
-[/llm-response]
+[/detailed-explanation]
 
 
 

@@ -25,7 +25,7 @@ Understand what rational numbers are, including their general fractional represe
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Rational numbers are the numbers that can be written as a fraction of two integers, with the denominator not equal to zero. Their general representation is
 
 \[
@@ -55,7 +55,7 @@ and more generally any integer \( n \) equals \( \frac{n}{1} \), so the integers
 **Example 7: a non-example.** The number \( \sqrt{2} \) is not rational, because its decimal expansion \( 1.41421\ldots \) neither terminates nor repeats, and it cannot be written as a fraction of two integers. This contrast shows what makes a number rational: it must be expressible as an integer over a nonzero integer.
 
 In every example the number is rational because it can be written as a fraction of two integers with a nonzero denominator, and the decimal form either terminates or repeats. Integers, zero, fractions, terminating decimals, and repeating decimals all belong to the rational numbers, while square roots of non-perfect squares and other irrational numbers do not. A rational number can be written in lowest terms by dividing out common factors, and equivalent fractions represent the same value. The denominator can never be zero, since division by zero is undefined, and this is the only restriction on the integers that form the fraction. When these properties are combined, any number expressible as an integer over a nonzero integer qualifies as a rational number.
-[/llm-response]
+[/detailed-explanation]
 
 
 

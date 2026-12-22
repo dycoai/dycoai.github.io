@@ -25,7 +25,7 @@ Understand what the Cartesian coordinate system is and how its two perpendicular
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The Cartesian coordinate system is a way of locating points in a plane using two perpendicular number lines called axes that cross at a point called the origin. The horizontal axis is the x-axis and the vertical axis is the y-axis, and together they divide the plane into four regions called quadrants, numbered counterclockwise starting from the upper right. A point is represented by an ordered pair
 
 \[
@@ -75,7 +75,7 @@ d = 2\sqrt{13}
 Step 4 — Interpret the results. The midpoint \( (2, 4) \) lies exactly halfway between the points, and the distance \( 2\sqrt{13} \) is the straight-line length between them, showing how the coordinate system supports both location and measurement.
 
 In both examples the coordinates are read as horizontal and vertical moves from the origin, and the quadrant is identified by the signs of \( x \) and \( y \). The midpoint formula averages the coordinates, and the distance formula applies the Pythagorean theorem to the horizontal and vertical differences, so the coordinate system turns geometric questions into arithmetic. Points on the axes have one coordinate equal to zero, and the origin has both coordinates zero. When these ideas are applied, any point in the plane can be located, its quadrant identified, and distances and midpoints computed directly from its coordinates.
-[/llm-response]
+[/detailed-explanation]
 
 
 

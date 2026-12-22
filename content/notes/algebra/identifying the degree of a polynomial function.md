@@ -26,7 +26,7 @@ Work through an example of identifying a polynomial’s degree.
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 **Example:** Identify the degree of \( f(x) = 4x^2 - 7x^6 + 3x + 9 \).
 
 **Step 1 — Write the polynomial in standard form:** Arrange terms from highest to lowest degree: \( f(x) = -7x^6 + 4x^2 + 3x + 9 \). This makes the highest-degree term easy to locate.
@@ -36,7 +36,7 @@ Work through an example of identifying a polynomial’s degree.
 **Step 3 — Identify the highest exponent with a nonzero coefficient:** The largest exponent is \( 6 \), and its coefficient \( -7 \) is nonzero, so it counts.
 
 **Step 4 — State the degree:** The degree of the polynomial is \( 6 \).
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

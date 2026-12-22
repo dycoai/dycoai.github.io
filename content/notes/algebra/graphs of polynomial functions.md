@@ -27,7 +27,7 @@ Explain the general form and key features of polynomial graphs.
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A polynomial function is a function built from adding together terms of the form constant times a power of the input, where every exponent is a non-negative whole number. Its general form is
 
 \[
@@ -47,7 +47,7 @@ f(x) = x^{3} - 3x
 \]
 
 has degree \( 3 \) (odd) with leading coefficient \( 1 \), so its ends point in opposite directions — down on the left and up on the right. It crosses the horizontal axis at \( x = 0 \), \( x = \sqrt{3} \), and \( x = -\sqrt{3} \), has a \( y \)-intercept of \( 0 \), and has two turning points, one a local peak and one a local valley, matching the rule that a cubic has at most \( 3 - 1 = 2 \) turning points.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

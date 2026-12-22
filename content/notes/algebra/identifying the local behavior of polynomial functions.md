@@ -26,7 +26,7 @@ Explain how to identify local polynomial behavior and work through an example st
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Identifying the local behavior of a polynomial function means determining how the function behaves near a particular point—typically near its roots and turning points—rather than at the far ends of its graph. The abstract procedure is: first, find the roots of the polynomial by solving where the function equals zero; second, determine the multiplicity of each root by examining how many times its factor appears; third, use the multiplicity to decide whether the graph crosses the x-axis (odd multiplicity) or touches it and turns back (even multiplicity); fourth, locate turning points by finding where the function changes from increasing to decreasing or vice versa; and fifth, describe the sign and shape of the graph on intervals between these key points. For a polynomial
 
 \[
@@ -56,7 +56,7 @@ f(x) = (x - 1)^2 (x + 2)
 **Step 5 — Describe the local sign and shape:** Between \( x = -2 \) and \( x = 1 \), the factor \( (x - 1)^2 \) is positive and \( (x + 2) \) is positive, so the function is positive; for \( x > 1 \), both factors are positive, so the function remains positive; for \( x < -2 \), the factor \( (x + 2) \) is negative while \( (x - 1)^2 \) is positive, so the function is negative.
 
 Thus the graph of the polynomial rises to touch the x-axis at \( x = 1 \), crosses the x-axis at \( x = -2 \), and stays above the axis between the roots and to the right of \( x = 1 \), while remaining below the axis to the left of \( x = -2 \).
-[/llm-response]
+[/detailed-explanation]
 
 
 [learning-task title="Learning Task"]
@@ -64,7 +64,7 @@ Explain the example’s local behavior, clarifying factors, crossing, touching, 
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A concrete example is identifying the local behavior of
 
 \[
@@ -88,7 +88,7 @@ This tells us the graph meets the horizontal axis at two places: \( x = 1 \) and
 **Step 5 — Describe the local sign and shape:** "Sign" here means whether the function's value is positive (graph above the axis) or negative (graph below the axis). We check this on the intervals between and beyond the roots by asking whether each factor is positive or negative there. Between \( x = -2 \) and \( x = 1 \), the factor \( (x - 1)^2 \) is always positive (a square is never negative), and \( (x + 2) \) is positive, so the product is positive and the graph is above the axis. For \( x > 1 \), both factors are positive, so the graph stays above the axis. For \( x < -2 \), the factor \( (x + 2) \) is negative while \( (x - 1)^2 \) is positive, so the product is negative and the graph is below the axis.
 
 Putting it all together: the graph of the polynomial comes up from below the axis on the far left, crosses the axis at \( x = -2 \), stays above the axis as it rises to a peak and then comes back down to touch the axis at \( x = 1 \), turns back there without crossing, and then stays above the axis for all values to the right of \( x = 1 \).
-[/llm-response]
+[/detailed-explanation]
 
 
 [learning-task title="Learning Task"]
@@ -96,7 +96,7 @@ Use Python to illustrate polynomial crossing and touching behavior and explain h
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 **Block 1: Odd multiplicity — crossing the x-axis**
 
 ```python
@@ -189,7 +189,7 @@ plt.show()
 ```
 
 This block plots \( f(x) = (x - 1)^4 \), whose root \( x = 1 \) has multiplicity \( 4 \) (even). The red point marks the root, where the graph touches the x-axis and turns back, but the curve is noticeably flatter near the axis than in the multiplicity-\( 2 \) case, illustrating how higher even multiplicities produce a flatter touch.
-[/llm-response]
+[/detailed-explanation]
 
 
 

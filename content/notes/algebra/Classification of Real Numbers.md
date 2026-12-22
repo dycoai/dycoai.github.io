@@ -26,7 +26,7 @@ Understand how to classify real numbers by placing them into the nested categori
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Classifying real numbers means placing a given number into the nested categories of the real number system by checking which sets it belongs to. The main categories are natural numbers (the counting numbers \(1, 2, 3, \ldots\)), whole numbers (the naturals together with \(0\)), integers (whole numbers together with their negatives), rational numbers (numbers writable as a fraction of two integers with a nonzero denominator), and irrational numbers (real numbers that cannot be written that way). Every real number is either rational or irrational, and every rational number may additionally be a natural number, a whole number, or an integer depending on its value. The procedure is to check from the most specific category outward: first see whether the number is a natural number, then a whole number, then an integer, then a rational number, and finally an irrational number, stopping when the number fits no smaller category.
 
 **Worked example 1: classify \( 7 \).**
@@ -120,7 +120,7 @@ Step 4 — Check whether it is rational. The number 3 can be written as \( \frac
 Step 5 — State the classification. Even though it was written with a radical, \( \sqrt{9} \) simplifies to 3 and therefore belongs to the natural numbers, whole numbers, integers, and rational numbers, not the irrationals.
 
 In every example the procedure is the same: simplify the number first if it is written with a radical or fraction, then check the categories from most specific to least specific, and state every set the number belongs to. Simplifying before classifying is essential, since a radical like \( \sqrt{9} \) can turn out to be a natural number while \( \sqrt{2} \) remains irrational. A number can belong to several categories at once, because the categories are nested: every natural number is a whole number, every whole number is an integer, and every integer is rational. Negative fractions and non-integer decimals belong to the rationals only, while non-terminating, non-repeating decimals belong to the irrationals only. Every real number is either rational or irrational, never both, and never neither. When these steps are followed, each real number is placed correctly in the nested system and all of its categories are identified.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

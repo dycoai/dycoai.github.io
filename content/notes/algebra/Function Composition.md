@@ -23,7 +23,7 @@ related_topics = []
 Understand what function composition is, including its general form and why the order of the functions matters; then explore this through worked examples that show how to substitute one function into another, simplify the result, and determine the domain of the composed function.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Function composition is the process of applying one function to the output of another, so that the result of the first function becomes the input of the second. Its general form is written as
 
 \[
@@ -83,7 +83,7 @@ Step 3 — Simplify inside the radical. Combining \( 5 - 2 \) gives
 Step 4 — Determine the domain. The radicand requires \( x + 3 \geq 0 \), so \( x \geq -3 \), and since \( g(x) = x + 5 \) is defined for all real numbers, the composition's domain is \( x \geq -3 \). Checking the reverse composition \( g(f(x)) = \sqrt{x - 2} + 5 \) gives a different function with domain \( x \geq 2 \), again showing that order matters.
 
 In both examples the procedure is the same: write the composition in the form \( f(g(x)) \), substitute the entire inner expression into the outer function wherever the variable appears, simplify the result, and determine the domain by checking both the inner function's domain and the values the outer function accepts. The inner function is always applied first, and the outer function second, so the substitution is the reverse of the notation's reading order. Simplification may involve distributing, combining constants, or simplifying inside a radical, and the domain requires attention whenever a square root or fraction appears. The reverse composition is worth computing as a check, since it usually produces a different function and demonstrates why the order cannot be swapped. When these steps are followed, the composed function is found exactly, along with its correct domain.
-[/llm-response]
+[/detailed-explanation]
 
 
 

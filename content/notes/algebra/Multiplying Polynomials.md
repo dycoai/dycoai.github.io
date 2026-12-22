@@ -24,7 +24,7 @@ Understand how to multiply polynomials by distributing every term of one polynom
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Multiplying polynomials means applying the distributive property repeatedly so that every term in the first polynomial multiplies every term in the second polynomial, then combining any like terms that result. The procedure is to multiply each term of the first polynomial by each term of the second, add the exponents when the same base is multiplied, multiply the coefficients, and then collect like terms into a simplified polynomial. The purpose is to expand a product into a single polynomial, and the number of products equals the number of terms in the first polynomial times the number of terms in the second. For two binomials, this is often organized with the FOIL pattern, multiplying the First, Outer, Inner, and Last terms.
 
 **Worked example 1: multiply \( (2x + 3)(x - 5) \).**
@@ -98,7 +98,7 @@ x^3 + 6x^2 + 7x - 4
 \]
 
 In both examples the procedure is the same: multiply every term of the first polynomial by every term of the second, using the product rule for exponents when the same base appears, then combine like terms to simplify the result. For two binomials, the FOIL pattern organizes the four products as First, Outer, Inner, and Last, while for larger polynomials each term of the first is distributed across the entire second polynomial. Coefficients multiply and signs are tracked carefully, and terms with different variable parts remain separate. The final answer should be written in descending order with like terms combined. When these steps are followed, any product of polynomials is expanded accurately and in simplified form.
-[/llm-response]
+[/detailed-explanation]
 
 
 

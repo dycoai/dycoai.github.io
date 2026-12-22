@@ -24,7 +24,7 @@ related_topics = []
 Understand how to simplify expressions with rational exponents by applying the product, quotient, and power rules using fraction arithmetic, combining like bases, and rewriting negative exponents as reciprocals, and explore this procedure through worked examples that show how to add, subtract, and multiply fractional exponents and reduce the final expression.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Simplifying expressions with rational exponents means rewriting them in a compact form with positive exponents, combining like bases using the exponent rules, and converting to radical form only when it helps evaluate the expression. The procedure is to apply the product rule by adding exponents, the quotient rule by subtracting exponents, and the power rule by multiplying exponents, all using fraction arithmetic, then rewrite any negative exponents as reciprocals and reduce the final fractional exponents if possible. The purpose is to put the expression in a standard simplified form that is easier to read and compute, since the exponent rules work the same way for fractional exponents as for whole-number ones.
 
 **Worked example 1: simplify \( x^{2/3} \cdot x^{1/6} \).**
@@ -88,7 +88,7 @@ y
 \]
 
 In both examples the procedure is the same: apply the product, quotient, and power rules to the matching bases, use fraction arithmetic when adding, subtracting, or multiplying exponents, and reduce the final fractional exponents. The power rule distributes the outside exponent to every factor inside the parentheses, so each factor's exponent is multiplied by the outside power. The quotient rule subtracts exponents, and when the result is zero the factor cancels to 1, as the \( x \) terms did in the second example. Negative exponents are rewritten as reciprocals, and the final expression should have positive exponents and reduced fractions. When these steps are followed, expressions with rational exponents can be simplified systematically using the same rules as integer exponents.
-[/llm-response]
+[/detailed-explanation]
 
 
 

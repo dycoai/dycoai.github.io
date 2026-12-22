@@ -24,7 +24,7 @@ related_topics = []
 Understand how to simplify a complex rational expression—a fraction containing inner fractions—into a single ordinary rational expression, and explore this procedure through worked examples that show how to find the common denominator of the inner fractions, multiply the numerator and denominator by it to clear them, simplify each part, and record every value excluded from the domain.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Simplifying a complex rational expression means rewriting a fraction that contains one or more fractions inside its numerator or denominator as a single fraction with no fraction inside another. The procedure can be done in two ways: combine the inner fractions first and then divide the two resulting fractions, or multiply the entire numerator and denominator by the least common denominator of all the inner fractions to clear them in one step. The purpose is to produce an equivalent expression in ordinary rational form that is easier to evaluate and manipulate, while recording every value that makes any inner or outer denominator zero so the simplified form is not used where the original was undefined.
 
 **Worked example 1: simplify \( \frac{\frac{1}{x} + \frac{1}{3}}{\frac{1}{x} - \frac{1}{3}} \).**
@@ -124,7 +124,7 @@ Step 6 — Note the excluded values. The original expression was undefined at \(
 \]
 
 In both examples the procedure is the same: find the least common denominator of all the inner fractions, multiply the entire numerator and denominator by it to clear the inner fractions, simplify each part, and write the result as a single rational expression. The excluded values come from every inner and outer denominator in the original expression and must be stated alongside the simplified form, since cancelling never restores them. The alternative approach of combining the inner fractions first and then dividing by the reciprocal gives the same result. When these steps are followed, complex rational expressions are simplified correctly and their domains are described accurately.
-[/llm-response]
+[/detailed-explanation]
 
 
 

@@ -26,7 +26,7 @@ Define inverse variation, illustrate with a simple example, and state the condit
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Inverse variation describes a relationship where two quantities change in opposite directions, so that as one increases the other decreases, and their product stays constant. It is written as
 
 \[
@@ -44,7 +44,7 @@ y = \frac{12}{x}
 so the constant of variation is \( k = 12 \). With 3 workers the time is \( y = 4 \) hours, and with 6 workers the time is \( y = 2 \) hours, so doubling the workers halves the time. The product \( xy = 12 \) is the same in both cases, confirming the inverse relationship.
 
 The relationship holds when the two quantities are inversely proportional at a constant rate, meaning the product \( xy \) never changes as the quantities change. The constant \( k \) must be nonzero, since \( k = 0 \) would make \( y \) always zero and the quantities would not genuinely vary. Neither quantity may be zero, because division by zero is undefined, so the graph never touches either axis and the domain and range exclude zero. The graph always has the two-branch shape of a hyperbola, located in opposite quadrants depending on the sign of \( k \), and it is a curve rather than a straight line, which distinguishes inverse variation from direct variation. The relationship assumes no added constant, since an expression such as \( y = \frac{k}{x} + 5 \) would shift the graph and break the pure inverse proportionality. When these conditions are met, the constant \( k \) can be found from any single known pair of values and then used to predict other pairs.
-[/llm-response]
+[/detailed-explanation]
 
 
 

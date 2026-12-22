@@ -24,7 +24,7 @@ related_topics = []
 Understand what perpendicular lines are—lines that intersect at a right angle and whose slopes are negative reciprocals, so their product is \( -1 \)—and explore this characteristic through worked examples that show how to check whether two lines are perpendicular by comparing their slopes, and how to write the equation of a line perpendicular to a given line through a specified point.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Perpendicular lines are two lines that intersect at a right angle, forming a 90-degree angle at their crossing point. Mathematically, two nonvertical lines are perpendicular exactly when their slopes are negative reciprocals of each other, so
 
 \[
@@ -86,7 +86,7 @@ Step 5 — Check the perpendicular relationship. The slope of the new line is \(
 confirming that the two lines are perpendicular. So the perpendicular line has equation \( y = -\frac{4}{3}x + 10 \).
 
 In both examples the key test for perpendicular lines is that the slopes multiply to \( -1 \), meaning each slope is the negative reciprocal of the other. Once the perpendicular slope is found, a line through a given point is written with point-slope form and simplified to slope-intercept form. Horizontal and vertical lines are perpendicular to each other as a special case, since one has slope 0 and the other has undefined slope. When these steps are followed, perpendicular lines are identified and their equations are written accurately.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

@@ -24,7 +24,7 @@ Understand what a complex number is—a number written in the standard form \( a
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A complex number is a number that combines a real part with an imaginary part, written in the standard algebraic form
 
 \[
@@ -98,7 +98,7 @@ Step 5 — Write the quotient and separate the real and imaginary parts:
 so the quotient is \( 1 + 2i \), and checking by multiplying \( (2 - i)(1 + 2i) = 2 + 4i - i - 2i^2 = 2 + 3i + 2 = 4 + 3i \) confirms the result.
 
 In both examples complex numbers are manipulated using ordinary algebra together with the rule \( i^2 = -1 \). Addition and subtraction combine real parts with real parts and imaginary parts with imaginary parts, multiplication uses the distributive property and replaces \( i^2 \) with \( -1 \), and division clears the imaginary unit from the denominator by multiplying by the conjugate. The result is always written in the standard form \( a + bi \) with real and imaginary parts clearly separated. When these steps are followed, complex number calculations are performed accurately and the results are checked.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

@@ -30,7 +30,7 @@ related_topics = []
 Understand how to calculate the square root of a negative number within the complex number system by splitting the radicand into \(-1\) times a positive number, replacing \(\sqrt{-1}\) with \(i\), and simplifying the positive part by pulling out perfect square factors—and explore this procedure through worked examples that check each result by squaring it back to the original negative number.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 To calculate the square root of a negative number within the complex number system, use the fact that the square root of \( -1 \) is defined as the imaginary unit \( i \), so the negative radicand is split into a factor of \( -1 \) and a positive factor. The procedure is to write \( \sqrt{-a} = \sqrt{-1 \cdot a} = \sqrt{-1} \cdot \sqrt{a} = i\sqrt{a} \) for any positive real number \( a \), then simplify \( \sqrt{a} \) by pulling out perfect square factors. The mathematical basis is the definition \( i^2 = -1 \), which makes \( i\sqrt{a} \) a valid number whose square is \( (i\sqrt{a})^2 = i^2 \cdot a = -a \), confirming that it is indeed the square root of \( -a \). The result is written in standard complex form \( a + bi \) as \( 0 + i\sqrt{a} \), a pure imaginary number unless the positive part simplifies to a whole number.
 
 **Worked example 1: simplifying \( \sqrt{-16} \).**
@@ -98,7 +98,7 @@ Step 6 — Check by squaring. Squaring gives \( (6i\sqrt{2})^2 = 36i^2 \cdot 2 =
 \]
 
 In both examples the negative radicand is split into \( -1 \) times a positive number, the square root of \( -1 \) is replaced by \( i \), and the positive part is simplified by pulling out perfect square factors. The result is written as a coefficient times \( i \), possibly with a radical factor, and squaring the result returns the original negative number, which confirms the calculation. When these steps are followed, square roots of negative numbers are calculated accurately and expressed in standard complex form.
-[/llm-response]
+[/detailed-explanation]
 
 
 

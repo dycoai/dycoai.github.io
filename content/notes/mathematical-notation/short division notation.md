@@ -26,7 +26,7 @@ Explain short division notation, illustrate with typical examples, and state whe
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Short division notation is a compact way of writing a division problem that places the dividend inside a division bracket and the divisor outside to the left, written as
 
 \[
@@ -72,7 +72,7 @@ x - 2 \overline{\smash{\big)}\, x^3 + 0x^2 + 0x - 8}
 The missing \( x^2 \) and \( x \) terms are written with zero coefficients to keep the columns aligned. The quotient is \( x^2 + 2x + 4 \) with remainder 0, confirming that \( x - 2 \) is a factor of \( x^3 - 8 \).
 
 The notation applies to any polynomial division where the divisor is a nonzero polynomial, whether linear or higher degree, and whether or not the leading coefficient is 1. The dividend should be written in descending order with zero coefficients for missing powers so that the columns line up, especially when the work is carried out in long-division form beneath the bracket. The remainder must be either zero or of smaller degree than the divisor, and it can be recorded as a fraction over the divisor when a single-line answer is wanted, as in \( q(x) + \frac{r(x)}{d(x)} \). Short division notation is only a way of setting up the problem, not a method of computation; the actual work can be done by long division for any divisor or by synthetic division when the divisor is linear with leading coefficient 1. The notation is also used with numbers, as in \( 4 \overline{\smash{\big)}\, 37} \), which is why it feels familiar and helps connect polynomial division to ordinary arithmetic. When the divisor's degree exceeds the dividend's degree, the quotient is zero and the entire dividend is the remainder, and the notation still applies, though the result is simply the dividend written over the divisor.
-[/llm-response]
+[/detailed-explanation]
 
 
 

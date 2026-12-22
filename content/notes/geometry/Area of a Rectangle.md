@@ -26,7 +26,7 @@ Understand how to use the area formula for a rectangle, \( A = lw \), by substit
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The formula for the area of a rectangle gives the amount of flat space inside the rectangle, found by multiplying its length by its width. Its general mathematical form is
 
 \[
@@ -72,7 +72,7 @@ l = \frac{72}{6} = 12
 so the length of the rectangle is 12 feet, and checking gives \( A = (12)(6) = 72 \) square feet, matching the given area.
 
 In both examples the area formula is used either to compute the area from the length and width or to solve for a missing dimension when the area and the other dimension are known. Substituting the known values and isolating the unknown gives the answer, and checking by substituting back confirms it. The length and width must be in matching units so the area comes out in square units. When these steps are followed, area problems are solved accurately and the result is verified.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

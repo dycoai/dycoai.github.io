@@ -29,7 +29,7 @@ Define the reciprocal squared function, illustrate with a simple example, and st
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A reciprocal squared function is a function of the form
 
 \[
@@ -71,7 +71,7 @@ f(-x) = f(x)
 \]
 
 which is why the graph mirrors across the vertical axis, and it is not one-to-one on its full domain, since \(f(2)\) and \(f(-2)\) agree—so an inverse exists only after restricting the domain to one side of the asymptote. The function is continuous on each branch but has a break at \(x = 0\) that no single value can repair, and its graph approaches the horizontal asymptote \(y = 0\) without ever touching it. Finally, transformations such as \(f(x) = \frac{a}{(x - h)^2} + k\) shift the asymptotes to \(x = h\) and \(y = k\) and stretch or flip the branches, with a negative \(a\) reflecting the graph below the horizontal asymptote while preserving the undefined point at \(x = h\).
-[/llm-response]
+[/detailed-explanation]
 
 
 

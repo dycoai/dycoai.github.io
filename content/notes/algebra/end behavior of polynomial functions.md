@@ -26,11 +26,11 @@ Define polynomial end behavior and illustrate with a simple example.
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The end behavior of a polynomial function describes how the graph behaves as \( x \to \infty \) and as \( x \to -\infty \)—that is, whether the two ends of the graph rise or fall. It is determined entirely by the degree (even or odd) and the sign of the leading coefficient, giving four possible patterns: even degree with positive leading coefficient (both ends rise), even degree with negative leading coefficient (both ends fall), odd degree with positive leading coefficient (left end falls, right end rises), and odd degree with negative leading coefficient (left end rises, right end falls).
 
 A simple example is \( f(x) = -2x^3 + 5x - 1 \). The degree is \( 3 \) (odd) and the leading coefficient is \( -2 \) (negative), so the left end rises and the right end falls: as \( x \to -\infty \), \( f(x) \to \infty \), and as \( x \to \infty \), \( f(x) \to -\infty \).
-[/llm-response]
+[/detailed-explanation]
 
 
 [learning-task title="Learning Task"]
@@ -39,7 +39,7 @@ Illustrate the four polynomial end-behavior patterns with distinct examples.
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 **Even degree, positive leading coefficient:** For \( f(x) = 2x^2 - 3x + 1 \), the degree is \( 2 \) (even) and the leading coefficient is \( 2 \) (positive), so both ends rise: as \( x \to \infty \), \( f(x) \to \infty \), and as \( x \to -\infty \), \( f(x) \to \infty \). The graph opens upward on both sides, like a U-shaped parabola.
 
 **Even degree, negative leading coefficient:** For \( f(x) = -x^4 + 2x^2 + 5 \), the degree is \( 4 \) (even) and the leading coefficient is \( -1 \) (negative), so both ends fall: as \( x \to \infty \), \( f(x) \to -\infty \), and as \( x \to -\infty \), \( f(x) \to -\infty \). The graph opens downward on both sides, like an inverted W.
@@ -47,7 +47,7 @@ Illustrate the four polynomial end-behavior patterns with distinct examples.
 **Odd degree, positive leading coefficient:** For \( f(x) = x^3 - 3x \), the degree is \( 3 \) (odd) and the leading coefficient is \( 1 \) (positive), so the left end falls and the right end rises: as \( x \to -\infty \), \( f(x) \to -\infty \), and as \( x \to \infty \), \( f(x) \to \infty \). The graph descends on the left and ascends on the right, like an upward-sloping S-curve.
 
 **Odd degree, negative leading coefficient:** For \( f(x) = -2x^3 + 5x - 1 \), the degree is \( 3 \) (odd) and the leading coefficient is \( -2 \) (negative), so the left end rises and the right end falls: as \( x \to -\infty \), \( f(x) \to \infty \), and as \( x \to \infty \), \( f(x) \to -\infty \). The graph ascends on the left and descends on the right, like a downward-sloping S-curve.
-[/llm-response]
+[/detailed-explanation]
 
 
 
@@ -57,7 +57,7 @@ Use Python to graph the four polynomial examples and explain how the code works.
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 **Block 1: Even degree, positive leading coefficient — \( f(x) = 2x^2 - 3x + 1 \)**
 
 ```python
@@ -145,7 +145,7 @@ plt.show()
 ```
 
 This block plots \( f(x) = -2x^3 + 5x - 1 \) over \( x \in [-3, 3] \), producing a downward-sloping S-shaped curve. The left end rises and the right end falls because the degree is odd and the leading coefficient \( -2 \) is negative, matching the odd-negative end behavior pattern.
-[/llm-response]
+[/detailed-explanation]
 
 
 [learning-task title="Learning Task"]
@@ -155,7 +155,7 @@ Describe the four polynomial end-behavior patterns using symbolic expressions.
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 **Even degree, positive leading coefficient:** Both ends of the graph rise, so the graph opens upward on both sides like a U-shaped parabola.
 
 \[
@@ -195,7 +195,7 @@ x \to -\infty,\quad f(x) \to \infty
 \[
 x \to \infty,\quad f(x) \to -\infty
 \]
-[/llm-response]
+[/detailed-explanation]
 
 
 
@@ -205,7 +205,7 @@ Work through an example of identifying polynomial end behavior.
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 **Example:** Identify the end behavior of \( f(x) = -3x^5 + 2x^4 - x + 8 \).
 
 **Step 1 — Write the polynomial in standard form:** Arrange terms from highest to lowest degree: \( f(x) = -3x^5 + 2x^4 - x + 8 \). It is already in standard form, so the highest-degree term is easy to locate.
@@ -217,7 +217,7 @@ Work through an example of identifying polynomial end behavior.
 **Step 4 — Apply the end behavior rule:** Odd degree means the two ends go in opposite directions, and a negative leading coefficient means the right end falls. Therefore the left end rises and the right end falls.
 
 **Step 5 — State the result symbolically:** As \( x \to -\infty \), \( f(x) \to \infty \), and as \( x \to \infty \), \( f(x) \to -\infty \).
-[/llm-response]
+[/detailed-explanation]
 
 
 

@@ -31,7 +31,7 @@ related_topics = []
 Understand how to simplify powers of the imaginary unit \( i \) by using the repeating cycle of four—\( i^1 = i \), \( i^2 = -1 \), \( i^3 = -i \), \( i^4 = 1 \)—and by dividing the exponent by 4 so the remainder determines the result, as shown through worked examples that remove multiples of 4 and evaluate the remaining power from the cycle.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The powers of the imaginary unit repeat in a fixed cycle of four because \(i^2 = -1\), giving \(i^1 = i\), \(i^2 = -1\), \(i^3 = -i\), and \(i^4 = 1\), after which the pattern starts over. To simplify a power of \(i\), divide the exponent by 4 and use the remainder: a remainder of 0 gives 1, a remainder of 1 gives \(i\), a remainder of 2 gives \(-1\), and a remainder of 3 gives \(-i\). The procedure works because \(i^4 = 1\), so any multiple of 4 in the exponent contributes a factor of 1 and can be removed, leaving only the remainder to determine the result.
 
 **Worked example 1: simplifying a power with a remainder of 2.** Simplify \(i^{18}\).
@@ -91,7 +91,7 @@ i^{27} = -i
 so the power simplifies to \(-i\), matching the remainder-3 case of the cycle.
 
 In both examples the exponent is divided by 4, the multiple of 4 is removed using \(i^4 = 1\), and the remaining power is evaluated from the cycle \(i, -1, -i, 1\) according to the remainder. A remainder of 0 gives 1, 1 gives \(i\), 2 gives \(-1\), and 3 gives \(-i\), so the whole calculation reduces to finding the remainder. Negative exponents can be handled by first rewriting \(i^{-n} = 1/i^n\) and then applying the same cycle. When these steps are followed, any power of the imaginary unit is simplified accurately and quickly.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

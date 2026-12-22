@@ -25,7 +25,7 @@ Understand what the associative properties are, including their general forms fo
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The associative properties are rules stating that when three or more numbers are combined with the same operation, the way they are grouped does not change the result. For addition, the associative property is written as
 
 \[
@@ -89,7 +89,7 @@ which is different, so subtraction is not associative and the grouping matters.
 which is different, so division is not associative either.
 
 In every example the regrouping leaves the result unchanged for addition and multiplication, whether the numbers are whole, negative, or fractional. The property holds for all real numbers and is useful because it lets you choose the easiest grouping, as when regrouping \( 17 + 25 + 75 \) into \( 17 + (25 + 75) \) to add \( 25 + 75 = 100 \) first. Subtraction and division fail the test because moving the parentheses changes the result, so the associative property does not apply to them. The property is about grouping only and says nothing about order, which is governed by the commutative properties instead. When these examples are compared, the pattern is clear: addition and multiplication associate, while subtraction and division do not.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

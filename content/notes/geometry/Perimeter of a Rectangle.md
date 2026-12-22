@@ -24,7 +24,7 @@ related_topics = []
 Understand how to use the perimeter formula for a rectangle, \( P = 2l + 2w \), by substituting the known length and width to compute the perimeter or by solving for a missing dimension when the perimeter and the other dimension are given, as shown through worked examples that simplify each term, isolate the unknown, and verify the result.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The formula for the perimeter of a rectangle gives the total distance around the rectangle, found by adding the lengths of all four sides. Its general mathematical form is
 
 \[
@@ -88,7 +88,7 @@ w = 9
 so the width of the rectangle is 9 meters, and checking gives \( P = 2(16) + 2(9) = 32 + 18 = 50 \) meters, matching the given perimeter.
 
 In both examples the perimeter formula is used either to compute the perimeter from the length and width or to solve for a missing dimension when the perimeter and the other dimension are known. Substituting the known values, simplifying each term, and isolating the unknown gives the answer, and checking by substituting back confirms it. The length and width must be measured in the same units so the perimeter comes out in those units. When these steps are followed, perimeter problems are solved accurately and the result is verified.
-[/llm-response]
+[/detailed-explanation]
 
 
 

@@ -24,7 +24,7 @@ related_topics = []
 Understand what the power rule for exponents is and when it applies, and explore this rule through examples that show how raising a power to another power multiplies the exponents, while covering whole-number and variable bases, negative exponents, coefficients, fractional bases, and products raised to a power.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The power rule for exponents states that when a power is raised to another power, the exponents are multiplied. Its general mathematical form is
 
 \[
@@ -90,7 +90,7 @@ so the rule applies to fractions when the whole fraction is grouped as the base.
 which is a related rule showing that an exponent outside parentheses distributes to every factor inside, and combining it with the power rule gives \( (x^2 y)^3 = x^6 y^3 \).
 
 In every example the base stays the same and the exponents multiply, whether the exponents are positive, negative, or zero, and whether the base is a whole number, a fraction, a variable, or a product. When a coefficient or a second factor appears inside the parentheses, the outside exponent applies to each factor separately, so the coefficient is raised to that power and each variable's exponent is multiplied. The power rule combines with the product and quotient rules when simplifying more complicated expressions, and it is one of the core exponent rules used throughout algebra. It applies whenever a power is raised to a power, and the parentheses are essential because they show exactly what the base is. When these examples are compared, the pattern is clear: an exponent outside a parenthesis multiplies every exponent inside it.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

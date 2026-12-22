@@ -31,7 +31,7 @@ Explain how to evaluate a polynomial using the remainder theorem, work through a
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Using the remainder theorem to evaluate a polynomial means computing the value \( f(r) \) by treating it as the remainder of dividing \( f(x) \) by \( x - r \), and in practice the fastest way to do this is synthetic division. The theorem guarantees that the remainder left by dividing \( f(x) \) by \( x - r \) equals \( f(r) \), so the final number in the synthetic division row is the polynomial's value at \( r \). This turns evaluation into a sequence of simple multiply-and-add steps on the coefficients, avoiding the large powers and careful arithmetic that direct substitution would require for higher-degree polynomials.
 
 **Worked example: evaluate \( f(x) = 2x^4 - 3x^3 + 5x^2 - 7x + 4 \) at \( x = 3 \).**
@@ -81,7 +81,7 @@ f(3) = 109
 A direct substitution check confirms this: \( 2(81) - 3(27) + 5(9) - 7(3) + 4 = 162 - 81 + 45 - 21 + 4 = 109 \). The other bottom-row numbers \( 2, 3, 14, 35 \) are the quotient's coefficients and are not part of the evaluation.
 
 The method applies whenever a polynomial is divided by a linear divisor of the form \( x - r \), where \( r \) may be positive, negative, zero, fractional, or decimal, and the resulting remainder equals \( f(r) \). The divisor must have leading coefficient exactly 1; if it is something like \( 2x - 1 \), the synthetic division setup uses \( r = \frac{1}{2} \), and the remainder still equals \( f\left(\frac{1}{2}\right) \), but the quotient is scaled differently and should not be read as the ordinary quotient. The polynomial must be written in descending order with zero coefficients inserted for any missing powers, as in \( x^4 - 1 \), which becomes coefficients \( 1, 0, 0, 0, -1 \), or the columns will misalign and the evaluated value will be wrong. The method works for polynomials of any degree 1 or higher, and it is most valuable for higher degrees, where direct substitution would require computing large powers. Sign errors are the most common mistake, especially when \( r \) is negative, since subtracting a negative in the divisor becomes adding a positive in the setup, so every multiply-and-add step should be checked. The theorem gives only the value \( f(r) \) and, as a byproduct, the quotient's coefficients; it says nothing about zeros unless the final number happens to be zero, in which case \( r \) is a zero and \( x - r \) is a factor.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

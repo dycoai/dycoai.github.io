@@ -26,7 +26,7 @@ Explain how to find cubic polynomial zeros, then work through a straightforward 
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Finding the zeros of a cubic polynomial function means solving an equation of the form \( ax^3 + bx^2 + cx + d = 0 \) for the values of \( x \) that make the polynomial equal zero. The standard calculation procedure is to first look for one rational zero by testing small integer candidates, then use that zero to factor out a linear term, and finally solve the remaining quadratic factor. In abstract terms, if a candidate \( x = r \) satisfies the polynomial, then dividing the cubic by \( x - r \) reduces it to a quadratic whose zeros can be found by factoring or by the quadratic formula, giving up to three zeros in total.
 
 A straightforward example is \( f(x) = x^3 - 6x^2 + 11x - 6 \). Testing small values of \( x \) shows that \( x = 1 \) makes the polynomial zero, so \( x - 1 \) is a factor. Dividing the cubic by this factor reduces it to a quadratic that factors neatly:
@@ -48,7 +48,7 @@ x = \frac{1 \pm \sqrt{1 + 24}}{2} = \frac{1 \pm 5}{2}
 \]
 
 This gives \( x = 3 \) and \( x = -2 \), so the full set of zeros is \( x = 1 \), \( x = 3 \), and \( x = -2 \). The challenge here is that after finding one zero, the remaining quadratic requires an extra step and careful arithmetic, which is typical of cubics that do not factor cleanly all at once.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

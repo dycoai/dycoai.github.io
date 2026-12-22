@@ -20,7 +20,11 @@ related_topics = []
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[learning-task title="Learning Task"]
+Understand what the standard form of a linear equation in two variables is — $Ax + By = C$ with both variables on one side and a constant on the other—and why its conventions make it useful for handling vertical lines and finding intercepts, and explore this form through worked examples that show how to rewrite an equation in standard form by clearing fractions and adjusting signs, and how to find the intercepts and slope directly from a standard-form equation.
+[/learning-task]
+
+[detailed-explanation title="Detailed Explanation"]
 The standard form of a linear equation in two variables is a way of writing the equation of a line with both variables on the same side and a constant on the other side. Its general equation form is
 
 \[
@@ -92,7 +96,7 @@ y = -\frac{3}{4}x + 3
 which confirms the slope \( -\frac{3}{4} \) and the y-intercept 3 found above.
 
 In both examples the standard form places the variable terms on one side and the constant on the other, with whole-number coefficients and a nonnegative leading coefficient when possible. Clearing fractions and adjusting signs converts other forms into standard form, while setting one variable to zero quickly gives the intercepts. The slope is found from \( m = -A/B \) when \( B \neq 0 \), and a vertical line such as \( x = 4 \) appears in standard form with \( B = 0 \). When these steps are followed, linear equations are converted to standard form and their intercepts and slope are read accurately.
-[/llm-response]
+[/detailed-explanation]
 
 
 

@@ -24,7 +24,7 @@ related_topics = []
 Understand how to simplify a rational expression by factoring the numerator and denominator completely, cancelling shared factors, and recording the values that made the original denominator zero, and explore this procedure through worked examples that show each simplification step while emphasizing that excluded values remain excluded.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Simplifying a rational expression means rewriting a ratio of polynomials in lowest terms by factoring the numerator and denominator and cancelling any common factors. The procedure is to factor both polynomials completely, identify the factors they share, cancel those common factors, and then note any values of the variable that must be excluded because they made the original denominator zero. The purpose is to produce a cleaner equivalent expression that is easier to evaluate and combine, while keeping track of the excluded values so the simplified form is not treated as valid where the original was undefined.
 
 **Worked example 1: simplify \( \frac{x^2 - 4}{x^2 + 4x + 4} \).**
@@ -84,7 +84,7 @@ Step 4 — Note the excluded values. The original denominator was zero when \( x
 and the cancellation does not restore \( x = -3 \) to the domain.
 
 In both examples the procedure is the same: factor the numerator and denominator completely, cancel any factors they share, and record every value that made the original denominator zero. Cancelling changes only the form of the expression, not its value wherever it is defined, and it never restores an excluded value to the domain. The final answer should be written in lowest terms with the excluded values stated alongside it. When these steps are followed carefully, rational expressions are simplified correctly and their domains remain accurate.
-[/llm-response]
+[/detailed-explanation]
 
 
 

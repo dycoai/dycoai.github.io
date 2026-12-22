@@ -26,7 +26,7 @@ Define inverse functions, illustrate with a simple example, and state the condit
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 An inverse function is a function that undoes the work of another function, sending each output back to the input that produced it. If a function \(f\) takes an input \(x\) to an output \(y\), then its inverse, written \(f^{-1}\), takes that \(y\) back to \(x\), so the two functions cancel each other when applied in sequence. Formally, \(f^{-1}\) reverses the pairing of \(f\): every point \((x, y)\) on the graph of \(f\) corresponds to a point \((y, x)\) on the graph of \(f^{-1}\), which is why the two graphs mirror each other across the line \(y = x\).
 
 A simple example makes this concrete. Consider the linear function
@@ -68,7 +68,7 @@ f(f^{-1}(x)) = 3\left(\frac{x - 1}{3}\right) + 1 = (x - 1) + 1 = x
 Both compositions return \(x\), which confirms the two functions are genuine inverses.
 
 These inverses hold under specific conditions. The original function must be one-to-one, meaning no two different inputs produce the same output, because otherwise an output could not be traced back to a single input and the inverse would not be a function. Graphically this means the original graph must pass the horizontal line test, and the inverse graph then passes the vertical line test automatically. The domain and range swap between a function and its inverse: the domain of \(f\) becomes the range of \(f^{-1}\), and the range of \(f\) becomes the domain of \(f^{-1}\), so any restriction on one becomes a restriction on the other. A function that fails the test on its full domain may still have an inverse on a restricted domain, as with \(f(x) = x^2\) limited to nonnegative inputs, where the inverse is the square root. Finally, the notation \(f^{-1}\) means the inverse function and is not the same as the reciprocal \(\frac{1}{f(x)}\), a distinction worth keeping clear when working with these expressions.
-[/llm-response]
+[/detailed-explanation]
 
 
 

@@ -27,7 +27,7 @@ Define rational inequalities and illustrate with several examples.
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A rational inequality is an inequality that involves a rational expression, meaning a ratio of two polynomials, such as
 
 \[
@@ -67,7 +67,7 @@ x < -3 \quad \text{or} \quad 0 < x < 3
 \]
 
 In every case the method is the same: find the critical values from the numerator and denominator, mark them on a number line, test one point per interval to determine the sign, then include or exclude each critical value according to whether the inequality is strict and whether the value comes from the numerator or the denominator. Values that make the denominator zero are always excluded, while values that make the numerator zero are included exactly when the inequality uses \( \le \) or \( \ge \).
-[/llm-response]
+[/detailed-explanation]
 
 
 [learning-task title="Learning Task"]
@@ -75,7 +75,7 @@ Explain how to solve rational inequalities and work through an example step by s
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Solving a rational inequality means finding all values of the variable that make a fraction of two polynomials greater than, less than, or equal to a given bound. The key idea is that a rational expression can change sign only where its numerator is zero or its denominator is zero, so those points divide the number line into intervals on which the expression is either always positive or always negative. The procedure is to move everything to one side, factor the numerator and denominator, find these critical points, mark them on a number line, test one value in each interval to determine the sign, and then select the intervals that satisfy the inequality—while remembering that values making the denominator zero are never included.
 
 A concrete example makes this clear. Solve
@@ -143,7 +143,7 @@ Seventh, select the intervals where the expression is less than or equal to zero
 \]
 
 with \(x = 2\) excluded because the denominator is zero there, and \(x = \frac{7}{2}\) included because the numerator may be zero. The procedure is abstract but mechanical: move to one side, factor, find where top and bottom vanish, test each interval's sign, and assemble the intervals that match the inequality while respecting the excluded values.
-[/llm-response]
+[/detailed-explanation]
 
 
 

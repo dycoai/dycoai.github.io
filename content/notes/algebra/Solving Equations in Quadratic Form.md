@@ -32,7 +32,7 @@ related_topics = []
 Understand how to solve an equation in quadratic form by substituting a new variable \( u \) for the repeated expression so the equation becomes a standard quadratic, solving for \( u \), and then back-substituting to find and verify all solutions in the original variable, as shown through worked examples that handle repeated powers and fractional expressions.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Solving an equation in quadratic form means solving an equation that is not obviously quadratic in the given variable but becomes quadratic when a repeated expression is replaced by a single new variable. The procedure is to identify the repeated expression \(u\), substitute \(u\) for it so the equation takes the standard quadratic form \(au^2 + bu + c = 0\), solve that quadratic for \(u\) by factoring or the quadratic formula, and then perform back-substitution by replacing \(u\) with the original expression to solve for the original variable. The roles of substitution and back-substitution are essential: substitution simplifies the structure so the quadratic methods apply, and back-substitution recovers solutions in the original variable, after which every candidate must be checked in the original equation.
 
 **Worked example 1: an equation quadratic in \(x^2\).** Solve
@@ -102,7 +102,7 @@ Step 5 — Check each candidate against the original domain and equation. None o
 \]
 
 In both examples the repeated expression is replaced by a new variable \(u\) to produce a standard quadratic equation, which is solved by factoring or the quadratic formula. Back-substitution then replaces \(u\) with the original expression and solves for the original variable, which may produce several candidates for each value of \(u\). Every candidate is checked in the original equation and against the original domain, since back-substitution can introduce values that do not satisfy the original statement or that make a denominator zero. When these steps are followed, equations in quadratic form are solved accurately and all solutions in the original variable are verified.
-[/llm-response]
+[/detailed-explanation]
 
 
 

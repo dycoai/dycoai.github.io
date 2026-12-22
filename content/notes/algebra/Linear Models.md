@@ -23,7 +23,7 @@ related_topics = []
 Understand what a linear model is—a relationship in which one quantity changes at a constant rate with respect to another, written as \( y = mx + b \)—and how the slope represents the rate of change and the intercept the starting value, and explore this concept through worked examples that show how to construct a model from a stated rate and starting value or from two data points, and how to use the model to make predictions.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A linear model is a mathematical relationship in which one quantity changes at a constant rate with respect to another, written in the general form
 
 \[
@@ -89,7 +89,7 @@ H = 2(10) + 8 = 20 + 8 = 28
 so the plant is predicted to be 28 centimeters tall after 10 weeks, and the model can be used to predict heights at other times as long as the constant growth rate continues.
 
 In both examples the procedure is the same: identify the variables and their units, determine the slope from the given rate or from two data points, determine the y-intercept from the starting value or by solving with a known point, write the model as \( y = mx + b \), and substitute the desired input to make a prediction. The slope carries the rate of change and the intercept carries the starting value, so both have meaning in the real situation. The model applies when the quantity changes at a constant rate, and predictions are reasonable only within the range where that steady rate continues. When these steps are followed, a linear model is constructed from the given information and used to make accurate predictions.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

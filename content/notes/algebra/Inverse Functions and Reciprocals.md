@@ -26,7 +26,7 @@ Understand what inverse functions and reciprocals are in general form, how they 
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 An inverse function undoes the action of another function, sending each output back to the input that produced it. If a function \(f\) takes an input \(x\) to an output \(y\), its inverse, written \(f^{-1}\), takes that \(y\) back to \(x\), and the two compositions return the original input:
 
 \[
@@ -90,7 +90,7 @@ and composing in either order returns \(x\) on that domain. The reciprocal is
 which is the reciprocal-squared function, undefined at \(x = 0\) and approaching zero for large \(x\). At \(x = 4\), the inverse gives \(f^{-1}(4) = 2\), while the reciprocal gives \(\frac{1}{16}\), again illustrating that the inverse reverses the input-output pairing whereas the reciprocal inverts the output's size.
 
 The comparison comes down to what is being reversed. An inverse function reverses the entire relationship, exchanging inputs and outputs so that the composition returns the original input, and it requires the original function to be one-to-one and carries a swapped domain and range. A reciprocal reverses only the multiplication, replacing the output by one divided by that output, and it requires only that the output be nonzero. The notation reinforces the distinction: \(f^{-1}(x)\) means the inverse function, while \(\frac{1}{f(x)}\) or \(\left(f(x)\right)^{-1}\) means the reciprocal, and confusing the two is one of the most common errors in algebra. The inverse's graph reflects across \(y = x\), whereas the reciprocal's graph bears no such general symmetry, and a function can have an inverse without having a reciprocal defined everywhere, or vice versa.
-[/llm-response]
+[/detailed-explanation]
 
 
 

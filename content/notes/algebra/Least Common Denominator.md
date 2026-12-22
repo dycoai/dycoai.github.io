@@ -25,7 +25,7 @@ related_topics = []
 Understand what the least common denominator is and how to determine it for rational expressions, and explore the procedure through worked examples that show how to factor each denominator completely, take every distinct factor raised to its highest power, and multiply them together to get the smallest shared denominator.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The least common denominator of two or more rational expressions is the smallest expression that is divisible by each of their denominators, and it is used to combine fractions by giving them a shared denominator. To determine it, factor each denominator completely, then build the least common denominator by taking every distinct factor that appears, raised to the highest power it has in any single denominator, and multiplying those factors together. The purpose is to find the smallest shared denominator so that fractions can be added or subtracted with as little work as possible, avoiding unnecessarily large products of the individual denominators.
 
 **Worked example 1: find the least common denominator of \( \frac{1}{x^2 - 4} \) and \( \frac{3}{x^2 + 4x + 4} \).**
@@ -77,7 +77,7 @@ Step 4 — Multiply the factors together. The least common denominator is
 which is divisible by both \( (x - 3)(x + 3) \) and \( (x - 3)^2 \), so it works as the shared denominator for both fractions.
 
 In both examples the procedure is the same: factor each denominator completely, list every distinct factor that appears, raise each factor to the highest power it has in any single denominator, and multiply those factors together. The least common denominator is the smallest expression divisible by every original denominator, so it avoids both missing factors and unnecessary duplication. Values that make any original denominator zero remain excluded from the domain even after the fractions are combined. When these steps are followed, the least common denominator is found correctly and can be used to add or subtract rational expressions.
-[/llm-response]
+[/detailed-explanation]
 
 
 

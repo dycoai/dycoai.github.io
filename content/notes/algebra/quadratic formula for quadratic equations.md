@@ -27,7 +27,7 @@ Define the quadratic formula, illustrate with a simple example, and state the co
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The quadratic formula is a general rule for solving any quadratic equation of the form \( ax^{2} + bx + c = 0 \), where \( a \), \( b \), and \( c \) are fixed numbers and \( a \neq 0 \). It gives the solutions directly from the coefficients:
 
 \[
@@ -51,7 +51,7 @@ x = \frac{4 \pm \sqrt{4}}{2} = \frac{4 \pm 2}{2}
 so the two solutions are \( x = 3 \) and \( x = 1 \). These match the zeros found by factoring, \( (x - 1)(x - 3) = 0 \), confirming the formula works.
 
 The formula holds for every quadratic equation with real coefficients as long as \( a \neq 0 \); if \( a \) were zero the equation would be linear, not quadratic, and the division by \( 2a \) would be undefined. The discriminant \( b^{2} - 4ac \) determines the nature of the solutions: when it is positive, there are two distinct real solutions; when it is zero, there is exactly one real solution (a repeated root), since the \( \pm \) adds and subtracts nothing; and when it is negative, the square root of a negative number appears, so there are no real solutions (the solutions are complex numbers). The formula applies to any quadratic equation written with all terms on one side equal to zero, so rearranging the equation into the form \( ax^{2} + bx + c = 0 \) is the required first step.
-[/llm-response]
+[/detailed-explanation]
 
 
 

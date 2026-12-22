@@ -27,7 +27,7 @@ Understand what rational and irrational numbers are, how each is represented, an
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A rational number is any number that can be written as a fraction of two integers with a nonzero denominator, represented as
 
 \[
@@ -57,7 +57,7 @@ and continues without terminating or repeating, so the two numbers differ in bot
 with integers 3 and 4. The number \( \pi \) is irrational because its decimal expansion \( 3.14159265\ldots \) never terminates or repeats, and no fraction of two integers equals it exactly, even though approximations such as \( \frac{22}{7} \) come close. The contrast shows that a terminating decimal is always rational, while a non-terminating, non-repeating decimal is irrational.
 
 In both examples the rational number has an exact fraction representation and a decimal that terminates or repeats, while the irrational number has no such fraction and a decimal that runs on without pattern. The distinction is not about size or sign, since rational and irrational numbers can both be positive or negative and can sit arbitrarily close together on the number line. A number written as a fraction of integers is automatically rational, but an expression involving roots or special constants may be rational or irrational depending on whether it simplifies, as when \( \sqrt{4} = 2 \) is rational while \( \sqrt{2} \) is not. Together the two classes exhaust the real numbers, so classifying a real number amounts to deciding whether a fraction representation exists. When this classification is applied, every real number is placed in exactly one of the two groups, and the decimal behavior provides a quick check.
-[/llm-response]
+[/detailed-explanation]
 
 [alert]
 Learning with AI: read carefully, think critically, and verify thoroughly.

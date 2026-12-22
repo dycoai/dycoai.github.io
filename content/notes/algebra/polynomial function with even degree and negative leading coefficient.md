@@ -28,7 +28,7 @@ Define a polynomial function with even degree and negative leading coefficient, 
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A polynomial function with even degree and a negative leading coefficient is a polynomial whose highest power of the variable is an even whole number and whose coefficient on that highest-power term is less than zero. For a polynomial written as \( y = a_n x^n + \cdots + a_1 x + a_0 \), the conditions are that \( n \) is even (such as 2, 4, 6, …) and \( a_n < 0 \). The key consequence is the end behavior: because the degree is even, both ends of the graph point in the same direction, and because the leading coefficient is negative, both ends fall downward. So as the input becomes very large positive or very large negative, the outputs decrease without bound, written as
 
 \[
@@ -44,7 +44,7 @@ The conditions hold for any polynomial whose degree is an even whole number and 
 \]
 
 where \( M \) is the maximum output. Every polynomial with even degree and negative leading coefficient has at least one turning point that is a global maximum, and it may have additional local turning points depending on its lower terms.
-[/llm-response]
+[/detailed-explanation]
 
 [alert]
 Learning with AI: read carefully, think critically, and verify thoroughly.

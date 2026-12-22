@@ -29,7 +29,7 @@ Define the quadratic formula, illustrate with a simple example, and state the co
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The quadratic formula is a rule that gives the solutions of any quadratic equation written as \( ax^2 + bx + c = 0 \), where \( a \), \( b \), and \( c \) are constants and \( a \neq 0 \). The solutions, called roots or x-intercepts, are found with
 
 \[
@@ -47,7 +47,7 @@ x = \frac{-(-5) \pm \sqrt{(-5)^2 - 4(1)(6)}}{2(1)} = \frac{5 \pm \sqrt{25 - 24}}
 Adding gives \( x = \frac{6}{2} = 3 \), and subtracting gives \( x = \frac{4}{2} = 2 \), so the solutions are \( x = 2 \) and \( x = 3 \). As a check, the equation factors as \( (x - 2)(x - 3) = 0 \), which confirms both answers.
 
 The formula holds for every quadratic equation with \( a \neq 0 \); if \( a = 0 \), the equation is linear rather than quadratic and the formula does not apply, since it would divide by zero. The discriminant determines the nature of the solutions: when \( b^2 - 4ac > 0 \) there are two distinct real solutions, when it equals zero there is exactly one real solution (a repeated root), and when it is negative there are no real solutions, though there are two complex ones. The values of \( b \) and \( c \) may be positive, negative, or zero, and the formula still applies, though if \( b = 0 \) the \( -b \) term vanishes and the solutions come in opposite pairs. The formula gives the same solutions regardless of whether the quadratic is written in standard form or another form, as long as it is first rearranged so that one side equals zero. When the discriminant is negative, the square root of a negative number appears, which is not a real number, so the equation has no x-intercepts and the parabola does not cross the horizontal axis.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

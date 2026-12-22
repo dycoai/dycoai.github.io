@@ -23,7 +23,7 @@ related_topics = []
 Understand what a radical expression is and how an index and radicand define it, and explore this concept through examples covering numeric and variable radicals, simplifying by factoring out perfect powers, combining like radicals, higher roots such as cube roots, and rationalizing denominators.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A radical expression is an expression that contains a radical symbol, meaning it involves a root of a number, variable, or more complicated expression. Its general mathematical form is
 
 \[
@@ -89,7 +89,7 @@ which shows that the same simplification idea applies to roots other than square
 by multiplying numerator and denominator by \( \sqrt{2} \), which removes the radical from the denominator.
 
 In every example the radical expression consists of an index and a radicand, and simplifying it follows the same principles: factor the radicand to pull out perfect powers matching the index, take the root of those powers, and leave the remaining factor under the radical. Even roots of squared variables produce absolute values, and like radicals combine by adding or subtracting their coefficients while unlike radicals stay separate. The same rules apply to cube roots and higher roots, using perfect cubes or matching powers instead of perfect squares. Rationalizing a denominator removes radicals from fractions, and converting to fractional exponents gives an alternative way to manipulate the same expressions. When these examples are compared, the pattern is clear: a radical expression is simplified by extracting perfect powers and combining only matching radicals.
-[/llm-response]
+[/detailed-explanation]
 
 [alert]
 Learning with AI: read carefully, think critically, and verify thoroughly.

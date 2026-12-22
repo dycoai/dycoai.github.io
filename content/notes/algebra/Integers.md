@@ -24,7 +24,7 @@ Understand what integers are, including the different types they can be classifi
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Integers are the whole numbers together with their negatives, forming the set \( \ldots, -3, -2, -1, 0, 1, 2, 3, \ldots \) with no fractions or decimals. They include zero, the positive counting numbers, and the negative counterparts of the counting numbers, and they are closed under addition, subtraction, and multiplication, meaning those operations always produce another integer. Integers are classified into different types: positive integers, which are the counting numbers 1, 2, 3, and so on; negative integers, which are \( -1, -2, -3 \), and so on; zero, which is neither positive nor negative; and nonnegative integers, which are zero together with the positive integers. They can also be described as even or odd, since every integer is divisible by 2 or leaves a remainder of 1, and as prime or composite when they are greater than 1.
 
 **Example 1: positive integers.** The numbers \( 1, 2, 3, 4, \) and \( 5 \) are positive integers, used for counting objects. They are all greater than zero and have no fractional part.
@@ -56,7 +56,7 @@ and multiplying any integer by zero gives zero.
 which shows that absolute value always produces a nonnegative result.
 
 In every example the type of integer is identified by its sign or its divisibility properties, and the same number can belong to several categories at once, such as 6 being positive, even, and composite. Zero is the only integer that is neither positive nor negative, and it is even because it is divisible by 2 with no remainder. The number 1 is positive and odd but neither prime nor composite, which is why it is treated as a special case. Negative integers follow the same divisibility and parity rules as positive ones, so \( -6 \) is even and \( -7 \) is odd. Ordering and absolute value describe how integers sit on the number line and how far they are from zero, and both concepts apply to all integers. When these categories are combined, any integer can be described by its sign, parity, and primality, giving a complete picture of its type.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

@@ -26,7 +26,7 @@ related_topics = []
 Define the quadratic discriminant, illustrate with a simple example, and state when it applies.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The quadratic discriminant is the expression \(b^2 - 4ac\), taken from the coefficients of a quadratic equation written in standard form
 
 \[
@@ -80,7 +80,7 @@ where \(a = 1\), \(b = 2\), and \(c = 5\). The discriminant is
 which is negative, so the equation has no real solutions and instead has two non-real complex solutions.
 
 These predictions hold under clear conditions. The equation must first be written in standard form with all terms on one side, since the discriminant is defined only for the coefficients \(a\), \(b\), and \(c\) of \(ax^2 + bx + c = 0\); a rearranged equation will give the wrong coefficients if used directly. The coefficient \(a\) must be nonzero, because otherwise the equation is linear rather than quadratic and the discriminant does not apply. When the discriminant is positive, there are two distinct real solutions; when it is zero, there is exactly one real solution counted twice; and when it is negative, there are no real solutions but two complex conjugate solutions, which is consistent with the Complex Conjugate Theorem for real coefficients. The discriminant itself may be any real number, and its value does not depend on the variable \(x\) at all—only on the three coefficients—so it is a fixed property of the equation rather than of any particular input. Finally, the discriminant predicts the number and type of solutions but never their values, and a positive discriminant guarantees two real solutions even when those solutions turn out to be irrational and therefore not visible as neat integer intercepts on a graph.
-[/llm-response]
+[/detailed-explanation]
 
 
 

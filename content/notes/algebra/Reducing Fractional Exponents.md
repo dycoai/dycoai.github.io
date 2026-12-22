@@ -25,7 +25,7 @@ Understand what it means to reduce fractional exponents to their simplest form a
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Reducing fractional exponents to their simplest form means rewriting the exponent as a reduced fraction and simplifying the resulting expression so that no unnecessary powers or common factors remain. The procedure is to write the fractional exponent with the numerator and denominator in lowest terms, apply the exponent rules to combine like bases, pull perfect powers out of the radical when converting to radical form, and cancel common factors between the numerator and denominator. The purpose is to produce a compact, standard expression that is easier to evaluate and compare, since an unreduced exponent like \( \frac{2}{4} \) hides the simpler form \( \frac{1}{2} \) and can make calculations harder than necessary.
 
 **Worked example 1: reduce \( 16^{2/4} \).**
@@ -125,7 +125,7 @@ Step 3 — Evaluate the simplified expression:
 So the expression simplifies to \( 3\sqrt{3} \), and reducing the exponent before multiplying kept the arithmetic simple.
 
 In every example the first step is to reduce the fractional exponent to lowest terms, since an unreduced fraction hides the true root and power. After reducing, the exponent rules apply as usual: multiply exponents when raising a power to a power, add or subtract when combining like bases, and convert to radical form when evaluation is easier that way. When converting to radical form, pull out perfect powers matching the index to simplify the radical fully. The base must satisfy the domain conditions, with an even denominator requiring a nonnegative base for a real result and an odd denominator allowing any real base. When these steps are followed, fractional exponents are reduced to their simplest form and evaluated accurately.
-[/llm-response]
+[/detailed-explanation]
 
 
 

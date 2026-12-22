@@ -69,8 +69,8 @@ insert_position = "end"
 insert_order = 100
 
 [[blocks]]
-name = "LLM Response"
-heading = "LLM Response"
+name = "Detailed Explanation"
+heading = "Detailed Explanation"
 icon = "bot"
 style = "panel"
 width = 96

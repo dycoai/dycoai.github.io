@@ -24,7 +24,7 @@ related_topics = []
 Understand what fixed costs and variable costs are, how they differ in whether they depend on the number of units produced or sold, and how they combine into a total cost function, and explore these concepts through worked examples that show how to identify each type of cost, compute total cost, and compare fixed and variable cost per unit as production changes.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Fixed costs are expenses that stay the same no matter how many units are produced or sold, such as rent, insurance, or equipment payments, so they do not change with the level of activity. Variable costs are expenses that change in direct proportion to the number of units produced or sold, such as materials or hourly labor, so they rise as production rises and fall as production falls. The key difference is that fixed costs are constant over a relevant range of production while variable costs depend on the quantity, and total cost is the sum of the fixed cost and the variable cost, written as
 
 \[
@@ -78,7 +78,7 @@ so the fixed cost per cake drops to 4 dollars when 300 cakes are made.
 Step 4 — Compare the two situations. The variable cost per cake stays at 3 dollars in both cases, while the fixed cost per cake falls from 8 dollars to 4 dollars as production doubles, showing that fixed cost per unit decreases with more production while variable cost per unit remains constant. The total cost per cake at 150 cakes is \( 8 + 3 = 11 \) dollars, and at 300 cakes it is \( 4 + 3 = 7 \) dollars, illustrating how spreading fixed costs over more units lowers the average cost per unit.
 
 In both examples fixed costs stay constant in total while variable costs rise with the number of units, and the total cost combines the two as \( C(x) = F + vx \). The fixed cost per unit falls as production increases because the same fixed amount is spread over more units, while the variable cost per unit remains the same. Recognizing which costs are fixed and which are variable makes it possible to write the total cost function, compute total and average costs, and predict how costs change as production changes. When these concepts are applied, cost behavior is described accurately and the difference between fixed and variable costs is clear.
-[/llm-response]
+[/detailed-explanation]
 
 
 

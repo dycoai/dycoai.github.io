@@ -26,7 +26,7 @@ Define the general form of a quadratic function, illustrate with a simple exampl
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 A quadratic function is a polynomial function whose highest power of the input is two, written in general form as
 
 \[
@@ -44,7 +44,7 @@ f(x) = x^{2} - 4x + 3
 Here \( a = 1 \), \( b = -4 \), and \( c = 3 \). Because \( a > 0 \), the parabola opens upward, so it has a lowest point (a minimum). The \( y \)-intercept is \( 3 \), and the curve crosses the horizontal axis where \( x^{2} - 4x + 3 = 0 \), which factors as \( (x - 1)(x - 3) = 0 \), giving zeros at \( x = 1 \) and \( x = 3 \). The lowest point sits halfway between the zeros at \( x = 2 \), where \( f(2) = -1 \), so the vertex is \( (2, -1) \).
 
 These functions hold under broad conditions: the coefficients \( a \), \( b \), and \( c \) can be any real numbers, with the single requirement that \( a \neq 0 \) — if \( a \) were zero the \( x^{2} \) term would vanish and the function would become linear instead of quadratic. A quadratic is defined for all real inputs \( x \), so its domain is all real numbers, and its graph always has exactly one vertex, which is a minimum when \( a > 0 \) and a maximum when \( a < 0 \). The vertex can be located with the formula \( x = -\tfrac{b}{2a} \), and the number of real zeros depends on the discriminant \( b^{2} - 4ac \): two zeros when it is positive, one when it is zero, and none when it is negative.
-[/llm-response]
+[/detailed-explanation]
 
 
 [alert]

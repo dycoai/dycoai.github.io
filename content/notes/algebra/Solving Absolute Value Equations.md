@@ -31,7 +31,7 @@ related_topics = []
 Understand how to solve an absolute value equation by isolating the absolute value, checking the sign of the quantity on the other side—where a positive quantity yields two cases, zero yields one case, and a negative quantity yields no solution—and solving each case separately before verifying every candidate in the original equation, as shown through worked examples.
 [/learning-task]
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Solving an absolute value equation means finding every real value of the variable that makes an equation containing an absolute value expression true. The procedure is to isolate the absolute value on one side, check the sign of the quantity on the other side, and then split the equation into two cases: if the isolated absolute value equals a positive constant or expression, set the inside expression equal to both the positive and the negative of that quantity; if it equals zero, set the inside expression equal to zero for a single case; and if it equals a negative quantity, conclude that there is no solution. The purpose is to remove the absolute value bars while preserving every possible solution, and every candidate must be checked in the original equation because the split can produce values that do not satisfy the original statement.
 
 **Worked example 1: an absolute value equation equated to a positive constant.** Solve
@@ -103,7 +103,7 @@ Step 6 — Check both candidates against the sign condition and the original equ
 \]
 
 In both examples the absolute value is isolated and the sign of the quantity on the other side is checked first: a positive quantity produces two cases, a zero quantity produces one case, and a negative quantity produces no solution. Each case is solved separately, and every candidate is checked in the original equation and against the sign condition, since a candidate that makes the right side negative cannot satisfy the equation even if it solves one of the split equations. When these steps are followed, absolute value equations are solved accurately and extraneous candidates are rejected.
-[/llm-response]
+[/detailed-explanation]
 
 
 

@@ -27,7 +27,7 @@ Understand what the power of a quotient rule is and when it applies, and explore
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The power of a quotient rule states that when a quotient is raised to a power, the exponent applies to the numerator and the denominator separately. Its general mathematical form is
 
 \[
@@ -93,7 +93,7 @@ so the sign of the numerator is raised to the power along with the number, and a
 provided \( x \neq 1 \), since the denominator would be zero at \( x = 1 \). This shows that the rule applies to algebraic denominators but the excluded values must be noted.
 
 In every example the exponent outside the parentheses applies to the numerator and the denominator separately, whether the parts are numbers, variables, products, or negative values. When the numerator or denominator is itself a product, the power of a product rule is applied inside each part. Negative exponents follow the rule and give the same result as flipping the fraction first, and a negative sign inside follows the usual power rules. The denominator must never be zero, so excluded values must be identified when the denominator contains a variable. The rule fails for sums or differences inside the parentheses in the sense that the exponent does not distribute term by term, which is why the numerator and denominator must be grouped as single expressions. When these examples are compared, the pattern is clear: an exponent outside a quotient distributes to the numerator and the denominator separately.
-[/llm-response]
+[/detailed-explanation]
 
 
 

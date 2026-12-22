@@ -26,7 +26,7 @@ Define the vertex of a parabola, illustrate with a simple example, and state the
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The vertex of a parabola is its turning point — the highest or lowest point on the curve, where it switches from falling to rising (or rising to falling). For a parabola given by the quadratic function
 
 \[
@@ -56,7 +56,7 @@ x = -\frac{b}{2a}, \qquad y = f\!\left(-\frac{b}{2a}\right)
 \]
 
 and this formula works for every quadratic, whether the parabola opens up or down. The vertex is a minimum when \( a > 0 \) and a maximum when \( a < 0 \), and it coincides with the curve's only turning point. If \( a = 0 \), the squared term disappears and the graph is a straight line with no vertex, so the nonzero condition on \( a \) is essential. In practice, the vertex gives the optimal value in models of squared relationships — such as the maximum height of a thrown object — as long as the coefficient \( a \) is nonzero and the coefficients are fixed.
-[/llm-response]
+[/detailed-explanation]
 
 
 
@@ -66,7 +66,7 @@ Define the vertex as a quadratic graph’s turning point, illustrate with a simp
 
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 The vertex of a quadratic function is the turning point on its graph — the single point where the parabola stops going one way and starts going the other. For a quadratic written as
 
 \[
@@ -96,7 +96,7 @@ x = -\frac{b}{2a}, \qquad y = f\!\left(-\frac{b}{2a}\right)
 \]
 
 and the turning point is a minimum when \( a > 0 \) and a maximum when \( a < 0 \). The vertex also lies on the parabola's axis of symmetry and is the point where the curve's direction reverses, so it is the only turning point on the graph. If \( a = 0 \), the squared term vanishes and the graph becomes a straight line with no turning point at all, which is why the nonzero condition on \( a \) is essential. In practice, the vertex identifies the optimal value in models of quadratic relationships — such as the peak height of a thrown ball or the minimum cost in a squared-cost model — as long as the leading coefficient is nonzero and the coefficients are fixed.
-[/llm-response]
+[/detailed-explanation]
 
 
 

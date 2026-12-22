@@ -25,7 +25,7 @@ Understand what direct and inverse variation are, including their general forms 
 [/learning-task]
 
 
-[llm-response title="LLM Response - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 Direct variation describes a relationship where two quantities change together in the same direction, so that one is always a constant multiple of the other. Its general form is
 
 \[
@@ -71,7 +71,7 @@ A = \frac{12}{n}
 so 2 people each receive 6 dollars, while 4 people each receive 3 dollars, with the share halving as the number of people doubles. Again, the direct relationship multiplies while the inverse relationship divides.
 
 The comparison shows the essential difference: in direct variation the two quantities grow and shrink together with a constant ratio, while in inverse variation one grows as the other shrinks with a constant product. Direct variation graphs as a straight line through the origin, while inverse variation graphs as a two-branched curve with the axes as asymptotes. Both require a nonzero constant \( k \), and inverse variation additionally requires that neither quantity be zero. In both cases the constant can be found from one known pair of values and then used to predict other pairs, and checking a second pair confirms the relationship.
-[/llm-response]
+[/detailed-explanation]
 
 
 
