@@ -232,7 +232,7 @@
     const words=wordsFor(input.value);
     const next=found.slice(shown,shown+batch);
     next.forEach(note=>{
-      const article=make('article','search-result'+(!words.length?' search-recent-note':''));
+      const article=make('article','search-result');
       const title=make('a','search-result-title',note.title);title.href=note.url;
       title.replaceChildren();
       const titleText=make('span','search-note-title-text',note.title);title.append(titleText);
@@ -245,18 +245,18 @@
       enqueue(titleText,words);
 
       // Scope selects matching notes; Preview independently controls body display.
-      if (scope === 'title') {
+      if (scope === 'title' && words.length) {
         if (previewMode && words.length) {
           article.classList.add('note-card');
           const body=make('div','search-blocks content-prose prose search-full-note');
           body.innerHTML=note.fullHTML;article.append(body);enqueue(body,words);
         }
-        article.append(make('div','note-publication',[note.publishDate,note.byline].filter(Boolean).join(' ')));results.append(article);return;
+        results.append(article);return;
       }
       // List mode adds only a short excerpt around the first body match.
       // The existing rich Preview path below is intentionally unchanged.
-      if (!previewMode && words.length) {
-        const text = firstMatchExcerpt(note.blocks.map(block => block.text).join(' '), words);
+      if (!words.length || !previewMode) {
+        const text = firstMatchExcerpt(note.blocks.map(block => block.text).join(' '), words.length ? words : ['']);
         if (text) {
           const snippet = make('p', 'search-list-excerpt');
           let cursor = 0;
@@ -270,7 +270,7 @@
           snippet.append(text.slice(cursor));article.append(snippet);
           enqueue(snippet, words);
         }
-        article.append(make('div','note-publication',[note.publishDate,note.byline].filter(Boolean).join(' ')));results.append(article);return;
+        results.append(article);return;
       }
       const blocks=!words.length?[]:scope!=='title'?note.blocks.filter(b=>words.some(w=>b.search.includes(w))):note.blocks.slice(0,1);
       if(blocks.length) addBlocks(article,blocks,words,0,snippets);
@@ -278,7 +278,7 @@
         const expand=make('button','search-more-matches',`Show ${blocks.length-snippets} more matching blocks`);expand.type='button';expand.setAttribute('aria-expanded','false');
         expand.onclick=()=>{expand.setAttribute('aria-expanded','true');addBlocks(article,blocks,words,snippets,blocks.length);expand.remove();};article.append(expand);
       }
-      article.append(make('div','note-publication',[note.publishDate,note.byline].filter(Boolean).join(' ')));results.append(article);
+      results.append(article);
     });shown+=next.length;more.hidden=shown>=found.length;more.textContent=`Load ${Math.min(batch,found.length-shown)} more`;
     count.textContent=words.length?`${found.length} matching ${found.length===1?'note':'notes'} · ${shown} shown`:`${shown} of ${found.length} recently published notes`;
   }
@@ -320,7 +320,7 @@
     }
   }
   function applyFacets() {
-    found=queryFound.filter(facetMatch);if(integrateToggle)integrateToggle.disabled=!found.length||readingNavigation;renderFacets();scroll.scrollTop=0;renderFound();
+    found=queryFound.filter(facetMatch);if (!wordsFor(input.value).length) found=found.slice(0,20);if(integrateToggle)integrateToggle.disabled=!found.length||readingNavigation;renderFacets();scroll.scrollTop=0;renderFound();
   }
   results.addEventListener('click',event=>{
     const button=event.target.closest('[data-note-search-subject],[data-note-search-variation]');if(!button)return;

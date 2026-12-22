@@ -2,7 +2,7 @@
 #app .topbar .search-trigger{border:0;background:transparent;flex:none;color:var(--ink);border-radius:7px;padding:0;display:inline-flex;align-items:center;justify-content:center}
 #app .topbar .search-trigger:hover{color:var(--accent);background:var(--accent-soft)}
 .topic-search-open{overflow:hidden}
-#app .topic-search{color:var(--ink);background:var(--paper);border:0;border-radius:22px;padding:0;width:min(900px,calc(100vw - 36px));max-height:85dvh;margin:7dvh auto;overflow:hidden;box-shadow:0 26px 100px #0004;font:calc(14px * var(--interface-scale,1))/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+#app .topic-search{color:var(--ink);background:var(--paper);border:0;border-radius:22px;padding:0;width:85vw;max-height:85dvh;margin:7dvh auto;overflow:hidden;box-shadow:0 26px 100px #0004;font:calc(14px * var(--interface-scale,1))/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
 #app .topic-search[open]{display:flex;flex-direction:column}
 .topic-search::backdrop{background:#18221e80;backdrop-filter:blur(4px)}
 .topic-search-input-row{display:flex;align-items:center;gap:15px;padding:14px 18px;margin:22px 24px 0;border:1px solid var(--border);border-radius:999px;flex:none;background:var(--paper)}
