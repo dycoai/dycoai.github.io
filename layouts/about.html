@@ -1,35 +1,34 @@
 {{ define "main" }}
 <article class="about-page">
 <section class="hero" aria-labelledby="title">
-<p class="eyebrow">A new way to learn</p>
-<h1 id="title">Mathematics meets AI.</h1>
-<p class="lead">Understand the mathematics.<br class="mobile-break"> Master the way you ask.</p>
+<p class="eyebrow">Mathematics for AI</p>
+<h1 id="title">Build your foundation<br>for AI.</h1>
+<p class="lead">Learn essential mathematics to understand and apply artificial intelligence.</p>
 </section>
 <div class="grid-top">
 <section class="card purpose" aria-labelledby="purpose-title">
 <p class="label">Our purpose</p>
-<h2 id="purpose-title">Learn by asking<br>better questions.</h2>
-<p>Explore mathematical problems through clearly defined learning tasks and example LLM responses.</p>
+<h2 id="purpose-title">Learn with<br>a clear purpose.</h2>
+<p>Build your understanding through prepared learning tasks, detailed explanations, and worked examples. Topics are organized by subject to support learning mathematics and exploring AI-related concepts.</p>
 
 </section>
 <section class="card approach" aria-labelledby="approach-title">
 <p class="label">Our approach</p>
 <h2 id="approach-title">Understand.<br>Explore.<br>Apply.</h2>
-<p>Independent learning,<br>supported by AI.</p>
+<p>Study the ideas.<br>Work through examples.<br>Try them for yourself.</p>
 </section>
 </div>
-<section class="workflow" id="learning-example" aria-labelledby="workflow-title">
-<div class="section-heading"><h2 id="workflow-title">From a question to understanding.</h2></div>
+<section class="workflow" id="learning-example">
 <div class="grid-bottom">
 <section class="card input" aria-labelledby="input-title">
 <p class="label">01 / Learning task</p>
 <h3 id="input-title">What to learn</h3>
-<p>A clear statement of the concepts to understand or problems to explore.</p>
+<p>Start with a clear learning objective: a concept to understand, a method to explore, or a problem to solve.</p>
 <blockquote>“Define the end behavior of a polynomial function and illustrate with a simple example.”</blockquote>
 <blockquote>“Explain how to solve a rational inequality and work through an example step by step.”</blockquote>
 </section>
 <section class="card output" aria-labelledby="output-title">
-<div class="output-heading"><div><p class="label">02 / Output</p><h3 id="output-title">LLM responses</h3></div></div>
+<div class="output-heading"><div><p class="label">02 / Detailed explanation</p><h3 id="output-title">Build your understanding</h3></div></div>
 <div class="example-response"><p>The end behavior of a polynomial function describes what happens to its values as <math><mi>x</mi></math> approaches positive or negative infinity. It is determined by the leading term: the term with the highest power of <math><mi>x</mi></math>.</p><p>For example, <math><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo><mo>=</mo><msup><mi>x</mi><mn>2</mn></msup><mo>−</mo><mn>1</mn></math> has leading term <math><msup><mi>x</mi><mn>2</mn></msup></math>. As <math><mi>x</mi></math> approaches either positive or negative infinity, <math><mi>f</mi><mo>(</mo><mi>x</mi><mo>)</mo></math> approaches positive infinity, so both ends of its graph rise.</p></div>
 <figure>
 <svg viewBox="0 0 560 230" role="img" aria-labelledby="graph-title graph-desc">
@@ -43,7 +42,7 @@
 </svg>
 <figcaption>Both ends of the graph rise.</figcaption>
 </figure>
-<p>Worked solutions, explanations and mathematical reasoning.</p>
+<p>Build understanding through worked examples, clear explanations, and mathematical reasoning.</p>
 </section>
 </div>
 
@@ -51,8 +50,8 @@
 <section class="card author-introduction" aria-labelledby="author-introduction-title">
 <img class="author-portrait" src="{{ "images/author-avatar.jpg" | relURL }}" alt="Portrait of the author of DyCoAI" width="80" height="80" loading="lazy">
 <div class="author-heading"><p class="label">About the author</p><h2 id="author-introduction-title">Why I built DyCoAI.</h2></div>
-<div class="author-copy"><p>I hold a PhD in Systems and Design Engineering and created DyCoAI to share ways of learning mathematics and science with AI.</p><p>My aim is to make learning more accessible, flexible, and responsive—especially for people with limited access to educational resources.</p></div>
+<div class="author-copy"><p>I hold a PhD in Systems and Design Engineering. I built DyCoAI for people who are inspired by the power of artificial intelligence and want to strengthen their mathematical foundations to better understand how AI works.</p><p>My aim is to make learning more purposeful through clear learning tasks and detailed explanations with worked examples that help learners build a sound understanding and make the most of their study time.</p></div>
 </section>
-<footer class="closing"><p>Start with a learning task.<br><span>Build your understanding.</span></p><a class="button" href="{{ (site.GetPage "/subjects").RelPermalink }}">Explore subjects <span aria-hidden="true">↗</span></a></footer>
+<footer class="closing"><p>Start with a clear purpose.<br><span>Build your mathematical foundation for AI.</span></p><a class="button" href="{{ (site.GetPage "/subjects").RelPermalink }}">Explore subjects <span aria-hidden="true">↗</span></a></footer>
 </article>
 {{ end }}
