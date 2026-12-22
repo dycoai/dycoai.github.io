@@ -245,3 +245,12 @@
 #app .page-filter-pin .scope-right>.selected-filters-toggle[aria-expanded="false"]{background:var(--accent);border-color:var(--accent);color:var(--paper)}
 #app.dark .page-filter-pin .scope-right>.selected-filters-toggle[aria-expanded="false"]{color:#1c221e}
 #app .page-filter-pin .scope-right>.selected-filters-toggle[aria-expanded="true"]{background:var(--paper);border-color:var(--border);color:var(--accent)}
+
+/* Publication metadata below subjects on note pages and below titles in previews. */
+#app .note-title-publication{margin:0 0 18px}
+#app .topic-paper .content-note>.topic-card-metadata{margin:0 0 18px}
+#app .topic-paper .note-row:has(.note-inline-preview:not([hidden])) .note-main{display:flex;flex-direction:column}
+#app .topic-paper .note-row:has(.note-inline-preview:not([hidden])) .note-title{order:1}
+#app .topic-paper .note-row:has(.note-inline-preview:not([hidden])) .note-main>.topic-card-metadata{order:2;display:flex;margin:0 0 18px;padding:0 clamp(21px,3.7vw,48px)}
+#app .topic-paper .note-row:has(.note-inline-preview:not([hidden])) .note-inline-preview{order:3}
+#app .topic-paper .note-row:has(.note-inline-preview:not([hidden])) .note-preview-footer{order:4}
