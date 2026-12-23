@@ -1,8 +1,14 @@
 +++
-title = "Descartes’ Rule of Signs"
+title = "Descartes' Rule of Signs"
 description = ""
-date = 2026-12-12T11:59:45-08:00
+date = 2026-12-24T06:27:46-08:00
 draft = false
+# Empty author fields inherit the site defaults.
+# A nonempty author uses its own author_url (empty means no link).
+author = ""
+author_url = ""
+# For multiple authors, replace [] with [{ name = "Name", url = "" }, ...].
+authors = []
 type = "notes"
 weight = 100
 summary = ""
@@ -22,28 +28,100 @@ related_topics = []
 
 
 
+
+
 [learning-task title="Learning Task"]
-State Descartes’ rule of signs, illustrate with five examples, and state the conditions under which it applies.
+Understand what Descartes' rule of signs states—that the number of positive real zeros of a polynomial with real coefficients is either equal to the number of sign changes in \( f(x) \) or less by an even number, and the number of negative real zeros is determined the same way from \( f(-x) \), with zeros counted with multiplicity—and explore how the rule is applied through worked examples that count sign changes in simplified descending-order polynomials, and how its results should be interpreted as candidate counts whose even differences are accounted for by complex conjugate pairs, requiring further tools to determine the actual zeros.
 [/learning-task]
 
-
 [detailed-explanation title="Detailed Explanation"]
-Descartes' rule of signs is a counting tool that limits how many positive and negative real zeros a polynomial can have, based on the sign changes in its coefficients. For a polynomial written in descending order with real coefficients, the number of positive real zeros is either equal to the number of sign changes between consecutive nonzero coefficients, or less than that by an even number. The number of negative real zeros is found the same way after replacing \( x \) with \( -x \), and the rule also accounts for zeros of multiplicity by counting them repeatedly. It gives possible counts, not exact ones, and it says nothing about complex zeros beyond what remains after real zeros are accounted for.
+Descartes' rule of signs applies to a polynomial \(f(x) = a_n x^n + \cdots + a_1 x + a_0\) with real coefficients written in descending order with all like terms combined and any zero coefficients omitted, and it says that the number of positive real zeros is either equal to the number of sign changes between consecutive nonzero coefficients of \(f(x)\) or less than that by an even number, while the number of negative real zeros is either equal to the number of sign changes between consecutive nonzero coefficients of \(f(-x)\) or less than that by an even number. In symbols, if \(f(x)\) has \(s\) sign changes, then the number of positive real zeros is one of
 
-**Example 1: \( f(x) = x^2 - 5x + 6 \).** The coefficients \( 1, -5, 6 \) change sign twice (from + to −, then − to +), so there are either 2 or 0 positive real zeros. Replacing \( x \) with \( -x \) gives \( x^2 + 5x + 6 \), with signs \( +, +, + \) and no sign changes, so there are 0 negative real zeros. The actual zeros are \( x = 2 \) and \( x = 3 \), both positive, matching the count of 2.
+\[
+s, \ s - 2, \ s - 4, \ \ldots
+\]
 
-**Example 2: \( f(x) = x^3 - 6x^2 + 11x - 6 \).** The signs \( +, -, +, - \) change three times, so there are either 3 or 1 positive real zeros. Replacing \( x \) with \( -x \) gives \( -x^3 - 6x^2 - 11x - 6 \), whose signs \( -, -, -, - \) show no sign changes, so there are 0 negative real zeros. The zeros are \( x = 1 \), \( x = 2 \), and \( x = 3 \), three positive zeros, matching the count of 3.
+down to the smallest nonnegative value of the same parity, and the same count applied to \(f(-x)\) gives the possible numbers of negative real zeros. Zeros are counted with multiplicity, so a repeated zero is counted as many times as its multiplicity, and the rule applies to any polynomial with real coefficients and degree at least 1, requiring only that the polynomial be simplified and written in descending order.
 
-**Example 3: \( f(x) = x^3 + 1 \).** The signs \( +, + \) show no sign changes, so there are 0 positive real zeros. Replacing \( x \) with \( -x \) gives \( -x^3 + 1 \), whose signs \( -, + \) change once, so there is exactly 1 negative real zero. The only real zero is \( x = -1 \), matching the count of 1.
+**Worked example 1: a quadratic with two positive zeros and no negative zeros.** Consider
 
-**Example 4: \( f(x) = x^4 - 5x^2 + 4 \).** Writing all powers explicitly as \( x^4 + 0x^3 - 5x^2 + 0x + 4 \), the signs \( +, +, -, +, + \) change twice, so there are either 2 or 0 positive real zeros. Replacing \( x \) with \( -x \) gives the same signs, so again there are either 2 or 0 negative real zeros. The actual zeros are \( x = 1 \), \( x = -1 \), \( x = 2 \), and \( x = -2 \), which is 2 positive and 2 negative, matching the count of 2 in each case.
+\[
+f(x) = x^2 - 5x + 6
+\]
 
-**Example 5: \( f(x) = x^3 - 2 \).** The signs \( +, - \) change once, so there is exactly 1 positive real zero. Replacing \( x \) with \( -x \) gives \( -x^3 - 2 \), whose signs \( -, - \) show no sign changes, so there are 0 negative real zeros. The single real zero is \( x = \sqrt[3]{2} \), positive, matching the count of 1.
+Step 1 — Write the coefficients in descending order and list their signs. The coefficients are \(1, -5, 6\) with signs \(+,-,+\).
 
-The rule applies to any polynomial with real coefficients once it is written in descending order with all like terms combined, and zero coefficients should be included for missing powers so the sign pattern is complete. A zero coefficient contributes no sign and does not count as a sign change, which is why missing terms must be written explicitly to see the pattern clearly. The rule counts zeros with multiplicity, so a repeated zero is counted as many times as its multiplicity, and the possible counts differ by even numbers because complex zeros come in conjugate pairs. The rule gives only possible numbers of positive and negative real zeros, never exact ones, so the actual count must be determined by testing or factoring. It says nothing about the locations of the zeros, only how many might exist, and it does not identify complex zeros directly, though the total degree minus the real zeros gives the number of complex zeros when multiplicities are counted. The leading coefficient must be nonzero, since otherwise the polynomial's degree would drop and the sign pattern would be misleading. The rule is most useful as a quick check that narrows the search before applying the rational zero theorem or other methods.
+Step 2 — Count the sign changes in \(f(x)\). From \(+\) to \(-\) is one change, and from \(-\) to \(+\) is a second change, so there are 2 sign changes.
+
+Step 3 — List the possible numbers of positive real zeros. The number of positive real zeros is 2 or 0, since these differ from 2 by an even number.
+
+Step 4 — Form \(f(-x)\) and count its sign changes. Replacing \(x\) with \(-x\) gives \(f(-x) = x^2 + 5x + 6\), whose signs are \(+,+,+\), so there are 0 sign changes and therefore 0 negative real zeros.
+
+Step 5 — Confirm with the actual factorization. Since \(x^2 - 5x + 6 = (x - 2)(x - 3)\), the zeros are \(x = 2\) and \(x = 3\), both positive, so the count of 2 positive zeros and 0 negative zeros matches the rule.
+
+**Worked example 2: a cubic with three positive zeros and no negative zeros.** Consider
+
+\[
+f(x) = x^3 - 6x^2 + 11x - 6
+\]
+
+Step 1 — List the signs of the coefficients. The signs are \(+,-,+,-\) for the coefficients \(1, -6, 11, -6\).
+
+Step 2 — Count the sign changes in \(f(x)\). The signs alternate at every step, giving 3 sign changes.
+
+Step 3 — List the possible numbers of positive real zeros. The number of positive real zeros is 3 or 1.
+
+Step 4 — Form \(f(-x)\) and count its sign changes. Substituting \(-x\) gives \(-x^3 - 6x^2 - 11x - 6\), whose signs are \(-,-,-,-\), so there are 0 sign changes and therefore 0 negative real zeros.
+
+Step 5 — Confirm with the actual factorization. Since \(f(x) = (x - 1)(x - 2)(x - 3)\), the zeros are \(x = 1\), \(x = 2\), and \(x = 3\), all positive, so the count of 3 positive zeros and 0 negative zeros matches the rule.
+
+**Worked example 3: a cubic with one positive zero and no negative zeros.** Consider
+
+\[
+f(x) = x^3 + 1
+\]
+
+Step 1 — List the signs of the coefficients, including the missing terms. The polynomial is \(x^3 + 0x^2 + 0x + 1\), and omitting zero coefficients the signs are \(+,+\).
+
+Step 2 — Count the sign changes in \(f(x)\). Both nonzero coefficients are positive, so there are 0 sign changes, meaning there are 0 positive real zeros.
+
+Step 3 — List the possible numbers of negative real zeros after forming \(f(-x)\). Substituting \(-x\) gives \(-x^3 + 1\), whose signs are \(-,+\), giving 1 sign change, so there is exactly 1 negative real zero.
+
+Step 4 — Confirm with the actual factorization. Since \(x^3 + 1 = (x + 1)(x^2 - x + 1)\), the only real zero is \(x = -1\), negative, and the quadratic factor has no real zeros, so the count of 0 positive zeros and 1 negative zero matches the rule.
+
+**Worked example 4: a quartic with two positive and two negative zeros.** Consider
+
+\[
+f(x) = x^4 - 5x^2 + 4
+\]
+
+Step 1 — Write all terms including zero coefficients and list the signs. The polynomial is \(x^4 + 0x^3 - 5x^2 + 0x + 4\), and omitting zero coefficients the signs are \(+, -, +\).
+
+Step 2 — Count the sign changes in \(f(x)\). From \(+\) to \(-\) is one change and from \(-\) to \(+\) is a second change, so there are 2 sign changes, and the number of positive real zeros is 2 or 0.
+
+Step 3 — Form \(f(-x)\) and count its sign changes. Substituting \(-x\) gives \(x^4 - 5x^2 + 4\), the same polynomial, so there are also 2 sign changes and the number of negative real zeros is 2 or 0.
+
+Step 4 — Confirm with the actual factorization. Since \(x^4 - 5x^2 + 4 = (x - 1)(x + 1)(x - 2)(x + 2)\), the zeros are \(x = 1\), \(x = -1\), \(x = 2\), and \(x = -2\), which is 2 positive and 2 negative, matching the rule.
+
+**Worked example 5: a cubic with repeated zeros and a change in multiplicity counting.** Consider
+
+\[
+f(x) = (x - 2)^2(x + 3)
+\]
+
+Step 1 — Expand or read the sign pattern from the expanded polynomial. Expanding gives \(f(x) = x^3 - x^2 - 8x + 12\), whose signs are \(+,-,-,+\).
+
+Step 2 — Count the sign changes in \(f(x)\). From \(+\) to \(-\) is one change, from \(-\) to \(-\) is none, and from \(-\) to \(+\) is a second change, so there are 2 sign changes, and the number of positive real zeros counted with multiplicity is 2 or 0.
+
+Step 3 — Form \(f(-x)\) and count its sign changes. Substituting \(-x\) gives \(-x^3 - x^2 + 8x + 12\), whose signs are \(-,-,+,+\), giving 1 sign change, so there is exactly 1 negative real zero counted with multiplicity.
+
+Step 4 — Confirm with the factorization. The zero \(x = 2\) has multiplicity 2, so it counts as 2 positive real zeros, and the zero \(x = -3\) has multiplicity 1, so it counts as 1 negative real zero, matching the rule exactly.
+
+In each example the rule gave a set of possible counts for positive and negative real zeros by counting sign changes in \(f(x)\) and \(f(-x)\), and the actual factorization confirmed which possibility occurred. The possible numbers obtained from the rule must be interpreted as a list of candidates that differ by even numbers, not as a guarantee of a particular count, so the rule narrows the possibilities but does not identify the exact number of real zeros or their values. The missing count between the real zeros and the degree is accounted for by complex zeros, which come in conjugate pairs for polynomials with real coefficients, and the even difference between successive candidates reflects those pairs. To determine which candidate is correct, the polynomial must be factored, tested with the rational zero theorem and synthetic division, or examined with other tools, and the rule cannot locate the zeros or describe their multiplicities beyond the count it permits. The rule is most useful as a quick check that limits the search for real zeros and confirms whether a proposed factorization is consistent with the sign pattern. When the possible counts are treated as candidates rather than conclusions, Descartes' rule of signs is applied and interpreted correctly.
 [/detailed-explanation]
 
 
+
 [alert]
-Learning with AI: read carefully, think critically, and verify thoroughly.
+Read carefully, think critically, and verify thoroughly.
 [/alert]
