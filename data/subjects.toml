@@ -138,3 +138,8 @@ title = "Set Theory"
 description = "Sets, elements, subsets, and operations on collections."
 weight = 100
 active = true
+
+[group-theory]
+title = "Group Theory"
+weight = 100
+active = true
