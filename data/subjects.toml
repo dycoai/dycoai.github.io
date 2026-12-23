@@ -1,9 +1,3 @@
-[prompt-engineering]
-title = "Prompt Engineering"
-description = "Writing, testing, and improving instructions for language models."
-weight = 3
-active = false
-
 [linear-algebra]
 title = "Linear Algebra"
 description = "Vectors, matrices, systems, and linear transformations."
@@ -100,10 +94,6 @@ description = "Ways to explore mathematical ideas, solve problems, and justify r
 weight = 100
 active = true
 
-[mathematical]
-title = "Mathematical"
-weight = 100
-active = false
 
 [mathematical-notation]
 title = "Mathematical Notation"
@@ -111,10 +101,6 @@ description = "Symbols and written forms, including short and long division nota
 weight = 100
 active = true
 
-[new-folder]
-title = "New Folder"
-weight = 100
-active = false
 
 [discrete-mathematics]
 title = "Discrete Mathematics"
@@ -122,10 +108,6 @@ description = "Counting, logic, sets, and graphs of distinct objects."
 weight = 100
 active = true
 
-[untitled-folder]
-title = "Untitled Folder"
-weight = 100
-active = false
 
 [mathematical-logic]
 title = "Mathematical Logic"
