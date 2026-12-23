@@ -132,3 +132,9 @@ title = "Mathematical Logic"
 description = "Logical statements, connectives, quantifiers, and rules of inference."
 weight = 100
 active = true
+
+[set-theory]
+title = "Set Theory"
+description = "Sets, elements, subsets, and operations on collections."
+weight = 100
+active = true
