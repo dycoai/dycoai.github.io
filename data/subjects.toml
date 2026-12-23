@@ -129,5 +129,6 @@ active = false
 
 [mathematical-logic]
 title = "Mathematical Logic"
+description = "Logical statements, connectives, quantifiers, and rules of inference."
 weight = 100
 active = true

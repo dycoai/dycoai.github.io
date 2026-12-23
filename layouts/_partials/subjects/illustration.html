@@ -1,6 +1,6 @@
 {{/* Decorative, subject-specific diagrams matching the About page graph style. */}}
 <svg class="subject-illustration" viewBox="0 0 250 200" aria-hidden="true" focusable="false">
-<g class="plot-grid"><path d="M25 30H225M25 65H225M25 100H225M25 135H225M25 170H225M45 20V180M85 20V180M125 20V180M165 20V180M205 20V180"/></g>{{ if and (ne . "machine-learning") (ne . "task-instructions") (ne . "linear-algebra") (ne . "probability") (ne . "agentic-ai") (ne . "geometry") (ne . "neural-network") (ne . "paper-reading") (ne . "mathematical-notation") (ne . "discrete-mathematics") (ne . "agentic-language") (ne . "agentic-tasks") (ne . "mathematical-methodology") }}<g class="plot-axes"><path d="M20 135H233M125 16V183"/></g>{{ end }}
+<g class="plot-grid"><path d="M25 30H225M25 65H225M25 100H225M25 135H225M25 170H225M45 20V180M85 20V180M125 20V180M165 20V180M205 20V180"/></g>{{ if and (ne . "machine-learning") (ne . "task-instructions") (ne . "linear-algebra") (ne . "probability") (ne . "agentic-ai") (ne . "geometry") (ne . "neural-network") (ne . "paper-reading") (ne . "mathematical-notation") (ne . "discrete-mathematics") (ne . "mathematical-logic") (ne . "agentic-language") (ne . "agentic-tasks") (ne . "mathematical-methodology") }}<g class="plot-axes"><path d="M20 135H233M125 16V183"/></g>{{ end }}
 {{ if eq . "mathematical-notation" }}
 <g class="plot-line"><path d="M93 65H190M87 65Q99 86 87 108"/></g>
 <g class="plot-labels" style="font-size:24px;text-anchor:middle;font-style:normal">
@@ -187,6 +187,12 @@
 <path d="M125 107v17H70v22M125 124h55v22M65 140l5 6 5-6M175 140l5 6 5-6"/>
 </g>
 <g class="plot-labels" style="font-size:12px;text-anchor:middle;font-style:normal"><text x="125" y="20">grammar + rules</text><text x="70" y="168">agent</text><text x="180" y="168">model</text></g>
+{{ else if eq . "mathematical-logic" }}
+<!-- Approved review variation C: proof by cases. -->
+<g class="plot-labels" style="font-size:21px;text-anchor:middle;font-style:italic"><text x="125" y="42">p ∨ q</text><text x="65" y="103">p → r</text><text x="185" y="103">q → r</text><text x="125" y="161">r</text></g>
+<g fill="none" stroke="currentColor" stroke-width="1.6"><path d="M125 53V65H65V78M125 65H185V78M65 116V129H185V116M125 129V141"/><path d="M120 136l5 5 5-5"/></g>
+<rect x="105" y="140" width="40" height="31" rx="6" fill="currentColor" opacity=".09"/>
+<g class="plot-labels" style="font-size:11px;text-anchor:middle"><text x="125" y="190">proof by cases</text></g>
 {{ else if eq . "discrete-mathematics" }}
 <!-- A finite undirected graph: six vertices and seven edges. -->
 <g class="plot-line" style="stroke-width:1.8"><path d="M125 34L193 72L193 132L125 170L57 132L57 72Z"/><path d="M57 72L193 132" class="secondary"/></g>
