@@ -121,3 +121,13 @@ title = "Discrete Mathematics"
 description = "Counting, logic, sets, and graphs of distinct objects."
 weight = 100
 active = true
+
+[untitled-folder]
+title = "Untitled Folder"
+weight = 100
+active = false
+
+[mathematical-logic]
+title = "Mathematical Logic"
+weight = 100
+active = true
