@@ -3,6 +3,8 @@
 <head>{{ partial "site/head.html" . }}</head>
 <body>
 <div id="app" class="show-snippets show-kinds" data-remember-mode="{{ site.Params.feed.remembermode }}" data-default-page-size="{{ site.Params.feed.topicsperpage }}">
+{{/* Set the saved appearance before child elements can paint with light colors. */}}
+<script>document.getElementById('app').classList.toggle('dark',document.documentElement.dataset.appearance==='dark');</script>
 
 {{ partial "ui/settings.html" . }}
 <div class="workspace">
