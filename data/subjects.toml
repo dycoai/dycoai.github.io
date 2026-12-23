@@ -141,5 +141,6 @@ active = true
 
 [group-theory]
 title = "Group Theory"
+description = "Groups, symmetries, operations, and algebraic structures."
 weight = 100
 active = true

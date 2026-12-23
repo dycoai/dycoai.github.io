@@ -1,6 +1,6 @@
 {{/* Decorative, subject-specific diagrams matching the About page graph style. */}}
 <svg class="subject-illustration" viewBox="0 0 250 200" aria-hidden="true" focusable="false">
-<g class="plot-grid"><path d="M25 30H225M25 65H225M25 100H225M25 135H225M25 170H225M45 20V180M85 20V180M125 20V180M165 20V180M205 20V180"/></g>{{ if and (ne . "machine-learning") (ne . "task-instructions") (ne . "linear-algebra") (ne . "probability") (ne . "agentic-ai") (ne . "geometry") (ne . "neural-network") (ne . "paper-reading") (ne . "mathematical-notation") (ne . "discrete-mathematics") (ne . "mathematical-logic") (ne . "set-theory") (ne . "agentic-language") (ne . "agentic-tasks") (ne . "mathematical-methodology") }}<g class="plot-axes"><path d="M20 135H233M125 16V183"/></g>{{ end }}
+<g class="plot-grid"><path d="M25 30H225M25 65H225M25 100H225M25 135H225M25 170H225M45 20V180M85 20V180M125 20V180M165 20V180M205 20V180"/></g>{{ if and (ne . "machine-learning") (ne . "task-instructions") (ne . "linear-algebra") (ne . "probability") (ne . "agentic-ai") (ne . "geometry") (ne . "neural-network") (ne . "paper-reading") (ne . "mathematical-notation") (ne . "discrete-mathematics") (ne . "mathematical-logic") (ne . "set-theory") (ne . "group-theory") (ne . "agentic-language") (ne . "agentic-tasks") (ne . "mathematical-methodology") }}<g class="plot-axes"><path d="M20 135H233M125 16V183"/></g>{{ end }}
 {{ if eq . "mathematical-notation" }}
 <g class="plot-line"><path d="M93 65H190M87 65Q99 86 87 108"/></g>
 <g class="plot-labels" style="font-size:24px;text-anchor:middle;font-style:normal">
@@ -187,6 +187,13 @@
 <path d="M125 107v17H70v22M125 124h55v22M65 140l5 6 5-6M175 140l5 6 5-6"/>
 </g>
 <g class="plot-labels" style="font-size:12px;text-anchor:middle;font-style:normal"><text x="125" y="20">grammar + rules</text><text x="70" y="168">agent</text><text x="180" y="168">model</text></g>
+{{ else if eq . "group-theory" }}
+<!-- Swapping the first two positions leaves the third fixed; repeating the swap restores the original order. -->
+<g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M125 70C125 101 60 95 60 126M55 120l5 6 5-6" opacity=".50"/><path d="M60 70C60 101 125 95 125 126M120 120l5 6 5-6"/><path d="M190 70V126M185 120l5 6 5-6" opacity=".5"/></g>
+<g fill="var(--card-tint,var(--accent-soft))" stroke="currentColor" stroke-width="1.6"><circle cx="60" cy="55" r="15"/><circle cx="125" cy="55" r="15"/><circle cx="190" cy="55" r="15"/><circle cx="60" cy="141" r="15"/><circle cx="125" cy="141" r="15"/><circle cx="190" cy="141" r="15"/></g>
+<g fill="currentColor" opacity=".12"><circle cx="60" cy="55" r="15"/><circle cx="125" cy="141" r="15"/></g>
+<g class="plot-labels" style="font-size:16px;text-anchor:middle;dominant-baseline:middle"><text x="60" y="55">A</text><text x="125" y="55">B</text><text x="190" y="55">C</text><text x="60" y="141">B</text><text x="125" y="141">A</text><text x="190" y="141">C</text></g>
+<g class="plot-labels" style="font-size:12px;text-anchor:middle"><text x="125" y="184">Swap twice → original order</text></g>
 {{ else if eq . "set-theory" }}
 <!-- A is a subset of B. The labelled elements illustrate membership. -->
 <rect x="25" y="26" width="200" height="143" rx="8" fill="none" stroke="currentColor" stroke-width="1.2" opacity=".35"/>

@@ -43,3 +43,7 @@
 .about-page .author-introduction .author-portrait{grid-row:1;align-self:center}
 .about-page .author-introduction .author-copy{grid-column:1 / -1;grid-row:2}
 }
+
+/* Keep the About call-to-action readable when the global link hover rule applies. */
+#app .about-page .closing a.button:hover{color:#fff}
+#app.dark .about-page .closing a.button:hover{color:#1f2923}
