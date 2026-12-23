@@ -144,3 +144,63 @@ title = "Group Theory"
 description = "Groups, symmetries, operations, and algebraic structures."
 weight = 100
 active = true
+
+[numerical-analysis]
+title = "Numerical Analysis"
+description = "Algorithms that approximate solutions while controlling error."
+weight = 100
+active = true
+
+[finite-mathematics]
+title = "Finite Mathematics"
+description = "Matrices, linear systems, and finite discrete models."
+weight = 100
+active = true
+
+[optimization]
+title = "Optimization"
+description = "Finding the best choice that satisfies a set of constraints."
+weight = 100
+active = true
+
+[natural-language-processing]
+title = "Natural Language Processing"
+description = "Methods for analyzing, interpreting, and producing human language."
+weight = 100
+active = true
+
+[mathematical-modeling]
+title = "Mathematical Modeling"
+description = "Turning real situations into math, then testing the predictions."
+weight = 100
+active = true
+
+[combinatorics]
+title = "Combinatorics"
+description = "Counting, arrangements, and structures built from a finite set."
+weight = 100
+active = true
+
+[arithmetic]
+title = "Arithmetic"
+description = "Whole numbers, the four basic operations, and number sense."
+weight = 100
+active = true
+
+[differential-equations]
+title = "Differential Equations"
+description = "Equations relating a function to its derivatives."
+weight = 100
+active = true
+
+[large-language-models]
+title = "Large Language Models"
+description = "Models trained on large text corpora to understand and generate language."
+weight = 100
+active = true
+
+[graph-theory]
+title = "Graph Theory"
+description = "Vertices, edges, and the paths and connections between them."
+weight = 100
+active = true
