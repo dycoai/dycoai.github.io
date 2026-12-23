@@ -2,6 +2,20 @@
 
 https://www.dycoai.com/
 
+Run the local site with `python3 scripts/hugo.py server --port 1313 --buildFuture`.
+Build for publication with `python3 scripts/hugo.py --gc --minify` (the deployment
+workflow already uses this launcher). The launcher keeps the timezone settings
+and generates the divided static search resources after Hugo renders the notes.
+During local serving it also refreshes them when the rendered search data changes.
+Use the launcher rather than bare `hugo` so new notes are included in search.
+
+Search loads a small manifest and note catalogue first, then the required search
+partitions and individual note bodies as needed. Generated files live under
+`static/static-search/` and `public/static-search/`; they are build output and
+should not be committed. The full `search-index.json` remains an input for the
+build process; the browser does not download it. Broad full-text queries can
+still load many partitions, and integrated reading formats all matching notes.
+
 [![DyCoAI subjects](docs/images/subject-cards.png)](https://www.dycoai.com/subjects/)
 
 | Subject | URL |

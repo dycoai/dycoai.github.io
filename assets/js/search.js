@@ -66,7 +66,7 @@
   const batch = 10, snippets = 2;
   const readingURL = safeURL(dialog.dataset.readingUrl);
   const homeURL = new URL(dialog.dataset.indexUrl, location.href);
-  homeURL.pathname = homeURL.pathname.replace(/search-index\.json$/, '');
+  homeURL.pathname = homeURL.pathname.replace(/(?:search-index\.json|static-search\/manifest\.json)$/, '');
   homeURL.search = '';homeURL.hash = '';
   let initialParams = readRoute();
   let includeTasks = initialParams.get('tasks') !== '0';
@@ -145,16 +145,42 @@
     const title = titleBox.value;
     return {publishDate:record.publishDate,byline:record.byline || '',fullHTML:template.innerHTML,integrationHTML:cleanHTML(record.html,true).innerHTML,subjects:record.subjects || [],variations:record.variations || (record.variation ? [record.variation] : []),title,titleText:normalize(title),url:safeURL(record.url),variation:record.variation || 'Topic',blocks,contentText:blocks.map(b=>b.search).join(' ')};
   }
-  async function loadIndex() {
-    if (!indexPromise) indexPromise = fetch(dialog.dataset.indexUrl, {credentials:'same-origin'})
-      .then(response => {if (!response.ok) throw new Error('Search index unavailable');return response.json();})
-      .then(data => {if (!Array.isArray(data.notes)) throw new Error('Invalid search index');return data.notes.map(record => ({included:prepare(record,true),excluded:prepare(record,false)}));})
-      .catch(error => {indexPromise = undefined;throw error;});
-    const records = await indexPromise;
+  const dividedCache=new Map(),noteBodies=new Map();
+  async function dividedJSON(path){
+    const url=safeURL(path);if(!url)throw Error('Invalid search resource URL');
+    if(!dividedCache.has(url))dividedCache.set(url,fetch(url,{credentials:'same-origin'}).then(r=>{if(!r.ok)throw Error('Search resource unavailable');return r.json()}).catch(error=>{dividedCache.delete(url);throw error}));
+    return dividedCache.get(url);
+  }
+  async function limited(items,action){
+    let cursor=0;const output=new Array(items.length);
+    await Promise.all(Array.from({length:Math.min(6,items.length)},async()=>{while(cursor<items.length){const i=cursor++;output[i]=await action(items[i],i)}}));return output;
+  }
+  function postingBucket(term){let h=0;for(const char of term)h=(Math.imul(h,33)+char.codePointAt(0))>>>0;return h%128;}
+  async function hydrateNote(note){
+    if(!noteBodies.has(note.id))noteBodies.set(note.id,dividedJSON(note.bodyURL).then(record=>({included:prepare(record,true),excluded:prepare(record,false)})).catch(error=>{noteBodies.delete(note.id);throw error}));
+    const body=await noteBodies.get(note.id);Object.assign(note,includeTasks?body.included:body.excluded);return note;
+  }
+  async function loadIndex(){
+    if(!indexPromise)indexPromise=dividedJSON(dialog.dataset.indexUrl).then(async manifest=>{
+      if(manifest.version!==2)throw Error('Unsupported search index');
+      const records=await dividedJSON(manifest.catalog);
+      return {manifest,records:records.map(n=>({...n,titleText:normalize(n.title),contentText:'',blocks:[]}))};
+    }).catch(error=>{indexPromise=undefined;throw error});
+    const {manifest,records}=await indexPromise;
     const variation=initialParams.get('variation');
-    if(variation){const label=records.flatMap(record=>record.included.variations).find(label=>normalize(label)===normalize(variation));if(label)initialParams.set('variation',label);}
-
-    return records.map(record => includeTasks ? record.included : record.excluded).filter(note => note.url);
+    if(variation){const label=records.flatMap(n=>n.variations).find(label=>normalize(label)===normalize(variation));if(label)initialParams.set('variation',label);}
+    const words=wordsFor(input.value);
+    if(!words.length)return records.map(n=>({...n}));
+    if(scope==='title')return records.filter(n=>matches(n,words,'title')).map(n=>({...n}));
+    const grams=[...new Set(words.flatMap(word=>{const chars=[...word],size=Math.min(3,chars.length);return Array.from({length:chars.length-size+1},(_,i)=>chars.slice(i,i+size).join(''))}))];
+    const buckets=[...new Set(grams.map(postingBucket))];
+    const shards=new Map(await limited(buckets,async b=>[b,await dividedJSON(manifest.postings+b+'.json')]));
+    const lists=grams.map(g=>{let id=0;return (shards.get(postingBucket(g))[g]||[]).map(delta=>(id+=delta))}).sort((a,b)=>a.length-b.length);
+    let candidates=new Set(lists[0]||[]);
+    for(const ids of lists.slice(1)){const lookup=new Set(ids);candidates=new Set([...candidates].filter(id=>lookup.has(id)));if(!candidates.size)break;}
+    const notes=records.filter(n=>candidates.has(n.id));
+    const packs=new Map(await limited([...new Set(notes.map(n=>n.textURL))],async url=>[url,await dividedJSON(url)]));
+    return notes.map(n=>({...n,contentText:packs.get(n.textURL)[n.id][includeTasks?'included':'excluded']})).filter(n=>matches(n,words,scope));
   }
   function highlight(root, words) {
     if (!words.length) return;
@@ -228,9 +254,18 @@
       original.innerHTML=excerpt(block,words);container.append(original.content);
     });enqueue(container,words);
   }
-  function appendBatch() {
+  let renderEpoch=0;
+  async function appendBatch(epoch=renderEpoch) {
     const words=wordsFor(input.value);
     const next=found.slice(shown,shown+batch);
+    more.disabled=true;
+    await limited(next,hydrateNote);
+    if(epoch!==renderEpoch)return;
+    more.disabled=false;
+    if(!shown){
+      // Keep the previous list visible until its replacement has hydrated.
+      window.MathJax?.typesetClear?.([results]);results.replaceChildren();
+    }
     next.forEach(note=>{
       const article=make('article','search-result');
       const title=make('a','search-result-title',note.title);title.href=note.url;
@@ -282,13 +317,19 @@
     });shown+=next.length;more.hidden=shown>=found.length;more.textContent=`Load ${Math.min(batch,found.length-shown)} more`;
     count.textContent=words.length?`${found.length} matching ${found.length===1?'note':'notes'} · ${shown} shown`:`${shown} of ${found.length} recently published notes`;
   }
-  function renderFound(limit = batch) {
-    active = -1;
-    window.MathJax?.typesetClear?.([results]);results.replaceChildren();shown = 0;
-    const recent = !wordsFor(input.value).length;
-    dialog.classList.toggle('showing-recent-notes', recent);
-    do { appendBatch(); } while (shown < limit && shown < found.length);
-    if (!found.length) results.append(make('p','search-message','No matching Topics. Try another word or search scope.'));
+  async function renderFound(limit = batch) {
+    const epoch=++renderEpoch;active=-1;
+    if(!results.hasChildNodes())results.append(make('p','search-message','Loading Topics…'));shown=0;
+    dialog.classList.toggle('showing-recent-notes',!wordsFor(input.value).length);
+    try{
+      do {await appendBatch(epoch);} while(epoch===renderEpoch&&shown<limit&&shown<found.length);
+      if(epoch===renderEpoch&&!found.length)results.replaceChildren(make('p','search-message','No matching Topics. Try another word or search scope.'));
+    }catch(error){if(epoch===renderEpoch)searchResourceError();}
+  }
+  function searchResourceError(){
+    more.disabled=false;more.hidden=true;count.textContent='Search unavailable';
+    results.replaceChildren(make('p','search-message','A search resource could not load. Please retry.'));
+    const retry=make('button','search-retry','Retry');retry.type='button';retry.onclick=search;results.append(retry);
   }
   let queryFound=[], selectedSubject='', selectedVariation='', facetSignature='';
   const facets=dialog.querySelector('[data-search-facets]');
@@ -319,8 +360,8 @@
       row.append(pills);facets.append(row);
     }
   }
-  function applyFacets() {
-    found=queryFound.filter(facetMatch);if (!wordsFor(input.value).length) found=found.slice(0,20);if(integrateToggle)integrateToggle.disabled=!found.length||readingNavigation;renderFacets();scroll.scrollTop=0;renderFound();
+  async function applyFacets() {
+    found=queryFound.filter(facetMatch);if (!wordsFor(input.value).length) found=found.slice(0,20);if(integrateToggle)integrateToggle.disabled=!found.length||readingNavigation;renderFacets();scroll.scrollTop=0;await renderFound();
   }
   results.addEventListener('click',event=>{
     const button=event.target.closest('[data-note-search-subject],[data-note-search-variation]');if(!button)return;
@@ -340,25 +381,25 @@
   });
   async function search() {
     syncQueryControls();
-    const version=++revision;active=-1;shown=0;more.hidden=true;facets.hidden=true;
-    // Release MathJax's references before replacing previously typeset results.
-    window.MathJax?.typesetClear?.([results]);results.replaceChildren(make('p','search-message','Loading Topics…'));
+    const version=++revision;renderEpoch++;active=-1;more.disabled=true;
+    if(integrateToggle)integrateToggle.disabled=true;
+    if(!results.hasChildNodes())results.append(make('p','search-message','Loading Topics…'));
     try {
       const notes=await loadIndex();if(version!==revision||!dialog.open)return;
       queryFound=notes.filter(note=>matches(note,wordsFor(input.value),scope));renderedQuery=input.value;
       const signature=JSON.stringify([input.value,scope,includeTasks]);
       if(signature!==facetSignature){selectedSubject='';selectedVariation='';facetSignature=signature;}
       if(restoreFilters){selectedSubject=initialParams.get('subject')||'';selectedVariation=initialParams.get('variation')||'';restoreFilters=false;}
-      applyFacets();
+      await applyFacets();
     } catch(_) {if(version!==revision)return;count.textContent='Search unavailable';results.replaceChildren(make('p','search-message','The search index could not load.'));
       const retry=make('button','search-retry','Retry');retry.type='button';retry.onclick=search;results.append(retry);}
   }
   function open(trigger) {if(dialog.open)return;opener=trigger || (document.activeElement===document.body?document.querySelector('[data-search-open]'):document.activeElement);dialog.showModal();document.documentElement.classList.add('topic-search-open');input.focus();void search();}
   document.querySelectorAll('[data-search-open]').forEach(button=>button.addEventListener('click',()=>open(button)));
   dialog.querySelector('[data-search-close]').onclick=()=>dialog.close();
-  dialog.addEventListener('close',()=>{revision++;document.documentElement.classList.remove('topic-search-open');opener?.focus();});
+  dialog.addEventListener('close',()=>{revision++;renderEpoch++;document.documentElement.classList.remove('topic-search-open');opener?.focus();});
   dialog.addEventListener('click',event=>{if(event.target!==dialog)return;const box=dialog.getBoundingClientRect();if(event.clientX<box.left||event.clientX>box.right||event.clientY<box.top||event.clientY>box.bottom)dialog.close();});
-  input.addEventListener('input',()=>{syncQueryControls();clearTimeout(timer);revision++;timer=setTimeout(search,100);});
+  input.addEventListener('input',()=>{syncQueryControls();clearTimeout(timer);revision++;renderEpoch++;more.disabled=true;if(integrateToggle)integrateToggle.disabled=true;timer=setTimeout(search,100);});
   const scopeToggle = dialog.querySelector('[data-search-scope-toggle]');
   scopeToggle.onclick = () => {
     scope = scope === 'all' ? 'title' : 'all';
@@ -379,15 +420,15 @@
     syncTaskToggle();
     clearTimeout(timer);void search();
   };
-  more.onclick=appendBatch;
+  more.onclick=()=>{if(!more.disabled){const epoch=renderEpoch;void appendBatch(epoch).catch(()=>{if(epoch===renderEpoch)searchResourceError()})}};
   const previewToggle = dialog.querySelector('[data-search-preview]');
-  previewToggle.onclick = () => {
+  previewToggle.onclick = async () => {
     previewMode = !previewMode;
     syncTaskToggle();
     previewToggle.setAttribute('aria-checked', String(previewMode));
     if (renderedQuery !== input.value) {clearTimeout(timer);void search();return;}
     const top = scroll.scrollTop;
-    renderFound(shown);scroll.scrollTop = top;
+    await renderFound(shown);scroll.scrollTop = top;
   };
   const integrateToggle=dialog.querySelector('[data-search-integrate]');
   let readingNavigation=false;
@@ -448,6 +489,7 @@
     try{
       window.MathJax?.typesetClear?.([notesBox]);
       const notes=(await loadIndex()).filter(note=>matches(note,wordsFor(input.value),scope)&&facetMatch(note));
+      await limited(notes,hydrateNote);
       selectedVariation=initialParams.get('variation')||'';
       if(selectedVariation){backParams.set('variation',selectedVariation);back.href=from+'?'+backParams;}
       const filters=[selectedSubject,selectedVariation].filter(Boolean);

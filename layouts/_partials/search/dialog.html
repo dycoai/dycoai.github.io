@@ -1,6 +1,6 @@
 {{- $index := site.Home.OutputFormats.Get "SearchIndex" -}}
 {{- with $index -}}
-<dialog id="topic-search" class="topic-search" data-index-url="{{ .RelPermalink }}"{{ with site.GetPage "/integrated" }} data-reading-url="{{ .RelPermalink }}"{{ end }} aria-labelledby="topic-search-label">
+<dialog id="topic-search" class="topic-search" data-index-url="{{ "static-search/manifest.json" | relURL }}"{{ with site.GetPage "/integrated" }} data-reading-url="{{ .RelPermalink }}"{{ end }} aria-labelledby="topic-search-label">
   <div class="topic-search-input-row">
     {{ partial "ui/icon.html" "search" }}
     <label id="topic-search-label" class="search-sr-only" for="topic-search-input">Search note titles and content</label>
