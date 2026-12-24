@@ -301,6 +301,7 @@
     searched.forEach((n,i)=>{const index=n.querySelector('.note-index');if(index)index.textContent=String(i+1).padStart(2,'0');});
     const count=feed.querySelector('.scope-count');if(count)count.textContent=`${searched.length} ${searched.length===1?'topic':'topics'}`;
     renderPagination(feed,searched.length);
+    if(feed.id==='home')document.getElementById('notes-initial-page-style')?.remove();
     const empty=feed.querySelector('[data-empty]');if(empty)empty.hidden=searched.length!==0;
     return searched.length;
   }

@@ -40,3 +40,21 @@
 {{ if eq .Section "integrated" }}
   {{ with resources.Get "css/notes-rail.css" }}{{ $res := . | minify | fingerprint }}<link rel="stylesheet" href="{{ $res.RelPermalink }}" integrity="{{ $res.Data.Integrity }}">{{ end }}
 {{ end }}
+
+{{ if .IsHome }}
+<script>
+(function(){
+  var page=Number(new URLSearchParams(location.search).get('topic-page'));
+  if(!Number.isInteger(page)||page<2)return;
+  var size={{ site.Params.feed.topicsperpage }},total={{ len (where site.RegularPages "Section" "notes") }};
+  try{var saved=Number(localStorage.getItem('dycoai-topics-per-page'));if(Number.isInteger(saved)&&saved>=4&&saved<=20&&saved%2===0)size=saved;}catch(_){}
+  page=Math.min(page,Math.max(1,Math.ceil(total/size)));
+  var start=(page-1)*size+1,end=page*size,style=document.createElement('style');
+  style.id='notes-initial-page-style';
+  style.textContent='#home [data-list-panel]>[data-note],#home [data-content-panel]>[data-content-note]{display:none!important}'+
+    '#home [data-list-panel]>[data-note]:nth-child(n+'+start+'):nth-child(-n+'+end+'){display:grid!important}'+
+    '#home [data-content-panel]>[data-content-note]:nth-child(n+'+start+'):nth-child(-n+'+end+'){display:block!important}';
+  document.head.appendChild(style);
+})();
+</script>
+{{ end }}
