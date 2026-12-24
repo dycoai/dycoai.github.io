@@ -92,8 +92,8 @@
 /* Only the complete query result set supplies these two facet lists. */
 .topic-search .search-result-facets{margin:0;padding:18px 0;border-bottom:1px solid var(--border);gap:10px}
 .topic-search .search-result-facets[hidden]{display:none}
-.topic-search .search-result-facets .filter-row{align-items:center}
-.topic-search .search-result-facets .filter-row-label{align-self:center;padding-top:0}
+.topic-search .search-result-facets .filter-row{align-items:flex-start}
+.topic-search .search-result-facets .filter-row-label{align-self:flex-start;display:flex;align-items:center;height:max(24px,var(--facet-control-height));box-sizing:border-box;padding-top:0}
 .topic-search .search-result-facets .subject-pill,.topic-search .search-result-facets .variation-pill{height:var(--search-control-height);min-height:var(--search-control-height);padding-top:0;padding-bottom:0;line-height:1.6;font-size:calc(11px * var(--interface-scale,1))}
 @media(max-width:700px){.topic-search .search-result-facets{gap:14px}.topic-search .search-result-facets .filter-row{gap:8px}}
 
