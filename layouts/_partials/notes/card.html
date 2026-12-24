@@ -12,7 +12,7 @@
     {{ range $ids }}{{ with index $registry.subjects . }}<a class="note-subject" href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}{{ end }}
   </div>
   <h3 class="note-entry-title"><a href="{{ $note.RelPermalink }}">{{ $note.Title }}</a></h3>
-  <div class="note-entry-summary">{{ $description | truncate 190 }}</div>
+  <div class="note-entry-summary">{{ partial "notes/excerpt.html" $description }}</div>
   <div class="note-entry-content prose">{{ $preview | safeHTML }}</div>
   {{ if $hasPreview }}<a class="note-entry-more" href="{{ $note.RelPermalink }}">Read full Topic {{ partial "ui/icon.html" "arrow-right" }}</a>{{ end }}
   <div class="note-entry-arrow"><a href="{{ $note.RelPermalink }}" aria-label="Read {{ $note.Title }}">{{ partial "ui/icon.html" "arrow-right" }}</a></div>

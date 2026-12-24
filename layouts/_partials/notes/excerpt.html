@@ -1,0 +1,17 @@
+{{- /* A soft 190-character limit: never split a TeX expression or a word. */ -}}
+{{- $text := . -}}
+{{- $excerpt := "" -}}
+{{- $count := 0 -}}
+{{- $truncated := false -}}
+{{- $tokens := findRE `(?s)\\\(.*?\\\)|\\\[.*?\\\]|\$\$.*?\$\$|\$[^$\n]*?\$|\\.|[^\\$\s]+|\s+|\$` $text -}}
+{{- range $tokens -}}
+  {{- if ge $count 190 -}}
+    {{- $truncated = true -}}
+    {{- break -}}
+  {{- end -}}
+  {{- $excerpt = printf "%s%s" $excerpt . -}}
+  {{- $count = add $count (len (findRE `(?s).` .)) -}}
+{{- end -}}
+{{- $excerpt = strings.TrimSpace $excerpt -}}
+{{- if $truncated -}}{{- $excerpt = printf "%s …" $excerpt -}}{{- end -}}
+{{- return $excerpt -}}
