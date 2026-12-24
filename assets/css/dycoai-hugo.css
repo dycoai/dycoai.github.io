@@ -513,3 +513,7 @@ body {background:var(--bg);}
 .subjects-illustrated .illustrated.subject-group-other{--card-tint:#f7f9f6}
 #app.dark .subjects-illustrated .illustrated.subject-group-math{--card-tint:#304639}
 #app.dark .subjects-illustrated .illustrated.subject-group-other{--card-tint:#3c5847}
+
+/* Size the homepage copy from the headline; supporting text wraps within it. */
+.home-intro .intro-copy{width:max-content;max-width:100%;min-width:0}
+.home-intro p{width:0;min-width:100%;max-width:none}

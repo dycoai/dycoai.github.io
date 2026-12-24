@@ -31,8 +31,8 @@ author = "Mengyao Zhu"
 author_url = ""
   tagline = "Learning Math for AI"
   description = "Definitions, algorithms, procedures and explanations organized into flexible subjects."
-  homeTitle = "Knowledge, one topic at a time."
-  homeDescription = "A quiet place for definitions, questions, procedures and explanations. Each Topic is a published Note; the collection grows as more knowledge is added."
+  homeTitle = "Understand the mathematics behind AI"
+  homeDescription = "Build your understanding through clear definitions, focused questions, step-by-step procedures, and detailed explanations."
   [params.home]
     hideEmptySubjects = true
     subjectLayout = "grid"
