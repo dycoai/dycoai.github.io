@@ -95,7 +95,7 @@
   }
   let restoreFilters = true;
   let previewMode = initialParams.get('preview') === '1', renderedQuery = '';
-  let scope = initialParams.get('scope') === 'title' ? 'title' : 'all', indexPromise, found = [], shown = 0, revision = 0, active = -1, timer, opener;
+  let scope = initialParams.get('scope') === 'title' ? 'title' : 'all', found = [], shown = 0, revision = 0, active = -1, timer, opener;
   let renderQueue = Promise.resolve();
   const make = (tag, className, text) => {
     const node = document.createElement(tag);
@@ -157,16 +157,18 @@
   }
   function postingBucket(term){let h=0;for(const char of term)h=(Math.imul(h,33)+char.codePointAt(0))>>>0;return h%128;}
   async function hydrateNote(note){
-    if(!noteBodies.has(note.id))noteBodies.set(note.id,dividedJSON(note.bodyURL).then(record=>({included:prepare(record,true),excluded:prepare(record,false)})).catch(error=>{noteBodies.delete(note.id);throw error}));
-    const body=await noteBodies.get(note.id);Object.assign(note,includeTasks?body.included:body.excluded);return note;
+    if(!noteBodies.has(note.bodyURL))noteBodies.set(note.bodyURL,dividedJSON(note.bodyURL).then(record=>({included:prepare(record,true),excluded:prepare(record,false)})).catch(error=>{noteBodies.delete(note.bodyURL);throw error}));
+    const body=await noteBodies.get(note.bodyURL);Object.assign(note,includeTasks?body.included:body.excluded);return note;
   }
   async function loadIndex(){
-    if(!indexPromise)indexPromise=dividedJSON(dialog.dataset.indexUrl).then(async manifest=>{
-      if(manifest.version!==2)throw Error('Unsupported search index');
-      const records=await dividedJSON(manifest.catalog);
-      return {manifest,records:records.map(n=>({...n,titleText:normalize(n.title),contentText:'',blocks:[]}))};
-    }).catch(error=>{indexPromise=undefined;throw error});
-    const {manifest,records}=await indexPromise;
+    // Only versioned resources are immutable. Revalidate the manifest on every
+    // search so an open page observes regenerated data without a hard reload.
+    const response=await fetch(safeURL(dialog.dataset.indexUrl),{credentials:'same-origin',cache:'no-store'});
+    if(!response.ok)throw Error('Search resource unavailable');
+    const manifest=await response.json();
+    if(manifest.version!==2)throw Error('Unsupported search index');
+    const catalog=await dividedJSON(manifest.catalog);
+    const records=catalog.map(n=>({...n,titleText:normalize(n.title),contentText:'',blocks:[]}));
     const variation=initialParams.get('variation');
     if(variation){const label=records.flatMap(n=>n.variations).find(label=>normalize(label)===normalize(variation));if(label)initialParams.set('variation',label);}
     const words=wordsFor(input.value);
