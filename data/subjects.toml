@@ -94,20 +94,17 @@ description = "Ways to explore mathematical ideas, solve problems, and justify r
 weight = 100
 active = true
 
-
 [mathematical-notation]
 title = "Mathematical Notation"
 description = "Symbols and written forms, including short and long division notation."
 weight = 100
 active = true
 
-
 [discrete-mathematics]
 title = "Discrete Mathematics"
 description = "Counting, logic, sets, and graphs of distinct objects."
 weight = 100
 active = true
-
 
 [mathematical-logic]
 title = "Mathematical Logic"
@@ -184,5 +181,25 @@ active = true
 [graph-theory]
 title = "Graph Theory"
 description = "Vertices, edges, and the paths and connections between them."
+weight = 100
+active = true
+
+[abstract-algebra]
+title = "Abstract Algebra"
+weight = 100
+active = true
+
+[mathematical-analysis]
+title = "Mathematical Analysis"
+weight = 100
+active = true
+
+[untitled-folder]
+title = "Untitled Folder"
+weight = 100
+active = false
+
+[topology]
+title = "Topology"
 weight = 100
 active = true
