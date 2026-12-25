@@ -16,19 +16,12 @@
   {{- $orderedVariations = $orderedVariations | append (dict "item" . "key" $key) -}}
   {{- end -}}
 {{- end -}}
-{{- /* Numbered pagination with Previous and Next links where available.
-       Page size comes from params.feed.topicsPerPage. */ -}}
-{{- /* Generate routes for the smallest supported reader page size. The
-      displayed default remains topicsPerPage; JS applies saved sizes/filters. */ -}}
-{{- $routes := .page.Paginate $pages 4 -}}
-{{- $total := int (math.Ceil (div (float (len $pages)) (float site.Params.feed.topicsperpage))) -}}
-{{- $total = math.Max 1 $total | int -}}
-{{- $number := math.Min $routes.PageNumber $total | int -}}
-{{- $pagers := first $total $routes.Pagers -}}
-{{- $paginator := dict "First" $routes.First "PageNumber" $number "TotalPages" $total "Pagers" $pagers -}}
-{{- if gt $number 1 }}{{ $paginator = merge $paginator (dict "Prev" (index $pagers (sub $number 2))) }}{{ end -}}
-{{- if lt $number $total }}{{ $paginator = merge $paginator (dict "Next" (index $pagers $number)) }}{{ end -}}
-<section class="notes-section" id="{{ .id | default "topics" }}" data-feed data-feed-url="{{ $paginator.First.URL }}" data-initial-page="{{ $routes.PageNumber }}" data-pagination-path="notes" data-default-mode="{{ site.Params.feed.defaultmode | default "list" }}">
+{{- /* Static fallback uses the smallest supported reader page size, with
+      distinct notes and accurate links on every route. JavaScript applies
+      topicsPerPage (the browser default) or the reader's saved size. */ -}}
+{{- $staticPageSize := 4 -}}
+{{- $paginator := .page.Paginate $pages $staticPageSize -}}
+<section class="notes-section" id="{{ .id | default "topics" }}" data-feed data-feed-url="{{ $paginator.First.URL }}" data-initial-page="{{ $paginator.PageNumber }}" data-pagination-path="notes" data-default-mode="{{ site.Params.feed.defaultmode | default "list" }}">
   <div class="topic-paper">
   <div class="page-filter-pin">
 <div class="filter-dropdown-panel" id="{{ .id | default "topics" }}-filter-popup" hidden>
@@ -63,8 +56,8 @@
   </div>
   </div>
   </div>
-  <div class="note-list" data-list-panel>{{ range $i,$page := $pages }}{{ partial "notes/compact.html" (dict "note" $page "index" (add $i 1) "registry" $registry "hidden" (or (lt $i (mul (sub $paginator.PageNumber 1) site.Params.feed.topicsperpage)) (ge $i (mul $paginator.PageNumber site.Params.feed.topicsperpage)))) }}{{ end }}</div>
-  <div class="note-content-feed" data-content-panel hidden>{{ range $i,$page := $pages }}{{ partial "notes/content.html" (dict "note" $page "index" (add $i 1) "registry" $registry "hidden" (or (lt $i (mul (sub $paginator.PageNumber 1) site.Params.feed.topicsperpage)) (ge $i (mul $paginator.PageNumber site.Params.feed.topicsperpage)))) }}{{ end }}</div>
+  <div class="note-list" data-list-panel>{{ range $i,$page := $pages }}{{ partial "notes/compact.html" (dict "note" $page "index" (add $i 1) "registry" $registry "hidden" (or (lt $i (mul (sub $paginator.PageNumber 1) $staticPageSize)) (ge $i (mul $paginator.PageNumber $staticPageSize)))) }}{{ end }}</div>
+  <div class="note-content-feed" data-content-panel hidden>{{ range $i,$page := $pages }}{{ partial "notes/content.html" (dict "note" $page "index" (add $i 1) "registry" $registry "hidden" (or (lt $i (mul (sub $paginator.PageNumber 1) $staticPageSize)) (ge $i (mul $paginator.PageNumber $staticPageSize)))) }}{{ end }}</div>
   <div class="empty" data-empty hidden><strong>No matching Topics.</strong> Try another Subject or Topic filter.</div>
   </div>
   <nav class="numbered-pagination" data-topic-pagination aria-label="Topics pages"{{ if le $paginator.TotalPages 1 }} hidden{{ end }}>
