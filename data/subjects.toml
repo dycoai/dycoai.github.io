@@ -196,10 +196,6 @@ description = "Limits, continuity, convergence, and rigorous foundations of calc
 weight = 100
 active = true
 
-[untitled-folder]
-title = "Untitled Folder"
-weight = 100
-active = false
 
 [topology]
 title = "Topology"
