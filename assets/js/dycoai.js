@@ -294,8 +294,21 @@
     const signature=JSON.stringify([st,q]);
     if(feed._filterSignature!==undefined&&feed._filterSignature!==signature){feed._page=1;updatePageURL(feed);}
     feed._filterSignature=signature;
-    if(!feed._page){const requested=Number(feed.dataset.initialPage);feed._page=Number.isInteger(requested)&&requested>0?requested:1;}
-    feed._page=Math.min(feed._page,Math.max(1,Math.ceil(searched.length/pageSize())));
+    const initialPage=!feed._page;
+    if(initialPage){const requested=Number(feed.dataset.initialPage);feed._page=Number.isInteger(requested)&&requested>0?requested:1;}
+    const lastPage=Math.max(1,Math.ceil(searched.length/pageSize()));
+    if(feed._page>lastPage){
+      feed._page=lastPage;
+      if(initialPage){
+        // Saved page sizes can have fewer pages than Hugo's generated routes.
+        // Replace this visit so Back does not return to the invalid address.
+        const url=new URL(location.href);
+        url.pathname=pageURL(feed,lastPage);
+        location.replace(url.href);
+        return searched.length;
+      }
+      updatePageURL(feed);
+    }
     const start=(feed._page-1)*pageSize();
     const included=new Set(searched.slice(start,start+pageSize()).map(n=>n.dataset.topic));
     feed.querySelectorAll('[data-list-panel] [data-note]').forEach(n=>n.hidden=!included.has(n.dataset.topic));

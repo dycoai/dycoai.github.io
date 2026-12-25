@@ -39,10 +39,13 @@ with tempfile.TemporaryDirectory(prefix='dycoai-subject-membership-') as directo
     overview = (output / 'subjects/index.html').read_text()
 
     def card(subject):
-        return re.search(
-            r'<a class="subject subject-link illustrated ' + subject + r'".*?</a>',
-            overview, re.S,
-        )
+        required_classes = {'subject', 'subject-link', 'illustrated', subject}
+        for match in re.finditer(r'<a\b[^>]*>.*?</a>', overview, re.S):
+            opening_tag = match[0].split('>', 1)[0]
+            classes = re.search(r'''\sclass\s*=\s*(["'])(.*?)\1''', opening_tag, re.S)
+            if classes and required_classes.issubset(classes[2].split()):
+                return match
+        return None
 
     discrete = card('discrete-mathematics')
     assert discrete, 'Assigned subject card missing when its folder does not exist'
