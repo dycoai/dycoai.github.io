@@ -337,6 +337,41 @@
 <rect x="83" y="98" width="84" height="24" rx="12" fill="var(--card-tint,var(--accent-soft))" stroke="currentColor" stroke-width="1.4"/>
 <g class="plot-labels" style="font-size:11px;text-anchor:middle;font-style:normal"><text x="125" y="114">tokenizer</text><text x="61" y="162">Cats</text><text x="111" y="162">sleep</text><text x="161" y="162">.</text><text x="207" y="162">&lt;/s&gt;</text></g>
 <g class="plot-labels" style="font-size:10px;text-anchor:middle;font-style:normal"><text x="61" y="188">NOUN</text><text x="111" y="188">VERB</text><text x="161" y="188">PUNCT</text><text x="207" y="188">END</text></g>
+{{ else if eq . "abstract-algebra" }}
+<!-- Illustration: a commutative diagram of a ring homomorphism with kernel K and quotient ring R/K. -->
+<g fill="var(--card-tint,var(--accent-soft))" stroke="currentColor" stroke-width="1.6">
+<circle cx="62" cy="66" r="17"/><circle cx="62" cy="142" r="17"/><circle cx="188" cy="66" r="17"/><circle cx="188" cy="142" r="17"/>
+</g>
+<g fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M80 68H165M158 63l7 5-7 5M188 85V121M183 114l5 7 5-7"/>
+<path d="M62 85V121M57 114l5 7 5-7" opacity=".5"/>
+<path d="M80 137H165M158 132l7 5-7 5M162 115L88 79" opacity=".55"/>
+</g>
+<g fill="currentColor" opacity=".12"><circle cx="188" cy="142" r="17"/></g>
+<g class="plot-labels" style="font-size:15px;text-anchor:middle;dominant-baseline:middle;font-style:italic"><text x="62" y="66">R</text><text x="188" y="66">S</text><text x="62" y="142">K</text><text x="188" y="142">R/K</text></g>
+<g class="plot-labels" style="font-size:11px;text-anchor:middle"><text x="123" y="60">φ</text><text x="125" y="83">f ↦ x + I</text></g>
+<g class="plot-labels" style="font-size:12px;text-anchor:middle"><text x="125" y="186">R/K ≅ im φ</text></g>
+{{ else if eq . "mathematical-analysis" }}
+<!-- Illustration: Riemann sums of a curve on an interval converge to the area under the graph as the partition is refined. -->
+<g fill="currentColor" opacity=".10"><rect x="66" y="118" width="24" height="44"/><rect x="90" y="100" width="24" height="62"/><rect x="114" y="86" width="24" height="76"/><rect x="138" y="78" width="24" height="84"/><rect x="162" y="94" width="24" height="68"/><rect x="186" y="120" width="24" height="42"/></g>
+<g fill="none" stroke="currentColor" stroke-width="1" opacity=".45"><path d="M90 100V162M114 86V162M138 78V162M162 94V162M186 120V162"/></g>
+<path class="plot-line" d="M60 136C84 132 92 96 114 86S150 40 174 88S196 132 210 136"/>
+<g class="plot-dots"><circle cx="125" cy="72" r="3.5"/></g>
+<g class="plot-labels" style="font-size:13px"><text x="214" y="152">x</text><text x="132" y="30">y</text></g>
+<g class="plot-labels" style="font-size:11px;text-anchor:middle"><text x="62" y="180">a</text><text x="210" y="180">b</text></g>
+<g class="plot-labels" style="font-size:12px;text-anchor:middle"><text x="125" y="194">∑ f(xᵢ) Δx → ∫ f</text></g>
+{{ else if eq . "topology" }}
+<!-- Illustration: a torus with two loops through a point, showing that different cycles share a surface. -->
+<path class="plot-plane" d="M62 100C62 58 84 42 112 56C128 42 160 42 176 62C200 78 208 120 178 140C150 160 110 162 84 146C66 136 60 120 62 100Z"/>
+<path class="plot-line" d="M62 100C62 58 84 42 112 56C128 42 160 42 176 62C200 78 208 120 178 140C150 160 110 162 84 146C66 136 60 120 62 100Z"/>
+<path class="plot-guide" d="M112 56C104 76 104 108 112 128M112 128C120 148 142 152 156 140"/>
+<path class="plot-guide" d="M84 112C106 98 146 90 176 98"/>
+<g class="plot-dots"><circle cx="112" cy="104" r="3.5"/></g>
+<g fill="none" stroke="currentColor" stroke-width="1.6">
+<circle cx="44" cy="58" r="11"/><circle cx="44" cy="58" r="5" opacity=".55"/>
+</g>
+<g fill="none" stroke="currentColor" stroke-width="1.3" opacity=".45"><path d="M52 66L74 80"/></g>
+<g class="plot-labels" style="font-size:12px;text-anchor:middle"><text x="125" y="188">continuous deformation</text></g>
 {{ else if eq . "statistics" }}
 <path class="plot-plane" d="M25 135C70 135 82 40 125 40S180 135 225 135Z"/><path class="plot-line" d="M25 135C70 135 82 40 125 40S180 135 225 135"/><path class="plot-guide" d="M125 40V135"/><g class="plot-labels"><text x="121" y="155">μ</text><text x="166" y="60">p(x)</text><text x="217" y="155">x</text></g>
 {{ end }}

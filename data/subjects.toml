@@ -186,11 +186,13 @@ active = true
 
 [abstract-algebra]
 title = "Abstract Algebra"
+description = "Groups, rings, fields, and the structures behind algebraic operations."
 weight = 100
 active = true
 
 [mathematical-analysis]
 title = "Mathematical Analysis"
+description = "Limits, continuity, convergence, and rigorous foundations of calculus."
 weight = 100
 active = true
 
@@ -201,5 +203,6 @@ active = false
 
 [topology]
 title = "Topology"
+description = "Open sets, continuity, and properties preserved by deformation."
 weight = 100
 active = true
