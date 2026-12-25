@@ -18,8 +18,17 @@
 {{- end -}}
 {{- /* Numbered pagination with Previous and Next links where available.
        Page size comes from params.feed.topicsPerPage. */ -}}
-{{- $paginator := .page.Paginate $pages site.Params.feed.topicsperpage -}}
-<section class="notes-section" id="{{ .id | default "topics" }}" data-feed data-feed-url="{{ $paginator.First.URL }}" data-initial-page="{{ $paginator.PageNumber }}" data-default-mode="{{ site.Params.feed.defaultmode | default "list" }}">
+{{- /* Generate routes for the smallest supported reader page size. The
+      displayed default remains topicsPerPage; JS applies saved sizes/filters. */ -}}
+{{- $routes := .page.Paginate $pages 4 -}}
+{{- $total := int (math.Ceil (div (float (len $pages)) (float site.Params.feed.topicsperpage))) -}}
+{{- $total = math.Max 1 $total | int -}}
+{{- $number := math.Min $routes.PageNumber $total | int -}}
+{{- $pagers := first $total $routes.Pagers -}}
+{{- $paginator := dict "First" $routes.First "PageNumber" $number "TotalPages" $total "Pagers" $pagers -}}
+{{- if gt $number 1 }}{{ $paginator = merge $paginator (dict "Prev" (index $pagers (sub $number 2))) }}{{ end -}}
+{{- if lt $number $total }}{{ $paginator = merge $paginator (dict "Next" (index $pagers $number)) }}{{ end -}}
+<section class="notes-section" id="{{ .id | default "topics" }}" data-feed data-feed-url="{{ $paginator.First.URL }}" data-initial-page="{{ $routes.PageNumber }}" data-pagination-path="notes" data-default-mode="{{ site.Params.feed.defaultmode | default "list" }}">
   <div class="topic-paper">
   <div class="page-filter-pin">
 <div class="filter-dropdown-panel" id="{{ .id | default "topics" }}-filter-popup" hidden>

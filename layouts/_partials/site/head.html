@@ -44,7 +44,8 @@
 {{ if .IsHome }}
 <script>
 (function(){
-  var page=Number(new URLSearchParams(location.search).get('topic-page'));
+  var match=location.pathname.match(/\/notes\/(\d+)\/?$/);
+  var page=match?Number(match[1]):1;
   if(!Number.isInteger(page)||page<2)return;
   var size={{ site.Params.feed.topicsperpage }},total={{ len (where site.RegularPages "Section" "notes") }};
   try{var saved=Number(localStorage.getItem('dycoai-topics-per-page'));if(Number.isInteger(saved)&&saved>=4&&saved<=20&&saved%2===0)size=saved;}catch(_){}

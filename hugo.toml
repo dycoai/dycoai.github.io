@@ -75,3 +75,7 @@ author_url = ""
     name = "About"
     pageRef = "/about"
     weight = 30
+
+# Clean pagination paths; Hugo also generates /notes/1/ as an alias for /.
+[pagination]
+  path = "notes"
