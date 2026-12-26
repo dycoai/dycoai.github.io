@@ -1,0 +1,76 @@
+/* Run against a local server; PLAYWRIGHT_MODULE may name an installed Playwright. */
+const assert = require('node:assert/strict');
+const {chromium} = require(process.env.PLAYWRIGHT_MODULE || 'playwright');
+const origin = process.env.TEST_ORIGIN || 'http://localhost:1313';
+if (!['localhost', '127.0.0.1'].includes(new URL(origin).hostname)) throw Error('This test is localhost-only');
+
+(async()=>{
+  const browser=await chromium.launch({headless:true,...(process.env.CHROME_PATH?{executablePath:process.env.CHROME_PATH}:{})});
+  try{
+    const context=await browser.newContext({viewport:{width:1440,height:1000}});
+    const errors=[];const cardRequests=[];
+    await context.route('https://www.dycoai.com/**',r=>r.abort());
+    const page=await context.newPage();page.on('pageerror',e=>errors.push(e.message));
+    page.on('request',r=>{if(r.url().includes('/feed-notes/'))cardRequests.push(r.url());});
+    const ready=()=>page.waitForFunction(()=>{const f=document.querySelector('[data-feed]');return f?.dataset.feedReady==='true'&&f.dataset.renderedVersion===String(f._renderVersion)});
+    const click=async selector=>{await page.evaluate(s=>document.querySelector(s).click(),selector);await ready();};
+    const state=()=>page.evaluate(()=>{
+      const f=document.querySelector('[data-feed]');return {page:f._page,rows:[...f.querySelectorAll('[data-list-panel]>[data-note]')].map(n=>n.dataset.topic),indices:[...f.querySelectorAll('.note-index')].map(n=>Number(n.textContent)),cards:f.querySelectorAll('[data-content-note]').length,error:f.dataset.feedError};
+    });
+    await page.goto(origin+'/',{waitUntil:'load'});await ready();
+    const catalog=await page.evaluate(()=>JSON.parse(document.querySelector('[data-feed-catalog]').textContent));
+    assert.deepEqual((await state()).rows,catalog.slice(0,10).map(n=>n.topic));
+    assert.equal((await state()).cards,10);
+    await click('[data-topic-page="2"]');
+    assert.deepEqual((await state()).rows,catalog.slice(10,20).map(n=>n.topic));
+    assert.deepEqual((await state()).indices,Array.from({length:10},(_,i)=>i+11));
+    const count=cardRequests.length;
+    await click('[data-topic-page="1"]');await click('[data-topic-page="2"]');
+    assert.equal(cardRequests.length,count,'Returning to loaded pages refetched cards');
+    await page.route('**/feed-notes/*.json',async route=>{await new Promise(r=>setTimeout(r,150));await route.continue();});
+    await page.evaluate(()=>{document.querySelector('[data-topic-page="3"]').click();document.querySelector('[data-topic-page="2"]').click();});
+    await ready();await page.waitForTimeout(400);
+    assert.deepEqual((await state()).rows,catalog.slice(10,20).map(n=>n.topic),'A late response replaced the current page');
+    await page.unroute('**/feed-notes/*.json');
+    await click('[data-filter-subject="algebra"]');
+    assert.deepEqual((await state()).rows,catalog.filter(n=>n.subjects.includes('algebra')).slice(0,10).map(n=>n.topic));
+    await click('[data-page-reset]');
+    await click('[data-selection-mode="multi"]');
+    const pair=catalog.find(n=>n.subjects.length===2).subjects;
+    for(const id of pair)await click(`[data-filter-subject="${id}"]`);
+    await click('[data-match-mode="exact"]');
+    const exact=catalog.filter(n=>n.subjects.length===2&&pair.every(id=>n.subjects.includes(id)));
+    assert.deepEqual((await state()).rows,exact.slice(0,10).map(n=>n.topic));
+    await click('[data-filter-variation="definition"]');
+    assert.deepEqual((await state()).rows,exact.filter(n=>n.variations.includes('definition')).slice(0,10).map(n=>n.topic));
+    await click('[data-page-reset]');
+    const size=async value=>{await page.evaluate(v=>{const input=document.querySelector('[data-topics-per-page]');input.value=String(v);input.dispatchEvent(new Event('change',{bubbles:true}));},value);await ready();};
+    await size(20);assert.equal((await state()).rows.length,20);
+    await size(4);assert.equal((await state()).rows.length,4);
+    await page.evaluate(()=>document.dispatchEvent(new Event('dycoai:page-size-reset')));await ready();assert.equal((await state()).rows.length,10);
+    await click('[data-view-toggle]');
+    assert.equal(await page.locator('[data-content-panel]').evaluate(n=>n.hidden),false);
+    await page.waitForFunction(()=>document.querySelector('[data-content-note]>.math-coordinated').dataset.mathState==='ready');
+    await page.screenshot({path:'/tmp/dyco-refinement/after-content-mode.png'});
+    await click('[data-view-toggle]');
+    await click('[data-list-panel]>[data-note] [data-note-preview]');
+    await page.waitForFunction(()=>document.querySelector('.note-inline-preview').dataset.mathState==='ready');
+    await click('[data-page-reset]');
+    await page.evaluate(()=>localStorage.setItem('dycoai-topics-per-page','20'));
+    await page.goto(origin+'/notes/'+Math.ceil(catalog.length/4)+'/',{waitUntil:'load'});await ready();
+    assert.equal(new URL(page.url()).pathname,`/notes/${Math.ceil(catalog.length/20)}/`);
+    assert.equal((await state()).rows.length,catalog.length%20||20);
+    await page.evaluate(()=>localStorage.clear());
+    await page.goto(origin+'/notes/algebra/',{waitUntil:'load'});await ready();
+    const subjects=await page.evaluate(()=>JSON.parse(document.querySelector('[data-feed-catalog]').textContent));
+    assert.deepEqual((await state()).rows,subjects.slice(0,10).map(n=>n.topic));
+    await page.goto(origin+'/',{waitUntil:'load'});await ready();await click('[data-topic-page="2"]');
+    await page.waitForFunction(()=>[...document.querySelectorAll('.note-summary')].every(n=>n.dataset.mathReady==='true'));
+    assert.equal(await page.locator('.note-summary mjx-container').count()>0,true,'Fetched summaries lost math rendering');
+    await page.setViewportSize({width:390,height:844});await page.screenshot({path:'/tmp/dyco-refinement/after-mobile.png'});
+    assert.equal(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),true,'Mobile page overflows');
+    assert.deepEqual(errors,[]);
+    console.log('Passed: paging, cache reuse, stale-response handling, subject/variation filters, exact matching, page sizes, previews, saved-size redirects, subject feeds, fetched math and mobile layout.');
+    await context.close();
+  }finally{await browser.close();}
+})().catch(error=>{console.error(error);process.exitCode=1;});

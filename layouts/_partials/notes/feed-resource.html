@@ -1,0 +1,7 @@
+{{- /* One immutable copy of the existing card markup per note, shared by feeds. */ -}}
+{{- $note := .note -}}
+{{- $context := dict "note" $note "index" 1 "registry" .registry "hidden" false -}}
+{{- $payload := dict "row" (string (partial "notes/compact.html" $context)) "content" (string (partial "notes/content.html" $context)) -}}
+{{- $json := $payload | jsonify -}}
+{{- $resource := resources.FromString (printf "feed-notes/%s.json" (sha256 $json)) $json -}}
+{{- return $resource.RelPermalink -}}

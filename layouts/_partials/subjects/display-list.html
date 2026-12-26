@@ -7,7 +7,7 @@
 {{- $pages := .pages -}}
 {{- $counts := dict -}}
 {{- range $pages -}}
-  {{- range partial "subjects/ids.html" . -}}
+  {{- range partialCached "subjects/ids.html" . . -}}
     {{- $counts = merge $counts (dict . (add (index $counts . | default 0) 1)) -}}
   {{- end -}}
 {{- end -}}

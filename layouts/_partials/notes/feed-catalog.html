@@ -1,0 +1,12 @@
+{{- $catalog := slice -}}
+{{- $registry := .registry -}}
+{{- range .pages -}}
+  {{- $catalog = $catalog | append (dict
+    "topic" (.Params.topic_id | default .File.ContentBaseName)
+    "subjects" (partialCached "subjects/ids.html" . .)
+    "variations" (partial "notes/variation-ids.html" .)
+    "variation" (.Params.variation | default "")
+    "search" (lower .Title)
+    "resource" (partialCached "notes/feed-resource.html" (dict "note" . "registry" $registry) .RelPermalink)) -}}
+{{- end -}}
+{{- return $catalog -}}

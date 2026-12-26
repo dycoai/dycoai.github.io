@@ -13,6 +13,84 @@
   let snippets = prefs.snippets !== 'false';
   let kinds = prefs.kinds !== 'false';
   const save = (k,v) => {try {localStorage.setItem(k,String(v));} catch (_) {}};
+  const cardResources = new Map();
+  function initializeFeed(feed) {
+    const source=feed.querySelector('[data-feed-catalog]');
+    if(!source)return;
+    const rows=new Map([...feed.querySelectorAll('[data-list-panel] [data-note]')].map(n=>[n.dataset.topic,n]));
+    feed._cards=new Map([...feed.querySelectorAll('[data-content-note]')].map(n=>[n.dataset.topic,n]));
+    feed._notes=JSON.parse(source.textContent).map(item=>{
+      const row=rows.get(item.topic)||document.createElement('article');
+      row.className='note-row';row.setAttribute('data-note','');
+      Object.assign(row.dataset,{topic:item.topic,subjects:JSON.stringify(item.subjects),variations:JSON.stringify(item.variations),variation:item.variation,search:item.search});
+      row._resource=item.resource;
+      return row;
+    });
+  }
+  async function prepareCard(feed,row) {
+    if(row.children.length&&feed._cards.has(row.dataset.topic))return row;
+    if(!cardResources.has(row._resource)){
+      const request=fetch(row._resource).then(response=>{
+        if(!response.ok)throw Error(`Note card unavailable (${response.status})`);
+        return response.json();
+      }).catch(error=>{cardResources.delete(row._resource);throw error;});
+      cardResources.set(row._resource,request);
+    }
+    const data=await cardResources.get(row._resource);
+    if(!row.children.length){
+      const template=document.createElement('template');template.innerHTML=data.row;
+      row.replaceChildren(...template.content.firstElementChild.childNodes);
+    }
+    if(!feed._cards.has(row.dataset.topic)){
+      const template=document.createElement('template');template.innerHTML=data.content;
+      feed._cards.set(row.dataset.topic,template.content.firstElementChild);
+    }
+    return row;
+  }
+  function renderFeedPage(feed,visible,start) {
+    const version=feed._renderVersion=(feed._renderVersion||0)+1;
+    const list=feed.querySelector('[data-list-panel]'),content=feed.querySelector('[data-content-panel]');
+    const previousRows=[...list.children],previousCards=[...content.children];
+    feed.setAttribute('aria-busy','true');
+    feed.dataset.feedReady='false';
+    const mount=async()=>{
+      list.replaceChildren(...visible);
+      content.replaceChildren(...visible.map(row=>feed._cards.get(row.dataset.topic)));
+      visible.forEach((row,i)=>{
+        row.hidden=false;
+        row.querySelector('.note-index').textContent=String(start+i+1).padStart(2,'0');
+        feed._cards.get(row.dataset.topic).hidden=false;
+      });
+      renderScope(feed);
+      // These summaries used to be present during MathJax's initial scan.
+      // Typeset newly fetched rows too, without hiding or changing the cards.
+      const summaries=visible.map(row=>row.querySelector('.note-summary')).filter(node=>node&&!node.dataset.mathReady);
+      try{
+        if(summaries.length&&window.MathJax?.startup?.promise){
+          await window.MathJax.startup.promise;
+          await window.MathJax.typesetPromise(summaries);
+          await document.fonts.ready;
+          summaries.forEach(node=>node.dataset.mathReady='true');
+        }
+      }catch(error){console.warn('Could not typeset note summaries.',error);}
+      if(feed._renderVersion!==version)return;
+      delete feed.dataset.feedError;
+      feed.removeAttribute('aria-busy');feed.dataset.feedReady='true';
+      feed.dataset.renderedVersion=String(version);
+      if(feed.id==='home')document.getElementById('notes-initial-page-style')?.remove();
+      document.dispatchEvent(new Event('dycoai:mode'));
+    };
+    if(visible.every(row=>row.children.length&&feed._cards.has(row.dataset.topic))){feed._renderPromise=mount();return;}
+    feed._renderPromise=Promise.all(visible.map(row=>prepareCard(feed,row))).then(()=>{
+      if(feed._renderVersion===version)return mount();
+    }).catch(error=>{
+      if(feed._renderVersion!==version)return;
+      list.replaceChildren(...previousRows);content.replaceChildren(...previousCards);
+      feed.removeAttribute('aria-busy');feed.dataset.feedError='true';
+      if(feed.id==='home')document.getElementById('notes-initial-page-style')?.remove();
+      console.warn('Could not load note cards; ordinary page links remain available.',error);
+    });
+  }
   const pageSizeMin = 4, pageSizeMax = 20;
   const isValidPageSize = v => Number.isInteger(v) && v >= pageSizeMin && v <= pageSizeMax && v % 2 === 0;
   const defaultPageSize = Number(app.dataset.defaultPageSize);
@@ -120,12 +198,12 @@
     return list[0] === id ? [] : [id];
   };
   const setsEqual = (a, b) => a.length === b.length && a.every(x => b.includes(x));
-  function facetMatch(note, facetAttr, selected, exact) {
+  function facetMatch(note, facetAttr, selected, exact, feed) {
     if (!selected.length) return true;
     let assigned;
     if (facetAttr === 'subjects') assigned = JSON.parse(note.dataset.subjects || '[]');
     else assigned = JSON.parse(note.dataset.variations || JSON.stringify([note.dataset.variation]));
-    if (facetAttr === 'subjects' && exact && feedState(note.closest('[data-feed]')).multi) return setsEqual(assigned, selected);
+    if (facetAttr === 'subjects' && exact && feedState(feed).multi) return setsEqual(assigned, selected);
     return assigned.some(x => selected.includes(x));
   }
   function matchingNotes(feed, {ignoreSubjects=false, ignoreVariations=false, subjects=null, variations=null, match=null} = {}) {
@@ -134,10 +212,10 @@
     const useVariations = variations ?? st.variations;
     const useMatch = match ?? st.match;
     const exact = useMatch === 'exact' && st.multi;
-    const list = [...feed.querySelectorAll('[data-list-panel] [data-note]')];
+    const list = feed._notes || [...feed.querySelectorAll('[data-list-panel] [data-note]')];
     return list.filter(n => {
-      const okSubj = ignoreSubjects || facetMatch(n, 'subjects', useSubjects, exact);
-      const okVar = ignoreVariations || facetMatch(n, 'variations', useVariations, exact);
+      const okSubj = ignoreSubjects || facetMatch(n, 'subjects', useSubjects, exact, feed);
+      const okVar = ignoreVariations || facetMatch(n, 'variations', useVariations, exact, feed);
       return okSubj && okVar;
     });
   }
@@ -240,7 +318,7 @@
       : '';
 
     const count = matchingNotes(feed).length;
-    const total=feed.querySelectorAll('[data-list-panel] [data-note]').length;
+    const total=feed._notes?.length ?? feed.querySelectorAll('[data-list-panel] [data-note]').length;
     const filtered=st.subjects.length>0||st.variations.length>0;
     const resultCount=feed.querySelector('[data-filter-result-count]');
     if(resultCount)resultCount.textContent='· '+(filtered?count+'/'+total:total);
@@ -310,13 +388,17 @@
       updatePageURL(feed);
     }
     const start=(feed._page-1)*pageSize();
-    const included=new Set(searched.slice(start,start+pageSize()).map(n=>n.dataset.topic));
-    feed.querySelectorAll('[data-list-panel] [data-note]').forEach(n=>n.hidden=!included.has(n.dataset.topic));
-    feed.querySelectorAll('[data-content-note]').forEach(n=>n.hidden=!included.has(n.dataset.topic));
-    searched.forEach((n,i)=>{const index=n.querySelector('.note-index');if(index)index.textContent=String(i+1).padStart(2,'0');});
+    if(feed._notes){
+      renderFeedPage(feed,searched.slice(start,start+pageSize()),start);
+    }else{
+      const included=new Set(searched.slice(start,start+pageSize()).map(n=>n.dataset.topic));
+      feed.querySelectorAll('[data-list-panel] [data-note]').forEach(n=>n.hidden=!included.has(n.dataset.topic));
+      feed.querySelectorAll('[data-content-note]').forEach(n=>n.hidden=!included.has(n.dataset.topic));
+      searched.forEach((n,i)=>{const index=n.querySelector('.note-index');if(index)index.textContent=String(i+1).padStart(2,'0');});
+    }
     const count=feed.querySelector('.scope-count');if(count)count.textContent=`${searched.length} ${searched.length===1?'topic':'topics'}`;
     renderPagination(feed,searched.length);
-    if(feed.id==='home')document.getElementById('notes-initial-page-style')?.remove();
+    if(!feed._notes&&feed.id==='home')document.getElementById('notes-initial-page-style')?.remove();
     const empty=feed.querySelector('[data-empty]');if(empty)empty.hidden=searched.length!==0;
     return searched.length;
   }
@@ -458,12 +540,13 @@
     window.addEventListener('resize',update);
     update();
   });
+  feeds().forEach(initializeFeed);
   syncPageSizeSettings();applyReaderOptions();applyMode();updateAll();
   document.addEventListener('click',e=> {
     const btn=e.target.closest('button, a[data-topic-page]');if(!btn)return;
     if(btn.matches('[data-page-size-preset]')){setPageSize(btn.dataset.pageSizePreset);return;}
     if(btn.matches('[data-page-size-minus],[data-page-size-plus]')){const next=pageSize()+(btn.matches('[data-page-size-plus]')?2:-2);setPageSize(next);return;}
-    if(btn.matches('[data-topic-page]')){if(e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;e.preventDefault();const feed=btn.closest('[data-feed]');feed._page=Number(btn.dataset.topicPage);filterFeed(feed);updatePageURL(feed);const active=feed.querySelector('[aria-current="page"]');if(active)active.focus({preventScroll:true});feed.querySelector('.topic-paper').scrollIntoView({behavior:'auto',block:'start'});return;}
+    if(btn.matches('[data-topic-page]')){if(e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;const feed=btn.closest('[data-feed]');if(feed.dataset.feedError==='true')return;e.preventDefault();feed._page=Number(btn.dataset.topicPage);filterFeed(feed);updatePageURL(feed);const active=feed.querySelector('[aria-current="page"]');if(active)active.focus({preventScroll:true});feed.querySelector('.topic-paper').scrollIntoView({behavior:'auto',block:'start'});return;}
     if(btn.matches('[data-selection-mode]')){
       const feed=btn.closest('[data-feed]');const st=feedState(feed);
       st.multi=btn.dataset.selectionMode==='multi';

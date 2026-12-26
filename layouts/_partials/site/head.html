@@ -28,14 +28,14 @@
 {{ $math := site.Params.math.enabled }}
 {{ if .IsPage }}{{ if ne .Params.math nil }}{{ $math = .Params.math }}{{ end }}{{ end }}
 {{ if $math }}
-<script>window.MathJax={output:{displayOverflow:'linebreak',linebreaks:{inline:true,width:'100%',lineleading:0.8}},tex:{inlineMath:[['\\(','\\)'],['$','$']],displayMath:[['\\[','\\]'],['$$','$$']],processEscapes:true},options:{enableMenu:false,ignoreHtmlClass:'tex2jax_ignore|math-render-deferred',skipHtmlTags:['script','noscript','style','textarea','pre','code']}};</script>
-<script defer src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"></script>
+<script>window.MathJax={output:{fontPath:{{ "vendor/mathjax-newcm-4.1.3" | relURL }},displayOverflow:'linebreak',linebreaks:{inline:true,width:'100%',lineleading:0.8}},tex:{inlineMath:[['\\(','\\)'],['$','$']],displayMath:[['\\[','\\]'],['$$','$$']],processEscapes:true},options:{enableMenu:false,ignoreHtmlClass:'tex2jax_ignore|math-render-deferred',skipHtmlTags:['script','noscript','style','textarea','pre','code']}};</script>
+<script defer src="{{ "vendor/mathjax-4.1.1/tex-chtml.js" | relURL }}"></script>
 {{ end }}
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pseudocode@2.4.0/build/pseudocode.min.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
-<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
-<script defer src="https://cdn.jsdelivr.net/npm/pseudocode@2.4.0/build/pseudocode.min.js"></script>
-<script defer src="https://cdn.jsdelivr.net/npm/citation-js@0.6.9/build/citation.js"></script>
+<link rel="stylesheet" href="{{ "vendor/pseudocode-2.4.0/build/pseudocode.min.css" | relURL }}">
+<link rel="stylesheet" href="{{ "vendor/katex-0.16.11/dist/katex.min.css" | relURL }}">
+<script defer src="{{ "vendor/katex-0.16.11/dist/katex.min.js" | relURL }}"></script>
+<script defer src="{{ "vendor/pseudocode-2.4.0/build/pseudocode.min.js" | relURL }}"></script>
+<script defer src="{{ "vendor/citation-js-0.6.9/build/citation.js" | relURL }}"></script>
 
 {{ if eq .Section "integrated" }}
   {{ with resources.Get "css/notes-rail.css" }}{{ $res := . | minify | fingerprint }}<link rel="stylesheet" href="{{ $res.RelPermalink }}" integrity="{{ $res.Data.Integrity }}">{{ end }}

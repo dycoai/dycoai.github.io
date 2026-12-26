@@ -7,6 +7,7 @@ import subprocess
 import sys
 import hashlib
 import time
+import signal
 
 root = Path(__file__).resolve().parents[1]
 os.chdir(root)
@@ -27,7 +28,7 @@ for i, arg in enumerate(args):
     elif arg in {"--destination", "-d"}:
         destination = Path(args[i + 1])
 destination = destination.resolve()
-generator = [sys.executable, str(root / "scripts/build-search-index.py"), "--destination", str(destination)]
+generator = [sys.executable, str(root / "scripts/build-search-index.py"), "--destination", str(destination), "--publish-only"]
 
 if not watching:
     subprocess.run(command, env=env, check=True)
@@ -37,12 +38,22 @@ else:
     # so draft/publication rules and content rendering remain Hugo's decision.
     if "--renderToMemory" in args or "-M" in args:
         raise SystemExit("Divided search requires Hugo's default disk rendering; remove --renderToMemory.")
+    started_ns = time.time_ns()
     child = subprocess.Popen(command, env=env)
+    # Desktop launchers and test runners stop the wrapper with SIGTERM.
+    # Forward it so an orphaned Hugo cannot keep the port or output files open.
+    signal.signal(signal.SIGTERM, lambda _signum, _frame: child.terminate() if child.poll() is None else None)
     previous = None
     try:
         while child.poll() is None:
             try:
-                raw = (destination / "search-index.json").read_bytes()
+                index_file = destination / "search-index.json"
+                # An old build may still be present while Hugo starts. Do not
+                # publish its catalogue before this build writes the index.
+                if index_file.stat().st_mtime_ns < started_ns:
+                    time.sleep(0.2)
+                    continue
+                raw = index_file.read_bytes()
                 digest = hashlib.sha256(raw).digest()
                 if digest != previous:
                     json.loads(raw)  # Wait until Hugo has finished writing valid JSON.

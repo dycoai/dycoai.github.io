@@ -17,7 +17,7 @@
   {{- range $ordered -}}{{- if eq .RelPermalink $page.RelPermalink -}}{{- errorf "Topic URL %q conflicts with a Subject; choose a different slug" $page.RelPermalink -}}{{- end -}}{{- end -}}
   {{- if index $topics $id -}}{{- errorf "Duplicate topic_id %q" $id -}}{{- end -}}
   {{- $topics = merge $topics (dict $id .) -}}
-  {{- $ids := partial "subjects/ids.html" . -}}
+  {{- $ids := partialCached "subjects/ids.html" . . -}}
   {{- range $ids -}}
     {{- if index $subjects . -}}
       {{- $members = merge $members (dict . ((index $members .) | append $page)) -}}

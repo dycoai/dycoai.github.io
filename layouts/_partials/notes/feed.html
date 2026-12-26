@@ -1,7 +1,7 @@
 {{- $pages := .pages -}}
-{{- $registry := partial "subjects/registry.html" site -}}
+{{- $registry := partialCached "subjects/registry.html" site -}}
 {{- $variations := hugo.Data.topic_variations.variations -}}
-{{- $orderedSubjects := partial "subjects/display-list.html" (dict "pages" $pages "registry" $registry) -}}
+{{- $orderedSubjects := partialCached "subjects/display-list.html" (dict "pages" $pages "registry" $registry) .page.Path -}}
 {{- $variationCounts := dict -}}
 {{- range $pages -}}
   {{- range uniq (partial "notes/variation-ids.html" .) -}}
@@ -22,6 +22,7 @@
 {{- $staticPageSize := 4 -}}
 {{- $paginator := .page.Paginate $pages $staticPageSize -}}
 <section class="notes-section" id="{{ .id | default "topics" }}" data-feed data-feed-url="{{ $paginator.First.URL }}" data-initial-page="{{ $paginator.PageNumber }}" data-pagination-path="notes" data-default-mode="{{ site.Params.feed.defaultmode | default "list" }}">
+  <script type="application/json" data-feed-catalog>{{ partialCached "notes/feed-catalog.html" (dict "pages" $pages "registry" $registry) .page.Path | jsonify | safeJS }}</script>
   <div class="topic-paper">
   <div class="page-filter-pin">
 <div class="filter-dropdown-panel" id="{{ .id | default "topics" }}-filter-popup" hidden>
@@ -56,8 +57,8 @@
   </div>
   </div>
   </div>
-  <div class="note-list" data-list-panel>{{ range $i,$page := $pages }}{{ partial "notes/compact.html" (dict "note" $page "index" (add $i 1) "registry" $registry "hidden" (or (lt $i (mul (sub $paginator.PageNumber 1) $staticPageSize)) (ge $i (mul $paginator.PageNumber $staticPageSize)))) }}{{ end }}</div>
-  <div class="note-content-feed" data-content-panel hidden>{{ range $i,$page := $pages }}{{ partial "notes/content.html" (dict "note" $page "index" (add $i 1) "registry" $registry "hidden" (or (lt $i (mul (sub $paginator.PageNumber 1) $staticPageSize)) (ge $i (mul $paginator.PageNumber $staticPageSize)))) }}{{ end }}</div>
+  <div class="note-list" data-list-panel>{{ range $i,$page := $paginator.Pages }}{{ partial "notes/compact.html" (dict "note" $page "index" (add (mul (sub $paginator.PageNumber 1) $staticPageSize) (add $i 1)) "registry" $registry "hidden" false) }}{{ end }}</div>
+  <div class="note-content-feed" data-content-panel hidden>{{ range $i,$page := $paginator.Pages }}{{ partial "notes/content.html" (dict "note" $page "index" (add (mul (sub $paginator.PageNumber 1) $staticPageSize) (add $i 1)) "registry" $registry "hidden" false) }}{{ end }}</div>
   <div class="empty" data-empty hidden><strong>No matching Topics.</strong> Try another Subject or Topic filter.</div>
   </div>
   <nav class="numbered-pagination" data-topic-pagination aria-label="Topics pages"{{ if le $paginator.TotalPages 1 }} hidden{{ end }}>

@@ -1,6 +1,7 @@
 """Static pagination must contain distinct four-note slices without JavaScript."""
 from html.parser import HTMLParser
 from pathlib import Path
+import json
 import math
 import shutil
 import subprocess
@@ -19,10 +20,17 @@ class FeedHTML(HTMLParser):
         self.in_active = False
         self.default_size = None
         self.initial_page = None
+        self.note_count = 0
+        self.catalog_text = ''
+        self.in_catalog = False
         self.feed(html)
 
     def handle_starttag(self, tag, attributes):
         attrs = dict(attributes)
+        if 'data-note' in attrs:
+            self.note_count += 1
+        if 'data-feed-catalog' in attrs:
+            self.in_catalog = True
         if 'data-default-page-size' in attrs:
             self.default_size = int(attrs['data-default-page-size'])
         if 'data-initial-page' in attrs:
@@ -38,10 +46,14 @@ class FeedHTML(HTMLParser):
             self.in_active = True
 
     def handle_data(self, text):
+        if self.in_catalog:
+            self.catalog_text += text
         if self.in_active and text.strip():
             self.active = int(text.strip())
 
     def handle_endtag(self, tag):
+        if tag == 'script':
+            self.in_catalog = False
         if tag in ('span', 'a'):
             self.in_active = False
 
@@ -73,6 +85,14 @@ with tempfile.TemporaryDirectory(prefix='dycoai-pagination-fallback-') as direct
         assert page.default_size == 10, 'Browser default must remain ten'
         assert page.initial_page == page.active == number, path
         assert len(page.notes) == min(4, total - (number - 1) * 4), path
+        assert page.note_count == len(page.notes), 'Hidden notes must not inflate each HTML page'
+        catalog = json.loads(page.catalog_text)
+        assert len(catalog) == total, 'Filtering must retain the complete note catalogue'
+        for item in catalog:
+            resource = output / item['resource'].lstrip('/')
+            card = json.loads(resource.read_text())
+            assert 'data-note' in card['row'] and 'data-content-note' in card['content']
+            assert 'data-note-preview-source' in card['content'], 'Exact previews must be retained'
         assert page.previews == page.notes, 'Preview and list slices must agree'
         assert not seen.intersection(page.notes), 'Fallback pages repeat notes'
         seen.update(page.notes)

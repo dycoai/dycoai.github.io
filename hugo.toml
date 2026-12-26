@@ -6,6 +6,8 @@ title = "DyCoAI | Learning Math for AI"
 enableRobotsTXT = false
 enableGitInfo = true
 disableKinds = ["taxonomy", "term"]
+# Chromium's atomic-save staging files are not note content.
+ignoreFiles = ['\.crswap$']
 
 # Prefer an explicit correction, then the note's latest committed change.
 # Never use checkout/build timestamps as content modification dates.

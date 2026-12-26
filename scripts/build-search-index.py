@@ -6,11 +6,12 @@ import hashlib,json,unicodedata,shutil
 import argparse,os,tempfile
 parser=argparse.ArgumentParser(description=__doc__)
 parser.add_argument('--destination',type=Path,default=Path('public'))
+parser.add_argument('--publish-only',action='store_true',help='Write only to the destination, outside Hugo\'s watched source tree.')
 args=parser.parse_args()
 base=Path(__file__).resolve().parents[1]
 publish=args.destination.resolve()
 raw=(publish/'search-index.json').read_bytes();data=json.loads(raw);version=hashlib.sha256(raw).hexdigest()[:16]
-out=base/'static/static-search';dest=out/version;dest.mkdir(parents=True,exist_ok=True)
+out=publish/'static-search' if args.publish_only else base/'static/static-search';dest=out/version;dest.mkdir(parents=True,exist_ok=True)
 class Node:
  def __init__(self,tag='',attrs=()):self.tag=tag;self.attrs=dict(attrs);self.children=[]
 class Tree(HTMLParser):
@@ -67,11 +68,13 @@ for group in map(str,range(128)):
 write(dest/'catalog.json',catalog)
 manifest={'version':2,'catalog':f'/static-search/{version}/catalog.json','postings':f'/static-search/{version}/postings/','notes':len(catalog)}
 write(out/'manifest.json',manifest)
-# Publish to the disk build as well as the running Hugo server's watched static tree.
-shutil.copytree(dest,publish/'static-search'/version,dirs_exist_ok=True)
+# Legacy direct callers can still mirror the source tree. The launcher uses
+# --publish-only so its own generated files cannot trigger Hugo's watcher.
+if dest != publish/'static-search'/version:
+ shutil.copytree(dest,publish/'static-search'/version,dirs_exist_ok=True)
 write(publish/'static-search/manifest.json',manifest)
 # Do not retain removed, draft or future notes in older generated versions.
-for folder in (out,publish/'static-search'):
+for folder in {out,publish/'static-search'}:
  for previous in folder.iterdir():
   if previous.is_dir() and previous.name!=version:shutil.rmtree(previous)
 print(json.dumps({'notes':len(catalog),'legacy_bytes':len(raw),'manifest_bytes':(out/'manifest.json').stat().st_size,'catalog_bytes':(dest/'catalog.json').stat().st_size,'posting_shards':len(postings),'text_packs':len(packs),'body_files':len(catalog)}))
