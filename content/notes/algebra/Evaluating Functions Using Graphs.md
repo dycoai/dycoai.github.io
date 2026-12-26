@@ -1,7 +1,27 @@
 +++
+title = "Evaluating Functions Using Graphs"
+description = ""
+date = 2026-12-27T07:04:03-08:00
 draft = false
+# Empty author fields inherit the site defaults.
+# A nonempty author uses its own author_url (empty means no link).
+author = ""
+author_url = ""
+# For multiple authors, replace [] with [{ name = "Name", url = "" }, ...].
+authors = []
+type = "notes"
+weight = 100
+summary = ""
+topic_id = ""
 variation = "procedure"
 subjects = ["algebra","geometry","precalculus"]
+math = true
+related_topics = []
+
+# Optional URL settings; uncomment when needed.
+# slug = ""
+# url = ""
+# aliases = []
 +++
 
 
