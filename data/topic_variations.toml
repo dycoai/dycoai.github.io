@@ -81,3 +81,7 @@ label = "Notation"
 [[variations]]
 id = "graph"
 label = "Graph"
+
+[[variations]]
+id = "new-variation"
+label = "Postulate"
