@@ -16,10 +16,8 @@
   {{- $orderedVariations = $orderedVariations | append (dict "item" . "key" $key) -}}
   {{- end -}}
 {{- end -}}
-{{- /* Static fallback uses the smallest supported reader page size, with
-      distinct notes and accurate links on every route. JavaScript applies
-      topicsPerPage (the browser default) or the reader's saved size. */ -}}
-{{- $staticPageSize := 4 -}}
+{{- /* Hugo and the browser share the configured, fixed feed page size. */ -}}
+{{- $staticPageSize := int site.Params.feed.topicsperpage -}}
 {{- $paginator := .page.Paginate $pages $staticPageSize -}}
 <section class="notes-section" id="{{ .id | default "topics" }}" data-feed data-feed-url="{{ $paginator.First.URL }}" data-initial-page="{{ $paginator.PageNumber }}" data-pagination-path="notes" data-default-mode="{{ site.Params.feed.defaultmode | default "list" }}">
   <script type="application/json" data-feed-catalog>{{ partialCached "notes/feed-catalog.html" (dict "pages" $pages "registry" $registry) .page.Path | jsonify | safeJS }}</script>

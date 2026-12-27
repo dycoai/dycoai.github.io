@@ -57,14 +57,6 @@
 #app.dark #site-settings .config-preview-link:hover,
 #app.dark #site-settings .config-preview-link:focus-visible{color:var(--bg);background:var(--accent)}
 
-.config-page-size{padding-bottom:22px;margin-bottom:22px;border-bottom:1px solid var(--border)}
-.config-page-size-heading{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:5px 0 12px;font-size:calc(12px * var(--interface-scale,1))}
-.config-page-size-heading output{color:var(--accent);font-variant-numeric:tabular-nums}
-.config-page-size .topic-size-presets{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:8px}
-.config-page-size .settings-choice{min-height:44px}
-
-.config-page-size .topic-size-presets:has(> :nth-child(4)){grid-template-columns:repeat(4,minmax(0,1fr))}
-
 /* Category icons only; existing field controls retain their styling. */
 #site-settings .config-tabs button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px}
 .settings-category-icon{display:flex;align-items:center;justify-content:center;width:34px;height:21px;flex:none}

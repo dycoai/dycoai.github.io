@@ -1,4 +1,4 @@
-"""Static pagination must contain distinct four-note slices without JavaScript."""
+"""Static pagination must contain distinct ten-note slices without JavaScript."""
 from html.parser import HTMLParser
 from pathlib import Path
 import json
@@ -65,7 +65,7 @@ with tempfile.TemporaryDirectory(prefix='dycoai-pagination-fallback-') as direct
     shutil.copy2(ROOT / 'hugo.toml', site / 'hugo.toml')
     (site / 'content/notes').mkdir(parents=True)
     shutil.copy2(ROOT / 'content/_content.gotmpl', site / 'content/_content.gotmpl')
-    total = 49  # Includes a partial last page and routes beyond the ten-note limit.
+    total = 49  # Includes a partial last page.
     for number in range(total):
         (site / f'content/notes/note-{number:02}.md').write_text(
             f'+++\ntitle = "Note {number:02}"\ndate = 2020-01-01T00:00:00Z\n'
@@ -77,14 +77,14 @@ with tempfile.TemporaryDirectory(prefix='dycoai-pagination-fallback-') as direct
         check=True, capture_output=True, text=True,
     )
     output = site / 'public'
-    last_page = math.ceil(total / 4)
+    last_page = math.ceil(total / 10)
     seen = set()
     for number in range(1, last_page + 1):
         path = output / ('index.html' if number == 1 else f'notes/{number}/index.html')
         page = FeedHTML(path.read_text())
         assert page.default_size == 10, 'Browser default must remain ten'
         assert page.initial_page == page.active == number, path
-        assert len(page.notes) == min(4, total - (number - 1) * 4), path
+        assert len(page.notes) == min(10, total - (number - 1) * 10), path
         assert page.note_count == len(page.notes), 'Hidden notes must not inflate each HTML page'
         catalog = json.loads(page.catalog_text)
         assert len(catalog) == total, 'Filtering must retain the complete note catalogue'
@@ -104,5 +104,5 @@ with tempfile.TemporaryDirectory(prefix='dycoai-pagination-fallback-') as direct
     assert len(seen) == total, 'Fallback pagination must cover every note once'
     assert not (output / f'notes/{last_page + 1}/index.html').exists()
     assert 'url=https://www.dycoai.com/' in (output / 'notes/1/index.html').read_text()
-    print('Passed: distinct four-note fallback pages, partial last page, accurate '
+    print('Passed: distinct ten-note fallback pages, partial last page, accurate '
           'links and indicators, matching previews, ten-note browser default, page-one alias.')

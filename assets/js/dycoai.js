@@ -91,23 +91,7 @@
       console.warn('Could not load note cards; ordinary page links remain available.',error);
     });
   }
-  const pageSizeMin = 4, pageSizeMax = 20;
-  const isValidPageSize = v => Number.isInteger(v) && v >= pageSizeMin && v <= pageSizeMax && v % 2 === 0;
-  const defaultPageSize = Number(app.dataset.defaultPageSize);
-  let pageSizeOverride = null;
-  try { const value=Number(localStorage.getItem('dycoai-topics-per-page')); if(isValidPageSize(value))pageSizeOverride=value;else localStorage.removeItem('dycoai-topics-per-page'); } catch (_) {}
-  const pageSize = () => pageSizeOverride || defaultPageSize;
-  function syncPageSizeSettings() {
-    previewPageSize(pageSize());
-  }
-  function previewPageSize(value) {
-    const size=Number(value);
-    document.querySelectorAll('[data-topics-per-page]').forEach(slider=>{slider.max=pageSizeMax;slider.value=size;slider.setAttribute('aria-valuetext',`${size} topics per page`);});
-    document.querySelectorAll('[data-page-size-value]').forEach(e=>e.textContent=`${size} topics`);
-    document.querySelectorAll('[data-page-size-minus]').forEach(b=>b.disabled=size<=pageSizeMin);
-    document.querySelectorAll('[data-page-size-plus]').forEach(b=>b.disabled=size>=pageSizeMax);
-    document.querySelectorAll('[data-page-size-preset]').forEach(b=>b.setAttribute('aria-pressed',String(Number(b.dataset.pageSizePreset)===size)));
-  }
+  const pageSize = Number(app.dataset.defaultPageSize);
   function pageURL(feed, page) {
     const base=new URL(feed.dataset.feedUrl,location.href);
     return page===1?base.pathname:`${base.pathname.replace(/\/$/,'')}/${feed.dataset.paginationPath}/${page}/`;
@@ -119,7 +103,7 @@
   }
   function renderPagination(feed, total) {
     const nav=feed.querySelector('[data-topic-pagination]');if(!nav)return;
-    const pages=Math.max(1,Math.ceil(total/pageSize()));
+    const pages=Math.max(1,Math.ceil(total/pageSize));
     nav.replaceChildren();nav.hidden=pages<=1;
     if(pages<=1)return;
     const add=(parent,label,page,step=false)=>{
@@ -138,16 +122,6 @@
     });
     if(feed._page<pages)add(nav,'Next ›',feed._page+1,true);
   }
-  function setPageSize(value) {
-    const numeric=Number(value);
-    if(value!=='default'&&!isValidPageSize(numeric))return;
-    pageSizeOverride=value==='default'||numeric===defaultPageSize?null:numeric;
-    try {if(pageSizeOverride)localStorage.setItem('dycoai-topics-per-page',String(pageSizeOverride));else localStorage.removeItem('dycoai-topics-per-page');}catch(_){}
-    syncPageSizeSettings();
-    feeds().forEach(feed=>{feed._page=1;filterFeed(feed);updatePageURL(feed);});
-  }
-  document.addEventListener('dycoai:settings-reset',()=>setPageSize('default'));
-  document.addEventListener('dycoai:page-size-reset',()=>setPageSize('default'));
   function applyReaderOptions() {
     app.classList.toggle('dark',appearance==='dark');
     app.classList.toggle('compact',compact);
@@ -374,7 +348,7 @@
     feed._filterSignature=signature;
     const initialPage=!feed._page;
     if(initialPage){const requested=Number(feed.dataset.initialPage);feed._page=Number.isInteger(requested)&&requested>0?requested:1;}
-    const lastPage=Math.max(1,Math.ceil(searched.length/pageSize()));
+    const lastPage=Math.max(1,Math.ceil(searched.length/pageSize));
     if(feed._page>lastPage){
       feed._page=lastPage;
       if(initialPage){
@@ -387,11 +361,11 @@
       }
       updatePageURL(feed);
     }
-    const start=(feed._page-1)*pageSize();
+    const start=(feed._page-1)*pageSize;
     if(feed._notes){
-      renderFeedPage(feed,searched.slice(start,start+pageSize()),start);
+      renderFeedPage(feed,searched.slice(start,start+pageSize),start);
     }else{
-      const included=new Set(searched.slice(start,start+pageSize()).map(n=>n.dataset.topic));
+      const included=new Set(searched.slice(start,start+pageSize).map(n=>n.dataset.topic));
       feed.querySelectorAll('[data-list-panel] [data-note]').forEach(n=>n.hidden=!included.has(n.dataset.topic));
       feed.querySelectorAll('[data-content-note]').forEach(n=>n.hidden=!included.has(n.dataset.topic));
       searched.forEach((n,i)=>{const index=n.querySelector('.note-index');if(index)index.textContent=String(i+1).padStart(2,'0');});
@@ -500,7 +474,7 @@
   // Page reset: clear everything selected on THIS page (subject/topic filters,
   // Multi-select, match mode, universal Preview mode, any open single-note
   // preview, search text and pagination) and return to the initial state.
-  // Settings preferences (appearance, typography, layout, topics per page,
+  // Settings preferences (appearance, typography, layout,
   // compact/snippets/kinds) are deliberately untouched.
   function resetPage() {
     document.dispatchEvent(new Event('dycoai:search-reset'));
@@ -541,11 +515,9 @@
     update();
   });
   feeds().forEach(initializeFeed);
-  syncPageSizeSettings();applyReaderOptions();applyMode();updateAll();
+  applyReaderOptions();applyMode();updateAll();
   document.addEventListener('click',e=> {
     const btn=e.target.closest('button, a[data-topic-page]');if(!btn)return;
-    if(btn.matches('[data-page-size-preset]')){setPageSize(btn.dataset.pageSizePreset);return;}
-    if(btn.matches('[data-page-size-minus],[data-page-size-plus]')){const next=pageSize()+(btn.matches('[data-page-size-plus]')?2:-2);setPageSize(next);return;}
     if(btn.matches('[data-topic-page]')){if(e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;const feed=btn.closest('[data-feed]');if(feed.dataset.feedError==='true')return;e.preventDefault();feed._page=Number(btn.dataset.topicPage);filterFeed(feed);updatePageURL(feed);const active=feed.querySelector('[aria-current="page"]');if(active)active.focus({preventScroll:true});feed.querySelector('.topic-paper').scrollIntoView({behavior:'auto',block:'start'});return;}
     if(btn.matches('[data-selection-mode]')){
       const feed=btn.closest('[data-feed]');const st=feedState(feed);
@@ -592,9 +564,7 @@
     if(btn.matches('[data-appearance-toggle]')){appearance=appearance==='dark'?'light':'dark';save('dycoai-appearance',appearance);save('pref-theme',appearance);applyReaderOptions();return;}
 
   });
-  document.addEventListener('input',e=>{if(e.target.matches('[data-topics-per-page]'))previewPageSize(e.target.value);});
   document.addEventListener('change',e=>{
-    if(e.target.matches('[data-topics-per-page]')){setPageSize(e.target.value);return;}
     if(e.target.matches('[data-filter-variation]')){const feed=e.target.closest('[data-feed]');const st=feedState(feed);st.variations=e.target.value==='all'?[]:[e.target.value];filterFeed(feed);}
   });
 

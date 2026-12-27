@@ -9,9 +9,9 @@ and generates the divided static search resources after Hugo renders the notes.
 During local serving it also refreshes them when the rendered search data changes.
 Use the launcher rather than bare `hugo` so new notes are included in search.
 
-Feeds include a small metadata catalogue and four static fallback notes per
+Feeds include a small metadata catalogue and ten static fallback notes per
 page. The browser loads the existing card markup only for the selected page,
-reuses loaded cards, and keeps filtering and reader page sizes unchanged.
+reuses loaded cards, and keeps filtering and the fixed ten-note pages unchanged.
 
 Search loads a small manifest and note catalogue first, then the required search
 partitions and individual note bodies as needed. Generated files live under

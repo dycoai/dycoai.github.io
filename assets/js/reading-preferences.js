@@ -229,7 +229,6 @@
       case 'appearance': Object.assign(state, {theme:defaults.theme,background:defaults.background,header:defaults.header});break;
       case 'typography': Object.assign(state, {font:defaults.font,size:17,interfaceSize:100});break;
       case 'layout': Object.assign(state, {width:100,pageWidth:100});break;
-      case 'information': document.dispatchEvent(new Event('dycoai:page-size-reset'));return;
       default: return;
     }
     apply();save();
