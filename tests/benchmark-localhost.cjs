@@ -1,4 +1,3 @@
-/* Localhost-only performance measurements; see docs/performance-localhost.md. */
 const {chromium}=require(process.env.PLAYWRIGHT_MODULE || 'playwright');const fs=require('fs');
 const port=process.argv[2]||'1313',label=process.argv[3]||'local';
 if(!/^\d+$/.test(port)||!/^[-\w]+$/.test(label))throw Error('Use a localhost port and a simple result label');
