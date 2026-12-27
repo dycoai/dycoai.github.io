@@ -1,0 +1,13 @@
+{{- /* Keep every note card in one cached registry so per-note cache entries
+      cannot evict one another. Hugo invalidates it on content changes.
+      Feeds reuse this exact markup; only list position numbers vary. */ -}}
+{{- $registry := partialCached "subjects/registry.html" site -}}
+{{- $cards := dict -}}
+{{- range where site.RegularPages "Section" "notes" -}}
+{{- $context := dict "note" . "index" 1 "registry" $registry "hidden" false -}}
+{{- $payload := dict "row" (string (partial "notes/compact.html" $context)) "content" (string (partial "notes/content.html" $context)) -}}
+{{- $json := $payload | jsonify -}}
+{{- $resource := resources.FromString (printf "feed-notes/%s.json" (sha256 $json)) $json -}}
+{{- $cards = merge $cards (dict .RelPermalink (merge $payload (dict "resource" $resource.RelPermalink))) -}}
+{{- end -}}
+{{- return $cards -}}

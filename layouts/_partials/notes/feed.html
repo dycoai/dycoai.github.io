@@ -1,3 +1,4 @@
+{{- $sharedCards := partialCached "notes/shared-resources.html" site -}}
 {{- $pages := .pages -}}
 {{- $registry := partialCached "subjects/registry.html" site -}}
 {{- $variations := hugo.Data.topic_variations.variations -}}
@@ -55,8 +56,8 @@
   </div>
   </div>
   </div>
-  <div class="note-list" data-list-panel>{{ range $i,$page := $paginator.Pages }}{{ partial "notes/compact.html" (dict "note" $page "index" (add (mul (sub $paginator.PageNumber 1) $staticPageSize) (add $i 1)) "registry" $registry "hidden" false) }}{{ end }}</div>
-  <div class="note-content-feed" data-content-panel hidden>{{ range $i,$page := $paginator.Pages }}{{ partial "notes/content.html" (dict "note" $page "index" (add (mul (sub $paginator.PageNumber 1) $staticPageSize) (add $i 1)) "registry" $registry "hidden" false) }}{{ end }}</div>
+  <div class="note-list" data-list-panel>{{ range $i,$page := $paginator.Pages }}{{ $position := add (mul (sub $paginator.PageNumber 1) $staticPageSize) (add $i 1) }}{{ replaceRE `<span class="note-index">[^<]*</span>` (printf `<span class="note-index">%02d</span>` $position) (index $sharedCards $page.RelPermalink).row | safeHTML }}{{ end }}</div>
+  <div class="note-content-feed" data-content-panel hidden>{{ range $i,$page := $paginator.Pages }}{{ (index $sharedCards $page.RelPermalink).content | safeHTML }}{{ end }}</div>
   <div class="empty" data-empty hidden><strong>No matching Topics.</strong> Try another Subject or Topic filter.</div>
   </div>
   <nav class="numbered-pagination" data-topic-pagination aria-label="Topics pages"{{ if le $paginator.TotalPages 1 }} hidden{{ end }}>
