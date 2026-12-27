@@ -77,4 +77,4 @@ write(publish/'static-search/manifest.json',manifest)
 for folder in {out,publish/'static-search'}:
  for previous in folder.iterdir():
   if previous.is_dir() and previous.name!=version:shutil.rmtree(previous)
-print(json.dumps({'notes':len(catalog),'legacy_bytes':len(raw),'manifest_bytes':(out/'manifest.json').stat().st_size,'catalog_bytes':(dest/'catalog.json').stat().st_size,'posting_shards':len(postings),'text_packs':len(packs),'body_files':len(catalog)}))
+print(json.dumps({'notes':len(catalog),'full_index_bytes':len(raw),'manifest_bytes':(out/'manifest.json').stat().st_size,'catalog_bytes':(dest/'catalog.json').stat().st_size,'posting_shards':len(postings),'text_packs':len(packs),'body_files':len(catalog)}))
