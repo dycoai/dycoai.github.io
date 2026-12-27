@@ -20,7 +20,7 @@ active = true
 title = "Agentic AI"
 description = "Discovering AI agents’ current and potential uses across tasks."
 weight = 100
-active = true
+active = false
 
 [geometry]
 title = "Geometry"
@@ -32,7 +32,7 @@ active = true
 title = "Paper Reading"
 description = "Reading, understanding, and evaluating research papers."
 weight = 100
-active = true
+active = false
 
 [precalculus]
 title = "Precalculus"
@@ -48,7 +48,7 @@ active = true
 
 [machine-learning]
 description = "Models, architectures, frameworks, and learning algorithms."
-active = true
+active = false
 title = "Machine Learning"
 weight = 100
 
@@ -56,19 +56,19 @@ weight = 100
 title = "Task Instructions"
 description = "Reusable task instructions, often called prompts, for working with LLMs and agents."
 weight = 100
-active = true
+active = false
 
 [neural-network]
 title = "Neural Networks"
 description = "Neurons, layers, architectures, and network training."
 weight = 100
-active = true
+active = false
 
 [trigonometry]
 title = "Trigonometry"
 description = "Angles, triangles, and trigonometric functions."
 weight = 100
-active = true
+active = false
 
 [probability]
 title = "Probability"
@@ -80,13 +80,13 @@ active = true
 title = "Agentic Tasks"
 description = "Creating and reimagining tasks through agents powered by different AI models."
 weight = 100
-active = true
+active = false
 
 [agentic-language]
 title = "Agentic Language"
 description = "Grammars and rules for efficient, reliable, flexible AI communication."
 weight = 100
-active = true
+active = false
 
 [mathematical-methodology]
 title = "Mathematical Methodology"
@@ -122,31 +122,31 @@ active = true
 title = "Group Theory"
 description = "Groups, symmetries, operations, and algebraic structures."
 weight = 100
-active = true
+active = false
 
 [numerical-analysis]
 title = "Numerical Analysis"
 description = "Algorithms that approximate solutions while controlling error."
 weight = 100
-active = true
+active = false
 
 [finite-mathematics]
 title = "Finite Mathematics"
 description = "Matrices, linear systems, and finite discrete models."
 weight = 100
-active = true
+active = false
 
 [optimization]
 title = "Optimization"
 description = "Finding the best choice that satisfies a set of constraints."
 weight = 100
-active = true
+active = false
 
 [natural-language-processing]
 title = "Natural Language Processing"
 description = "Methods for analyzing, interpreting, and producing human language."
 weight = 100
-active = true
+active = false
 
 [mathematical-modeling]
 title = "Mathematical Modeling"
@@ -158,7 +158,7 @@ active = true
 title = "Combinatorics"
 description = "Counting, arrangements, and structures built from a finite set."
 weight = 100
-active = true
+active = false
 
 [arithmetic]
 title = "Arithmetic"
@@ -170,19 +170,19 @@ active = true
 title = "Differential Equations"
 description = "Equations relating a function to its derivatives."
 weight = 100
-active = true
+active = false
 
 [large-language-models]
 title = "Large Language Models"
 description = "Models trained on large text corpora to understand and generate language."
 weight = 100
-active = true
+active = false
 
 [graph-theory]
 title = "Graph Theory"
 description = "Vertices, edges, and the paths and connections between them."
 weight = 100
-active = true
+active = false
 
 [abstract-algebra]
 title = "Abstract Algebra"
@@ -196,9 +196,8 @@ description = "Limits, continuity, convergence, and rigorous foundations of calc
 weight = 100
 active = true
 
-
 [topology]
 title = "Topology"
 description = "Open sets, continuity, and properties preserved by deformation."
 weight = 100
-active = true
+active = false
