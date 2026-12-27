@@ -9,7 +9,7 @@
 {{ partial "ui/settings.html" . }}
 <div class="workspace">
 <header class="topbar">
-  <a class="brand" href="{{ site.Home.RelPermalink }}" aria-label="DyCoAI home"><span class="site-mark" aria-hidden="true">d.</span><span class="site-name">DyCoAI</span></a>
+  <a class="brand" href="{{ site.Home.RelPermalink }}" aria-label="DyCoAI home"><svg class="site-mark" viewBox="0 0 220 170" role="img" aria-hidden="true" focusable="false"><g fill="none" stroke="currentColor" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"><path d="M78 34H52V136H78"/><path d="M142 34H168V136H142"/></g><g fill="currentColor"><circle cx="93" cy="68" r="8"/><circle cx="127" cy="68" r="8"/><circle cx="93" cy="102" r="8"/><circle cx="127" cy="102" r="8"/></g><rect x="178" y="52" width="14" height="66" rx="7" fill="currentColor" opacity=".55"/></svg><span class="site-name">DyCoAI</span></a>
   <span class="top-divider" aria-hidden="true">|</span><span class="top-caption">{{ site.Params.tagline | default "Learning and Exploring with AI" }}</span>
   <div class="top-spacer"></div>
   {{ with site.Menus.main }}

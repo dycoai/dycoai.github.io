@@ -1,7 +1,7 @@
 /* Shared top navigation replaces the shortcut rail on every page. */
 #app .workspace{width:100%}
-#app .topbar .brand{display:inline-flex;align-items:center;gap:10px;flex-shrink:0}
-#app .brand .site-mark{font:italic calc(32px * var(--interface-scale,1))/1 Georgia,"Times New Roman",serif;letter-spacing:-2px;color:var(--accent);font-weight:400;padding-right:3px}
+#app .topbar .brand{display:inline-flex;align-items:center;gap:2px;flex-shrink:0}
+#app .brand .site-mark{width:calc(39px * var(--interface-scale,1));height:auto;flex:none;color:var(--accent);overflow:visible}
 #app .brand .site-name{font-weight:700;color:var(--ink)}
 #app .topbar .settings-trigger{display:inline-flex;align-items:center;justify-content:center;width:39px;height:39px;flex:none;padding:0;border:0;border-radius:7px;background:transparent;color:var(--ink)}
 #app .topbar .settings-trigger:hover,#app .topbar .settings-trigger[aria-expanded="true"]{background:var(--accent-soft);color:var(--accent)}
