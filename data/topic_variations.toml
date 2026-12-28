@@ -85,3 +85,7 @@ label = "Graph"
 [[variations]]
 id = "new-variation"
 label = "Postulate"
+
+[[variations]]
+id = "property"
+label = "Property"

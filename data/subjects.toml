@@ -68,7 +68,7 @@ active = false
 title = "Trigonometry"
 description = "Angles, triangles, and trigonometric functions."
 weight = 100
-active = false
+active = true
 
 [probability]
 title = "Probability"
