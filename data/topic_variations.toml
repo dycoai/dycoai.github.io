@@ -89,3 +89,11 @@ label = "Postulate"
 [[variations]]
 id = "property"
 label = "Property"
+
+[[variations]]
+id = "representation"
+label = "Representation"
+
+[[variations]]
+id = "principle"
+label = "Principle"

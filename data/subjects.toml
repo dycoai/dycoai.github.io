@@ -158,7 +158,7 @@ active = true
 title = "Combinatorics"
 description = "Counting, arrangements, and structures built from a finite set."
 weight = 100
-active = false
+active = true
 
 [arithmetic]
 title = "Arithmetic"
