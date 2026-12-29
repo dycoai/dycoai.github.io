@@ -14,7 +14,7 @@ weight = 100
 summary = ""
 topic_id = ""
 variation = "procedure"
-subjects = ["linear-algebra","deep-learning","neural-network","large-language-models"]
+subjects = ["linear-algebra","neural-network","large-language-models"]
 math = true
 related_topics = []
 
