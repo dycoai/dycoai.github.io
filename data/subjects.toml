@@ -201,3 +201,8 @@ title = "Topology"
 description = "Open sets, continuity, and properties preserved by deformation."
 weight = 100
 active = false
+
+[deep-learning]
+title = "Deep Learning"
+weight = 100
+active = true
