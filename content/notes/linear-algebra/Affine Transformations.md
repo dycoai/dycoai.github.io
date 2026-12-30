@@ -25,12 +25,15 @@ related_topics = []
 +++
 
 
+
+
+
 [learning-task title="Learning Task"]
 Understand that an affine transformation applies a linear transformation to a vector and then adds a fixed vector, with general form \(T(x) = Ax + b\), where \(A\) is a matrix representing the linear transformation, \(x\) is the input vector, and \(b\) is a fixed translation vector—so it first stretches, rotates, or otherwise linearly transforms the input \(x\) by multiplying by \(A\), then shifts the result by adding the fixed vector \(b\) to \(Ax\), with the linear part preserving vector addition and scalar multiplication while \(b\) shifts every transformed point by the same displacement. Recognize that every linear transformation is also an affine transformation, so the distinction is whether an affine transformation is also linear, which happens exactly when \(b = 0\), while a nonzero \(b\) breaks the linearity conditions. Apply the procedure by computing the linear part \(Ax\) by matrix-vector multiplication, adding the fixed translation vector \(b\) to \(Ax\), and determining whether the affine transformation is also linear by checking whether \(b = 0\).
 [/learning-task]
 
 
-[detailed-explanation title="Detailed Explanation - DeepSeek"]
+[detailed-explanation title="Detailed Explanation"]
 An affine transformation is a function that applies a linear transformation to a vector and then adds a fixed vector, so it has the general form
 
 \[
