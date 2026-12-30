@@ -37,7 +37,9 @@ Understand how to perform a change of coordinates by rewriting the same point or
 [detailed-explanation title="Detailed Explanation"]
 A change of coordinates is the process of rewriting the same point or vector in terms of a different coordinate system or basis, so the object itself does not move but its numerical description changes. The procedure is to express the new coordinate directions as combinations of the old ones, set the old representation equal to the new representation with unknown coefficients, solve for those coefficients, and check that substituting them back reproduces the original vector. The purpose is to choose coordinates in which a problem is simpler, such as aligning axes with a geometric figure or using a basis adapted to a set of vectors, and the same point or vector is represented with respect to different bases while its geometric meaning stays the same.
 
-**Worked example 1: changing the coordinates of a point from the standard basis to a new basis in the plane.** In the standard basis \(e_1 = (1, 0)\) and \(e_2 = (0, 1)\), a point has coordinates \((5, 7)\). Use the new basis \(v_1 = (1, 1)\) and \(v_2 = (1, -1)\) and find the coordinates of the same point in this new basis.
+**Worked example 1: changing the coordinates of a point from the standard basis to a new basis in the plane.** 
+
+In the standard basis \(e_1 = (1, 0)\) and \(e_2 = (0, 1)\), a point has coordinates \((5, 7)\). Use the new basis \(v_1 = (1, 1)\) and \(v_2 = (1, -1)\) and find the coordinates of the same point in this new basis.
 
 Step 1 — Write the new basis in terms of the standard basis. The vectors are \(v_1 = (1, 1)\) and \(v_2 = (1, -1)\), and a point with new coordinates \((c_1, c_2)\) has standard representation
 
@@ -63,7 +65,9 @@ Step 4 — Check the result. Substituting back gives \(6(1, 1) + (-1)(1, -1) = (
 
 in the new basis, showing that the point is unchanged while its numerical description changed from \((5, 7)\) to \((6, -1)\).
 
-**Worked example 2: changing coordinates of a vector from a nonstandard basis back to the standard basis.** In a basis \(w_1 = (2, 1)\) and \(w_2 = (1, 3)\), a vector has coordinates \((4, -2)\). Find its coordinates in the standard basis \(e_1 = (1, 0)\) and \(e_2 = (0, 1)\).
+**Worked example 2: changing coordinates of a vector from a nonstandard basis back to the standard basis.** 
+
+In a basis \(w_1 = (2, 1)\) and \(w_2 = (1, 3)\), a vector has coordinates \((4, -2)\). Find its coordinates in the standard basis \(e_1 = (1, 0)\) and \(e_2 = (0, 1)\).
 
 Step 1 — Write the vector as a combination of the basis vectors. The vector with coordinates \((4, -2)\) in the \(w\)-basis is
 

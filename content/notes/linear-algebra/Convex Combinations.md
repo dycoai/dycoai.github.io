@@ -47,7 +47,9 @@ c_i \ge 0 \quad \text{for every } i, \qquad c_1 + c_2 + \cdots + c_k = 1.
 
 In words, each vector is scaled by a nonnegative fraction, and the fractions together make one whole, so the result is a kind of weighted average of the vectors that lies between them rather than beyond them.
 
-**Example 1: A convex combination of two two-dimensional vectors.** Suppose
+**Example 1: A convex combination of two two-dimensional vectors.** 
+
+Suppose
 
 \[
 u = (2, 6), \qquad v = (10, 2),
@@ -79,7 +81,9 @@ Now add the scaled vectors component by component:
 
 So the convex combination is the vector \((8, 3)\), which lies between \(u\) and \(v\).
 
-**Example 2: A convex combination of three three-dimensional vectors.** Suppose
+**Example 2: A convex combination of three three-dimensional vectors.** 
+
+Suppose
 
 \[
 u = (1, 0, 4), \qquad v = (3, 6, 0), \qquad w = (5, 3, 2),
