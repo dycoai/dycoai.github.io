@@ -1,11 +1,28 @@
 +++
+title = "Affine Transformations"
+description = ""
+date = 2026-12-30T09:24:23-08:00
 draft = false
+# Empty author fields inherit the site defaults.
+# A nonempty author uses its own author_url (empty means no link).
+author = ""
+author_url = ""
+# For multiple authors, replace [] with [{ name = "Name", url = "" }, ...].
+authors = []
+type = "notes"
+weight = 100
+summary = ""
+topic_id = ""
 variation = "definition"
 subjects = ["linear-algebra","geometry","machine-learning","neural-network"]
+math = true
+related_topics = []
+
+# Optional URL settings; uncomment when needed.
+# slug = ""
+# url = ""
+# aliases = []
 +++
-
-
-
 
 
 [learning-task title="Learning Task"]
@@ -13,7 +30,7 @@ Understand that an affine transformation applies a linear transformation to a ve
 [/learning-task]
 
 
-[detailed-explanation title="Detailed Explanation"]
+[detailed-explanation title="Detailed Explanation - DeepSeek"]
 An affine transformation is a function that applies a linear transformation to a vector and then adds a fixed vector, so it has the general form
 
 \[
