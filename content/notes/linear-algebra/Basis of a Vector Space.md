@@ -14,7 +14,7 @@ weight = 100
 summary = ""
 topic_id = ""
 variation = "definition"
-subjects = ["linear-algebra","abstract-algebra"]
+subjects = ["linear-algebra","abstract-algebra","machine-learning"]
 math = true
 related_topics = []
 
