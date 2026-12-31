@@ -1,5 +1,5 @@
 +++
-title = "Jacobian"
+title = "Jacobian Matrix"
 description = ""
 date = 2026-12-31T08:57:05-08:00
 draft = false
