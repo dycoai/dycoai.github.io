@@ -31,7 +31,7 @@ related_topics = []
 
 
 [learning-task title="Learning Task"]
-Your content here
+Understand a linear transformation via matrix multiplication as a function that converts an input vector into an output vector by multiplying the input vector by a fixed matrix. Learn how the number of columns of the transformation matrix determines the dimension of the input vector space, while the number of rows determines the dimension of the output vector space. Use worked examples involving square and non-square matrices to practice calculating output vectors by multiplying each row of the transformation matrix by the corresponding components of the input vector and summing the products. Verify that matrix multiplication preserves vector addition and scalar multiplication by comparing the results of performing these operations before and after the transformation. Recognize that matrix multiplication defines a linear transformation even when the input and output vector spaces have different dimensions.
 [/learning-task]
 
 
