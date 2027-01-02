@@ -62,7 +62,7 @@ active = false
 title = "Neural Networks"
 description = "Neurons, layers, architectures, and network training."
 weight = 100
-active = false
+active = true
 
 [trigonometry]
 title = "Trigonometry"
@@ -201,5 +201,3 @@ title = "Topology"
 description = "Open sets, continuity, and properties preserved by deformation."
 weight = 100
 active = false
-
-
