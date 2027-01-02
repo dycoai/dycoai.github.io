@@ -35,4 +35,4 @@ https://www.dycoai.com/
 | Large Language Models | [https://www.dycoai.com/notes/large-language-models/](https://www.dycoai.com/notes/large-language-models/) | 15 |
 | Natural Language Processing | [https://www.dycoai.com/notes/natural-language-processing/](https://www.dycoai.com/notes/natural-language-processing/) | 2 |
 
-Copyright © 2026 DyCoAI. All Rights Reserved.
+Copyright © 2027 DyCoAI. All Rights Reserved.
